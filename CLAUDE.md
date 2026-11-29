@@ -20,6 +20,8 @@ Não altere: layout do `index.html`, `perguntas.html`, `scripts/`, `apps-script/
 - Portal CT-e: https://www.cte.fazenda.gov.br/portal/
 - Ministério da Fazenda: https://www.gov.br/fazenda/pt-br
 - Agência Câmara: https://www.camara.leg.br/noticias
+- STF – Notícias: https://noticias.stf.jus.br/ (procure IBS, CBS, Imposto Seletivo, EC 132, LC 214/2025, LC 227/2026, CESTF). Complete com WebSearch allowed_domains ["noticias.stf.jus.br"], query "reforma tributária IBS CBS" e "ADI reforma tributária".
+- STJ – Notícias: WebSearch allowed_domains ["stj.jus.br"], query "reforma tributária IBS CBS" (observatório da reforma, temas repetitivos).
 Se uma página não abrir, use WebSearch com `allowed_domains` do domínio.
 
 **Imprensa especializada (WebSearch, mode "standard", com allowed_domains):**
@@ -44,12 +46,12 @@ Se uma página não abrir, use WebSearch com `allowed_domains` do domínio.
 
 ## 3. Critérios
 - Janela de busca: considere tudo o que foi publicado nos **últimos 3 dias** e ainda não está no `noticias.json` (compare URL e assunto). NÃO use o `atualizado_em` como corte: matérias publicadas antes da última rodada costumam ser indexadas pela busca só horas depois e precisam entrar mesmo assim. Data e URL têm de vir de resultado de ferramenta; sem data confirmada (WebFetch se preciso), não inclua. Nunca invente URL ou data.
-- Profundidade mínima por rodada: abrir as 8 fontes oficiais e fazer pelo menos 15 buscas (todas as listas da seção 2). Uma rodada que termina em poucos minutos com "0 novos" está incompleta. Registre no commit quantas buscas foram feitas, ex.: "Atualiza radar: 2026-11-06 17:00 (3 novos, 18 buscas)".
+- Profundidade mínima por rodada: abrir todas as fontes oficiais (inclusive STF) e fazer pelo menos 15 buscas (todas as listas da seção 2). Uma rodada que termina em poucos minutos com "0 novos" está incompleta. Registre no commit quantas buscas foram feitas, ex.: "Atualiza radar: 2026-11-06 17:00 (3 novos, 18 buscas)".
 - Sem duplicatas (URL e assunto). Mesmo fato: fonte oficial + no máximo 2 imprensa + no máximo 1 entidade. Se o fato já está só em portal especializado, inclua também a matéria da grande imprensa (g1, Valor, O Globo, Folha, CNN, Estadão, InfoMoney, Exame, Agência Brasil) quando houver — ela é a mais clipada pelos clientes e pela Fenacon.
 - Na lista de grande imprensa, faça também uma busca por g1 sem filtro de domínio (ex.: "g1 reforma tributária split payment", "g1 CBS IBS"), porque o filtro allowed_domains às vezes não retorna matérias recentes do g1.
 - Relevância: IBS, CBS, Imposto Seletivo, alíquotas, regulamentos, DF-e/NTs, obrigações acessórias, Simples Nacional, split payment, créditos, Judiciário, setores e, com prioridade, transporte. Ignore promoção, eventos sem conteúdo e republicações.
 - Zero itens novos é aceitável.
-- `tipo`: "oficial" (Receita, CGIBS, Fazenda, Senado, Câmara, TCU, Planalto/DOU, CGSN, portais NF-e/CT-e) | "entidade" (CFC, CRCs, Fenacon, Sescon, CNT, NTC&Logística, sindicatos, federações, associações, confederações) | "imprensa".
+- `tipo`: "oficial" (Receita, CGIBS, Fazenda, Senado, Câmara, TCU, Planalto/DOU, CGSN, portais NF-e/CT-e, STF, STJ e demais tribunais — fonte "STF", orgao "Supremo Tribunal Federal") | "entidade" (CFC, CRCs, Fenacon, Sescon, CNT, NTC&Logística, sindicatos, federações, associações, confederações) | "imprensa".
 - Item: `{"id":"<fonte>-<AAAA-MM-DD>-<slug>","data":"AAAA-MM-DD","adicionado_em":"<agora ISO -03:00>","titulo","resumo","fonte","orgao"(oficial/entidade),"tipo","temas":[1-3],"url"}`.
 - Temas permitidos: CBS, IBS, Imposto Seletivo, Alíquotas, Documentos fiscais, Simples Nacional, Obrigações acessórias, Créditos, Split payment, Legislação, Judiciário, Setores, Transporte. Frete/CT-e/MDF-e/TAC/logística ⇒ tema "Transporte" obrigatório.
 - Título: oficial e entidade mantêm o original; imprensa com título reescrito. Resumo: 1–2 frases próprias (~45 palavras) com o dado concreto. Nunca copie 15+ palavras nem mais de uma citação por fonte.
