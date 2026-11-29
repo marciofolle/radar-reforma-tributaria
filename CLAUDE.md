@@ -61,7 +61,7 @@ Se uma página não abrir, use WebSearch com `allowed_domains` do domínio.
 - `prazos`: remova os vencidos há mais de 3 dias, corrija datas, inclua novos prazos oficiais (inclusive produção de NTs). Ordene por data.
 
 ## 5. Gravação e publicação
-1. Insira os itens, ordene por data desc., descarte > 120 dias, limite 300. `atualizado_em` = agora (ISO -03:00). Remova o campo `publicacao` se existir.
+1. Insira os itens, ordene por data desc., descarte > 120 dias, limite 500. `atualizado_em` = agora (ISO -03:00). Remova o campo `publicacao` se existir.
 2. Valide com python (`json.load`; todo item com data, titulo, url http(s), tipo válido, temas).
 3. Grave `noticias.json` (indent=2, ensure_ascii=False) e substitua só o conteúdo do `<script type="application/json" id="seed">` no `index.html` pelo JSON minificado (`separators=(',',':')`, trocando `</` por `<\/`).
 4. Faça a seção 6 (Perguntas e respostas) antes do commit, para que `perguntas.json` entre no mesmo commit.
