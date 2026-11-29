@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-29T13:54:06-03:00",
+  "atualizado_em": "2026-11-29T14:56:03-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-11-28-cbs-base-icms-caixa",
+      "data": "2026-11-28",
+      "adicionado_em": "2026-11-29T14:56:03-03:00",
+      "titulo": "Artigo: tese contra a CBS na base do ICMS tem chance, mas o art. 166 do CTN pode impedir a devolução do dinheiro",
+      "resumo": "Para o advogado Matheus Bueno, vencer a ação não garante caixa, porque o vendedor terá de provar que não repassou o ICMS ao comprador ou obter a autorização dele. Com CBS perto de 11% e ICMS efetivo de 21%, a inclusão somaria cerca de 2% a cada operação.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/"
+    },
+    {
+      "id": "reformatributaria-2026-11-27-condominios-nota-simplificada",
+      "data": "2026-11-27",
+      "adicionado_em": "2026-11-29T14:56:03-03:00",
+      "titulo": "Condomínios só emitirão nota com IBS e CBS em casos específicos e terão modelo simplificado baseado na NFS-e",
+      "resumo": "Cotas condominiais para despesas comuns não pagam IBS nem CBS. A nota só será exigida de condomínios no regime regular ou com mais de 20% da receita vinda de aluguel de lojas, antenas ou publicidade, em modelo simplificado derivado da NFS-e nacional.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/"
+    },
     {
       "id": "migalhas-2026-11-27-cerealistas-cooperativas-diferimento",
       "data": "2026-11-27",
@@ -4517,34 +4546,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/80614/cni-questiona-cbs-de-11-3-e-pede-revisao-ao-senado/"
-    },
-    {
-      "id": "reformatributaria-2026-11-05-minuta-pec-adiamento",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-09T08:45:32-03:00",
-      "titulo": "Minuta de PEC que adia a reforma ainda não foi protocolada e tem baixa chance de aprovação",
-      "resumo": "Texto que adiaria a CBS para 2028 circula sem protocolo na Câmara e precisaria de 171 assinaturas e 308 votos em dois turnos; governo e líderes não apoiam, e a CBS segue prevista para 1º/01/2027.",
-      "fonte": "Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/minuta-de-pec-que-adia-reforma-nao-esta-protocolada-e-tem-baixa-chance-de-aprovacao/"
-    },
-    {
-      "id": "migalhas-2026-11-05-mp-do-pecado",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-07T20:45:10-03:00",
-      "titulo": "MP do Pecado: dúvidas jurídicas sobre a MP 1.399/2026 e o Imposto Seletivo",
-      "resumo": "Artigo questiona a urgência da MP 1.399/2026, a presunção de concordância na apuração assistida e a conversão em lei até 31/12; aponta risco de vazio tributário em janeiro de 2027, com o IPI zerado e o IS só devido a partir de 2 de fevereiro.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/467901/a-mp-do-pecado--questoes-legais-e-polemicas"
     }
   ]
 }
