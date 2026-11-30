@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T10:54:45-03:00",
+  "atualizado_em": "2026-11-30T11:53:12-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-11-30-pendencias-adiamento-afrac",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T11:53:12-03:00",
+      "titulo": "Afrac lista 40 entregas pendentes para a CBS e governo corre risco de perder até R$ 50 bi se o STF adiar a cobrança",
+      "resumo": "Levantamento da Afrac aponta ao menos 40 pendências técnicas (regulamento atualizado, documentos fiscais, testes de sistemas) a um mês da CBS. CNC estima R$ 42,7 bi/mês presos no capital de giro; ADI 8.053 segue sem liminar com Dias Toffoli e a Receita mantém janeiro.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento"
+    },
     {
       "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
       "data": "2026-11-29",
