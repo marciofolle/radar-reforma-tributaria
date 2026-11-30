@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T02:54:38-03:00",
+  "atualizado_em": "2026-11-30T03:56:52-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
+      "data": "2026-11-29",
+      "adicionado_em": "2026-11-30T03:56:52-03:00",
+      "titulo": "Aluguel por temporada no Airbnb entra no IBS e na CBS em 2027 para quem tem mais de três imóveis e R$ 240 mil de receita",
+      "resumo": "Pela LC 214/2025, a pessoa física só vira contribuinte se cumprir os dois critérios ao mesmo tempo; locações residenciais de até 90 dias são equiparadas à hotelaria e têm redução de 40% nas alíquotas. O limite de receita é corrigido pelo IPCA.",
+      "fonte": "ND Mais",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://ndmais.com.br/economia/reforma-tributaria-preve-dois-novos-impostos-para-donos-de-imoveis-no-airbnb-em-2027-veja-quem-sera-obrigado-a-pagar/"
+    },
     {
       "id": "reformatributaria-2026-11-28-cbs-base-icms-caixa",
       "data": "2026-11-28",
@@ -646,6 +661,21 @@
         "CBS"
       ],
       "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-STJ-instala-Observatorio-da-Reforma-Tributaria-sobre-o-Consumo.aspx"
+    },
+    {
+      "id": "migalhas-2026-11-26-locacao-holding-pf",
+      "data": "2026-11-26",
+      "adicionado_em": "2026-11-30T03:56:52-03:00",
+      "titulo": "Artigo: aluguel paga CBS perto de 3,4% em 2027, mas carga sobe com o IBS e pesa mais na pessoa física que na holding",
+      "resumo": "Os advogados Gabriel Dias Curioni e Leonardo Quintino estimam que, após a transição, o locador pessoa física enquadrado como contribuinte pode chegar a carga de 35,9%, contra cerca de 19,3% numa holding antes da distribuição de lucros, o que torna decisiva a titularidade dos imóveis.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/469330/locacao-de-imoveis-no-regime-do-ibs-e-da-cbs-e-revisao-das-estruturas"
     },
     {
       "id": "contabeis-2026-11-25-lc-239-preserva-beneficio-veiculos-pcd-tea",
