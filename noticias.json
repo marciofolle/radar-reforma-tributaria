@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T17:53:29-03:00",
+  "atualizado_em": "2026-11-30T18:54:20-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "fazenda-2026-11-30-programa-conformidade-boa-fe-transicao",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T18:54:20-03:00",
+      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
+      "resumo": "Programa de conformidade deve sair nas próximas semanas, já discutido com estados, municípios e o Comitê Gestor. Simples que vende mercadorias só usa o novo documento em março; erros na CBS poderão ser corrigidos na apuração assistida, e o decreto da reforma está na Casa Civil.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Simples Nacional"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1"
+    },
     {
       "id": "contabeis-2026-11-30-carf-casquinha-bebida-lactea-cbs-ibs",
       "data": "2026-11-30",
