@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T16:53:44-03:00",
+  "atualizado_em": "2026-11-30T17:53:29-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-11-30-carf-casquinha-bebida-lactea-cbs-ibs",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T17:53:29-03:00",
+      "titulo": "Carf trata casquinha e milk-shake como bebida láctea no PIS/Cofins, mas tese não garante alíquota zero de CBS e IBS",
+      "resumo": "Decisão do Carf afastou cobrança de cerca de R$ 324 milhões de PIS e Cofins da Arcos Dourados com base em laudos e composição dos produtos. Para 2027, a classificação na CBS e no IBS dependerá da NCM e das listas da LC 214/2025.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha"
+    },
     {
       "id": "contabeis-2026-11-30-pendencias-adiamento-afrac",
       "data": "2026-11-30",
