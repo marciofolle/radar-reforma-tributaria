@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T18:54:20-03:00",
+  "atualizado_em": "2026-11-30T19:53:49-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "transportemoderno-2026-11-30-cbs-113-fretes-fetcesp",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T19:53:49-03:00",
+      "titulo": "Fetcesp alerta que CBS de 11,3% deve pesar no frete e no investimento das transportadoras em 2027",
+      "resumo": "Federação paulista das empresas de carga diz que o setor não tem como absorver novos custos com a alíquota de referência calculada pelo TCU. Combustível, pneus e manutenção geram crédito, mas a folha não, e a entidade recomenda simular contratos, caixa e capital de giro.",
+      "fonte": "Transporte Moderno",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://transportemoderno.com.br/2026/11/30/cbs-de-113-pode-pressionar-fretes-e-investimentos-em-2027/"
+    },
     {
       "id": "fazenda-2026-11-30-programa-conformidade-boa-fe-transicao",
       "data": "2026-11-30",
