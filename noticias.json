@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T13:54:56-03:00",
+  "atualizado_em": "2026-12-01T14:53:49-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -63,6 +63,12 @@
       "titulo": "NF-e/NFC-e: NTs 2026.005, 2026.006 e 2026.008 em produção",
       "detalhe": "Campos do Simples, vínculo com a transação de pagamento e valor líquido (IBS/CBS/IS fora do vProd) — adiadas de 16/11",
       "url": "https://www.contabeis.com.br/noticias/80863/nf-e-e-ct-e-o-que-muda-em-16-11-e-o-que-fica-para-dezembro/"
+    },
+    {
+      "data": "2026-12-14",
+      "titulo": "NF-e ABI (alienação de imóveis): NT 2026.001 em produção",
+      "detalhe": "Homologação desde 30/11; cria a NF-e ABI de 'Transição' e eventos de pagamento de parcela, apropriação de crédito e cancelamento da venda",
+      "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
     },
     {
       "data": "2026-12-15",
@@ -144,6 +150,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-01-nf-e-abi-homologacao-producao-14-12",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-01T14:53:49-03:00",
+      "titulo": "NF-e ABI de venda de imóveis entra em homologação e vai à produção em 14/12 com tipo de nota para a transição",
+      "resumo": "A NT 2026.001 da NF-e ABI cria o tipo 'Transição' para vendas de imóveis anteriores a 2027 sob os arts. 485 e 486 da LC 214/2025, além de eventos de pagamento de parcela, apropriação de crédito e cancelamento; homologação desde 30/11 e produção em 14/12.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
+    },
+    {
+      "id": "camara-2026-12-01-cancelado-debate-regulamentacao-reforma",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-01T13:54:56-03:00",
+      "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
+      "resumo": "A Comissão de Finanças e Tributação cancelou a audiência pública desta quarta (2/12) com o secretário especial da Receita, Robinson Barreirinhas, que trataria da alíquota de 11,3% da CBS e do Imposto Seletivo; ainda não há nova data.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Imposto Seletivo",
+        "Alíquotas"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria"
+    },
+    {
+      "id": "migalhas-2026-12-01-liminar-sp-ibs-cbs-base-icms",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-01T13:05:00-03:00",
+      "titulo": "Mesmo após suspensão de liminares pelo TJ-SP, juiz da 15ª Vara da Fazenda paulista tira IBS e CBS da base do ICMS",
+      "resumo": "Em mandado de segurança preventivo, o juiz Kenichi Koyama suspendeu a parcela do ICMS decorrente da inclusão de IBS e CBS na base a partir de 2027, por falta de previsão em lei complementar: a LC 227/2026 incluiu só o Imposto Seletivo na base do imposto estadual.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
+    },
     {
       "id": "contabeis-2026-12-01-cgibs-comissao-de-etica",
       "data": "2026-12-01",
@@ -232,35 +283,32 @@
       "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta"
     },
     {
-      "id": "migalhas-2026-12-01-liminar-sp-ibs-cbs-base-icms",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T13:05:00-03:00",
-      "titulo": "Mesmo após suspensão de liminares pelo TJ-SP, juiz da 15ª Vara da Fazenda paulista tira IBS e CBS da base do ICMS",
-      "resumo": "Em mandado de segurança preventivo, o juiz Kenichi Koyama suspendeu a parcela do ICMS decorrente da inclusão de IBS e CBS na base a partir de 2027, por falta de previsão em lei complementar: a LC 227/2026 incluiu só o Imposto Seletivo na base do imposto estadual.",
-      "fonte": "Migalhas",
+      "id": "contabeis-2026-11-30-split-payment-serpro-testes-20-empresas",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-12-01T06:54:35-03:00",
+      "titulo": "Split payment: Serpro testa com 20 empresas, mas cronograma ainda depende de ato conjunto da Receita e do CGIBS",
+      "resumo": "Segundo o Serpro, 20 empresas participam dos testes de integração do split payment, iniciados em 15/10 em ambiente controlado e sem penalidades. A implantação gradual ainda depende de ato conjunto RFB/CGIBS (art. 35 da LC 214/2025); o Ato Técnico Conjunto 5 só aprovou manuais e APIs.",
+      "fonte": "Contábeis",
       "tipo": "imprensa",
       "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
+        "Split payment",
+        "CBS",
+        "IBS"
       ],
-      "url": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
+      "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
     },
     {
-      "id": "camara-2026-12-01-cancelado-debate-regulamentacao-reforma",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T13:54:56-03:00",
-      "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
-      "resumo": "A Comissão de Finanças e Tributação cancelou a audiência pública desta quarta (2/12) com o secretário especial da Receita, Robinson Barreirinhas, que trataria da alíquota de 11,3% da CBS e do Imposto Seletivo; ainda não há nova data.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
+      "id": "contabeis-2026-11-30-agenda-tributaria-dezembro-dere",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-12-01T04:55:05-03:00",
+      "titulo": "Agenda tributária de dezembro inclui a DeRE, declaração da reforma, com entrega em 15/12",
+      "resumo": "A agenda da Receita Federal para dezembro de 2026 traz a Declaração de Regimes Específicos (DeRE), ligada à reforma do consumo, com vencimento em 15/12 relativo ao período de apuração de novembro.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
       "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Alíquotas"
+        "Obrigações acessórias"
       ],
-      "url": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria"
+      "url": "https://contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
     },
     {
       "id": "contabeis-2026-11-30-estoque-abertura-cbs-credito-presumido",
@@ -275,6 +323,34 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
+    },
+    {
+      "id": "reformatributaria-2026-11-30-split-payment-boleto-santander",
+      "data": "2026-11-30",
+      "titulo": "Com o split payment, boleto pode voltar a ganhar espaço nas vendas entre empresas, avalia Santander",
+      "resumo": "Para o head de pagamentos do banco, quem emite o boleto informa o documento fiscal e controla os dados da segregação de IBS e CBS, enquanto na TED a responsabilidade passa ao pagador. A primeira fase cobre boleto, Pix, TED e TEF, sem cartões.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment"
+      ],
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "adicionado_em": "2026-11-30T22:54:47-03:00"
+    },
+    {
+      "id": "reformatributaria-2026-11-30-limite-compensacoes-lc-239-creditos",
+      "data": "2026-11-30",
+      "titulo": "Trava às compensações da LC 239 obriga empresas a revisar estoque de créditos e pode apertar o caixa em 2027",
+      "resumo": "O limite não tem percentual fixo e dependerá do relatório bimestral de receitas e despesas; a arrecadação extra estimada vai de R$ 12,8 bi a R$ 18,3 bi. Saldos não ressarcíveis de PIS/Cofins seguem podendo abater a CBS, e créditos da própria CBS não são afetados.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Legislação",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
+      "adicionado_em": "2026-11-30T22:54:47-03:00"
     },
     {
       "id": "jota-2026-11-30-stj-competencia-valor-causa-ibs-cbs",
@@ -396,62 +472,6 @@
       "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento"
     },
     {
-      "id": "reformatributaria-2026-11-30-split-payment-boleto-santander",
-      "data": "2026-11-30",
-      "titulo": "Com o split payment, boleto pode voltar a ganhar espaço nas vendas entre empresas, avalia Santander",
-      "resumo": "Para o head de pagamentos do banco, quem emite o boleto informa o documento fiscal e controla os dados da segregação de IBS e CBS, enquanto na TED a responsabilidade passa ao pagador. A primeira fase cobre boleto, Pix, TED e TEF, sem cartões.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment"
-      ],
-      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
-      "adicionado_em": "2026-11-30T22:54:47-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-11-30-limite-compensacoes-lc-239-creditos",
-      "data": "2026-11-30",
-      "titulo": "Trava às compensações da LC 239 obriga empresas a revisar estoque de créditos e pode apertar o caixa em 2027",
-      "resumo": "O limite não tem percentual fixo e dependerá do relatório bimestral de receitas e despesas; a arrecadação extra estimada vai de R$ 12,8 bi a R$ 18,3 bi. Saldos não ressarcíveis de PIS/Cofins seguem podendo abater a CBS, e créditos da própria CBS não são afetados.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
-      "adicionado_em": "2026-11-30T22:54:47-03:00"
-    },
-    {
-      "id": "contabeis-2026-11-30-agenda-tributaria-dezembro-dere",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-12-01T04:55:05-03:00",
-      "titulo": "Agenda tributária de dezembro inclui a DeRE, declaração da reforma, com entrega em 15/12",
-      "resumo": "A agenda da Receita Federal para dezembro de 2026 traz a Declaração de Regimes Específicos (DeRE), ligada à reforma do consumo, com vencimento em 15/12 relativo ao período de apuração de novembro.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
-    },
-    {
-      "id": "contabeis-2026-11-30-split-payment-serpro-testes-20-empresas",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-12-01T06:54:35-03:00",
-      "titulo": "Split payment: Serpro testa com 20 empresas, mas cronograma ainda depende de ato conjunto da Receita e do CGIBS",
-      "resumo": "Segundo o Serpro, 20 empresas participam dos testes de integração do split payment, iniciados em 15/10 em ambiente controlado e sem penalidades. A implantação gradual ainda depende de ato conjunto RFB/CGIBS (art. 35 da LC 214/2025); o Ato Técnico Conjunto 5 só aprovou manuais e APIs.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
-    },
-    {
       "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
       "data": "2026-11-29",
       "adicionado_em": "2026-11-30T03:56:52-03:00",
@@ -465,6 +485,20 @@
         "IBS"
       ],
       "url": "https://ndmais.com.br/economia/reforma-tributaria-preve-dois-novos-impostos-para-donos-de-imoveis-no-airbnb-em-2027-veja-quem-sera-obrigado-a-pagar/"
+    },
+    {
+      "id": "migalhas-2026-11-28-confederacoes-stf-adiamento",
+      "data": "2026-11-28",
+      "adicionado_em": "2026-12-01T04:55:05-03:00",
+      "titulo": "CNA, CNC e CNT levam ao STF pedido para empurrar a cobrança da CBS e do IBS prevista para 2027",
+      "resumo": "As três confederações sustentam no Supremo que faltam atos regulamentares essenciais e que a alíquota de referência da CBS só será fixada em dezembro, o que deixaria pouco tempo para ajustar preços, contratos e sistemas antes de 1º de janeiro de 2027.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria"
     },
     {
       "id": "reformatributaria-2026-11-28-cbs-base-icms-caixa",
@@ -481,18 +515,19 @@
       "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/"
     },
     {
-      "id": "migalhas-2026-11-28-confederacoes-stf-adiamento",
-      "data": "2026-11-28",
-      "adicionado_em": "2026-12-01T04:55:05-03:00",
-      "titulo": "CNA, CNC e CNT levam ao STF pedido para empurrar a cobrança da CBS e do IBS prevista para 2027",
-      "resumo": "As três confederações sustentam no Supremo que faltam atos regulamentares essenciais e que a alíquota de referência da CBS só será fixada em dezembro, o que deixaria pouco tempo para ajustar preços, contratos e sistemas antes de 1º de janeiro de 2027.",
-      "fonte": "Migalhas",
+      "id": "reformatributaria-2026-11-27-apuracao-assistida-cbs-conciliacao",
+      "data": "2026-11-27",
+      "titulo": "Apuração assistida da CBS não dispensa conciliação: empresas terão de integrar ERP aos dados do Fisco",
+      "resumo": "Em evento em Manaus, consultor alertou que o contribuinte ainda precisa confirmar entregas e registrar fatos que o Fisco não enxerga, como diferimentos e imobilizações; erro de NCM pode gerar divergência, comprometer créditos e afetar benefícios da Zona Franca.",
+      "fonte": "Portal da Reforma Tributária",
       "tipo": "imprensa",
       "temas": [
-        "Judiciário",
-        "CBS"
+        "CBS",
+        "Obrigações acessórias",
+        "Créditos"
       ],
-      "url": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria"
+      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
+      "adicionado_em": "2026-11-30T22:54:47-03:00"
     },
     {
       "id": "stf-2026-11-27-adi-8053-adiamento-reforma",
@@ -688,19 +723,35 @@
       "url": "https://francesnews.com.br/post/2026/11/27/47525-conta-de-agua-no-agreste-e-no-sertao-muda-de-composicao-em-janeiro-com-a-reforma-tributaria"
     },
     {
-      "id": "reformatributaria-2026-11-27-apuracao-assistida-cbs-conciliacao",
-      "data": "2026-11-27",
-      "titulo": "Apuração assistida da CBS não dispensa conciliação: empresas terão de integrar ERP aos dados do Fisco",
-      "resumo": "Em evento em Manaus, consultor alertou que o contribuinte ainda precisa confirmar entregas e registrar fatos que o Fisco não enxerga, como diferimentos e imobilizações; erro de NCM pode gerar divergência, comprometer créditos e afetar benefícios da Zona Franca.",
-      "fonte": "Portal da Reforma Tributária",
+      "id": "migalhas-2026-11-26-locacao-holding-pf",
+      "data": "2026-11-26",
+      "adicionado_em": "2026-11-30T03:56:52-03:00",
+      "titulo": "Artigo: aluguel paga CBS perto de 3,4% em 2027, mas carga sobe com o IBS e pesa mais na pessoa física que na holding",
+      "resumo": "Os advogados Gabriel Dias Curioni e Leonardo Quintino estimam que, após a transição, o locador pessoa física enquadrado como contribuinte pode chegar a carga de 35,9%, contra cerca de 19,3% numa holding antes da distribuição de lucros, o que torna decisiva a titularidade dos imóveis.",
+      "fonte": "Migalhas",
       "tipo": "imprensa",
       "temas": [
+        "Setores",
         "CBS",
-        "Obrigações acessórias",
-        "Créditos"
+        "IBS"
       ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
-      "adicionado_em": "2026-11-30T22:54:47-03:00"
+      "url": "https://www.migalhas.com.br/depeso/469330/locacao-de-imoveis-no-regime-do-ibs-e-da-cbs-e-revisao-das-estruturas"
+    },
+    {
+      "id": "stj-2026-11-26-observatorio-reforma-tributaria",
+      "data": "2026-11-26",
+      "adicionado_em": "2026-11-29T17:54:25-03:00",
+      "titulo": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
+      "resumo": "Criado pela Instrução Normativa STJ/GP 59/2026, o observatório é um comitê consultivo da Presidência do STJ para acompanhar IBS, CBS e Imposto Seletivo em duas frentes: efeitos econômicos nos setores e aumento do contencioso, com identificação precoce de disputas e relatórios técnicos.",
+      "fonte": "STJ",
+      "orgao": "Superior Tribunal de Justiça",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-STJ-instala-Observatorio-da-Reforma-Tributaria-sobre-o-Consumo.aspx"
     },
     {
       "id": "contabeis-2026-11-26-mei-cancelada-reuniao-teto",
@@ -981,37 +1032,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/susep-apresenta-orientacoes-ao-mercado-sobre-impactos-da-reforma-tributaria/"
-    },
-    {
-      "id": "stj-2026-11-26-observatorio-reforma-tributaria",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-29T17:54:25-03:00",
-      "titulo": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
-      "resumo": "Criado pela Instrução Normativa STJ/GP 59/2026, o observatório é um comitê consultivo da Presidência do STJ para acompanhar IBS, CBS e Imposto Seletivo em duas frentes: efeitos econômicos nos setores e aumento do contencioso, com identificação precoce de disputas e relatórios técnicos.",
-      "fonte": "STJ",
-      "orgao": "Superior Tribunal de Justiça",
-      "tipo": "oficial",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-STJ-instala-Observatorio-da-Reforma-Tributaria-sobre-o-Consumo.aspx"
-    },
-    {
-      "id": "migalhas-2026-11-26-locacao-holding-pf",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-30T03:56:52-03:00",
-      "titulo": "Artigo: aluguel paga CBS perto de 3,4% em 2027, mas carga sobe com o IBS e pesa mais na pessoa física que na holding",
-      "resumo": "Os advogados Gabriel Dias Curioni e Leonardo Quintino estimam que, após a transição, o locador pessoa física enquadrado como contribuinte pode chegar a carga de 35,9%, contra cerca de 19,3% numa holding antes da distribuição de lucros, o que torna decisiva a titularidade dos imóveis.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469330/locacao-de-imoveis-no-regime-do-ibs-e-da-cbs-e-revisao-das-estruturas"
     },
     {
       "id": "contabeis-2026-11-25-lc-239-preserva-beneficio-veiculos-pcd-tea",
