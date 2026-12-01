@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T13:05:00-03:00",
+  "atualizado_em": "2026-12-01T13:54:56-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -35,12 +35,6 @@
       "url": "https://www.reformatributaria.com/iva/justica-do-df-suspende-prazo-de-opcao-das-cooperativas-pelo-regime-do-ibs/"
     },
     {
-      "data": "2026-12-02",
-      "titulo": "Câmara (CFT) — audiência com o secretário da Receita sobre CBS e Imposto Seletivo",
-      "detalhe": "Robinson Barreirinhas fala às 10h sobre a alíquota de 11,3%, a MP 1.399/2026 e a implementação operacional (créditos, obrigações acessórias)",
-      "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta"
-    },
-    {
       "data": "2026-12-07",
       "titulo": "NFS-e Nacional: releases 1 a 3 do leiaute da reforma em produção",
       "detalhe": "Release 2 em produção restrita desde 24/11 (verCalcIBSCBS, ajuste de base no comércio exterior); release 4, do Simples Nacional, previsto para 24/12",
@@ -49,7 +43,7 @@
     {
       "data": "2026-12-08",
       "titulo": "Senado (CAE) — parecer de Eduardo Braga sobre a alíquota de referência da CBS",
-      "detalhe": "Relator deve apresentar o parecer à CAE até 8/12; prazo final para o Senado fixar a alíquota de 2027 é 15/12. Na Câmara, a CFT retoma o debate com o secretário da Receita, Robinson Barreirinhas",
+      "detalhe": "Relator deve apresentar o parecer à CAE até 8/12; prazo final para o Senado fixar a alíquota de 2027 é 15/12; na Câmara, a audiência da CFT com o secretário da Receita marcada para 2/12 foi cancelada, sem nova data",
       "url": "https://fenacon.org.br/reforma-tributaria/cnc-alerta-para-impactos-da-aliquota-de-113-da-cbs-no-setor-de-servicos/"
     },
     {
@@ -251,6 +245,22 @@
         "CBS"
       ],
       "url": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
+    },
+    {
+      "id": "camara-2026-12-01-cancelado-debate-regulamentacao-reforma",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-01T13:54:56-03:00",
+      "titulo": "Cancelado debate sobre regulamentação da reforma tributária",
+      "resumo": "A Comissão de Finanças e Tributação cancelou a audiência pública desta quarta (2/12) com o secretário especial da Receita, Robinson Barreirinhas, que trataria da alíquota de 11,3% da CBS e do Imposto Seletivo; ainda não há nova data.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Imposto Seletivo",
+        "Alíquotas"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria"
     },
     {
       "id": "contabeis-2026-11-30-estoque-abertura-cbs-credito-presumido",
