@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel do CT-e · Radar da Reforma Tributária</title>
+<meta name="description" content="CT-e na plataforma da reforma tributária: emissões diárias, destaque de CBS por enquadramento, por UF e por estabelecimento, com dados do painel ROC da Receita Federal.">
+<link rel="canonical" href="https://www.radardareformatributaria.info/cte.html">
+<meta name="theme-color" content="#1E3863">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-1.2%20-1.2%2013.9%2014%22%3E%3Crect%20x%3D%22-1.2%22%20y%3D%22-1.2%22%20width%3D%2213.9%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%231E3863%22/%3E%3Cpath%20d%3D%22M11.43%205.84%2011.43%200.13C11.43%200.13%200%200.15%200%200.15L0.02%2011.56%205.73%2011.56C8.88%2011.55%2011.43%208.99%2011.43%205.83%22%20fill%3D%22%2364BFB2%22/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Funcional · Radar da Reforma Tributária">
+<meta property="og:title" content="Painel do CT-e na reforma tributária">
+<meta property="og:description" content="Emissões de CT-e e destaque de CBS, com dados do painel ROC da Receita Federal.">
+<meta property="og:url" content="https://www.radardareformatributaria.info/cte.html">
+<meta property="og:image" content="https://www.radardareformatributaria.info/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@300;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1E3863; --navy3:#152B4D;
+    --teal:#64BFB2; --teal-soft:#E6F4F2; --teal-ink:#2F7F73;
+    --ink:#2B2B2B; --text:#4A4949; --muted:#6B6E72;
+    --line:#E2E4E6; --grid:#EDEEEF; --bg:#F1F2F2; --card:#fff;
+    --radius:14px; --shadow:0 1px 2px rgba(20,40,70,.06),0 6px 20px rgba(20,40,70,.06);
+    /* séries (validadas: faixa de luminosidade, croma, daltonismo) */
+    --s-blue:#2a6fd6; --s-teal:#14a08a; --s-amber:#e08a12; --s-gray:#C3C7CC;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:Lato,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);font-size:15.5px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;margin:0;text-wrap:balance}
+  a{color:var(--teal-ink)}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding:22px 0 70px}
+  .hero::before{content:"";position:absolute;right:-60px;top:-40px;width:300px;height:300px;background:var(--teal);opacity:.9;clip-path:polygon(100% 0,100% 100%,0 0)}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:50px;background:var(--bg);clip-path:polygon(0 100%,100% 0,100% 100%)}
+  .hero .wrap{position:relative;z-index:1}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;text-decoration:none;color:#fff;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:.04em}
+  .back{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--navy3);background:rgba(255,255,255,.85);padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .back:hover{background:#fff}
+  .hero-main{padding:30px 0 6px;max-width:760px}
+  .tag{font-family:Montserrat,sans-serif;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#C9D3E3;display:flex;align-items:center;gap:8px}
+  .tag::before{content:"";width:18px;height:2px;background:var(--teal)}
+  .hero h1{font-weight:300;font-size:clamp(28px,4.6vw,42px);line-height:1.1;margin:12px 0 0;letter-spacing:.01em}
+  .hero h1 b{font-weight:700;color:var(--teal);display:block}
+  .hero p.lead{color:#D7DEEA;max-width:640px;margin:14px 0 0}
+  .stamp{margin-top:16px;font-size:13px;color:#C9D3E3}
+  .stamp strong{color:#fff;font-family:Montserrat,sans-serif;font-weight:600}
+
+  main{margin-top:-30px;position:relative;z-index:2}
+  .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .kpi{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;border-top:4px solid var(--teal)}
+  .kpi .lbl{font-family:Montserrat,sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .kpi .val{font-family:Montserrat,sans-serif;font-weight:600;font-size:clamp(24px,3vw,32px);color:var(--navy);line-height:1.15;margin-top:6px;font-variant-numeric:tabular-nums}
+  .kpi .sub{font-size:13px;color:var(--muted);margin-top:4px}
+
+  .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 20px 16px;margin-top:18px;min-width:0}
+  .grid2 .card{margin-top:0}
+  .card h2{font-size:17px;font-weight:600;color:var(--navy)}
+  .card .note{font-size:13.5px;color:var(--muted);margin:4px 0 0}
+  .card .head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--text);margin:12px 0 4px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  .legend i.ln{height:3px;border-radius:2px;width:16px}
+  .seg{display:inline-flex;background:var(--bg);border-radius:999px;padding:3px}
+  .seg button{font:600 12px Montserrat,sans-serif;letter-spacing:.04em;border:0;background:none;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .chart{position:relative;width:100%;margin-top:6px}
+  .chart svg{display:block;width:100%;height:auto;overflow:visible}
+  .chart text{font-family:Lato,system-ui,sans-serif;font-size:12px;fill:var(--muted)}
+  .chart text.lab{fill:var(--ink);font-size:12.5px}
+  .chart text.val{fill:var(--text);font-size:12px;font-variant-numeric:tabular-nums}
+  .chart text.strong{fill:var(--navy);font-weight:700}
+  details.tbl{margin-top:10px;font-size:13.5px}
+  details.tbl summary{cursor:pointer;color:var(--teal-ink);font-weight:700;font-size:13px}
+  .tblwrap{overflow-x:auto;margin-top:8px;max-height:360px;overflow-y:auto}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+  th,td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th:first-child,td:first-child{text-align:left}
+  th{font-family:Montserrat,sans-serif;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);position:sticky;top:0;background:#fff}
+  .tip{position:fixed;pointer-events:none;z-index:50;background:var(--navy3);color:#fff;border-radius:10px;padding:9px 12px;font-size:13px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.2);opacity:0;transition:opacity .08s;max-width:260px}
+  .tip b{font-family:Montserrat,sans-serif;font-weight:600}
+  .tip .row{display:flex;align-items:center;gap:7px;justify-content:space-between}
+  .tip .row span:first-child{display:inline-flex;align-items:center;gap:6px}
+  .tip i{width:9px;height:9px;border-radius:2px;display:inline-block}
+  .about{font-size:14.5px}
+  .about h2{margin-bottom:6px}
+  .about ul{margin:8px 0 0;padding-left:18px}
+  .about li{margin:5px 0}
+  .err{background:#FBEBD3;color:#9A5B12;border-radius:10px;padding:14px 16px;margin-top:18px}
+  footer{margin-top:44px;background:var(--navy3);color:#AFC0D8;font-size:12.5px;position:relative;overflow:hidden}
+  footer::before{content:"";position:absolute;left:0;top:0;width:90px;height:6px;background:var(--teal)}
+  footer .wrap{padding:24px 20px 28px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+  footer .slogan{font-family:Montserrat,sans-serif;font-weight:300;letter-spacing:.04em}
+  footer .disc{flex-basis:100%;color:#7F93B1;font-size:12px}
+  @media (max-width:960px){ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} .grid2{grid-template-columns:minmax(0,1fr)} }
+  @media (max-width:720px){ .wrap{padding:0 16px} .hero::before{width:180px;height:180px} .card{padding:16px 14px 12px} }
+  @media (max-width:420px){ .kpis{grid-template-columns:minmax(0,1fr)} }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">Funcional</a>
+      <a class="back" href="./">← Voltar ao radar</a>
+    </div>
+    <div class="hero-main">
+      <div class="tag">Radar da Reforma Tributária · Transporte</div>
+      <h1>Painel do CT-e <b>na plataforma da reforma</b></h1>
+      <p class="lead">Quantos Conhecimentos de Transporte Eletrônicos chegam à plataforma da Receita Federal e quantos já trazem o destaque da CBS, por enquadramento, UF e estabelecimento.</p>
+      <div class="stamp" id="stamp">Carregando dados…</div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="kpis" id="kpis" aria-label="Indicadores principais"></section>
+
+  <section class="card" aria-labelledby="t-diario">
+    <div class="head">
+      <div>
+        <h2 id="t-diario">CT-e registrados por dia em 2026</h2>
+        <p class="note" id="n-diario"></p>
+      </div>
+      <div class="seg" role="group" aria-label="Agrupamento">
+        <button type="button" data-agr="dia" aria-pressed="true">Por dia</button>
+        <button type="button" data-agr="mes" aria-pressed="false">Por mês</button>
+      </div>
+    </div>
+    <div class="legend" id="lg-diario"></div>
+    <div class="chart" id="c-diario"></div>
+    <details class="tbl"><summary>Ver tabela mensal</summary><div class="tblwrap" id="tb-mensal"></div></details>
+  </section>
+
+  <div class="grid2">
+    <section class="card" aria-labelledby="t-dd">
+      <h2 id="t-dd">Destaque de CBS no CT-e, dia a dia</h2>
+      <p class="note">Parcela dos CT-e emitidos com CBS destacada, por enquadramento do emitente.</p>
+      <div class="legend" id="lg-dd"></div>
+      <div class="chart" id="c-dd"></div>
+      <details class="tbl"><summary>Ver tabela</summary><div class="tblwrap" id="tb-dd"></div></details>
+    </section>
+    <section class="card" aria-labelledby="t-reg">
+      <h2 id="t-reg">Por enquadramento do emitente</h2>
+      <p class="note" id="n-reg"></p>
+      <div class="legend" id="lg-reg"></div>
+      <div class="chart" id="c-reg"></div>
+      <details class="tbl"><summary>Ver tabela</summary><div class="tblwrap" id="tb-reg"></div></details>
+    </section>
+  </div>
+
+  <div class="grid2" style="margin-top:18px">
+    <section class="card" aria-labelledby="t-cmp">
+      <h2 id="t-cmp">CT-e comparado aos demais documentos</h2>
+      <p class="note">Empresas fora do Simples Nacional: parcela dos documentos com CBS destacada, últimos 30 dias.</p>
+      <div class="chart" id="c-cmp"></div>
+      <details class="tbl"><summary>Ver tabela</summary><div class="tblwrap" id="tb-cmp"></div></details>
+    </section>
+    <section class="card" aria-labelledby="t-est">
+      <h2 id="t-est">Estabelecimentos emissores</h2>
+      <p class="note">Empresas fora do Simples Nacional, últimos 30 dias: quantos destacaram a CBS em todos, em parte ou em nenhum dos documentos.</p>
+      <div class="legend" id="lg-est"></div>
+      <div class="chart" id="c-est"></div>
+      <details class="tbl"><summary>Ver tabela</summary><div class="tblwrap" id="tb-est"></div></details>
+    </section>
+  </div>
+
+  <section class="card" aria-labelledby="t-uf">
+    <div class="head">
+      <div>
+        <h2 id="t-uf">CT-e por UF do emitente</h2>
+        <p class="note">Empresas fora do Simples Nacional, últimos 30 dias.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Ordenar">
+        <button type="button" data-uf="vol" aria-pressed="true">Por volume</button>
+        <button type="button" data-uf="pct" aria-pressed="false">Por % sem destaque</button>
+      </div>
+    </div>
+    <div class="legend" id="lg-uf"></div>
+    <div class="chart" id="c-uf"></div>
+    <details class="tbl"><summary>Ver tabela</summary><div class="tblwrap" id="tb-uf"></div></details>
+  </section>
+
+  <section class="card about" aria-labelledby="t-sobre">
+    <h2 id="t-sobre">Sobre os dados</h2>
+    <ul id="sobre"></ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:#fff;font-family:Montserrat,sans-serif">Funcional</strong>
+    <span class="slogan">Transformar, potencializar e perpetuar negócios</span>
+    <span class="disc">Funcional Consultoria Tributária e Contábil · Cascavel/PR. Dados agregados publicados pela Receita Federal; têm caráter informativo e podem ser revisados pela própria Receita.</span>
+  </div>
+</footer>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script>
+(function(){
+  const C = { blue:'var(--s-blue)', teal:'var(--s-teal)', amber:'var(--s-amber)', gray:'var(--s-gray)' };
+  const HEX = { blue:'#2a6fd6', teal:'#14a08a', amber:'#e08a12', gray:'#C3C7CC' };
+  const nf = new Intl.NumberFormat('pt-BR');
+  const pf = new Intl.NumberFormat('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
+  const MES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+  const fmtN = n => nf.format(Math.round(n));
+  const fmtP = x => pf.format(x*100)+'%';
+  function fmtC(n){ // compacto em pt-BR
+    const a=Math.abs(n);
+    if(a>=1e9) return pf.format(n/1e9).replace(/,0$/,'')+' bi';
+    if(a>=1e6) return pf.format(n/1e6).replace(/,0$/,'')+' mi';
+    if(a>=1e3) return pf.format(n/1e3).replace(/,0$/,'')+' mil';
+    return nf.format(n);
+  }
+  const dParse = s => { const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d); };
+  const dBR = s => { const d=dParse(s); return d.getDate()+' '+MES[d.getMonth()]; };
+  const dtBR = iso => { const d=new Date(iso); return d.toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'}); };
+  const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const $ = id => document.getElementById(id);
+  const NS='http://www.w3.org/2000/svg';
+  function el(tag, attrs, parent){ const e=document.createElementNS(NS,tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(parent) parent.appendChild(e); return e; }
+
+  // tooltip
+  const tip=$('tip');
+  function showTip(html, x, y){
+    tip.innerHTML=html; tip.style.opacity=1;
+    const r=tip.getBoundingClientRect(); let L=x+14, T=y+14;
+    if(L+r.width>innerWidth-8) L=x-r.width-14; if(L<8) L=8;
+    if(T+r.height>innerHeight-8) T=y-r.height-14;
+    tip.style.left=L+'px'; tip.style.top=T+'px';
+  }
+  const hideTip=()=>{ tip.style.opacity=0; };
+  const trow=(color,label,val)=>`<div class="row"><span>${color?`<i style="background:${color}"></i>`:''}${esc(label)}</span><span>${val}</span></div>`;
+
+  function legend(id, items){
+    $(id).innerHTML = items.map(([c,l,line])=>`<span><i class="${line?'ln':''}" style="background:${c}"></i>${esc(l)}</span>`).join('');
+  }
+  function table(id, head, rows){
+    $(id).innerHTML = '<table><thead><tr>'+head.map(h=>`<th>${esc(h)}</th>`).join('')+'</tr></thead><tbody>'+
+      rows.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')+'</tbody></table>';
+  }
+  function niceMax(v){ const p=Math.pow(10,Math.floor(Math.log10(v))); const m=v/p; return (m<=1?1:m<=2?2:m<=2.5?2.5:m<=5?5:10)*p; }
+
+  // ---------- gráfico de linhas / colunas no tempo ----------
+  function timeChart(host, opts){
+    // opts: {labels:[...], series:[{name,color,values,kind:'line'|'bar', width}], yFmt, tipTitle(i), height, yMax, yTicks}
+    host.innerHTML='';
+    const W=Math.max(300, host.clientWidth), H=opts.height||300;
+    const m={t:10,r:12,b:28,l:opts.left||52};
+    const iw=W-m.l-m.r, ih=H-m.t-m.b, n=opts.labels.length;
+    const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':opts.aria||''},host);
+    const vmax=opts.yMax||niceMax(Math.max(...opts.series.flatMap(s=>s.values.filter(v=>v!=null)))*1.05);
+    const ticks=opts.yTicks||4;
+    const x=i=> m.l + (opts.band? (i+0.5)*iw/n : (n<2?iw/2:i*iw/(n-1)));
+    const y=v=> m.t+ih-(v/vmax)*ih;
+    for(let k=0;k<=ticks;k++){
+      const v=vmax*k/ticks, yy=y(v);
+      el('line',{x1:m.l,x2:W-m.r,y1:yy,y2:yy,stroke:k?'var(--grid)':'#C9CDD2','stroke-width':1},svg);
+      const t=el('text',{x:m.l-8,y:yy+4,'text-anchor':'end'},svg); t.textContent=opts.yFmt(v);
+    }
+    // rótulos do eixo x
+    const xt=opts.xTicks(W);
+    xt.forEach(i=>{ const t=el('text',{x:x(i),y:H-8,'text-anchor':'middle'},svg); t.textContent=opts.xLabel(i); });
+    opts.series.forEach(s=>{
+      if(s.kind==='bar'){
+        const bw=Math.max(2,Math.min(46,iw/n-6));
+        s.values.forEach((v,i)=>{ if(v==null) return; const h=Math.max(1,ih-(y(v)-m.t)); const r=Math.min(4,bw/2,h);
+          const x0=x(i)-bw/2, y0=y(v);
+          el('path',{d:`M${x0},${y0+h} V${y0+r} Q${x0},${y0} ${x0+r},${y0} H${x0+bw-r} Q${x0+bw},${y0} ${x0+bw},${y0+r} V${y0+h} Z`,fill:s.color},svg); });
+      } else {
+        let d='', pen=false;
+        s.values.forEach((v,i)=>{ if(v==null){pen=false;return;} d+=(pen?'L':'M')+x(i).toFixed(1)+','+y(v).toFixed(1); pen=true; });
+        el('path',{d,fill:'none',stroke:s.color,'stroke-width':s.width||2,'stroke-linejoin':'round','stroke-linecap':'round'},svg);
+      }
+    });
+    // camada de hover
+    const cross=el('line',{y1:m.t,y2:m.t+ih,stroke:'#9AA0A6','stroke-width':1,'stroke-dasharray':'3 3',opacity:0},svg);
+    const dots=opts.series.filter(s=>s.kind!=='bar').map(s=>el('circle',{r:4.5,fill:s.color,stroke:'#fff','stroke-width':2,opacity:0},svg));
+    const hit=el('rect',{x:m.l,y:m.t,width:iw,height:ih,fill:'transparent'},svg);
+    function at(ev){
+      const pt=svg.getBoundingClientRect(); const px=(ev.clientX-pt.left)*W/pt.width;
+      let i= opts.band? Math.floor((px-m.l)/(iw/n)) : Math.round((px-m.l)/(iw/Math.max(1,n-1)));
+      i=Math.max(0,Math.min(n-1,i));
+      cross.setAttribute('x1',x(i)); cross.setAttribute('x2',x(i)); cross.setAttribute('opacity',1);
+      opts.series.filter(s=>s.kind!=='bar').forEach((s,k)=>{ const v=s.values[i]; if(v==null){dots[k].setAttribute('opacity',0);return;} dots[k].setAttribute('cx',x(i)); dots[k].setAttribute('cy',y(v)); dots[k].setAttribute('opacity',1); });
+      showTip(`<b>${esc(opts.tipTitle(i))}</b>`+opts.series.map(s=>s.values[i]==null?'':trow(s.hex,s.name,opts.tipFmt(s.values[i]))).join('')+(opts.tipExtra?opts.tipExtra(i):''), ev.clientX, ev.clientY);
+    }
+    hit.addEventListener('pointermove',at); hit.addEventListener('pointerdown',at);
+    hit.addEventListener('pointerleave',()=>{ hideTip(); cross.setAttribute('opacity',0); dots.forEach(d=>d.setAttribute('opacity',0)); });
+  }
+
+  // ---------- barras horizontais empilhadas ----------
+  function hStack(host, opts){
+    // opts: {rows:[{label, parts:[v...], strong}], colors:[...], hex:[...], names:[...], pct:bool, valFmt(row), tip(row), rowH}
+    host.innerHTML='';
+    const W=Math.max(300,host.clientWidth), rowH=opts.rowH||30, n=opts.rows.length;
+    const lw=opts.labelW||Math.min(130, W*0.3), vw=opts.valW||(W<480?64:92);
+    const H=n*rowH+4, iw=W-lw-vw-8;
+    const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':opts.aria||''},host);
+    const tot=r=>r.parts.reduce((a,b)=>a+b,0);
+    const scale= opts.pct? null : (opts.max||Math.max(...opts.rows.map(tot)));
+    opts.rows.forEach((r,i)=>{
+      const yy=i*rowH+2, bh=Math.min(18,rowH-10), by=yy+(rowH-bh)/2;
+      const t=el('text',{x:lw-10,y:by+bh/2+4,'text-anchor':'end',class:'lab'+(r.strong?' strong':'')},svg); t.textContent=r.label;
+      const T=tot(r); const full= opts.pct? iw : iw*T/scale;
+      let x0=lw; const segs=[];
+      r.parts.forEach((v,k)=>{ if(!T) return; const w=full*v/T; if(w<=0) return; segs.push([x0,w,k]); x0+=w; });
+      segs.forEach(([sx,w,k],j)=>{
+        const gap = j<segs.length-1 ? Math.min(2,w/2) : 0; const ww=Math.max(0.5,w-gap);
+        const last=j===segs.length-1, first=j===0, rr=Math.min(4,ww/2,bh/2);
+        // pontas arredondadas só nas extremidades da barra
+        const L=sx, R=sx+ww, tp=by, bt=by+bh;
+        const rl=first?rr:0, rrr=last?rr:0;
+        el('path',{d:`M${L+rl},${tp} H${R-rrr} Q${R},${tp} ${R},${tp+rrr} V${bt-rrr} Q${R},${bt} ${R-rrr},${bt} H${L+rl} Q${L},${bt} ${L},${bt-rl} V${tp+rl} Q${L},${tp} ${L+rl},${tp} Z`,fill:(r.colors||opts.colors)[k]},svg);
+      });
+      const v=el('text',{x:(opts.pct? lw+iw : lw+full)+8,y:by+bh/2+4,class:'val'},svg); v.textContent=opts.valFmt(r);
+      const hit=el('rect',{x:0,y:yy,width:W,height:rowH,fill:'transparent'},svg);
+      const mv=ev=>showTip(opts.tip(r),ev.clientX,ev.clientY);
+      hit.addEventListener('pointermove',mv); hit.addEventListener('pointerdown',mv); hit.addEventListener('pointerleave',hideTip);
+    });
+  }
+
+  // ---------- montagem ----------
+  let D=null, agr='dia', ufSort='vol';
+  function render(){
+    if(!D) return;
+    const linhas=D.diario.linhas;
+    // série diária / mensal
+    if(agr==='dia'){
+      const vals=linhas.map(r=>r[1]);
+      const mm=vals.map((_,i)=> i<6? null : vals.slice(i-6,i+1).reduce((a,b)=>a+b,0)/7);
+      legend('lg-diario',[[C.gray,'CT-e no dia',true],[C.blue,'Média de 7 dias',true]]);
+      timeChart($('c-diario'),{
+        labels:linhas.map(r=>r[0]), height: innerWidth<600?240:300,
+        series:[{name:'CT-e no dia',color:C.gray,hex:HEX.gray,values:vals,width:1.5},{name:'Média de 7 dias',color:C.blue,hex:HEX.blue,values:mm,width:2.5}],
+        yFmt:fmtC, tipFmt:fmtN,
+        tipTitle:i=>{ const d=dParse(linhas[i][0]); return d.toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'short',year:'numeric'}); },
+        tipExtra:i=> linhas[i][2]? trow(null,'CT-e OS',fmtN(linhas[i][2])):'' ,
+        xTicks:W=>{ const out=[]; let last=-1; linhas.forEach((r,i)=>{ const m=dParse(r[0]).getMonth(); if(m!==last){ last=m; out.push(i);} }); return W<520? out.filter((_,k)=>k%2===0): out; },
+        xLabel:i=> MES[dParse(linhas[i][0]).getMonth()],
+        aria:'CT-e registrados por dia em 2026'
+      });
+    } else {
+      const ms=mensal();
+      legend('lg-diario',[[C.blue,'CT-e no mês'],]);
+      timeChart($('c-diario'),{
+        labels:ms.map(r=>r[0]), band:true, height: innerWidth<600?240:300,
+        series:[{name:'CT-e no mês',color:C.blue,hex:HEX.blue,values:ms.map(r=>r[1]),kind:'bar'}],
+        yFmt:fmtC, tipFmt:fmtN,
+        tipTitle:i=> ms[i][3], tipExtra:i=> trow(null,'Dias com dados',ms[i][2])+trow(null,'Média por dia',fmtN(ms[i][1]/ms[i][2])),
+        xTicks:()=>ms.map((_,i)=>i), xLabel:i=>MES[+ms[i][0].slice(5)-1],
+        aria:'CT-e registrados por mês em 2026'
+      });
+    }
+    renderDestaqueDia(); renderRegime(); renderCmp(); renderEstab(); renderUF();
+  }
+  function mensal(){
+    const by={};
+    D.diario.linhas.forEach(r=>{ const k=r[0].slice(0,7); (by[k]=by[k]||[k,0,0,0,0])[1]+=r[1]; by[k][2]++; by[k][4]+=r[2]; });
+    return Object.values(by).map(r=>{ const d=dParse(r[0]+'-01'); r[3]=d.toLocaleDateString('pt-BR',{month:'long',year:'numeric'}); return r; });
+  }
+  function renderDestaqueDia(){
+    const ds=D.destaque_30d, L=ds.linhas_cte, regs=ds.regimes;
+    const idx=reg=>1+regs.indexOf(reg)*2;
+    const pct=(r,reg)=>{ const c=r[idx(reg)], s=r[idx(reg)+1]; return c+s? c/(c+s): null; };
+    legend('lg-dd',[[C.teal,'Fora do Simples',true],[C.amber,'Simples Nacional',true]]);
+    timeChart($('c-dd'),{
+      labels:L.map(r=>r[0]), height:240, yMax:1, yTicks:4, left:44,
+      series:[{name:'Fora do Simples',color:C.teal,hex:HEX.teal,values:L.map(r=>pct(r,'Não Optante'))},
+              {name:'Simples Nacional',color:C.amber,hex:HEX.amber,values:L.map(r=>pct(r,'Optante SN'))}],
+      yFmt:v=>Math.round(v*100)+'%', tipFmt:fmtP,
+      tipTitle:i=>dParse(L[i][0]).toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'short'}),
+      tipExtra:i=>trow(null,'CT-e no dia',fmtN(L[i].slice(1).reduce((a,b)=>a+b,0))),
+      xTicks:W=>L.map((_,i)=>i).filter(i=>i%(W<480?10:7)===0), xLabel:i=>dBR(L[i][0]),
+      aria:'Percentual de CT-e com CBS destacada por dia'
+    });
+    table('tb-dd',['Data','Fora do Simples: com','sem','%','Simples: com','sem','%','MEI: com','sem'],
+      L.map(r=>[dBR(r[0]),fmtN(r[1]),fmtN(r[2]),pct(r,'Não Optante')==null?'–':fmtP(pct(r,'Não Optante')),fmtN(r[3]),fmtN(r[4]),pct(r,'Optante SN')==null?'–':fmtP(pct(r,'Optante SN')),fmtN(r[5]),fmtN(r[6])]));
+  }
+  const REG_LBL={'Não Optante':'Fora do Simples','Optante SN':'Simples Nacional','Optante MEI':'MEI','Não se aplica':'Não se aplica'};
+  function renderRegime(){
+    const pr=D.destaque_30d.por_regime['CT-e'];
+    const rows=['Não Optante','Optante SN','Optante MEI'].map(k=>({label:REG_LBL[k],parts:pr[k]}));
+    const tot=Object.values(pr).reduce((a,v)=>a+v[0]+v[1],0);
+    $('n-reg').textContent=`CT-e emitidos de ${dBR(D.destaque_30d.periodo[0])} a ${dBR(D.destaque_30d.periodo[1])}: ${fmtC(tot)} no total.`;
+    legend('lg-reg',[[C.teal,'Com CBS destacada'],[C.amber,'Sem destaque']]);
+    hStack($('c-reg'),{rows,pct:true,colors:[C.teal,C.amber],rowH:44,labelW:Math.min(130,$('c-reg').clientWidth*0.34),valW:60,
+      valFmt:r=>fmtP(r.parts[0]/(r.parts[0]+r.parts[1])),
+      tip:r=>`<b>${esc(r.label)}</b>`+trow(HEX.teal,'Com destaque',fmtN(r.parts[0]))+trow(HEX.amber,'Sem destaque',fmtN(r.parts[1]))+trow(null,'Total',fmtN(r.parts[0]+r.parts[1])),
+      aria:'CT-e com e sem CBS destacada por enquadramento'});
+    table('tb-reg',['Enquadramento','Com destaque','Sem destaque','Total','% com destaque'],
+      Object.entries(pr).map(([k,v])=>[REG_LBL[k]||k,fmtN(v[0]),fmtN(v[1]),fmtN(v[0]+v[1]),v[0]+v[1]?fmtP(v[0]/(v[0]+v[1])):'–']));
+  }
+  function renderCmp(){
+    const pm=D.destaque_30d.por_modelo;
+    const rows=Object.entries(pm).map(([doc,regs])=>{ const v=regs['Não Optante']; return v? {label:doc,parts:v,strong:/^CT-e/.test(doc)}:null; })
+      .filter(r=>r && r.parts[0]+r.parts[1]>0).sort((a,b)=>b.parts[0]/(b.parts[0]+b.parts[1]) - a.parts[0]/(a.parts[0]+a.parts[1]));
+    rows.forEach(r=>{ r.colors = r.strong? [C.teal,C.amber] : ['#8FA3BF','#D9DDE2']; });
+    hStack($('c-cmp'),{rows,pct:true,rowH:32,labelW:76,valW:60,
+      valFmt:r=>fmtP(r.parts[0]/(r.parts[0]+r.parts[1])),
+      tip:r=>`<b>${esc(r.label)}</b>`+trow(null,'Com destaque',fmtN(r.parts[0]))+trow(null,'Sem destaque',fmtN(r.parts[1]))+trow(null,'% com destaque',fmtP(r.parts[0]/(r.parts[0]+r.parts[1]))),
+      aria:'Percentual com CBS destacada por tipo de documento'});
+    table('tb-cmp',['Documento','Com destaque','Sem destaque','% com destaque'],rows.map(r=>[esc(r.label),fmtN(r.parts[0]),fmtN(r.parts[1]),fmtP(r.parts[0]/(r.parts[0]+r.parts[1]))]));
+  }
+  function renderEstab(){
+    const e=D.estabelecimentos_30d;
+    const rows=[{label:'CT-e',parts:e.por_modelo['CT-e'],strong:true},{label:'CT-e OS',parts:e.por_modelo['CT-e OS']},{label:'Todos os docs.',parts:e.total}].filter(r=>r.parts);
+    legend('lg-est',[[C.teal,'Em todos'],[C.blue,'Em parte'],[C.amber,'Em nenhum']]);
+    hStack($('c-est'),{rows,pct:true,colors:[C.teal,C.blue,C.amber],rowH:44,labelW:Math.min(112,$('c-est').clientWidth*0.3),valW:72,
+      valFmt:r=>fmtC(r.parts.reduce((a,b)=>a+b,0)),
+      tip:r=>{ const T=r.parts.reduce((a,b)=>a+b,0); return `<b>${esc(r.label)}</b> · ${fmtN(T)} estab.`+trow(HEX.teal,'Destacam em todos',fmtN(r.parts[0])+' ('+fmtP(r.parts[0]/T)+')')+trow(HEX.blue,'Em parte',fmtN(r.parts[1])+' ('+fmtP(r.parts[1]/T)+')')+trow(HEX.amber,'Em nenhum',fmtN(r.parts[2])+' ('+fmtP(r.parts[2]/T)+')'); },
+      aria:'Estabelecimentos por situação do destaque de CBS'});
+    table('tb-est',['Documento','Em todos','Em parte','Em nenhum','Total'],rows.map(r=>{ const T=r.parts.reduce((a,b)=>a+b,0); return [r.label,fmtN(r.parts[0])+' ('+fmtP(r.parts[0]/T)+')',fmtN(r.parts[1])+' ('+fmtP(r.parts[1]/T)+')',fmtN(r.parts[2])+' ('+fmtP(r.parts[2]/T)+')',fmtN(T)]; }));
+  }
+  function renderUF(){
+    const all=D.uf_30d.map(([uf,c,s])=>({label:uf,parts:[c,s]}));
+    const sem=r=>r.parts[1]/(r.parts[0]+r.parts[1]);
+    const rows= ufSort==='vol'? all : [...all].sort((a,b)=>sem(b)-sem(a));
+    legend('lg-uf',[[C.teal,'Com CBS destacada'],[C.amber,'Sem destaque']]);
+    hStack($('c-uf'),{rows,pct:ufSort==='pct',colors:[C.teal,C.amber],rowH:24,labelW:40,valW:ufSort==='pct'?60:70,
+      valFmt:r=> ufSort==='pct'? fmtP(sem(r)) : fmtC(r.parts[0]+r.parts[1]),
+      tip:r=>`<b>${esc(r.label)}</b>`+trow(HEX.teal,'Com destaque',fmtN(r.parts[0]))+trow(HEX.amber,'Sem destaque',fmtN(r.parts[1]))+trow(null,'% sem destaque',fmtP(sem(r))),
+      aria:'CT-e por UF do emitente'});
+    table('tb-uf',['UF','Com destaque','Sem destaque','Total','% sem destaque'],rows.map(r=>[r.label,fmtN(r.parts[0]),fmtN(r.parts[1]),fmtN(r.parts[0]+r.parts[1]),fmtP(sem(r))]));
+  }
+  function staticParts(){
+    const a=D.acumulado, pr=D.destaque_30d.por_regime['CT-e'], no=pr['Não Optante'];
+    const tot30=Object.values(pr).reduce((s,v)=>s+v[0]+v[1],0);
+    const e=D.estabelecimentos_30d.por_modelo['CT-e']; const eT=e.reduce((x,y)=>x+y,0);
+    const L=D.diario.linhas, ult=L[L.length-1];
+    $('stamp').innerHTML=`Atualização do painel da Receita: <strong>${dtBR(D.atualizacao_painel)}</strong>`;
+    $('kpis').innerHTML=[
+      ['CT-e em 2026',fmtC(a.cte),`desde ${dBR(a.desde)} · ${fmtN(a.cte)}`],
+      ['Últimos 30 dias',fmtC(tot30),`${dBR(D.destaque_30d.periodo[0])} a ${dBR(D.destaque_30d.periodo[1])} · último dia: ${fmtC(ult[1])}`],
+      ['Com CBS destacada',fmtP(no[0]/(no[0]+no[1])),'CT-e de empresas fora do Simples, 30 dias'],
+      ['Emitentes destacando em todos',fmtP(e[0]/eT),`${fmtN(e[0])} de ${fmtN(eT)} estabelecimentos`]
+    ].map(([l,v,s])=>`<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="sub">${s}</div></div>`).join('');
+    $('n-diario').textContent=`Documentos CT-e recebidos pela plataforma da reforma (RTC/RFB). Total de ${fmtN(a.cte)} CT-e e ${fmtN(a.cte_os)} CT-e OS até ${dtBR(a.ate)}. O dia em andamento fica de fora.`;
+    table('tb-mensal',['Mês','CT-e','Dias com dados','Média por dia','CT-e OS'],mensal().map(r=>[r[3],fmtN(r[1]),r[2],fmtN(r[1]/r[2]),fmtN(r[4])]));
+    const AUT={'ESTADUAL - NORMAL':'SEFAZ estadual (normal)','SVC_RS':'SEFAZ Virtual de Contingência RS','SVC_SP':'SEFAZ Virtual de Contingência SP','ESTADUAL - FS-DA':'contingência FS-DA','ESTADUAL - EPEC/DPEC':'contingência EPEC'};
+    const aut=D.autorizador_30d.map(([n,c,s])=>`${esc(AUT[n]||n)}: ${fmtN(c+s)}`).join('; ');
+    $('sobre').innerHTML=[
+      `Fonte: painel público <a href="${esc(D.fonte.url)}" target="_blank" rel="noopener">Registro de Operações de Consumo (ROC)</a> da Receita Federal, que acompanha os documentos fiscais recebidos pela plataforma da reforma tributária do consumo (RTC). Os números aqui são os mesmos do painel, filtrados para o CT-e (modelo 57) e o CT-e OS (modelo 67).`,
+      `"Com destaque" quer dizer que o documento trouxe valor de CBS informado. Em 2026 a CBS está em fase de teste (alíquota de 0,9%, compensável com PIS/Cofins), então o destaque mede a adaptação dos emissores ao novo leiaute.`,
+      `UF, estabelecimentos e ambiente autorizador cobrem só empresas fora do Simples Nacional, como no painel da Receita. Ambientes autorizadores do CT-e nos últimos 30 dias: ${aut}.`,
+      `A Receita avisa que os dados têm caráter informativo e podem mudar com reprocessamentos. Coleta desta página: ${dtBR(D.coletado_em)}. Baixe os dados em <a href="cte.json">cte.json</a>.`
+    ].map(x=>`<li>${x}</li>`).join('');
+  }
+
+  document.querySelectorAll('[data-agr]').forEach(b=>b.addEventListener('click',()=>{ agr=b.dataset.agr; document.querySelectorAll('[data-agr]').forEach(x=>x.setAttribute('aria-pressed',x===b)); render(); }));
+  document.querySelectorAll('[data-uf]').forEach(b=>b.addEventListener('click',()=>{ ufSort=b.dataset.uf; document.querySelectorAll('[data-uf]').forEach(x=>x.setAttribute('aria-pressed',x===b)); renderUF(); }));
+  let rt; addEventListener('resize',()=>{ clearTimeout(rt); rt=setTimeout(render,120); });
+  addEventListener('scroll',hideTip,{passive:true});
+
+  fetch('cte.json',{cache:'no-cache'}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(d=>{ D=d; staticParts(); render(); })
+    .catch(()=>{ $('stamp').textContent=''; $('app').insertAdjacentHTML('afterbegin','<div class="err">Não foi possível carregar os dados do CT-e agora. Tente recarregar a página.</div>'); });
+})();
+</script>
+</body>
+</html>
