@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leitor de CT-e · Radar da Reforma Tributária</title>
+<meta name="description" content="Leia os XMLs dos seus CT-e no navegador e veja emitentes, tomadores, rotas de origem e destino, fretes, CBS e IBS. Os arquivos não saem do seu computador.">
+<link rel="canonical" href="https://www.radardareformatributaria.info/cte-xml.html">
+<meta name="theme-color" content="#1E3863">
+<meta name="robots" content="index,follow">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-1.2%20-1.2%2013.9%2014%22%3E%3Crect%20x%3D%22-1.2%22%20y%3D%22-1.2%22%20width%3D%2213.9%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%231E3863%22/%3E%3Cpath%20d%3D%22M11.43%205.84%2011.43%200.13C11.43%200.13%200%200.15%200%200.15L0.02%2011.56%205.73%2011.56C8.88%2011.55%2011.43%208.99%2011.43%205.83%22%20fill%3D%22%2364BFB2%22/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Funcional · Radar da Reforma Tributária">
+<meta property="og:title" content="Leitor de CT-e: emitentes, tomadores, rotas, CBS e IBS">
+<meta property="og:description" content="Analise os XMLs dos seus CT-e no navegador. Nada é enviado para servidor.">
+<meta property="og:url" content="https://www.radardareformatributaria.info/cte-xml.html">
+<meta property="og:image" content="https://www.radardareformatributaria.info/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@300;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1E3863; --navy3:#152B4D;
+    --teal:#64BFB2; --teal-soft:#E6F4F2; --teal-ink:#2F7F73;
+    --ink:#2B2B2B; --text:#4A4949; --muted:#6B6E72;
+    --line:#E2E4E6; --grid:#EDEEEF; --bg:#F1F2F2; --card:#fff;
+    --radius:14px; --shadow:0 1px 2px rgba(20,40,70,.06),0 6px 20px rgba(20,40,70,.06);
+    --s-blue:#2a6fd6; --s-teal:#14a08a; --s-amber:#e08a12;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  html{-webkit-text-size-adjust:100%}
+  body{font-family:Lato,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);font-size:15.5px;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;margin:0;text-wrap:balance}
+  a{color:var(--teal-ink)}
+  button,input,select{font:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding:22px 0 70px}
+  .hero::before{content:"";position:absolute;right:-60px;top:-40px;width:300px;height:300px;background:var(--teal);opacity:.9;clip-path:polygon(100% 0,100% 100%,0 0)}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:50px;background:var(--bg);clip-path:polygon(0 100%,100% 0,100% 100%)}
+  .hero .wrap{position:relative;z-index:1}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{color:#fff;text-decoration:none;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:.04em}
+  .navs{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .back{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--navy3);background:rgba(255,255,255,.85);padding:6px 12px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .back:hover{background:#fff}
+  .hero-main{padding:30px 0 6px;max-width:760px}
+  .tag{font-family:Montserrat,sans-serif;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#C9D3E3;display:flex;align-items:center;gap:8px}
+  .tag::before{content:"";width:18px;height:2px;background:var(--teal)}
+  .hero h1{font-weight:300;font-size:clamp(28px,4.6vw,42px);line-height:1.1;margin:12px 0 0}
+  .hero h1 b{font-weight:700;color:var(--teal);display:block}
+  .hero p.lead{color:#D7DEEA;max-width:640px;margin:14px 0 0}
+
+  main{margin-top:-30px;position:relative;z-index:2}
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px;margin-top:18px;min-width:0}
+  main>.card:first-child{margin-top:0}
+  .card h2{font-size:17px;font-weight:600;color:var(--navy)}
+  .note{font-size:13.5px;color:var(--muted);margin:4px 0 0}
+  .drop{border:2px dashed #B9C3CF;border-radius:12px;padding:26px 18px;text-align:center;background:#FAFBFB;transition:background .1s,border-color .1s}
+  .drop.over{background:var(--teal-soft);border-color:var(--teal-ink)}
+  .drop strong{font-family:Montserrat,sans-serif;color:var(--navy);font-size:16px;display:block}
+  .drop p{margin:6px 0 14px;color:var(--muted);font-size:14px}
+  .btn{font-family:Montserrat,sans-serif;font-weight:600;font-size:13px;letter-spacing:.03em;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;background:var(--navy);color:#fff}
+  .btn:hover{background:var(--navy3)}
+  .btn.ghost{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px #C9D1DC}
+  .btn.ghost:hover{background:var(--bg)}
+  .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .privacy{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13.5px;color:var(--teal-ink);background:var(--teal-soft);border-radius:10px;padding:10px 12px}
+  .status{margin-top:12px;font-size:14px;color:var(--text)}
+  .status .warn{color:#9A5B12}
+  .bar{height:6px;background:var(--grid);border-radius:99px;overflow:hidden;margin-top:8px;display:none}
+  .bar i{display:block;height:100%;background:var(--s-teal);width:0}
+
+  .filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:12px}
+  .filters label{display:flex;flex-direction:column;gap:4px;font-size:11px;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);min-width:0}
+  .filters input,.filters select{font-family:Lato,sans-serif;font-size:14px;letter-spacing:0;text-transform:none;color:var(--ink);border:1px solid #CDD3DA;border-radius:8px;padding:7px 9px;background:#fff;min-width:0;width:100%}
+  .filters .wide{grid-column:span 2}
+  .frow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:13.5px}
+  .chk{display:inline-flex;gap:6px;align-items:center;color:var(--text)}
+
+  .kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:18px}
+  .kpi{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px;border-top:4px solid var(--teal)}
+  .kpi .lbl{font-family:Montserrat,sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .kpi .val{font-family:Montserrat,sans-serif;font-weight:600;font-size:clamp(20px,2.4vw,27px);color:var(--navy);line-height:1.2;margin-top:6px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+  .kpi .sub{font-size:12.5px;color:var(--muted);margin-top:3px}
+  .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+  .grid2 .card{margin-top:0}
+  .head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+  .seg{display:inline-flex;background:var(--bg);border-radius:999px;padding:3px}
+  .seg button{font:600 12px Montserrat,sans-serif;border:0;background:none;color:var(--muted);padding:6px 11px;border-radius:999px;cursor:pointer}
+  .seg button[aria-pressed="true"]{background:#fff;color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+
+  .rank{margin-top:10px}
+  .rk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:6px}
+  .rk:hover,.rk:focus-visible{background:#F6F8F9;outline:none}
+  .rk .nm{color:var(--ink);font-weight:700;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .rk .id{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+  .rk .v{text-align:right;font-variant-numeric:tabular-nums;font-size:14px;color:var(--ink)}
+  .rk .q{text-align:right;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}
+  .rk .track{grid-column:1/-1;height:6px;border-radius:99px;background:var(--grid);overflow:hidden;margin-top:3px}
+  .rk .track i{display:block;height:100%;border-radius:99px;background:var(--s-blue)}
+  .rk.on{background:var(--teal-soft)}
+  .more{margin-top:8px;font-size:13px}
+  .more button{background:none;border:0;color:var(--teal-ink);font-weight:700;cursor:pointer;padding:4px 0}
+
+  .tblwrap{overflow:auto;margin-top:10px;max-height:520px;border:1px solid var(--line);border-radius:10px}
+  table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13.5px}
+  th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+  td.n,th.n{text-align:right}
+  th{font-family:Montserrat,sans-serif;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);position:sticky;top:0;background:#fff;z-index:1}
+  td small{color:var(--muted)}
+  .pill{display:inline-block;font-size:11px;border-radius:6px;padding:1px 7px;background:var(--bg);color:var(--muted)}
+  .pill.ok{background:var(--teal-soft);color:var(--teal-ink)}
+  .pill.bad{background:#FBEBD3;color:#9A5B12}
+  .matrix td{text-align:right;min-width:54px}
+  .matrix td:first-child,.matrix th:first-child{text-align:left;position:sticky;left:0;background:#fff}
+  .empty{color:var(--muted);font-size:14px;padding:12px 0}
+  #res[hidden]{display:none}
+  footer{margin-top:44px;background:var(--navy3);color:#AFC0D8;font-size:12.5px;position:relative;overflow:hidden}
+  footer::before{content:"";position:absolute;left:0;top:0;width:90px;height:6px;background:var(--teal)}
+  footer .wrap{padding:24px 20px 28px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+  footer .slogan{font-family:Montserrat,sans-serif;font-weight:300;letter-spacing:.04em}
+  footer .disc{flex-basis:100%;color:#7F93B1;font-size:12px}
+  @media (max-width:960px){ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))} .grid2{grid-template-columns:minmax(0,1fr)} .filters{grid-template-columns:repeat(2,minmax(0,1fr))} }
+  @media (max-width:720px){ .wrap{padding:0 16px} .hero::before{width:180px;height:180px} .card{padding:16px 14px} }
+  @media (max-width:420px){ .filters{grid-template-columns:minmax(0,1fr)} .filters .wide{grid-column:auto} }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">Funcional</a>
+      <div class="navs"><a class="back" href="cte.html">Painel do CT-e</a><a class="back" href="./">← Radar</a></div>
+    </div>
+    <div class="hero-main">
+      <div class="tag">Radar da Reforma Tributária · Transporte</div>
+      <h1>Leitor de CT-e <b>emitentes, tomadores e rotas</b></h1>
+      <p class="lead">Carregue os XMLs dos CT-e da sua empresa (ou um .zip com eles) e veja quem emitiu, quem pagou o frete, de onde para onde a carga foi, e quanto de CBS e IBS foi destacado.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" aria-labelledby="t-load">
+    <h2 id="t-load" style="margin-bottom:12px">Seus arquivos</h2>
+    <div class="drop" id="drop">
+      <strong>Arraste os XMLs ou arquivos .zip para cá</strong>
+      <p>CT-e (modelo 57), CT-e OS (modelo 67) e eventos de cancelamento. Pode misturar pastas e zips.</p>
+      <div class="btns">
+        <button class="btn" type="button" id="pickFiles">Escolher arquivos</button>
+        <button class="btn ghost" type="button" id="pickDir">Escolher pasta</button>
+        <button class="btn ghost" type="button" id="clear" hidden>Limpar</button>
+      </div>
+      <input type="file" id="inFiles" multiple accept=".xml,.zip,text/xml,application/zip" hidden>
+      <input type="file" id="inDir" webkitdirectory multiple hidden>
+    </div>
+    <div class="privacy" role="note"><span aria-hidden="true">🔒</span><span>Os arquivos são lidos só neste navegador. Nada é enviado para a Funcional nem para nenhum servidor, e tudo some quando você fecha a página.</span></div>
+    <div class="bar" id="bar"><i></i></div>
+    <div class="status" id="status" aria-live="polite"></div>
+  </section>
+
+  <div id="res" hidden>
+    <section class="card" aria-labelledby="t-f">
+      <h2 id="t-f">Filtros</h2>
+      <div class="filters">
+        <label class="wide">Busca<input id="fQ" type="search" placeholder="Nome, CNPJ, município, número ou chave"></label>
+        <label>De<input id="fDe" type="date"></label>
+        <label>Até<input id="fAte" type="date"></label>
+        <label>UF de origem<select id="fUFi"></select></label>
+        <label>UF de destino<select id="fUFf"></select></label>
+        <label class="wide">Emitente<select id="fEmit"></select></label>
+        <label class="wide">Tomador<select id="fToma"></select></label>
+        <label>Modal<select id="fModal"></select></label>
+        <label>Tipo<select id="fTipo"></select></label>
+      </div>
+      <div class="frow">
+        <span class="chk"><input type="checkbox" id="fCanc"><label for="fCanc">Incluir cancelados</label></span>
+        <span class="chk"><input type="checkbox" id="fHom"><label for="fHom">Incluir homologação</label></span>
+        <span id="fInfo" style="color:var(--muted)"></span>
+        <button class="btn ghost" type="button" id="fReset">Limpar filtros</button>
+      </div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="Totais"></section>
+
+    <div class="grid2">
+      <section class="card" aria-labelledby="t-emit">
+        <div class="head"><div><h2 id="t-emit">Emitentes (transportadoras)</h2><p class="note">Clique para filtrar.</p></div>
+          <div class="seg" data-metric="emit"><button type="button" data-m="v" aria-pressed="true">Valor</button><button type="button" data-m="n" aria-pressed="false">Qtde</button></div></div>
+        <div class="rank" id="r-emit"></div>
+      </section>
+      <section class="card" aria-labelledby="t-toma">
+        <div class="head"><div><h2 id="t-toma">Tomadores (quem paga o frete)</h2><p class="note">Clique para filtrar.</p></div>
+          <div class="seg" data-metric="toma"><button type="button" data-m="v" aria-pressed="true">Valor</button><button type="button" data-m="n" aria-pressed="false">Qtde</button></div></div>
+        <div class="rank" id="r-toma"></div>
+      </section>
+    </div>
+
+    <div class="grid2">
+      <section class="card" aria-labelledby="t-rota">
+        <div class="head"><div><h2 id="t-rota">Rotas (município de início → fim)</h2><p class="note">Início e fim da prestação informados no CT-e.</p></div>
+          <div class="seg" data-metric="rota"><button type="button" data-m="v" aria-pressed="true">Valor</button><button type="button" data-m="n" aria-pressed="false">Qtde</button></div></div>
+        <div class="rank" id="r-rota"></div>
+      </section>
+      <section class="card" aria-labelledby="t-papel">
+        <div class="head"><div><h2 id="t-papel">Quem é o tomador</h2><p class="note">Papel do tomador no CT-e (campo toma).</p></div></div>
+        <div class="rank" id="r-papel"></div>
+        <h2 style="margin-top:18px">Remetentes e destinatários</h2>
+        <div class="seg" style="margin-top:8px" data-party><button type="button" data-p="rem" aria-pressed="true">Remetentes</button><button type="button" data-p="dest" aria-pressed="false">Destinatários</button></div>
+        <div class="rank" id="r-party"></div>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="t-uf">
+      <h2 id="t-uf">Fluxo entre UFs</h2>
+      <p class="note">Linhas: UF de início. Colunas: UF de fim. Valor total da prestação; passe o mouse para ver a quantidade.</p>
+      <div class="tblwrap" id="m-uf"></div>
+    </section>
+
+    <section class="card" aria-labelledby="t-mes">
+      <h2 id="t-mes">Por mês</h2>
+      <div class="tblwrap" id="t-mesb"></div>
+    </section>
+
+    <section class="card" aria-labelledby="t-lista">
+      <div class="head"><div><h2 id="t-lista">CT-e</h2><p class="note" id="n-lista"></p></div>
+        <button class="btn ghost" type="button" id="csv">Exportar CSV</button></div>
+      <div class="tblwrap" id="lista"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:#fff;font-family:Montserrat,sans-serif">Funcional</strong>
+    <span class="slogan">Transformar, potencializar e perpetuar negócios</span>
+    <span class="disc">Funcional Consultoria Tributária e Contábil · Cascavel/PR. Ferramenta informativa: confira os valores no XML original e no seu sistema fiscal antes de usá-los em apurações.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id);
+const nf=new Intl.NumberFormat('pt-BR');
+const brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+const pf=new Intl.NumberFormat('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function brlC(v){ const a=Math.abs(v); if(a>=1e9) return 'R$ '+pf.format(v/1e9)+' bi'; if(a>=1e6) return 'R$ '+pf.format(v/1e6)+' mi'; if(a>=1e4) return 'R$ '+pf.format(v/1e3)+' mil'; return brl.format(v); }
+function fmtDoc(d){ d=String(d||''); if(d.length===14) return d.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/,'$1.$2.$3/$4-$5'); if(d.length===11) return d.replace(/^(\d{3})(\d{3})(\d{3})(\d{2})$/,'$1.$2.$3-$4'); return d; }
+const MODAL={'01':'Rodoviário','02':'Aéreo','03':'Aquaviário','04':'Ferroviário','05':'Dutoviário','06':'Multimodal'};
+const TIPO={'0':'Normal','1':'Complemento','2':'Anulação','3':'Substituto'};
+const PAPEL={'0':'Remetente','1':'Expedidor','2':'Recebedor','3':'Destinatário','4':'Outro (toma4)'};
+
+// ---------------- leitura de ZIP (sem biblioteca: DecompressionStream nativo) ----------------
+async function inflateRaw(u8){
+  if(typeof DecompressionStream==='undefined') throw new Error('Este navegador não abre .zip; extraia os XMLs e carregue a pasta.');
+  const ds=new DecompressionStream('deflate-raw');
+  const out=new Response(new Blob([u8]).stream().pipeThrough(ds));
+  return new Uint8Array(await out.arrayBuffer());
+}
+async function* unzip(buf){
+  const u8=new Uint8Array(buf), dv=new DataView(buf);
+  let eocd=-1;
+  for(let i=u8.length-22;i>=Math.max(0,u8.length-65557);i--){ if(dv.getUint32(i,true)===0x06054b50){ eocd=i; break; } }
+  if(eocd<0) throw new Error('arquivo .zip inválido');
+  const n=dv.getUint16(eocd+10,true); let p=dv.getUint32(eocd+16,true);
+  const td=new TextDecoder();
+  for(let k=0;k<n;k++){
+    if(dv.getUint32(p,true)!==0x02014b50) break;
+    const method=dv.getUint16(p+10,true), csize=dv.getUint32(p+20,true);
+    const nl=dv.getUint16(p+28,true), el=dv.getUint16(p+30,true), cl=dv.getUint16(p+32,true), off=dv.getUint32(p+42,true);
+    const name=td.decode(u8.subarray(p+46,p+46+nl)); p+=46+nl+el+cl;
+    if(name.endsWith('/')) continue;
+    const lnl=dv.getUint16(off+26,true), lel=dv.getUint16(off+28,true);
+    const data=u8.subarray(off+30+lnl+lel, off+30+lnl+lel+csize);
+    if(method===0) yield {name, bytes:data};
+    else if(method===8) yield {name, bytes:await inflateRaw(data)};
+    else yield {name, error:'compressão não suportada'};
+  }
+}
+
+// ---------------- leitura do XML do CT-e ----------------
+function decodeXml(bytes){
+  const head=new TextDecoder('ascii').decode(bytes.subarray(0,200));
+  const m=head.match(/encoding=["']([\w-]+)["']/i);
+  let enc=(m?m[1]:'utf-8').toLowerCase(); if(enc==='iso-8859-1'||enc==='latin1') enc='windows-1252';
+  try{ return new TextDecoder(enc).decode(bytes); }catch(e){ return new TextDecoder().decode(bytes); }
+}
+const kids=(n,name)=>n?Array.from(n.children).filter(c=>c.localName===name):[];
+function child(n,path){ for(const p of path.split('/')){ if(!n) return null; n=kids(n,p)[0]||null; } return n; }
+const txt=(n,path)=>{ const e=path?child(n,path):n; return e?e.textContent.trim():''; };
+function deep(n,name){ if(!n) return null; const l=n.getElementsByTagNameNS('*',name); return l.length?l[0]:null; }
+const num=s=>{ const v=parseFloat(s); return isFinite(v)?v:0; };
+function party(n){
+  if(!n) return null;
+  const ender=Array.from(n.children).find(c=>/^ender/.test(c.localName));
+  return { doc:txt(n,'CNPJ')||txt(n,'CPF')||'', nome:txt(n,'xNome')||'(sem nome)', fant:txt(n,'xFant'), ie:txt(n,'IE'),
+           uf:ender?txt(ender,'UF'):txt(n,'UF'), mun:ender?txt(ender,'xMun'):'' };
+}
+function parseDoc(xml){
+  const doc=new DOMParser().parseFromString(xml,'application/xml');
+  if(doc.getElementsByTagName('parsererror').length) return {kind:'erro', motivo:'XML malformado'};
+  // evento (cancelamento)
+  const inf=deep(doc,'infEvento');
+  if(inf && !deep(doc,'infCte')){
+    const tp=txt(inf,'tpEvento'), ch=txt(inf,'chCTe');
+    let ok=true; const ret=deep(doc,'retEventoCTe'); if(ret){ const cs=txt(deep(ret,'infEvento'),'cStat'); if(cs && !['134','135','136'].includes(cs)) ok=false; }
+    return {kind:'evento', tp, chave:ch, ok};
+  }
+  const ic=deep(doc,'infCte');
+  if(!ic) return {kind:'ignorado', motivo:'não é CT-e'};
+  const ide=child(ic,'ide');
+  const chave=(ic.getAttribute('Id')||'').replace(/^CTe/,'') || txt(deep(doc,'protCTe'),'infProt/chCTe');
+  const mod=txt(ide,'mod');
+  // protocolo
+  const prot=deep(doc,'infProt'); const cStat=prot?txt(prot,'cStat'):'';
+  const emit=party(child(ic,'emit'));
+  const rem=party(child(ic,'rem')), dest=party(child(ic,'dest')), exped=party(child(ic,'exped')), receb=party(child(ic,'receb'));
+  // tomador
+  let tomaCod='', toma=null;
+  const t3=child(ide,'toma3')||child(ide,'toma03'), t4=child(ide,'toma4');
+  if(t3){ tomaCod=txt(t3,'toma'); toma=({'0':rem,'1':exped,'2':receb,'3':dest})[tomaCod]||null; }
+  else if(t4){ tomaCod='4'; toma=party(t4); }
+  else { const tOS=child(ic,'toma'); if(tOS){ tomaCod='4'; toma=party(tOS); } }
+  if(!toma && tomaCod==='') { tomaCod=''; }
+  const vp=child(ic,'vPrest'), imp=child(ic,'imp');
+  const ib=imp?child(imp,'IBSCBS'):null;
+  let vCBS=0,vIBS=0,vBC=0,cst='',cClass='';
+  if(ib){
+    vCBS=num(txt(deep(ib,'vCBS'))); const vi=deep(ib,'vIBS');
+    vIBS= vi? num(txt(vi)) : num(txt(deep(ib,'vIBSUF')))+num(txt(deep(ib,'vIBSMun')));
+    vBC=num(txt(deep(ib,'vBC'))); cst=txt(ib,'CST'); cClass=txt(ib,'cClassTrib');
+  }
+  const vICMS=imp?num(txt(deep(child(imp,'ICMS'),'vICMS'))):0;
+  const carga=deep(ic,'infCarga');
+  let peso=0; if(carga) kids(carga,'infQ').forEach(q=>{ if(txt(q,'cUnid')==='01') peso+=num(txt(q,'qCarga')); else if(txt(q,'cUnid')==='02') peso+=num(txt(q,'qCarga'))*1000; });
+  return { kind:'cte', chave, mod, modelo: mod==='67'?'CT-e OS':'CT-e', serie:txt(ide,'serie'), nCT:txt(ide,'nCT'),
+    dh:txt(ide,'dhEmi'), dia:(txt(ide,'dhEmi')||'').slice(0,10), tpAmb:txt(ide,'tpAmb'), tpCTe:txt(ide,'tpCTe'), modal:txt(ide,'modal'),
+    cfop:txt(ide,'CFOP'), natOp:txt(ide,'natOp'),
+    munIni:txt(ide,'xMunIni'), ufIni:txt(ide,'UFIni'), cMunIni:txt(ide,'cMunIni'),
+    munFim:txt(ide,'xMunFim'), ufFim:txt(ide,'UFFim'), cMunFim:txt(ide,'cMunFim'),
+    emit, rem, dest, exped, receb, toma, tomaCod,
+    vTPrest:num(txt(vp,'vTPrest')), vRec:num(txt(vp,'vRec')), vICMS, temIBSCBS:!!ib, vCBS, vIBS, vBC, cst, cClass,
+    vCarga:carga?num(txt(carga,'vCarga')):0, proPred:carga?txt(carga,'proPred'):'', peso,
+    autorizado: !prot || ['100','150'].includes(cStat), cStat, cancelado:false };
+}
+
+// ---------------- estado ----------------
+const S={ ctes:new Map(), canc:new Set(), stats:{arquivos:0,ignorados:0,erros:0,eventos:0,semProt:0}, metric:{emit:'v',toma:'v',rota:'v'}, party:'rem', limit:{emit:10,toma:10,rota:10,party:10}, lista:200 };
+
+async function handleFiles(list){
+  const files=Array.from(list); if(!files.length) return;
+  const bar=$('bar'), bi=bar.firstElementChild; bar.style.display='block';
+  let done=0; const total=files.length;
+  const t0=performance.now();
+  async function take(name, bytes){
+    S.stats.arquivos++;
+    if(/\.zip$/i.test(name) || (bytes[0]===0x50&&bytes[1]===0x4b)){
+      try{ for await (const e of unzip(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength))){ S.stats.arquivos--; if(e.error){S.stats.erros++; continue;} S.stats.arquivos++; await take(e.name,e.bytes); } S.stats.arquivos--; }
+      catch(err){ S.stats.erros++; setStatus(`<span class="warn">${esc(name)}: ${esc(err.message)}</span>`); }
+      return;
+    }
+    if(!/\.xml$/i.test(name) && bytes[0]!==0x3c && bytes[0]!==0xef){ S.stats.ignorados++; return; }
+    let r; try{ r=parseDoc(decodeXml(bytes)); }catch(e){ r={kind:'erro'}; }
+    if(r.kind==='cte'){ if(!S.ctes.has(r.chave)) S.ctes.set(r.chave||('sem-chave-'+S.ctes.size), r); }
+    else if(r.kind==='evento'){ S.stats.eventos++; if(r.tp==='110111' && r.ok) S.canc.add(r.chave); }
+    else if(r.kind==='erro') S.stats.erros++; else S.stats.ignorados++;
+  }
+  for(const f of files){
+    try{ await take(f.name, new Uint8Array(await f.arrayBuffer())); }catch(e){ S.stats.erros++; }
+    done++; if(done%25===0||done===total){ bi.style.width=(100*done/total)+'%'; setStatus(`Lendo… ${nf.format(done)} de ${nf.format(total)} arquivos`); await new Promise(r=>setTimeout(r)); }
+  }
+  S.ctes.forEach(c=>{ c.cancelado=S.canc.has(c.chave); });
+  bar.style.display='none';
+  const st=S.stats, nC=S.ctes.size;
+  setStatus(`<strong>${nf.format(nC)}</strong> CT-e lidos de ${nf.format(st.arquivos)} arquivos em ${pf.format((performance.now()-t0)/1000)} s`+
+    (S.canc.size?` · ${nf.format([...S.ctes.values()].filter(c=>c.cancelado).length)} cancelados`:'')+
+    (st.eventos?` · ${nf.format(st.eventos)} eventos`:'')+
+    (st.ignorados?` · ${nf.format(st.ignorados)} ignorados (não são CT-e)`:'')+
+    (st.erros?` · <span class="warn">${nf.format(st.erros)} com erro</span>`:''));
+  $('clear').hidden=!nC && !st.arquivos;
+  if(nC){ $('res').hidden=false; buildFilters(); update(); }
+}
+const setStatus=h=>{ $('status').innerHTML=h; };
+
+// ---------------- filtros ----------------
+function opts(sel, pairs, all){ const cur=sel.value; sel.innerHTML=`<option value="">${all}</option>`+pairs.map(([v,l])=>`<option value="${esc(v)}">${esc(l)}</option>`).join(''); if(pairs.some(p=>p[0]===cur)) sel.value=cur; }
+function buildFilters(){
+  const all=[...S.ctes.values()];
+  const ufs=k=>[...new Set(all.map(c=>c[k]).filter(Boolean))].sort().map(u=>[u,u]);
+  opts($('fUFi'),ufs('ufIni'),'Todas'); opts($('fUFf'),ufs('ufFim'),'Todas');
+  const byDoc=(get)=>{ const m=new Map(); all.forEach(c=>{ const p=get(c); if(p){ const k=p.doc||p.nome; const e=m.get(k)||{l:p.nome+(p.doc?' · '+fmtDoc(p.doc):''),n:0}; e.n++; m.set(k,e);} }); return [...m.entries()].sort((a,b)=>b[1].n-a[1].n).map(([k,e])=>[k,e.l]); };
+  opts($('fEmit'),byDoc(c=>c.emit),'Todos'); opts($('fToma'),byDoc(c=>c.toma),'Todos');
+  opts($('fModal'),[...new Set(all.map(c=>c.modal).filter(Boolean))].sort().map(m=>[m,MODAL[m]||m]),'Todos');
+  opts($('fTipo'),[['m57','CT-e (57)'],['m67','CT-e OS (67)'],...Object.entries(TIPO).filter(([k])=>all.some(c=>c.tpCTe===k)).map(([k,v])=>['t'+k,v])],'Todos');
+  const dias=all.map(c=>c.dia).filter(Boolean).sort();
+  if(dias.length){ $('fDe').min=$('fAte').min=dias[0]; $('fDe').max=$('fAte').max=dias[dias.length-1]; }
+  $('fHom').closest('.chk').style.display= all.some(c=>c.tpAmb==='2')?'':'none';
+  $('fCanc').closest('.chk').style.display= all.some(c=>c.cancelado||!c.autorizado)?'':'none';
+}
+const pk=p=>p?(p.doc||p.nome):'';
+function filtered(){
+  const q=$('fQ').value.trim().toLowerCase(), qd=q.replace(/\D/g,'');
+  const de=$('fDe').value, ate=$('fAte').value, ui=$('fUFi').value, uf=$('fUFf').value, em=$('fEmit').value, to=$('fToma').value, mo=$('fModal').value, tp=$('fTipo').value;
+  const canc=$('fCanc').checked, hom=$('fHom').checked;
+  return [...S.ctes.values()].filter(c=>{
+    if(!canc && (c.cancelado||!c.autorizado)) return false;
+    if(!hom && c.tpAmb==='2') return false;
+    if(de && c.dia<de) return false; if(ate && c.dia>ate) return false;
+    if(ui && c.ufIni!==ui) return false; if(uf && c.ufFim!==uf) return false;
+    if(em && pk(c.emit)!==em) return false; if(to && pk(c.toma)!==to) return false;
+    if(mo && c.modal!==mo) return false;
+    if(tp){ if(tp==='m57'&&c.mod==='67') return false; if(tp==='m67'&&c.mod!=='67') return false; if(tp[0]==='t'&&c.tpCTe!==tp.slice(1)) return false; }
+    if(q){
+      const hay=[c.chave,c.nCT,c.munIni,c.munFim,c.ufIni,c.ufFim,...['emit','toma','rem','dest','exped','receb'].flatMap(k=>c[k]?[c[k].nome,c[k].fant,c[k].doc]:[])].join(' ').toLowerCase();
+      if(!hay.includes(q) && !(qd.length>=4 && hay.replace(/[.\/-]/g,'').includes(qd))) return false;
+    }
+    return true;
+  });
+}
+
+// ---------------- painel ----------------
+function group(rows, keyFn, labelFn){
+  const m=new Map();
+  rows.forEach(c=>{ const k=keyFn(c); if(k==null||k==='') return; const e=m.get(k)||{k,l:labelFn(c),n:0,v:0,cbs:0,ibs:0}; e.n++; e.v+=c.vTPrest; e.cbs+=c.vCBS; e.ibs+=c.vIBS; m.set(k,e); });
+  return [...m.values()];
+}
+function rank(host, list, metric, key, onPick, current){
+  const sorted=list.sort((a,b)=>metric==='v'? b.v-a.v : b.n-a.n);
+  const top=sorted.slice(0,S.limit[key]); const max=sorted.length? (metric==='v'?sorted[0].v:sorted[0].n) : 1;
+  if(!sorted.length){ host.innerHTML='<div class="empty">Nada para mostrar com estes filtros.</div>'; return; }
+  host.innerHTML=top.map(e=>{ const val=metric==='v'?e.v:e.n; const w=max?Math.max(1,100*val/max):0;
+    return `<div class="rk${current===e.k?' on':''}" tabindex="${onPick?0:-1}" data-k="${esc(e.k)}"><div style="min-width:0"><div class="nm" title="${esc(e.l.nome)}">${esc(e.l.nome)}</div><div class="id">${esc(e.l.sub||'')}</div></div>`+
+      `<div><div class="v">${metric==='v'?brlC(e.v):nf.format(e.n)+' CT-e'}</div><div class="q">${metric==='v'?nf.format(e.n)+' CT-e':brlC(e.v)}</div></div><div class="track"><i style="width:${w}%"></i></div></div>`; }).join('')+
+    (sorted.length>top.length?`<div class="more"><button type="button" data-more="${key}">Mostrar mais (${nf.format(sorted.length-top.length)} restantes)</button></div>`:'');
+  if(onPick) host.querySelectorAll('.rk').forEach(r=>{ const go=()=>onPick(r.dataset.k); r.addEventListener('click',go); r.addEventListener('keydown',ev=>{ if(ev.key==='Enter'||ev.key===' '){ ev.preventDefault(); go(); } }); });
+  host.querySelectorAll('[data-more]').forEach(b=>b.addEventListener('click',()=>{ S.limit[key]+=20; update(); }));
+}
+const lab=p=>({nome:p.nome, sub:[fmtDoc(p.doc),[p.mun,p.uf].filter(Boolean).join('/')].filter(Boolean).join(' · ')});
+
+function update(){
+  const rows=filtered();
+  const tot=rows.reduce((a,c)=>{ a.v+=c.vTPrest; a.cbs+=c.vCBS; a.ibs+=c.vIBS; a.icms+=c.vICMS; a.ib+=c.temIBSCBS?1:0; a.carga+=c.vCarga; return a; },{v:0,cbs:0,ibs:0,icms:0,ib:0,carga:0});
+  const nEmit=new Set(rows.map(c=>pk(c.emit))).size, nToma=new Set(rows.map(c=>pk(c.toma)).filter(Boolean)).size;
+  $('fInfo').textContent=`${nf.format(rows.length)} de ${nf.format(S.ctes.size)} CT-e`;
+  $('kpis').innerHTML=[
+    ['CT-e',nf.format(rows.length),`${nf.format(nEmit)} emitentes · ${nf.format(nToma)} tomadores`],
+    ['Valor das prestações',brlC(tot.v),'soma de vTPrest'],
+    ['CBS destacada',brlC(tot.cbs),`IBS: ${brlC(tot.ibs)}`],
+    ['Com grupo IBS/CBS',rows.length?pf.format(100*tot.ib/rows.length)+'%':'–',`${nf.format(tot.ib)} CT-e`],
+    ['ICMS',brlC(tot.icms),tot.carga?`carga: ${brlC(tot.carga)}`:'']
+  ].map(([l,v,s])=>`<div class="kpi"><div class="lbl">${l}</div><div class="val">${v}</div><div class="sub">${s}</div></div>`).join('');
+
+  rank($('r-emit'), group(rows,c=>pk(c.emit),c=>lab(c.emit)), S.metric.emit, 'emit', k=>{ $('fEmit').value=$('fEmit').value===k?'':k; update(); }, $('fEmit').value);
+  rank($('r-toma'), group(rows,c=>pk(c.toma),c=>lab(c.toma)), S.metric.toma, 'toma', k=>{ $('fToma').value=$('fToma').value===k?'':k; update(); }, $('fToma').value);
+  rank($('r-rota'), group(rows,c=>(c.cMunIni||c.munIni)+'>'+(c.cMunFim||c.munFim),c=>({nome:`${c.munIni}/${c.ufIni} → ${c.munFim}/${c.ufFim}`, sub:c.ufIni===c.ufFim?'dentro da UF':'interestadual'})), S.metric.rota, 'rota');
+  rank($('r-papel'), group(rows,c=>c.tomaCod||'?',c=>({nome:PAPEL[c.tomaCod]||'Não informado', sub:''})), 'n', 'papel');
+  const pt=S.party; rank($('r-party'), group(rows,c=>pk(c[pt]),c=>lab(c[pt])), 'v', 'party');
+
+  // matriz UF x UF
+  const ufI=[...new Set(rows.map(c=>c.ufIni))].filter(Boolean).sort(), ufF=[...new Set(rows.map(c=>c.ufFim))].filter(Boolean).sort();
+  const cell={}; rows.forEach(c=>{ const k=c.ufIni+'>'+c.ufFim; const e=cell[k]||(cell[k]={v:0,n:0}); e.v+=c.vTPrest; e.n++; });
+  const mx=Math.max(1,...Object.values(cell).map(e=>e.v));
+  $('m-uf').innerHTML = ufI.length? '<table class="matrix"><thead><tr><th>Início ↓ / Fim →</th>'+ufF.map(u=>`<th class="n">${u}</th>`).join('')+'<th class="n">Total</th></tr></thead><tbody>'+
+    ufI.map(a=>{ let rt=0; const tds=ufF.map(b=>{ const e=cell[a+'>'+b]; if(!e) return '<td></td>'; rt+=e.v; const t=e.v/mx; return `<td title="${a} → ${b}: ${nf.format(e.n)} CT-e, ${esc(brl.format(e.v))}" style="background:rgba(20,160,138,${(0.08+0.62*Math.sqrt(t)).toFixed(2)});color:${t>0.45?'#fff':'inherit'}">${brlC(e.v).replace('R$ ','')}</td>`; }).join('');
+      return `<tr><td><b>${a}</b></td>${tds}<td class="n"><b>${brlC(rt).replace('R$ ','')}</b></td></tr>`; }).join('')+'</tbody></table>' : '<div class="empty" style="padding:12px">Sem dados.</div>';
+
+  // por mês
+  const ms=group(rows,c=>c.dia.slice(0,7),c=>c.dia.slice(0,7)).sort((a,b)=>a.k<b.k?-1:1);
+  $('t-mesb').innerHTML='<table><thead><tr><th>Mês</th><th class="n">CT-e</th><th class="n">Valor das prestações</th><th class="n">CBS</th><th class="n">IBS</th></tr></thead><tbody>'+
+    ms.map(e=>{ const [y,m]=e.k.split('-'); return `<tr><td>${m}/${y}</td><td class="n">${nf.format(e.n)}</td><td class="n">${brl.format(e.v)}</td><td class="n">${brl.format(e.cbs)}</td><td class="n">${brl.format(e.ibs)}</td></tr>`; }).join('')+'</tbody></table>';
+
+  // lista
+  const L=rows.slice().sort((a,b)=>a.dh<b.dh?1:-1);
+  $('n-lista').textContent=L.length>S.lista?`Mostrando ${nf.format(S.lista)} de ${nf.format(L.length)}, os mais recentes. O CSV leva todos.`:`${nf.format(L.length)} documentos.`;
+  $('lista').innerHTML='<table><thead><tr><th>Emissão</th><th>Nº</th><th>Emitente</th><th>Tomador</th><th>Origem</th><th>Destino</th><th class="n">Valor</th><th class="n">CBS</th><th class="n">IBS</th><th>Situação</th></tr></thead><tbody>'+
+    L.slice(0,S.lista).map(c=>`<tr><td>${c.dia.split('-').reverse().join('/')}</td><td title="${esc(c.chave)}">${esc(c.nCT)}<small>/${esc(c.serie)}${c.mod==='67'?' · OS':''}</small></td>`+
+      `<td title="${esc(fmtDoc(c.emit&&c.emit.doc))}">${esc(c.emit?c.emit.nome:'')}</td><td title="${esc(c.toma?fmtDoc(c.toma.doc):'')}">${esc(c.toma?c.toma.nome:'–')}<small> ${esc(PAPEL[c.tomaCod]?'· '+PAPEL[c.tomaCod].toLowerCase():'')}</small></td>`+
+      `<td>${esc(c.munIni)}/${esc(c.ufIni)}</td><td>${esc(c.munFim)}/${esc(c.ufFim)}</td><td class="n">${brl.format(c.vTPrest)}</td><td class="n">${c.temIBSCBS?brl.format(c.vCBS):'<small>–</small>'}</td><td class="n">${c.temIBSCBS?brl.format(c.vIBS):'<small>–</small>'}</td>`+
+      `<td>${c.cancelado?'<span class="pill bad">Cancelado</span>':!c.autorizado?`<span class="pill bad">cStat ${esc(c.cStat)}</span>`:c.tpAmb==='2'?'<span class="pill">Homologação</span>':'<span class="pill ok">Autorizado</span>'}${c.tpCTe&&c.tpCTe!=='0'?` <span class="pill">${esc(TIPO[c.tpCTe]||c.tpCTe)}</span>`:''}</td></tr>`).join('')+
+    (L.length>S.lista?`<tr><td colspan="10"><button class="btn ghost" type="button" id="maisLista">Mostrar mais 500</button></td></tr>`:'')+'</tbody></table>';
+  const ml=$('maisLista'); if(ml) ml.addEventListener('click',()=>{ S.lista+=500; update(); });
+  S.cur=L;
+}
+
+function csv(){
+  const L=S.cur||[]; const sep=';';
+  const q=v=>{ v=v==null?'':String(v); return /[";\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; };
+  const dec=v=>String(Math.round(v*100)/100).replace('.',',');
+  const P=(p,k)=>p?p[k]:'';
+  const head=['chave','modelo','serie','numero','emissao','situacao','tipo','modal','cfop','emitente_doc','emitente_nome','emitente_uf','tomador_papel','tomador_doc','tomador_nome','remetente_doc','remetente_nome','destinatario_doc','destinatario_nome','expedidor_nome','recebedor_nome','origem_mun','origem_uf','origem_ibge','destino_mun','destino_uf','destino_ibge','valor_prestacao','valor_receber','icms','ibscbs_cst','ibscbs_cclasstrib','base_ibscbs','cbs','ibs','valor_carga','peso_kg','produto_predominante'];
+  const lines=[head.join(sep)].concat(L.map(c=>[c.chave,c.modelo,c.serie,c.nCT,c.dh,c.cancelado?'cancelado':(c.autorizado?'autorizado':'cStat '+c.cStat),TIPO[c.tpCTe]||c.tpCTe,MODAL[c.modal]||c.modal,c.cfop,
+    P(c.emit,'doc'),P(c.emit,'nome'),P(c.emit,'uf'),PAPEL[c.tomaCod]||'',P(c.toma,'doc'),P(c.toma,'nome'),P(c.rem,'doc'),P(c.rem,'nome'),P(c.dest,'doc'),P(c.dest,'nome'),P(c.exped,'nome'),P(c.receb,'nome'),
+    c.munIni,c.ufIni,c.cMunIni,c.munFim,c.ufFim,c.cMunFim,dec(c.vTPrest),dec(c.vRec),dec(c.vICMS),c.cst,c.cClass,dec(c.vBC),dec(c.vCBS),dec(c.vIBS),dec(c.vCarga),dec(c.peso),c.proPred].map(q).join(sep)));
+  const blob=new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='cte-'+new Date().toISOString().slice(0,10)+'.csv'; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },500);
+}
+
+// ---------------- eventos ----------------
+$('pickFiles').addEventListener('click',()=>$('inFiles').click());
+$('pickDir').addEventListener('click',()=>$('inDir').click());
+$('inFiles').addEventListener('change',e=>{ handleFiles(e.target.files); e.target.value=''; });
+$('inDir').addEventListener('change',e=>{ handleFiles(e.target.files); e.target.value=''; });
+const drop=$('drop');
+['dragenter','dragover'].forEach(t=>drop.addEventListener(t,e=>{ e.preventDefault(); drop.classList.add('over'); }));
+['dragleave','drop'].forEach(t=>drop.addEventListener(t,e=>{ e.preventDefault(); drop.classList.remove('over'); }));
+drop.addEventListener('drop',async e=>{
+  const items=e.dataTransfer.items, out=[];
+  async function walk(entry){ if(!entry) return; if(entry.isFile){ out.push(await new Promise((res,rej)=>entry.file(res,rej))); } else if(entry.isDirectory){ const rd=entry.createReader(); let batch; do{ batch=await new Promise((res,rej)=>rd.readEntries(res,rej)); for(const x of batch) await walk(x); }while(batch.length); } }
+  if(items && items.length && items[0].webkitGetAsEntry){ const es=[...items].map(i=>i.webkitGetAsEntry()); for(const en of es) await walk(en); handleFiles(out); }
+  else handleFiles(e.dataTransfer.files);
+});
+$('clear').addEventListener('click',()=>{ S.ctes.clear(); S.canc.clear(); S.stats={arquivos:0,ignorados:0,erros:0,eventos:0,semProt:0}; $('res').hidden=true; $('clear').hidden=true; setStatus(''); });
+['fQ','fDe','fAte','fUFi','fUFf','fEmit','fToma','fModal','fTipo','fCanc','fHom'].forEach(id=>$(id).addEventListener(id==='fQ'?'input':'change',()=>{ S.lista=200; update(); }));
+$('fReset').addEventListener('click',()=>{ ['fQ','fDe','fAte','fUFi','fUFf','fEmit','fToma','fModal','fTipo'].forEach(id=>$(id).value=''); $('fCanc').checked=$('fHom').checked=false; update(); });
+document.querySelectorAll('[data-metric]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ S.metric[g.dataset.metric]=b.dataset.m; g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b)); update(); })));
+document.querySelectorAll('[data-party] button').forEach(b=>b.addEventListener('click',()=>{ S.party=b.dataset.p; b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b)); update(); }));
+$('csv').addEventListener('click',csv);
+})();
+</script>
+</body>
+</html>
