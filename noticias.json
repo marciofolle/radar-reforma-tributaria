@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T15:53:58-03:00",
+  "atualizado_em": "2026-12-01T16:53:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -150,6 +150,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-01-ibs-cbs-base-icms-judiciario-fazenda-congresso",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-01T16:53:26-03:00",
+      "titulo": "Artigo: inclusão do IBS e da CBS na base do ICMS opõe decisões judiciais, fiscos estaduais e o PLP 16/2025",
+      "resumo": "Advogado lembra que a LC 227/2026 pôs só o Imposto Seletivo na base do ICMS; SP, MG, PR e PE defendem incluir IBS e CBS, o TJ-SP suspendeu dez decisões citando perda de R$ 10,2 bi em 2027, e o PLP 16/2025 afastaria a inclusão.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/"
+    },
     {
       "id": "contabeis-2026-12-01-nf-e-abi-homologacao-producao-14-12",
       "data": "2026-12-01",
