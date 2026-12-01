@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T21:58:00-03:00",
+  "atualizado_em": "2026-11-30T22:54:47-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -264,6 +264,34 @@
       "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento"
     },
     {
+      "id": "reformatributaria-2026-11-30-split-payment-boleto-santander",
+      "data": "2026-11-30",
+      "titulo": "Com o split payment, boleto pode voltar a ganhar espaço nas vendas entre empresas, avalia Santander",
+      "resumo": "Para o head de pagamentos do banco, quem emite o boleto informa o documento fiscal e controla os dados da segregação de IBS e CBS, enquanto na TED a responsabilidade passa ao pagador. A primeira fase cobre boleto, Pix, TED e TEF, sem cartões.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment"
+      ],
+      "url": "https://www.reformatributaria.com/tecnologia/boleto-pode-ganhar-relevancia-com-split-payment-diz-executivo-do-santander/",
+      "adicionado_em": "2026-11-30T22:54:47-03:00"
+    },
+    {
+      "id": "reformatributaria-2026-11-30-limite-compensacoes-lc-239-creditos",
+      "data": "2026-11-30",
+      "titulo": "Trava às compensações da LC 239 obriga empresas a revisar estoque de créditos e pode apertar o caixa em 2027",
+      "resumo": "O limite não tem percentual fixo e dependerá do relatório bimestral de receitas e despesas; a arrecadação extra estimada vai de R$ 12,8 bi a R$ 18,3 bi. Saldos não ressarcíveis de PIS/Cofins seguem podendo abater a CBS, e créditos da própria CBS não são afetados.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Legislação",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/economia-reforma-tributaria-impactos/limite-a-compensacoes-tributarias-exige-revisao-de-creditos-diz-executivo/",
+      "adicionado_em": "2026-11-30T22:54:47-03:00"
+    },
+    {
       "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
       "data": "2026-11-29",
       "adicionado_em": "2026-11-30T03:56:52-03:00",
@@ -484,6 +512,21 @@
         "IBS"
       ],
       "url": "https://francesnews.com.br/post/2026/11/27/47525-conta-de-agua-no-agreste-e-no-sertao-muda-de-composicao-em-janeiro-com-a-reforma-tributaria"
+    },
+    {
+      "id": "reformatributaria-2026-11-27-apuracao-assistida-cbs-conciliacao",
+      "data": "2026-11-27",
+      "titulo": "Apuração assistida da CBS não dispensa conciliação: empresas terão de integrar ERP aos dados do Fisco",
+      "resumo": "Em evento em Manaus, consultor alertou que o contribuinte ainda precisa confirmar entregas e registrar fatos que o Fisco não enxerga, como diferimentos e imobilizações; erro de NCM pode gerar divergência, comprometer créditos e afetar benefícios da Zona Franca.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
+      "adicionado_em": "2026-11-30T22:54:47-03:00"
     },
     {
       "id": "contabeis-2026-11-26-mei-cancelada-reuniao-teto",
