@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T05:54:03-03:00",
+  "atualizado_em": "2026-12-01T06:54:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -317,6 +317,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
+    },
+    {
+      "id": "contabeis-2026-11-30-split-payment-serpro-testes-20-empresas",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-12-01T06:54:35-03:00",
+      "titulo": "Split payment: Serpro testa com 20 empresas, mas cronograma ainda depende de ato conjunto da Receita e do CGIBS",
+      "resumo": "Segundo o Serpro, 20 empresas participam dos testes de integração do split payment, iniciados em 15/10 em ambiente controlado e sem penalidades. A implantação gradual ainda depende de ato conjunto RFB/CGIBS (art. 35 da LC 214/2025); o Ato Técnico Conjunto 5 só aprovou manuais e APIs.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
     },
     {
       "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
