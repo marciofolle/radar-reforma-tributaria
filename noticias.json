@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T03:54:05-03:00",
+  "atualizado_em": "2026-12-01T04:55:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -306,6 +306,19 @@
       "adicionado_em": "2026-11-30T22:54:47-03:00"
     },
     {
+      "id": "contabeis-2026-11-30-agenda-tributaria-dezembro-dere",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-12-01T04:55:05-03:00",
+      "titulo": "Agenda tributária de dezembro inclui a DeRE, declaração da reforma, com entrega em 15/12",
+      "resumo": "A agenda da Receita Federal para dezembro de 2026 traz a Declaração de Regimes Específicos (DeRE), ligada à reforma do consumo, com vencimento em 15/12 relativo ao período de apuração de novembro.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias"
+      ],
+      "url": "https://contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
+    },
+    {
       "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
       "data": "2026-11-29",
       "adicionado_em": "2026-11-30T03:56:52-03:00",
@@ -333,6 +346,20 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/"
+    },
+    {
+      "id": "migalhas-2026-11-28-confederacoes-stf-adiamento",
+      "data": "2026-11-28",
+      "adicionado_em": "2026-12-01T04:55:05-03:00",
+      "titulo": "CNA, CNC e CNT levam ao STF pedido para empurrar a cobrança da CBS e do IBS prevista para 2027",
+      "resumo": "As três confederações sustentam no Supremo que faltam atos regulamentares essenciais e que a alíquota de referência da CBS só será fixada em dezembro, o que deixaria pouco tempo para ajustar preços, contratos e sistemas antes de 1º de janeiro de 2027.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria"
     },
     {
       "id": "stf-2026-11-27-adi-8053-adiamento-reforma",
