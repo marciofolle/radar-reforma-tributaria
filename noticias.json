@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T20:58:00-03:00",
+  "atualizado_em": "2026-11-30T21:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -144,6 +144,64 @@
     }
   ],
   "itens": [
+    {
+      "id": "jota-2026-11-30-stj-competencia-valor-causa-ibs-cbs",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T21:58:00-03:00",
+      "titulo": "Observatório do STJ sugere valor da causa para decidir qual Justiça julga disputas de IBS e CBS",
+      "resumo": "Integrantes do observatório da reforma tributária recém-criado no STJ defendem que o valor da ação defina o foro dos litígios sobre CBS e IBS, em modelo inspirado no Tema 1234 do STF, que fixou critérios para a judicialização da saúde.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/stj-propoe-valor-como-criterio-para-definir-competencia-de-julgamento-de-cbs-ibs"
+    },
+    {
+      "id": "jota-2026-11-30-multas-ibs-cbs-lc-236-stf",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T21:58:00-03:00",
+      "titulo": "Análise: multas isoladas do IBS e da CBS têm regras contraditórias e podem esbarrar em limites fixados pelo STF",
+      "resumo": "Texto do JOTA aponta contradições entre as normas nacionais sobre penalidades isoladas do IBS e da CBS, após as mudanças da LC 236, e discute o risco de conflito com a jurisprudência do STF sobre multas tributárias.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "Legislação",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/as-multas-do-ibs-e-da-cbs-a-lc-236-e-o-conflito-com-o-stf"
+    },
+    {
+      "id": "contabeis-2026-11-30-nfse-apis-calculadora",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T21:58:00-03:00",
+      "titulo": "NFS-e Nacional muda validação de endereço, comércio exterior e calculadora com a CBS de 2027 em produção restrita",
+      "resumo": "Atualizações de 25 e 27/11 alteram a API da Sefin (endereço, base de IBS/CBS no comércio exterior, importação de serviços), criam consultas no parâmetros municipais e levam à calculadora a alíquota da CBS prevista para 2027; tudo ainda em produção restrita.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://contabeis.com.br/noticias/81269/nfs-e-novas-atualizacoes-incluem-mudancas-em-apis-e-calculadora"
+    },
+    {
+      "id": "contabeis-2026-11-30-cbs-lucro-presumido-real",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-11-30T21:58:00-03:00",
+      "titulo": "Artigo: com a CBS, PIS/Cofins sai da conta entre lucro presumido e real, e prestador de serviço pode quase triplicar o tributo",
+      "resumo": "Exemplo de empresa de software com R$ 300 mil de receita mensal mostra o tributo passar de R$ 10.950 para R$ 30.240; artigo lembra o crédito presumido de 9,25% sobre estoque, a registrar até junho de 2027 e usar em 12 parcelas.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81262/cbs-em-2027-impactos-na-escolha-do-regime-tributario/"
+    },
     {
       "id": "transportemoderno-2026-11-30-cbs-113-fretes-fetcesp",
       "data": "2026-11-30",
