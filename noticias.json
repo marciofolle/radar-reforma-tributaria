@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T15:05:00-03:00",
+  "atualizado_em": "2026-12-02T15:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -162,6 +162,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "metropoles-2026-12-02-comissao-mista-mp-imposto-seletivo",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T15:58:00-03:00",
+      "titulo": "Comissão mista da MP do Imposto Seletivo é instalada e relator quer votar o texto na próxima semana",
+      "resumo": "O Congresso instalou nesta quarta (2/12) a comissão mista da MP 1.399/2026, que fixa as alíquotas do Imposto Seletivo para 2027. A senadora Eliziane Gama (PT-MA) preside o colegiado e o deputado Reginaldo Lopes (PT-MG), relator, pretende votar o parecer na semana que vem.",
+      "fonte": "Metrópoles",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www.metropoles.com/brasil/congresso-instala-comissao-que-analisa-a-mp-do-imposto-seletivo"
+    },
+    {
+      "id": "portalimpactto-2026-12-02-v360-adesao-cbs-notas",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T15:58:00-03:00",
+      "titulo": "Levantamento da V360 mostra que só 37,89% dos fornecedores já destacaram a CBS em nota fiscal",
+      "resumo": "Em base de 9,89 milhões de notas e 125,7 mil fornecedores, a V360 aponta que 37,89% emitiram ao menos uma nota com CBS em novembro, alta de 2,09 pontos desde maio; nas NFS-e do mês, só 22,58% traziam o tributo destacado.",
+      "fonte": "Portal Impactto",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://portalimpactto.com.br/noticia/19716/adesao-de-empresas-a-nova-contribuicao-da-reforma-tributaria-avanca-pouco-aponta-levantamento"
+    },
     {
       "id": "contabeis-2026-12-02-pendencias-adiamento-reforma",
       "data": "2026-12-02",
