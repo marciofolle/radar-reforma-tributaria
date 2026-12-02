@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T16:54:29-03:00",
+  "atualizado_em": "2026-12-02T17:53:39-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -99,6 +99,12 @@
       "titulo": "Simples Nacional — fim do regime de caixa (Res. CGSN 196/2026)",
       "detalhe": "Valores de operações de 2026 ainda não recebidos em 31/12 devem entrar na apuração de dezembro de 2026; a partir de 2027 a receita é reconhecida pelo faturamento",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+    },
+    {
+      "data": "2026-12-31",
+      "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
+      "detalhe": "Comissão mista instalada em 2/12 (presidente Eliziane Gama, relator Reginaldo Lopes); Câmara e Senado precisam votar até 31/12 para as alíquotas do IS valerem em 2027",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
     },
     {
       "data": "2027-01-01",
@@ -397,6 +403,35 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "id": "agencia-senado-2026-12-02-comissao-imposto-seletivo",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T17:53:39-03:00",
+      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+      "resumo": "Comissão mista da MP 1.399/2026, presidida pela senadora Eliziane Gama e relatada pelo deputado Reginaldo Lopes, foi instalada; o texto precisa ser votado por Câmara e Senado até 31/12 para que as alíquotas do IS valham em 2027.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
+    },
+    {
+      "id": "contabeis-2026-12-02-clinicas-reducao-60",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T17:53:39-03:00",
+      "titulo": "Clínicas têm redução de 60% em IBS e CBS só para serviços de saúde listados na lei e não tomam crédito sobre a folha",
+      "resumo": "Guia para clínicas lembra que a redução de 60% vale apenas para os serviços previstos na LC 214, que materiais, equipamentos e aluguéis tributados geram crédito e que o split payment de 2027 será opcional e restrito a operações B2B.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
