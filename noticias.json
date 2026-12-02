@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T07:54:42-03:00",
+  "atualizado_em": "2026-12-02T08:54:40-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -143,6 +143,12 @@
       "url": "https://www.contabeis.com.br/noticias/80815/nf-e-e-nfc-e-veja-o-que-muda-em-16-de-novembro"
     },
     {
+      "data": "2027-03-01",
+      "titulo": "CBS sobre combustíveis — nova tabela de valores por unidade",
+      "detalhe": "Valores maiores para gasolina (R$ 0,8404/l), diesel (R$ 0,3771/l), etanol, GLP, QAV e óleo combustível; biodiesel inalterado. Até 28/2 vale a tabela da Portaria MF 3.074",
+      "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
+    },
+    {
       "data": "2027-03-31",
       "titulo": "Simples Nacional — entrega da Defis 2026 (Res. CGSN 196/2026)",
       "detalhe": "Declaração relativa a 2026 entregue até 31/03/2027 pelo PGDAS-D 2018",
@@ -156,6 +162,65 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-federal-2026-12-02-programa-conformidade-boa-fe-2027",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T08:54:40-03:00",
+      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+      "resumo": "Ato conjunto Receita/CGIBS regula o PNCT de 2027: quem adotar interpretação tecnicamente fundamentada diante de dúvida relevante sem orientação oficial não será penalizado nas obrigações acessórias. Adesão automática, avisos de cruzamento de dados não abrem fiscalização e regras valem até 31/12/2027.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-02T08:54:40-03:00",
+      "titulo": "Fazenda eleva a partir de março de 2027 os valores por litro da CBS sobre combustíveis",
+      "resumo": "Nova tabela do Ministério da Fazenda passa a valer em 1º/3/2027: a gasolina vai de R$ 0,7925 para R$ 0,8404 por litro e o diesel de R$ 0,3515 para R$ 0,3771. Só o biodiesel fica inalterado; etanol, GLP, QAV e óleo combustível também sobem.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-01-cgibs-portarias-contratacao",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-02T08:54:40-03:00",
+      "titulo": "Comitê Gestor do IBS monta equipes para contratar sistema financeiro, credenciar bancos e avaliar projetos",
+      "resumo": "Três portarias do CGIBS de 30/11 criam equipe para contratar o SIGEF, comissão para credenciar instituições que receberão o Darc do IBS (inclusive via Pix) e comissões para julgar chamamentos sobre repositório de DF-e, Andic e ressarcimento.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-forma-equipes-para-planejar-contratacao-credenciamento-e-selecao-de-projetos-do-ibs/"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-01-noventena-cbs-ibs",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-02T08:54:40-03:00",
+      "titulo": "Integrante técnico do Comitê Gestor defende, em caráter pessoal, noventena para a cobrança da CBS e do IBS",
+      "resumo": "Em almoço da Frente Parlamentar Ambiente de Negócios, o auditor Antônio Alcoforado disse que a anterioridade de 90 dias é garantia individual e deveria valer para a CBS; o pedido também está na ADI das confederações e caberá ao STF decidir.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.reformatributaria.com/iva/membro-do-comite-gestor-defende-noventena-para-cobranca-de-cbs-ibs/"
+    },
     {
       "id": "receita-2026-12-01-consulta-publica-zfm-ipi-2027",
       "data": "2026-12-01",
