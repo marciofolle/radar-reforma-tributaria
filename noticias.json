@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T12:53:38-03:00",
+  "atualizado_em": "2026-12-02T13:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -61,13 +61,13 @@
     {
       "data": "2026-12-14",
       "titulo": "CT-e: NT 2026.004 v1.02 e NT 2026.005 v1.01 em produção",
-      "detalhe": "Schemas e regras do Simples (gTribSN, rejeição 326), valor líquido, fim do CT-e globalizado, eventos 211110/211111 de crédito presumido do TAC e contingência offline — saíram de 16/11",
+      "detalhe": "Schemas e regras do Simples (gTribSN, rejeição 326), valor líquido, fim do CT-e globalizado, eventos 211110/211111 de crédito presumido do TAC e contingência offline — saíram de 16/11; confirmado pelo Ato Técnico Conjunto 13, de 30/11",
       "url": "https://www.contabeis.com.br/noticias/80863/nf-e-e-ct-e-o-que-muda-em-16-11-e-o-que-fica-para-dezembro/"
     },
     {
       "data": "2026-12-14",
       "titulo": "NF-e/NFC-e: NTs 2026.005, 2026.006 e 2026.008 em produção",
-      "detalhe": "Campos do Simples, vínculo com a transação de pagamento e valor líquido (IBS/CBS/IS fora do vProd) — adiadas de 16/11",
+      "detalhe": "Campos do Simples, vínculo com a transação de pagamento e valor líquido (IBS/CBS/IS fora do vProd) — adiadas de 16/11; confirmado pelo Ato Técnico Conjunto 13, de 30/11",
       "url": "https://www.contabeis.com.br/noticias/80863/nf-e-e-ct-e-o-que-muda-em-16-11-e-o-que-fica-para-dezembro/"
     },
     {
@@ -162,6 +162,63 @@
     }
   ],
   "itens": [
+    {
+      "id": "planalto-2026-12-02-decreto-13194-altera-regulamento-cbs",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T13:58:00-03:00",
+      "titulo": "Decreto nº 13.194, de 2 de dezembro de 2026 — Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS",
+      "resumo": "Publicado em edição extra do DOU, o decreto revisa dezenas de artigos do regulamento da CBS: define brinde, diz que o destaque na doação não gera crédito ao donatário, fixa a ordem de extinção de débitos e impede quem recebeu ressarcimento de sair do regime regular para o Simples. As regras de suspensão na ZFM e nas ALCs valem a partir de 1º/1/2027.",
+      "fonte": "Planalto",
+      "orgao": "Presidência da República",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Legislação",
+        "Créditos"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+    },
+    {
+      "id": "reformatributaria-2026-12-02-regulamento-2-0-cbs",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T13:58:00-03:00",
+      "titulo": "Lula assina a segunda versão do regulamento da CBS, que incorpora pedidos da consulta pública",
+      "resumo": "O Portal divulga a íntegra do 'regulamento 2.0' da CBS, publicado em DOU extra nesta quarta (2/12). O texto resulta da revisão, por técnicos da Receita e do Comitê Gestor, das sugestões enviadas até 15/6 sobre a primeira versão, de 30/4.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/leia-a-integra-do-decreto-que-institui-o-regulamento-2-0-da-cbs/"
+    },
+    {
+      "id": "contabeis-2026-12-02-dere-versao-1-4-0",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T13:58:00-03:00",
+      "titulo": "DeRE ganha versão 1.4.0 de manual, leiautes, tabelas, regras de validação e XSD",
+      "resumo": "O Ato Técnico Conjunto 13 aprova a versão 1.4.0 da documentação da Declaração de Regimes Específicos, sem listar cada mudança em relação à 1.3.0, e prevê versão interativa com simuladores de caráter apenas orientativo.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
+    },
+    {
+      "id": "contabeis-2026-12-02-tcu-metodologia-cbs-2028",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T13:58:00-03:00",
+      "titulo": "TCU pauta para esta quarta a metodologia de cálculo da alíquota de referência da CBS de 2028",
+      "resumo": "O plenário analisa às 14h30 de 2/12, sob relatoria de Vital do Rêgo (TC 016.092/2026-0), o método da alíquota de 2028 e do redutor das compras governamentais, com base nos arts. 354 e 370 da LC 214/2025. O percentual de 2028 continua a cargo do Senado.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/"
+    },
     {
       "id": "portal-da-reforma-tributaria-2026-12-02-nt-2026-004-v1-02-valor-liquido",
       "data": "2026-12-02",
@@ -518,6 +575,22 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta"
+    },
+    {
+      "id": "cgibs-2026-11-30-ato-tecnico-conjunto-13",
+      "data": "2026-11-30",
+      "adicionado_em": "2026-12-02T13:58:00-03:00",
+      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13, de 30 de novembro de 2026 — aprova documentação técnica dos documentos fiscais eletrônicos",
+      "resumo": "Aprova as NTs 2026.004 v1.02 (valor líquido) e 2026.005 v1.01 (Simples) do CT-e, CT-e OS, BP-e e NFCom, as NTs 2026.005, 006 e 008 da NF-e/NFC-e, a NT 009 v1.02 da NFS-e e a versão 1.4.0 da DeRE; a produção das NTs fica para 14/12/2026.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Transporte",
+        "Obrigações acessórias"
+      ],
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
     },
     {
       "id": "contabeis-2026-11-30-split-payment-serpro-testes-20-empresas",
