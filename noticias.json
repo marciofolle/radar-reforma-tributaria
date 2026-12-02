@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T09:53:44-03:00",
+  "atualizado_em": "2026-12-02T10:53:49-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -177,6 +177,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "id": "contabeis-2026-12-02-plataformas-saneamento-telecom-cobram-regras",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T10:53:49-03:00",
+      "titulo": "Plataformas, saneamento e telecom dizem que faltam leiautes e regras de cashback a um mês da CBS",
+      "resumo": "Amobitec afirma que não há documento fiscal definido para plataformas digitais e pede seis meses no formato atual; a Abcon diz que só 10 de mais de mil prestadoras de água e esgoto acessaram o sistema de cashback; a Conexis propõe transição até junho de 2027.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
