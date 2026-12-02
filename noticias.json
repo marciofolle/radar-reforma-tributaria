@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T13:58:00-03:00",
+  "atualizado_em": "2026-12-02T15:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -162,6 +162,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-02-pendencias-adiamento-reforma",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T15:05:00-03:00",
+      "titulo": "Com 48,8% dos fornecedores ainda errando o destaque da CBS, especialistas defendem adiar a etapa de 2027",
+      "resumo": "Dados da Receita mostram que 48,8% de 1,5 milhão de fornecedores obrigados ainda não destacam corretamente a CBS; Bernard Appy defende estender os testes por ao menos três meses, enquanto a ADI 8.053 segue sem decisão no STF e a data de janeiro está mantida.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais",
+        "Judiciário"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/"
+    },
+    {
+      "id": "contabeis-2026-12-02-holdings-redutor-ibs-cbs",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T15:05:00-03:00",
+      "titulo": "Holdings imobiliárias: redutor de IBS e CBS acompanha cada imóvel a partir de 2027 e se perde na venda a quem não é do regime regular",
+      "resumo": "O redutor de ajuste, corrigido pelo IPCA, só se mantém se o comprador também estiver no regime regular; pode incorporar ITBI, laudêmio e contrapartidas urbanísticas, mas não reduz a base de aluguéis, e a devolução de capital a sócio não contribuinte pode ser tributada.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/"
+    },
     {
       "id": "planalto-2026-12-02-decreto-13194-altera-regulamento-cbs",
       "data": "2026-12-02",
