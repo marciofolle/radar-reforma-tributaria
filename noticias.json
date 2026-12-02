@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-01T23:53:58-03:00",
+  "atualizado_em": "2026-12-02T00:53:55-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -5820,22 +5820,6 @@
         "Legislação"
       ],
       "url": "https://noticias.stf.jus.br/postsnoticias/partido-verde-questiona-no-stf-regras-sobre-fiscalizacao-do-imposto-sobre-bens-e-servicos/",
-      "adicionado_em": "2026-11-29T17:30:06-03:00",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial"
-    },
-    {
-      "id": "stf-2026-08-03-adis-7779-7790-aliquota-zero-veiculos-pcd",
-      "data": "2026-08-03",
-      "titulo": "STF afasta restrição para alíquota zero na compra de veículos por pessoas autistas e com deficiência intelectual",
-      "resumo": "Por unanimidade, nas ADIs 7779 e 7790 (relator Alexandre de Moraes), o STF anulou expressões da LC 214/2025 que limitavam a alíquota zero de IBS e CBS a graus de deficiência (severa ou profunda; moderado ou grave), por exceder a autorização constitucional.",
-      "temas": [
-        "Judiciário",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/stf-afasta-restricao-para-aliquota-zero-na-compra-de-veiculos-por-pessoas-autistas-e-com-deficiencia-intelectual/",
       "adicionado_em": "2026-11-29T17:30:06-03:00",
       "fonte": "STF",
       "orgao": "Supremo Tribunal Federal",
