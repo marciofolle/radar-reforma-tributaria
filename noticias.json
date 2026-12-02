@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T18:58:00-03:00",
+  "atualizado_em": "2026-12-02T19:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -448,6 +448,20 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "id": "infomoney-2026-12-02-comissao-mp-imposto-seletivo",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T19:58:00-03:00",
+      "titulo": "Comissão mista da MP do Imposto Seletivo começa a trabalhar sob pressão do recesso",
+      "resumo": "Instalado em 2/12, o colegiado presidido por Eliziane Gama tem Reginaldo Lopes como relator, que quer votar o texto na semana seguinte. A MP vale até 12/2/2027 e fixa 66,7% mais R$ 3,50 por maço para cigarros, 4,2% para cerveja e 6,3% para carros.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www.infomoney.com.br/mercados/congresso-instala-comissao-para-analisar-medida-sobre-aliquotas-do-imposto-seletivo/"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
