@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T17:53:39-03:00",
+  "atualizado_em": "2026-12-02T18:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -28,12 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-11-30",
-      "titulo": "Cooperativas — opção pelo regime específico (prazo em discussão / suspenso por liminar)",
-      "detalhe": "Receita e CGIBS discutem ampliar o prazo até 30/11; liminar da Justiça do DF (OCB) suspendeu o prazo para as cooperativas do sistema OCB até a publicação dos atos pendentes",
-      "url": "https://www.reformatributaria.com/iva/justica-do-df-suspende-prazo-de-opcao-das-cooperativas-pelo-regime-do-ibs/"
-    },
     {
       "data": "2026-12-07",
       "titulo": "NFS-e Nacional: releases 1 a 3 do leiaute da reforma em produção",
@@ -75,6 +69,12 @@
       "titulo": "NF-e ABI (alienação de imóveis): NT 2026.001 em produção",
       "detalhe": "Homologação desde 30/11; cria a NF-e ABI de 'Transição' e eventos de pagamento de parcela, apropriação de crédito e cancelamento da venda",
       "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
+    },
+    {
+      "data": "2026-12-15",
+      "titulo": "Cooperativas — fim do prazo de opção pelo regime específico do IBS/CBS",
+      "detalhe": "Prazo ampliado por decisão judicial até 15/12/2026, segundo a Receita ao anunciar o Decreto 13.194 e a Resolução CGIBS 23, de 2/12",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
     },
     {
       "data": "2026-12-15",
@@ -168,6 +168,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-02-mf-cgibs-aperfeicoam-regulamento-cbs-ibs",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T18:58:00-03:00",
+      "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
+      "resumo": "Decreto 13.194 e Resolução CGIBS nº 23, ambos de 2/12, ajustam os regulamentos: brindes e doações, correção e dispensa de documentos fiscais, eventos da DeRE, imóveis (torna em permutas, redutor de ajuste), ZFM, regime automotivo e memória de cálculo do estoque de abertura; opção das cooperativas vai até 15/12.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
+    },
+    {
+      "id": "agencia-senado-2026-12-02-comissao-imposto-seletivo",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T17:53:39-03:00",
+      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
+      "resumo": "Comissão mista da MP 1.399/2026, presidida pela senadora Eliziane Gama e relatada pelo deputado Reginaldo Lopes, foi instalada; o texto precisa ser votado por Câmara e Senado até 31/12 para que as alíquotas do IS valham em 2027.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
+    },
+    {
+      "id": "contabeis-2026-12-02-clinicas-reducao-60",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T17:53:39-03:00",
+      "titulo": "Clínicas têm redução de 60% em IBS e CBS só para serviços de saúde listados na lei e não tomam crédito sobre a folha",
+      "resumo": "Guia para clínicas lembra que a redução de 60% vale apenas para os serviços previstos na LC 214, que materiais, equipamentos e aluguéis tributados geram crédito e que o split payment de 2027 será opcional e restrito a operações B2B.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar"
+    },
     {
       "id": "metropoles-2026-12-02-comissao-mista-mp-imposto-seletivo",
       "data": "2026-12-02",
@@ -403,35 +448,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
-    },
-    {
-      "id": "agencia-senado-2026-12-02-comissao-imposto-seletivo",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T17:53:39-03:00",
-      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-      "resumo": "Comissão mista da MP 1.399/2026, presidida pela senadora Eliziane Gama e relatada pelo deputado Reginaldo Lopes, foi instalada; o texto precisa ser votado por Câmara e Senado até 31/12 para que as alíquotas do IS valham em 2027.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
-    },
-    {
-      "id": "contabeis-2026-12-02-clinicas-reducao-60",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T17:53:39-03:00",
-      "titulo": "Clínicas têm redução de 60% em IBS e CBS só para serviços de saúde listados na lei e não tomam crédito sobre a folha",
-      "resumo": "Guia para clínicas lembra que a redução de 60% vale apenas para os serviços previstos na LC 214, que materiais, equipamentos e aluguéis tributados geram crédito e que o split payment de 2027 será opcional e restrito a operações B2B.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
