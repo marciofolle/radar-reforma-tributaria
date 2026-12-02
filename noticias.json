@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T10:53:49-03:00",
+  "atualizado_em": "2026-12-02T11:53:47-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -163,20 +163,49 @@
   ],
   "itens": [
     {
-      "id": "receita-federal-2026-12-02-programa-conformidade-boa-fe-2027",
+      "id": "agencia-camara-2026-12-02-diferimento-ibs-cbs-agropecuarios",
       "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T08:54:40-03:00",
-      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
-      "resumo": "Ato conjunto Receita/CGIBS regula o PNCT de 2027: quem adotar interpretação tecnicamente fundamentada diante de dúvida relevante sem orientação oficial não será penalizado nas obrigações acessórias. Adesão automática, avisos de cruzamento de dados não abrem fiscalização e regras valem até 31/12/2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
+      "adicionado_em": "2026-12-02T11:53:47-03:00",
+      "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
+      "resumo": "A Comissão de Agricultura da Câmara faz audiência nesta quinta (3/12) sobre o PLP 300/26, que permite diferir o IBS e a CBS na venda de produtos agropecuários, pesqueiros e florestais in natura, preservando o crédito do fornecedor, para reduzir a necessidade de capital de giro a partir de 2027.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
       "tipo": "oficial",
       "temas": [
-        "CBS",
         "IBS",
-        "Obrigações acessórias"
+        "CBS",
+        "Setores"
       ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+      "url": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios"
+    },
+    {
+      "id": "contabeis-2026-12-02-boa-fe-multas-2027",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T11:53:47-03:00",
+      "titulo": "Ato Conjunto 9 livra de multa em 2027 quem seguir interpretação fundamentada do IBS e da CBS sem norma oficial",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 9, de 1º/12, regula o programa de conformidade de 2027: adesão automática, dispensa de penalidades por obrigações acessórias a quem agir de boa-fé com interpretação tecnicamente fundamentada e comunicações de monitoramento que não abrem, por si só, fiscalização.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Legislação",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027"
+    },
+    {
+      "id": "contabeis-2026-12-02-papel-contador-pnct-2027",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T11:53:47-03:00",
+      "titulo": "Contador indicado pela empresa ganha papel formal no programa de conformidade de 2027, sem assumir a responsabilidade tributária",
+      "resumo": "Pelo Ato Conjunto nº 9/2026, o profissional com registro no CRC indicado pelo contribuinte, com anuência, responde pela assistência técnica à conformidade, sem ampliar suas responsabilidades legais; o CFC poderá emitir manifestações técnicas sobre dúvidas de interpretação do IBS e da CBS.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027"
     },
     {
       "id": "contabeis-2026-12-02-plataformas-saneamento-telecom-cobram-regras",
@@ -192,6 +221,22 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback"
+    },
+    {
+      "id": "receita-federal-2026-12-02-programa-conformidade-boa-fe-2027",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T08:54:40-03:00",
+      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
+      "resumo": "Ato conjunto Receita/CGIBS regula o PNCT de 2027: quem adotar interpretação tecnicamente fundamentada diante de dúvida relevante sem orientação oficial não será penalizado nas obrigações acessórias. Adesão automática, avisos de cruzamento de dados não abrem fiscalização e regras valem até 31/12/2027.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
@@ -235,6 +280,22 @@
         "Judiciário"
       ],
       "url": "https://www.reformatributaria.com/iva/membro-do-comite-gestor-defende-noventena-para-cobranca-de-cbs-ibs/"
+    },
+    {
+      "id": "receita-federal-2026-12-01-pfae-prpf-cnpj",
+      "data": "2026-12-01",
+      "adicionado_em": "2026-12-01T19:53:50-03:00",
+      "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
+      "resumo": "Receita libera a primeira versão da inscrição no CNPJ de pessoas físicas contribuintes da CBS e do IBS (natureza jurídica 413-8), sem equipará-las a empresa, e estende a todos os estados a inscrição do produtor rural pessoa física; a baixa de PFAE fica para março de 2027.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
     },
     {
       "id": "receita-2026-12-01-consulta-publica-zfm-ipi-2027",
@@ -412,22 +473,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta"
-    },
-    {
-      "id": "receita-federal-2026-12-01-pfae-prpf-cnpj",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T19:53:50-03:00",
-      "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-      "resumo": "Receita libera a primeira versão da inscrição no CNPJ de pessoas físicas contribuintes da CBS e do IBS (natureza jurídica 413-8), sem equipará-las a empresa, e estende a todos os estados a inscrição do produtor rural pessoa física; a baixa de PFAE fica para março de 2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
     },
     {
       "id": "contabeis-2026-11-30-split-payment-serpro-testes-20-empresas",
