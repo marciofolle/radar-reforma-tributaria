@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T19:58:00-03:00",
+  "atualizado_em": "2026-12-02T20:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -462,6 +462,21 @@
         "Legislação"
       ],
       "url": "https://www.infomoney.com.br/mercados/congresso-instala-comissao-para-analisar-medida-sobre-aliquotas-do-imposto-seletivo/"
+    },
+    {
+      "id": "transportemoderno-2026-12-02-transportador-preparo-2027",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T20:53:00-03:00",
+      "titulo": "Guia para transportadoras: precificar o frete com CBS de 11,3%, rever contratos e preparar caixa para o split payment",
+      "resumo": "Transporte Moderno reúne recomendações a transportadoras para 2027: usar 11,3% como cenário-base do frete, incluir cláusula de reequilíbrio em até 30 dias, mapear créditos limitados com agregados e TAC e projetar o caixa do 1º semestre diante da retenção do split payment.",
+      "fonte": "Transporte Moderno",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Split payment"
+      ],
+      "url": "https://transportemoderno.com.br/2026/12/02/reforma-tributaria-o-que-o-transportador-precisa-fazer-para-se-preparar-para-2027/"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
