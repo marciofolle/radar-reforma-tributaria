@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T17:54:11-03:00",
+  "atualizado_em": "2026-12-03T18:54:38-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -74,7 +74,7 @@
       "data": "2026-12-15",
       "titulo": "Cooperativas — fim do prazo de opção pelo regime específico do IBS/CBS",
       "detalhe": "Prazo ampliado pela Receita em 3/12: opção no Portal de Serviços (Negócios › Regimes de Tributação › Outros Regimes) e envio da lista de associados, com efeitos em 2027",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs"
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
     },
     {
       "data": "2026-12-15",
@@ -247,8 +247,8 @@
       "id": "receita-federal-2026-12-03-prazo-cooperativas-regime-especifico",
       "data": "2026-12-03",
       "adicionado_em": "2026-12-03T10:53:20-03:00",
-      "titulo": "Receita Federal amplia prazo de adesão de cooperativas ao regime específico do IBS e da CBS",
-      "resumo": "Cooperativas têm até 15 de dezembro de 2026 para optar pelo regime específico do IBS e da CBS válido em 2027. A adesão é feita no Portal de Serviços da Receita e exige o envio da lista de associados com as datas de admissão.",
+      "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
+      "resumo": "Por decisão judicial, cooperativas têm até 15 de dezembro de 2026 para optar pelo regime específico do IBS e da CBS em 2027, embora o sistema da CBS ainda mostre 30/11. Até agora foram 5.173 opções e 4.802 listas de associados enviadas pelo Portal de Serviços.",
       "fonte": "Receita Federal",
       "orgao": "Receita Federal do Brasil",
       "tipo": "oficial",
@@ -257,7 +257,7 @@
         "CBS",
         "Setores"
       ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs"
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
     },
     {
       "id": "infomoney-2026-12-03-governo-muda-regras-notas-creditos-2027",
@@ -273,6 +273,49 @@
         "Legislação"
       ],
       "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/"
+    },
+    {
+      "id": "portal-reforma-tributaria-2026-12-03-toffoli-5-dias-adi-adiamento",
+      "data": "2026-12-03",
+      "titulo": "Toffoli dá cinco dias para Congresso, Fazenda, Receita e Comitê Gestor explicarem o pedido de adiar a CBS",
+      "resumo": "Em despacho de 2/12 na ação de CNA, CNC e CNT contra o início da cobrança em 1º/1/2027, o relator fixou 5 dias corridos para informações do Congresso, da Fazenda, da Receita e do CGIBS; depois, AGU e PGR terão 3 dias cada.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria/",
+      "adicionado_em": "2026-12-03T18:54:38-03:00"
+    },
+    {
+      "id": "contabeis-2026-12-03-cnpj-2027-pessoa-fisica-ibs-cbs",
+      "data": "2026-12-03",
+      "titulo": "Quem precisa de CNPJ a partir de 2027 para recolher IBS e CBS e quem fica dispensado",
+      "resumo": "Pelo art. 105 do Decreto 12.955/2026, pessoas físicas contribuintes de IBS e CBS terão de se inscrever no CNPJ em 2027. Nanoempreendedores ficam dispensados até 2028, assim como produtores rurais e transportadores autônomos de carga que não optarem pelo regime regular.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Transporte",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
+      "adicionado_em": "2026-12-03T18:54:38-03:00"
+    },
+    {
+      "id": "portal-reforma-tributaria-2026-12-03-cgibs-sigef-gestao-financeira",
+      "data": "2026-12-03",
+      "titulo": "Comitê Gestor do IBS usará o sistema catarinense Sigef para gerir orçamento e recursos do imposto",
+      "resumo": "A Portaria CGIBS 14/2026 institui o Sigef, cedido por Santa Catarina e customizado pela Sefaz-SP, para a gestão financeira e o registro contábil dos recursos do IBS sob custódia do Comitê Gestor.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-adota-sistema-integrado-para-gestao-orcamentaria-e-financeira/",
+      "adicionado_em": "2026-12-03T18:54:38-03:00"
     },
     {
       "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
