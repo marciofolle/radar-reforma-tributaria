@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T10:53:20-03:00",
+  "atualizado_em": "2026-12-03T11:54:40-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -169,6 +169,21 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-03-simples-restricao-ressarcimento",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T11:54:40-03:00",
+      "titulo": "Ressarcimento de IBS ou de CBS impede o optante do Simples de voltar a recolher os dois tributos pelo DAS",
+      "resumo": "Segundo o Decreto 13.194 e a Resolução CGIBS 23, receber ressarcimento de qualquer um dos tributos no ano corrente ou no anterior bloqueia o retorno ao DAS; acumular saldo ou só pedir não basta. Cancelamento da opção pelo regime regular do 1º semestre de 2027 vai até 20/12.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/"
+    },
+    {
       "id": "correio-braziliense-2026-12-03-entrevista-maneira-bolso-2027",
       "data": "2026-12-03",
       "adicionado_em": "2026-12-03T06:53:45-03:00",
@@ -197,6 +212,21 @@
         "Setores"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs"
+    },
+    {
+      "id": "contabeis-2026-12-02-o-que-falta-definir-2027",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-03T11:54:40-03:00",
+      "titulo": "A um mês de 2027, ainda faltam alíquota da CBS, créditos presumidos de TAC e produtor rural e regras de compensação",
+      "resumo": "Levantamento lista pendências: alíquota da CBS (TCU estima 11,3%, Senado decide até 15/12), PEC 22/2026 do IPI, split payment adiado para 2028, crédito presumido na contratação de transportador autônomo, compensação de PIS/Cofins com CBS e competência judicial.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Transporte"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
     },
     {
       "id": "reformatributaria-2026-12-02-ibs-cbs-base-icms-redacao-ec132",
