@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T05:56:12-03:00",
+  "atualizado_em": "2026-12-03T06:53:45-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -168,6 +168,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "correio-braziliense-2026-12-03-entrevista-maneira-bolso-2027",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T06:53:45-03:00",
+      "titulo": "Tributarista explica o que muda no bolso do consumidor com a CBS a partir de janeiro de 2027",
+      "resumo": "Em entrevista, o professor Eduardo Maneira (UFRJ) diz que a comparação dos 11,3% da CBS com os 9,25% de PIS/Cofins engana, prevê serviços mais caros, cashback integral da CBS em contas de luz e água para o CadÚnico e disputa sobre a noventena.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
+    },
     {
       "id": "diariodotransporte-2026-12-02-decreto-13194-transportes",
       "data": "2026-12-02",
