@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T11:54:40-03:00",
+  "atualizado_em": "2026-12-03T12:53:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -212,6 +212,21 @@
         "Setores"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-prazo-de-adesao-de-cooperativas-ao-regime-especifico-do-ibs-e-da-cbs"
+    },
+    {
+      "id": "infomoney-2026-12-03-governo-muda-regras-notas-creditos-2027",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T12:53:02-03:00",
+      "titulo": "Decreto 13.194 e Resolução CGIBS 23 permitem substituir notas com erro sem perda de crédito e fixam prazo para pagamentos antecipados",
+      "resumo": "Os novos atos da Fazenda e do Comitê Gestor deixam substituir documentos fiscais emitidos com erro preservando o crédito do comprador, exigem nota em até cinco dias nos pagamentos antecipados e pedem memória de cálculo individual ao setor automotivo para crédito presumido sobre estoques.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/"
     },
     {
       "id": "contabeis-2026-12-02-o-que-falta-definir-2027",
