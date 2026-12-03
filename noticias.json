@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T16:54:10-03:00",
+  "atualizado_em": "2026-12-03T17:54:11-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -169,6 +169,22 @@
   ],
   "itens": [
     {
+      "id": "fenacon-2026-12-03-governo-publica-alteracoes-regulamentos",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T17:54:11-03:00",
+      "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
+      "resumo": "Fenacon resume o Decreto 13.194 e a Resolução CGIBS 23: substituição de notas com erro sujeita ao aceite do adquirente, DeRE em três categorias de eventos, ajustes para cooperativas (opção até 15/12), imóveis, ZFM e memória de cálculo para crédito presumido do estoque.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Legislação",
+        "Documentos fiscais",
+        "Créditos"
+      ],
+      "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/"
+    },
+    {
       "id": "cnt-2026-12-03-cbs-9-3-9-5",
       "data": "2026-12-03",
       "adicionado_em": "2026-12-03T16:54:10-03:00",
@@ -257,6 +273,20 @@
         "Legislação"
       ],
       "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/"
+    },
+    {
+      "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-03T17:54:11-03:00",
+      "titulo": "Ato Conjunto 9 detalha a proteção contra multas no programa de conformidade de IBS e CBS em 2027",
+      "resumo": "Inscrição no PNCT é automática e vale até 31/12/2027; a divergência interpretativa não gera penalidade por obrigação acessória se cinco condições cumulativas forem atendidas, como dúvida relevante sem orientação oficial e interpretação tecnicamente fundamentada.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-detalham-programa-de-conformidade-para-ibs-e-cbs-em-2027-entenda-a-boa-fe/"
     },
     {
       "id": "contabeis-2026-12-02-o-que-falta-definir-2027",
