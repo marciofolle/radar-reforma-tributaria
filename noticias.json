@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-02T20:53:00-03:00",
+  "atualizado_em": "2026-12-02T21:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -477,6 +477,20 @@
         "Split payment"
       ],
       "url": "https://transportemoderno.com.br/2026/12/02/reforma-tributaria-o-que-o-transportador-precisa-fazer-para-se-preparar-para-2027/"
+    },
+    {
+      "id": "brasil247-2026-12-02-tcu-metodologia-cbs-2028",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-02T21:54:00-03:00",
+      "titulo": "TCU homologa a metodologia que vai calcular a alíquota de referência da CBS de 2028",
+      "resumo": "Plenário aprovou na quarta (2/12) o método de cálculo da alíquota de referência da CBS para 2028 e o redutor das compras governamentais, baseado na arrecadação projetada de PIS/Cofins; o relator Vital do Rêgo avisou o Senado que ajustes futuros podem ser feitos com a Receita.",
+      "fonte": "Brasil 247",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.brasil247.com/economia/tcu-aprova-formula-da-aliquota-de-referencia-da-cbs-para-2028/"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
