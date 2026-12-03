@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T06:53:45-03:00",
+  "atualizado_em": "2026-12-03T07:54:31-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -181,6 +181,21 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
+    },
+    {
+      "id": "reformatributaria-2026-12-02-ibs-cbs-base-icms-redacao-ec132",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-03T07:54:31-03:00",
+      "titulo": "Advogado vê falha da EC 132 ao não excluir IBS e CBS da base do ICMS e do ISS e sugere ações a partir de janeiro",
+      "resumo": "Em webinar, o tributarista Paulo Andrade (Madrona) disse que a LC 227 incluiu só o Imposto Seletivo na base do ICMS e que seis fiscos estaduais já exigem IBS e CBS nela; recomenda ações preventivas com depósito judicial desde janeiro de 2027.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/iva/redacao-da-reforma-tributaria-foi-infeliz-ao-omitir-exclusao-de-ibs-e-cbs-da-base-do-icms-e-iss-afirma-especialista/"
     },
     {
       "id": "diariodotransporte-2026-12-02-decreto-13194-transportes",
