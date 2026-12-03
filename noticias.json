@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T15:54:33-03:00",
+  "atualizado_em": "2026-12-03T16:54:10-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -168,6 +168,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnt-2026-12-03-cbs-9-3-9-5",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T16:54:10-03:00",
+      "titulo": "CNT defende percentual entre 9,3% e 9,5% para evitar sobrecarga tributária do setor",
+      "resumo": "Estudo do Sistema Transporte entregue à equipe do relator Eduardo Braga estima que a CBS de 11,3% elevaria de 27% a 36% o tributo federal líquido do transporte rodoviário de cargas (de R$ 3,93 para R$ 5,00 a cada R$ 100 de frete em frota própria); crédito do diesel cairia cerca de 52%.",
+      "fonte": "CNT (via SETCESP)",
+      "orgao": "Confederação Nacional do Transporte",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Alíquotas",
+        "CBS"
+      ],
+      "url": "http://setcesp.org.br/entidade/cnt-defende-percentual-entre-93-e-95-para-evitar-sobrecarga-tributaria-do-setor/"
+    },
+    {
+      "id": "contabeis-2026-12-03-simples-nfse-emissor-nacional",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T16:54:10-03:00",
+      "titulo": "Guia para optantes do Simples: o que conferir na NFS-e do Emissor Nacional antes de 2027",
+      "resumo": "Matéria orienta prestadores do Simples sobre data de competência, código de tributação nacional e retenções na NFS-e nacional e lembra que a escolha entre recolher IBS e CBS no DAS ou no regime regular muda o que sai no documento e o crédito do cliente.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81420/simples-nacional-cuidados-na-emissao-da-nfs-e-no-emissor-nacional/"
+    },
     {
       "id": "contabeis-2026-12-03-simples-restricao-ressarcimento",
       "data": "2026-12-03",
