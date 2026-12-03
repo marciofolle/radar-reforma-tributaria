@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T03:53:09-03:00",
+  "atualizado_em": "2026-12-03T04:54:34-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -506,6 +506,20 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
+    },
+    {
+      "id": "agenciabrasil-2026-12-02-cbs-notas-adesao-v360",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-03T04:54:34-03:00",
+      "titulo": "Destaque da CBS cresce nas NF-e, mas 62% dos fornecedores ainda não aderiram",
+      "resumo": "Levantamento da V360 com 125,7 mil fornecedores mostra que as NF-e com CBS destacada passaram de 35,7% para 45,14% entre maio e novembro, mas só 37,89% dos fornecedores emitiram ao menos uma nota com o tributo; nas NFS-e, o destaque é de 22,58%.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
