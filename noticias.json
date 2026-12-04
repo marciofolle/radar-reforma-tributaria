@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T18:54:07-03:00",
+  "atualizado_em": "2026-12-04T19:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -180,6 +180,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-04-tecnologia-exportacao-servicos-2027",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T19:58:00-03:00",
+      "titulo": "Empresas de tecnologia terão importação de software, SaaS e nuvem tributada por IBS e CBS a partir de 2027",
+      "resumo": "Exportação de serviços digitais segue desonerada de IBS e CBS se a empresa comprovar os requisitos legais com contratos e faturamento organizados; já a importação de serviços e intangíveis, como nuvem, SaaS e cibersegurança, passa a ser tributada, o que exige recalcular contratos recorrentes.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/"
+    },
+    {
+      "id": "contabeis-2026-12-04-produtor-rural-cnpj-inscricao",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T19:58:00-03:00",
+      "titulo": "Produtor rural pessoa física já pode pedir CNPJ pelo gov.br; inscrição é obrigatória acima de R$ 3,6 milhões de receita",
+      "resumo": "A inscrição, gratuita e só para fins fiscais, vale a partir de 1º/1/2027 para quem fatura R$ 3,6 milhões ou mais no ano (art. 164 da LC 214/2025) ou opta pelo regime regular do IBS e da CBS; os demais ficam dispensados até 31/12/2028.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Obrigações acessórias",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/"
+    },
     {
       "id": "receita-2026-12-04-nota-tecnica-amplia-flexibilidade",
       "data": "2026-12-04",
