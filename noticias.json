@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T00:54:02-03:00",
+  "atualizado_em": "2026-12-04T01:54:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -344,6 +344,21 @@
         "Legislação"
       ],
       "url": "https://sbtnews.sbt.com.br/noticia/economia/cni-pede-adiamento-da-reforma-tributaria-para-junho-de-2027"
+    },
+    {
+      "id": "reformatributaria-2026-12-03-reforma-em-ajuste-industria-prorrogacao",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-04T01:54:22-03:00",
+      "titulo": "Movimento Reforma Tributária em Ajuste reúne a indústria e cobra adiamento diante de lacunas no IPI e nos créditos presumidos",
+      "resumo": "Em reunião com a indústria, o movimento ligado à Frente Parlamentar do Ambiente de Negócios listou pendências a menos de 30 dias de 2027 — lista de produtos que mantêm IPI e regras do crédito presumido de transportadores autônomos e produtores rurais — e defendeu prorrogar a reforma e respeitar a noventena.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Transporte"
+      ],
+      "url": "https://www.reformatributaria.com/iva/reforma-tributaria-em-ajuste-reune-setor-industrial-e-pede-prorrogacao-da-reforma/"
     },
     {
       "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
