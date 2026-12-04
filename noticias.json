@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T22:53:27-03:00",
+  "atualizado_em": "2026-12-03T23:54:18-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -330,6 +330,20 @@
       ],
       "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-adota-sistema-integrado-para-gestao-orcamentaria-e-financeira/",
       "adicionado_em": "2026-12-03T18:54:38-03:00"
+    },
+    {
+      "id": "sbtnews-2026-12-03-cni-pede-adiamento-junho-2027",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T23:54:18-03:00",
+      "titulo": "CNI pede a Lula e a Durigan que a nova fase da reforma tributária comece só em junho de 2027",
+      "resumo": "A confederação da indústria propôs adiar o início de janeiro para junho de 2027, com seis meses de fiscalização apenas orientativa e sem multas, alegando despreparo de pequenas e médias empresas; o secretário da Receita, Robinson Barreirinhas, descartou o adiamento.",
+      "fonte": "SBT News",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/cni-pede-adiamento-da-reforma-tributaria-para-junho-de-2027"
     },
     {
       "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
