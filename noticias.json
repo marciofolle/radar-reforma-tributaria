@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T05:54:04-03:00",
+  "atualizado_em": "2026-12-04T06:53:44-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -756,6 +756,22 @@
         "Documentos fiscais"
       ],
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco"
+    },
+    {
+      "id": "cgibs-2026-12-02-resolucao-23-altera-regulamento-ibs",
+      "data": "2026-12-02",
+      "adicionado_em": "2026-12-04T06:53:44-03:00",
+      "titulo": "Resolução CGIBS nº 23, de 02 de dezembro de 2026 — Altera a Resolução CGIBS nº 6, de 30 de abril de 2026, que regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências",
+      "resumo": "Versão do Comitê Gestor para o IBS das mudanças feitas na CBS pelo Decreto 13.194: nova definição de brinde, destaque do IBS em doações sem gerar crédito ao donatário, base de cálculo de pagamentos antecipados por parcela, ajustes em documentos fiscais, DeRE, imóveis e cooperativas.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "Legislação",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
