@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T10:54:04-03:00",
+  "atualizado_em": "2026-12-04T11:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -85,7 +85,7 @@
     {
       "data": "2026-12-15",
       "titulo": "DeRE — 2ª fase (eventos mensais de instituições financeiras)",
-      "detalhe": "Adiada de 15/11 para 15/12; demais eventos passam de 1º/1 para 15/02/2027",
+      "detalhe": "Eventos mensais recebidos em produção beta desde 4/12 (pacote de XSD de 4/12); entrega da competência novembro até 15/12. Demais eventos passam de 1º/1 para 15/02/2027",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
     },
     {
@@ -93,6 +93,12 @@
       "titulo": "Simples Nacional — fim da janela de cancelamento",
       "detalhe": "Cancelamento irretratável da opção pelo regime regular do IBS/CBS (Res. CGSN 194/2026)",
       "url": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11355"
+    },
+    {
+      "data": "2026-12-20",
+      "titulo": "PGDAS-D — revisão das receitas anteriores à opção (novos optantes do Simples em 2027)",
+      "detalhe": "Conferir RBT12 e folha de dez/2025 a nov/2026 pré-preenchidos; dezembro de 2026 até 20/01/2027. Sem revisão, os valores pré-preenchidos são considerados válidos",
+      "url": "https://www.contabeis.com.br/noticias/81470/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d-confira-o-prazo/"
     },
     {
       "data": "2026-12-31",
@@ -168,6 +174,61 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-04-dere-eventos-mensais-producao-beta",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T11:58:00-03:00",
+      "titulo": "DeRE abre a produção beta para os eventos mensais nesta sexta (4/12); primeira entrega, de novembro, vence em 15/12",
+      "resumo": "Instituições financeiras, operadoras de planos de saúde e concursos de prognósticos já podem enviar D-1101, D-1106, D-1198, D-1199 e D-2101 com o pacote de XSD de 4/12. Os eventos transacionais passam a ser exigidos em 1º/1/2027.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/"
+    },
+    {
+      "id": "contabeis-2026-12-04-dere-codigos-plano-de-contas",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T11:58:00-03:00",
+      "titulo": "Versão 1.4.0 da DeRE reaproveita 15 códigos de tributação e exige revisão do plano de contas antes de 15/12",
+      "resumo": "A nova Tabela 11 inclui 41 códigos e altera 75; 15 números passaram a ter outro conteúdo. Quem já enviou o PGCC (D-1011) com código antigo deve transmitir novo evento antes de entregar os mensais de novembro.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81469/dere-15-codigos-exigem-revisao-do-plano-de-contas/"
+    },
+    {
+      "id": "contabeis-2026-12-04-pgdas-d-receitas-anteriores",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T11:58:00-03:00",
+      "titulo": "Novos optantes do Simples em 2027 têm até 20/12 para revisar no PGDAS-D as receitas anteriores à opção",
+      "resumo": "Módulo da Receita traz RBT12 e folha de 12 meses pré-preenchidos com dados da EFD-Contribuições e do eSocial; sem revisão até 20/12 (e até 20/1 para dezembro), os valores valem e definem a alíquota efetiva informada aos emissores de notas.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81470/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d-confira-o-prazo/"
+    },
+    {
+      "id": "reformatributaria-2026-12-04-nfse-nt-009-chave-unica",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T11:58:00-03:00",
+      "titulo": "Nova versão da nota técnica da NFS-e muda a chave de acesso para evitar notas duplicadas",
+      "resumo": "A NT 009 v1.02 do Comitê Gestor da NFS-e inclui a série da DPS na chave de 53 posições e reduz o código aleatório a 4 caracteres alfanuméricos; também cria o grupo de emissão por representante e reordena descontos de condomínios.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/"
+    },
     {
       "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
       "data": "2026-12-03",
