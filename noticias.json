@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T12:53:39-03:00",
+  "atualizado_em": "2026-12-04T13:53:46-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -174,6 +174,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-04-cooperativas-prazo-15-dezembro",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T13:53:46-03:00",
+      "titulo": "Cooperativas ganham até 15/12 para optar pelo regime específico de IBS e CBS e enviar a lista de associados",
+      "resumo": "Após decisão judicial, Receita e CGIBS estenderam a 15 de dezembro a opção das cooperativas pelo regime específico em 2027; a adesão exige também a relação de associados com data de admissão. O sistema da CBS ainda mostra 30/11, data que não vale mais.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/"
+    },
     {
       "id": "contabeis-2026-12-04-dere-eventos-mensais-producao-beta",
       "data": "2026-12-04",
