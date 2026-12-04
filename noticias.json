@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T21:53:27-03:00",
+  "atualizado_em": "2026-12-03T22:53:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -168,6 +168,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-03T22:53:27-03:00",
+      "titulo": "Toffoli abre prazo para governo e Congresso se manifestarem sobre o pedido de adiar a reforma tributária",
+      "resumo": "Na ação de CNA, CNC e CNT, o relator no STF deu cinco dias corridos, em prazo comum, para governo e Congresso prestarem informações sobre o adiamento da cobrança; em seguida, AGU e PGR terão três dias para se manifestar.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.infomoney.com.br/politica/toffoli-pede-manifestacao-de-governo-e-congresso-sobre-adiamento-da-tributaria/"
+    },
     {
       "id": "fenacon-2026-12-03-governo-publica-alteracoes-regulamentos",
       "data": "2026-12-03",
