@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T14:53:29-03:00",
+  "atualizado_em": "2026-12-05T15:54:52-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -39,6 +39,12 @@
       "titulo": "Senado (CAE) — análise da alíquota de referência da CBS",
       "detalhe": "CAE examina na terça, às 10h, como 1º item da pauta, o AVS 1/2026 (Acórdão TCU 2.933/2026: 11,3% e redutor de 44,16% para compras públicas); relator Eduardo Braga. Prazo final para o Senado fixar a alíquota de 2027 é 15/12",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+    },
+    {
+      "data": "2026-12-08",
+      "titulo": "Comissão mista — votação do relatório da MP 1.399/2026 (Imposto Seletivo)",
+      "detalhe": "Relator Reginaldo Lopes não deve alterar a MP salvo pedido da Fazenda; 179 emendas. MP tranca a pauta em 19/12 e o recesso começa em 23/12",
+      "url": "https://eixos.com.br/politica/congresso/relator-nao-deve-mudar-mp-que-zera-imposto-seletivo-do-petroleo-em-2027/"
     },
     {
       "data": "2026-12-09",
@@ -180,6 +186,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-05-entidades-questionam-cbs-113",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-05T15:54:52-03:00",
+      "titulo": "CNI, CNC, CACB e Abrasel contestam CBS de 11,3% e levam ao Senado propostas para baixar a alíquota",
+      "resumo": "A CNI calcula que, com período de referência 2023–2025, novo redutor de compras públicas e tax gap de 40% (o TCU usou 29%), a CBS cairia para cerca de 9,5%. A CNC estima alta de 54% na carga de 780 mil prestadoras de serviços do Lucro Presumido.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
+    },
+    {
+      "id": "contabeis-2026-12-04-cnpj-tecnico-autonomos",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-05T15:54:52-03:00",
+      "titulo": "Autônomos contribuintes de IBS e CBS terão de emitir NFS-e com CNPJ técnico a partir de 2027",
+      "resumo": "Profissionais liberais pessoas físicas acima do limite do nanoempreendedor (R$ 40,5 mil por ano) devem obter o CNPJ de atividade econômica, gratuito pelo Portal de Serviços com conta gov.br prata ou ouro, e emitir NFS-e a cada serviço; continuam pessoa física no IR.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/"
+    },
     {
       "id": "contabeis-2026-12-04-tecnologia-exportacao-servicos-2027",
       "data": "2026-12-04",
