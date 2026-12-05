@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-04T22:58:00-03:00",
+  "atualizado_em": "2026-12-04T23:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -575,6 +575,20 @@
         "Transporte"
       ],
       "url": "https://www.reformatributaria.com/iva/reforma-tributaria-em-ajuste-reune-setor-industrial-e-pede-prorrogacao-da-reforma/"
+    },
+    {
+      "id": "metropoles-2026-12-03-tabaco-imposto-seletivo-emendas",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-04T23:55:00-03:00",
+      "titulo": "Indústria do tabaco pressiona Congresso contra alta de 55,6% no Imposto Seletivo sobre cigarros",
+      "resumo": "Fentitabaco, Amprotabaco e Abifumo percorrem gabinetes para barrar o aumento da alíquota específica do Imposto Seletivo sobre cigarros previsto na MP 1.399/2026; das 179 emendas apresentadas à MP, cerca de 20 pedem redução do tributo sobre o tabaco.",
+      "fonte": "Metrópoles",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Setores"
+      ],
+      "url": "https://www.metropoles.com/colunas/gustavo-zucchi/setor-do-tabaco-faz-peregrinacao-no-congresso-para-segurar-imposto-seletivo"
     },
     {
       "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
