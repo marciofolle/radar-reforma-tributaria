@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T06:53:58-03:00",
+  "atualizado_em": "2026-12-05T07:54:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -398,6 +398,21 @@
         "CBS"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/"
+    },
+    {
+      "id": "transporte-moderno-2026-12-04-cbs-36-transporte-rodoviario",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-05T07:54:22-03:00",
+      "titulo": "Transporte rodoviário pode pagar até 36% mais tributo federal com CBS de 11,3%, aponta setor",
+      "resumo": "Estudo do Sistema Transporte citado pela revista estima alta de 27% a 36% na carga federal líquida do transporte rodoviário de cargas com a CBS de 11,3%; o crédito sobre o diesel cairia cerca de 52%, de R$ 0,67 para R$ 0,32 por litro. A CNT defende alíquota entre 9,3% e 9,5%.",
+      "fonte": "Transporte Moderno",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Alíquotas",
+        "CBS"
+      ],
+      "url": "https://transportemoderno.com.br/2026/12/04/cbs-pode-elevar-em-ate-36-tributacao-do-transporte-rodoviario/"
     },
     {
       "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
