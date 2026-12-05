@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T13:53:34-03:00",
+  "atualizado_em": "2026-12-05T14:53:29-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -619,6 +619,21 @@
         "Setores"
       ],
       "url": "https://www.metropoles.com/colunas/gustavo-zucchi/setor-do-tabaco-faz-peregrinacao-no-congresso-para-segurar-imposto-seletivo"
+    },
+    {
+      "id": "reformatributaria-2026-12-03-ipi-em-2027-como-proceder",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-05T14:53:29-03:00",
+      "titulo": "IPI não some em janeiro de 2027: campo segue na nota e exceções dependem da PEC 22/2026",
+      "resumo": "Artigo orienta empresas a manter o campo do IPI, que vai a zero para a maioria dos produtos em 2027, mapear exceções da Zona Franca e itens sujeitos ao Imposto Seletivo (ainda dependentes da PEC 22/2026), preparar regras alternativas nos sistemas e avaliar saldos credores.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Imposto Seletivo",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/ipi-em-2027-como-as-empresas-devem-proceder/"
     },
     {
       "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
