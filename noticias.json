@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T18:54:19-03:00",
+  "atualizado_em": "2026-12-05T19:53:21-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -199,6 +199,20 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
+    },
+    {
+      "id": "contabeis-2026-12-05-137-mil-empresas-sem-adaptacao-ibs-cbs",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-05T19:53:21-03:00",
+      "titulo": "Levantamento da Qive aponta 137 mil empresas do regime regular sem adaptação completa das notas a IBS e CBS",
+      "resumo": "Análise de 226 milhões de documentos fiscais de 337,3 mil CNPJs no 1º semestre de 2026 mostra que 40,71% não preenchiam ou preenchiam só em parte os campos de IBS e CBS (28,47% sem adesão e 12,24% parcial), e que o ritmo mensal de adesão caiu de 4,79 para 2,26 pontos.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/"
     },
     {
       "id": "contabeis-2026-12-04-cnpj-tecnico-autonomos",
