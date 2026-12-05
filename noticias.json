@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T04:53:43-03:00",
+  "atualizado_em": "2026-12-05T05:54:01-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -383,6 +383,21 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/"
+    },
+    {
+      "id": "cnn-2026-12-04-cae-vota-cbs-terca-cnt-36",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-05T05:54:01-03:00",
+      "titulo": "CAE marca para terça (8) a votação da alíquota da CBS; CNT diz que 11,3% elevaria em até 36% os tributos do frete",
+      "resumo": "Sem parecer de Eduardo Braga até agora, a CAE pautou para 8/12 a alíquota de referência da CBS. Estudo da CNT estima alta de 27% a 36% na carga federal do transporte rodoviário de cargas, com crédito do diesel caindo de R$ 0,67 para R$ 0,32 por litro.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Transporte",
+        "CBS"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/"
     },
     {
       "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
