@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T21:54:00-03:00",
+  "atualizado_em": "2026-12-04T22:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -353,6 +353,36 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
+    },
+    {
+      "id": "contabeis-2026-12-04-pec-ipi-prazo-perda",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T22:58:00-03:00",
+      "titulo": "Sem despacho na Câmara, PEC que mantém o IPI em janeiro corre contra o prazo e pode custar R$ 4,2 bilhões",
+      "resumo": "A PEC 22/2026, enviada em 5/11, ainda não foi despachada e precisa de dois turnos nas duas Casas até o fim do ano. A IFI estima perda de R$ 4,2 bi no intervalo entre o fim do IPI e o início do Imposto Seletivo, e R$ 46,8 bi se a MP 1.399 caducar.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação",
+        "Alíquotas"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/"
+    },
+    {
+      "id": "contabeis-2026-12-04-cashback-aposentado",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-04T22:58:00-03:00",
+      "titulo": "Cashback da CBS: aposentado que mora sozinho com um salário mínimo fica fora do limite de renda",
+      "resumo": "A devolução exige renda familiar de até meio salário mínimo por pessoa e inscrição no CadÚnico; idade não basta. Em 2027 o cashback devolve 100% da CBS em luz, água, gás, telefonia, internet e botijão, e 20% nos demais gastos; a parcela do IBS vem em 2029.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/"
     },
     {
       "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
