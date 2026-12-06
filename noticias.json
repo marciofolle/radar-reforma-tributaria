@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T00:53:25-03:00",
+  "atualizado_em": "2026-12-06T01:53:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -227,6 +227,21 @@
         "Créditos"
       ],
       "url": "https://www.reformatributaria.com/opiniao/o-efeito-colateral-da-reforma-como-a-substituicao-de-pis-cofins-por-cbs-em-2027-eleva-o-irpj-e-a-csll-no-lucro-real/"
+    },
+    {
+      "id": "reformatributaria-2026-12-05-virada-2027-operacao-fiscal",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-06T01:53:27-03:00",
+      "titulo": "Na virada para 2027, vale o regime vigente na data do fato gerador, não a da emissão ou do pagamento da nota",
+      "resumo": "Coluna mostra que serviço faturado em dezembro e pago em janeiro sofre só 1% de retenção de CSLL, contra 4,65% em 2026, e lembra que créditos de PIS/Cofins não usados até 31/12 podem compensar CBS ou ser ressarcidos em cinco anos.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/a-virada-de-2027-e-a-nova-operacao-fiscal-do-ibs-e-da-cbs/"
     },
     {
       "id": "contabeis-2026-12-04-cnpj-tecnico-autonomos",
