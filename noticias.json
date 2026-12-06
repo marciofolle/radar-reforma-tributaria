@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T21:53:29-03:00",
+  "atualizado_em": "2026-12-05T22:54:36-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -461,6 +461,21 @@
         "CBS"
       ],
       "url": "https://transportemoderno.com.br/2026/12/04/cbs-pode-elevar-em-ate-36-tributacao-do-transporte-rodoviario/"
+    },
+    {
+      "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-05T22:54:36-03:00",
+      "titulo": "NT 2026.008 v1.02 da NF-e adia para 14/12 os campos de valor líquido e o grupo de ICMS antecipado",
+      "resumo": "Publicada em 2/12, a versão 1.02 da nota técnica da NF-e e NFC-e leva de 16/11 para 14/12 os campos vUnComLiq, vProdLiq e vProdLiqTot, que mostram o preço sem os tributos da reforma; a obrigatoriedade do ICMS antecipado segue em 1º/03/2027.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/valor-liquido-fisco-atualiza-nota-tecnica-para-identificar-preco-sem-tributos-na-nfe/"
     },
     {
       "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
