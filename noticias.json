@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T22:54:36-03:00",
+  "atualizado_em": "2026-12-05T23:54:08-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -213,6 +213,20 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/"
+    },
+    {
+      "id": "portal-reforma-tributaria-2026-12-05-cbs-eleva-irpj-csll-lucro-real",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-05T23:54:08-03:00",
+      "titulo": "Troca de PIS/Cofins pela CBS reduz despesa dedutível e eleva IRPJ e CSLL no Lucro Real em 2027, aponta artigo",
+      "resumo": "Simulação com venda de R$ 1 milhão mostra crédito de CBS de R$ 118,9 mil, queda de R$ 113,5 mil na despesa dedutível e R$ 38,6 mil a mais de IRPJ e CSLL; cada R$ 100 recuperados custam cerca de R$ 34 em imposto de renda.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/o-efeito-colateral-da-reforma-como-a-substituicao-de-pis-cofins-por-cbs-em-2027-eleva-o-irpj-e-a-csll-no-lucro-real/"
     },
     {
       "id": "contabeis-2026-12-04-cnpj-tecnico-autonomos",
