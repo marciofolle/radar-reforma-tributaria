@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T13:53:10-03:00",
+  "atualizado_em": "2026-12-06T14:53:30-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -520,6 +520,21 @@
         "Simples Nacional"
       ],
       "url": "https://www.migalhas.com.br/depeso/469764/reforma-tributaria-e-o-setor-da-saude--parte-i"
+    },
+    {
+      "id": "cbic-2026-12-04-aliquota-cbs-pauta-senado",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-06T14:53:30-03:00",
+      "titulo": "Reforma Tributária: definição da alíquota da CBS entra na pauta do Senado",
+      "resumo": "A CBIC informa que a CAE analisa na terça (8), às 10h, a alíquota de referência da CBS para 2027; o TCU calculou 11,3%, a IFI estima 7% sem exceções, e o relator Eduardo Braga quer revisar os cálculos e votar até 9/12.",
+      "fonte": "CBIC",
+      "orgao": "Câmara Brasileira da Indústria da Construção",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://cbic.org.br/?p=110048"
     },
     {
       "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
