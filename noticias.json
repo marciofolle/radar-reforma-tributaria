@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T04:53:00-03:00",
+  "atualizado_em": "2026-12-06T05:53:34-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -505,6 +505,21 @@
         "CBS"
       ],
       "url": "https://capitalaberto.com.br/regulacao/2026/12/reforma-tributaria-chega-aos-tribunais-antes-de-2027"
+    },
+    {
+      "id": "migalhas-2026-12-04-reforma-tributaria-setor-saude",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-06T05:53:34-03:00",
+      "titulo": "Artigo no Migalhas detalha efeito da CBS sobre clínicas e médicos: redução de 60% leva alíquota a cerca de 4,52% se o Senado mantiver 11,3%",
+      "resumo": "Análise lembra que a redução de 60% do anexo III da LC 214/2025 vale para o serviço de saúde, não para a profissão; com CBS de 11,3%, a alíquota seria de 4,52% antes de créditos, e clínicas no lucro presumido podem ter carga maior. Optantes do Simples têm até 20/12 para revisar a opção.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Simples Nacional"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/469764/reforma-tributaria-e-o-setor-da-saude--parte-i"
     },
     {
       "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
