@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T01:53:27-03:00",
+  "atualizado_em": "2026-12-06T03:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -490,6 +490,21 @@
         "CBS"
       ],
       "url": "https://transportemoderno.com.br/2026/12/04/cbs-pode-elevar-em-ate-36-tributacao-do-transporte-rodoviario/"
+    },
+    {
+      "id": "capital-aberto-2026-12-04-reforma-chega-aos-tribunais",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-06T03:05:00-03:00",
+      "titulo": "Antes de 2027, reforma já gera disputas no STF, no STJ e no TJSP sobre adiamento e base do ICMS",
+      "resumo": "Além da ADI 8053 no STF e do Observatório do STJ (próxima reunião em 17/12), mais de 60 mandados de segurança em SP contestavam IBS e CBS na base do ICMS até o TJSP suspender as liminares; a Fazenda paulista estima R$ 10,2 bilhões em jogo em 2027.",
+      "fonte": "Capital Aberto",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://capitalaberto.com.br/regulacao/2026/12/reforma-tributaria-chega-aos-tribunais-antes-de-2027"
     },
     {
       "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
