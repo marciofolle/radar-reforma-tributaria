@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T19:05:00-03:00",
+  "atualizado_em": "2026-12-07T20:00:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -45,6 +45,12 @@
       "titulo": "Comissão mista — votação do relatório da MP 1.399/2026 (Imposto Seletivo)",
       "detalhe": "Relator Reginaldo Lopes não deve alterar a MP salvo pedido da Fazenda; 179 emendas. MP tranca a pauta em 19/12 e o recesso começa em 23/12",
       "url": "https://eixos.com.br/politica/congresso/relator-nao-deve-mudar-mp-que-zera-imposto-seletivo-do-petroleo-em-2027/"
+    },
+    {
+      "data": "2026-12-08",
+      "titulo": "Câmara (CFT) — audiência sobre a implementação da reforma do consumo",
+      "detalhe": "Comissão de Finanças e Tributação debate às 14h, no Plenário 4, prazos de adaptação, regulamentação pendente, alíquotas e o impacto da CBS de 2027 no Simples Nacional",
+      "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo"
     },
     {
       "data": "2026-12-09",
@@ -321,6 +327,22 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/depeso/469986/a-doacao-de-bens-no-ibs-e-na-cbs-depois-das-alteracoes-de-dezembro"
+    },
+    {
+      "id": "camara-2026-12-07-cft-debate-implementacao-reforma-consumo",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T20:00:00-03:00",
+      "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+      "resumo": "A Comissão de Finanças e Tributação da Câmara faz audiência pública na terça (8), às 14h, sobre a adaptação das empresas à CBS em 2027: prazos, regulamentação pendente, alíquotas, limites dos sistemas de apuração e efeitos sobre o Simples Nacional.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo"
     },
     {
       "id": "contabeis-2026-12-06-escritorios-dificuldade-contratar-reforma",
