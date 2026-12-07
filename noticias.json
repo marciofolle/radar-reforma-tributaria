@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T12:53:52-03:00",
+  "atualizado_em": "2026-12-07T13:54:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -714,6 +714,21 @@
       "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/"
     },
     {
+      "id": "fenacon-2026-12-04-pec-creditos-ibs-cultura-esporte",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-07T13:54:35-03:00",
+      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+      "resumo": "Fenacon repercute a admissibilidade da PEC 13/26 na CCJ: o Comitê Gestor autorizaria os programas e definiria critérios, e estados e municípios poderiam instituí-los por lei própria; a proposta ainda depende de comissão especial e de dois turnos no Plenário.",
+      "fonte": "Fenacon",
+      "orgao": "Fenacon",
+      "tipo": "entidade",
+      "temas": [
+        "IBS",
+        "Créditos"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/"
+    },
+    {
       "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
       "data": "2026-12-03",
       "adicionado_em": "2026-12-05T22:54:36-03:00",
@@ -948,6 +963,37 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
+    },
+    {
+      "id": "camara-2026-12-03-pec-13-creditos-ibs-cultura-esporte",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-07T13:54:35-03:00",
+      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+      "resumo": "A CCJ da Câmara aprovou em 2/12 a admissibilidade da PEC 13/26, que abre exceção à vedação de incentivos ligados ao IBS: estados e municípios poderão criar, por lei, programas que concedem créditos do imposto a patrocinadores de projetos culturais e esportivos, com critérios do Comitê Gestor. Segue para comissão especial.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte"
+    },
+    {
+      "id": "correiodamanha-2026-12-03-pec-creditos-ibs-cultura-esporte",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-07T13:54:35-03:00",
+      "titulo": "PEC que libera créditos de IBS para patrocínio cultural e esportivo passa na CCJ da Câmara",
+      "resumo": "Texto admitido pela CCJ permite que estados e municípios mantenham incentivos a cultura e esporte após a troca do ICMS e do ISS pelo IBS, dando crédito do novo imposto a patrocinadores; a perda de arrecadação seria descontada na repartição do ente concedente.",
+      "fonte": "Correio da Manhã",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.correiodamanha.com.br/economia/2026/12/340666-ccj-admite-pec-sobre-creditos-para-cultura-e-esporte.html"
     },
     {
       "id": "cgibs-2026-12-02-resolucao-23-altera-regulamento-ibs",
