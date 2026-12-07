@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T23:54:03-03:00",
+  "atualizado_em": "2026-12-07T00:54:24-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -213,6 +213,21 @@
         "Judiciário"
       ],
       "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/"
+    },
+    {
+      "id": "cnn-brasil-2026-12-06-congresso-cbs-is-antes-do-recesso",
+      "data": "2026-12-06",
+      "adicionado_em": "2026-12-07T00:54:24-03:00",
+      "titulo": "Congresso tenta fechar alíquota da CBS, MP do Imposto Seletivo e PEC do IPI antes do recesso de 23/12",
+      "resumo": "A CNN lista a pauta econômica das duas últimas semanas: a CAE analisa na terça (8) a alíquota de referência da CBS, que vira 11,3% do TCU se o Senado não votar até 15/12. No mesmo dia, o relator da MP do Imposto Seletivo apresenta o parecer, e a PEC do IPI segue sem despacho na Câmara.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.cnnbrasil.com.br/politica/congresso-prioriza-pauta-economica-e-reducao-da-maioridade-antes-de-recesso/"
     },
     {
       "id": "reformatributaria-2026-12-05-ipi-2027-lista-zona-franca",
