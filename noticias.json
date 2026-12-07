@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T21:05:00-03:00",
+  "atualizado_em": "2026-12-07T09:30:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -186,6 +186,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-06-balanco-ano-de-testes",
+      "data": "2026-12-06",
+      "adicionado_em": "2026-12-07T09:30:00-03:00",
+      "titulo": "Balanço do ano de testes: 86% das notas trouxeram a CBS, mas cerca de 420 mil estabelecimentos não a destacaram em nenhuma",
+      "resumo": "Artigo de advogados da Andrade Maia faz o balanço de 2026, com dados da Receita sobre o destaque da CBS, e lista as três decisões pendentes antes de janeiro: a alíquota da CBS no Senado (prazo 15/12), a PEC de adiamento e a cautelar na ADI 8.053 no STF.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais",
+        "Judiciário"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/"
+    },
+    {
+      "id": "reformatributaria-2026-12-05-ipi-2027-lista-zona-franca",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-07T09:30:00-03:00",
+      "titulo": "Lista preliminar da Receita mantém IPI em 2027 para 288 produtos que concorrem com a Zona Franca de Manaus",
+      "resumo": "Artigo explica que o IPI vai a zero na maioria dos produtos, mas 288 itens fabricados com incentivo em Manaus seguem tributados fora dela, com alíquotas de 3,25% a 40% (micro-ondas, 35%). Contribuições à consulta pública vão até 9/12.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/ipi-em-2027-lista-zona-franca/"
+    },
     {
       "id": "reformatributaria-2026-12-05-entidades-questionam-cbs-113",
       "data": "2026-12-05",
