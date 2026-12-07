@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T20:00:00-03:00",
+  "atualizado_em": "2026-12-07T20:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -211,6 +211,37 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-07-prazos-novo-regulamento-ibs-cbs",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T20:55:00-03:00",
+      "titulo": "Novo regulamento fixa vencimento do IBS e da CBS no último dia útil do mês seguinte, pelo calendário da matriz",
+      "resumo": "Com o Decreto 13.194 e a Resolução CGIBS 23, de 2/12, o saldo apurado vence no último dia útil do mês posterior, conforme feriados do município da matriz; pagamento antecipado deve ir a documento fiscal em até cinco dias. Regras de importação valem em 2027 e de áreas incentivadas em 2029.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/"
+    },
+    {
+      "id": "camara-2026-12-07-cft-debate-implementacao-reforma-consumo",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T20:00:00-03:00",
+      "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
+      "resumo": "A Comissão de Finanças e Tributação da Câmara faz audiência pública na terça (8), às 14h, sobre a adaptação das empresas à CBS em 2027: prazos, regulamentação pendente, alíquotas, limites dos sistemas de apuração e efeitos sobre o Simples Nacional.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo"
+    },
+    {
       "id": "fazenda-2026-12-07-nfse-novo-modelo-reforma",
       "data": "2026-12-07",
       "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
@@ -271,6 +302,20 @@
       "adicionado_em": "2026-12-07T19:05:00-03:00"
     },
     {
+      "id": "migalhas-2026-12-07-doacao-de-bens-ibs-cbs",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T17:05:00-03:00",
+      "titulo": "Após ajuste de 2 de dezembro, doação tributada de IBS e CBS não gera crédito ao donatário e custo fica com o doador",
+      "resumo": "Artigo no Migalhas analisa as mudanças do Decreto 13.194/2026 e da Resolução CGIBS 23/2026: entrega gratuita só vira brinde com finalidade promocional ou comercial, e o IBS e a CBS destacados na nota de doação não dão crédito a quem recebe, pesando como despesa do doador.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/469986/a-doacao-de-bens-no-ibs-e-na-cbs-depois-das-alteracoes-de-dezembro"
+    },
+    {
       "id": "contabeis-2026-12-07-danfe-preco-ibs-cbs-xml",
       "data": "2026-12-07",
       "adicionado_em": "2026-12-07T11:54:33-03:00",
@@ -315,34 +360,19 @@
       "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
     },
     {
-      "id": "migalhas-2026-12-07-doacao-de-bens-ibs-cbs",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T17:05:00-03:00",
-      "titulo": "Após ajuste de 2 de dezembro, doação tributada de IBS e CBS não gera crédito ao donatário e custo fica com o doador",
-      "resumo": "Artigo no Migalhas analisa as mudanças do Decreto 13.194/2026 e da Resolução CGIBS 23/2026: entrega gratuita só vira brinde com finalidade promocional ou comercial, e o IBS e a CBS destacados na nota de doação não dão crédito a quem recebe, pesando como despesa do doador.",
-      "fonte": "Migalhas",
+      "id": "cnn-brasil-2026-12-06-congresso-cbs-is-antes-do-recesso",
+      "data": "2026-12-06",
+      "adicionado_em": "2026-12-07T00:54:24-03:00",
+      "titulo": "Congresso tenta fechar alíquota da CBS, MP do Imposto Seletivo e PEC do IPI antes do recesso de 23/12",
+      "resumo": "A CNN lista a pauta econômica das duas últimas semanas: a CAE analisa na terça (8) a alíquota de referência da CBS, que vira 11,3% do TCU se o Senado não votar até 15/12. No mesmo dia, o relator da MP do Imposto Seletivo apresenta o parecer, e a PEC do IPI segue sem despacho na Câmara.",
+      "fonte": "CNN Brasil",
       "tipo": "imprensa",
       "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469986/a-doacao-de-bens-no-ibs-e-na-cbs-depois-das-alteracoes-de-dezembro"
-    },
-    {
-      "id": "camara-2026-12-07-cft-debate-implementacao-reforma-consumo",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T20:00:00-03:00",
-      "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
-      "resumo": "A Comissão de Finanças e Tributação da Câmara faz audiência pública na terça (8), às 14h, sobre a adaptação das empresas à CBS em 2027: prazos, regulamentação pendente, alíquotas, limites dos sistemas de apuração e efeitos sobre o Simples Nacional.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
+        "Alíquotas",
         "CBS",
-        "Simples Nacional",
-        "Legislação"
+        "Imposto Seletivo"
       ],
-      "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo"
+      "url": "https://www.cnnbrasil.com.br/politica/congresso-prioriza-pauta-economica-e-reducao-da-maioridade-antes-de-recesso/"
     },
     {
       "id": "contabeis-2026-12-06-escritorios-dificuldade-contratar-reforma",
@@ -371,21 +401,6 @@
         "Judiciário"
       ],
       "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/"
-    },
-    {
-      "id": "cnn-brasil-2026-12-06-congresso-cbs-is-antes-do-recesso",
-      "data": "2026-12-06",
-      "adicionado_em": "2026-12-07T00:54:24-03:00",
-      "titulo": "Congresso tenta fechar alíquota da CBS, MP do Imposto Seletivo e PEC do IPI antes do recesso de 23/12",
-      "resumo": "A CNN lista a pauta econômica das duas últimas semanas: a CAE analisa na terça (8) a alíquota de referência da CBS, que vira 11,3% do TCU se o Senado não votar até 15/12. No mesmo dia, o relator da MP do Imposto Seletivo apresenta o parecer, e a PEC do IPI segue sem despacho na Câmara.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "CBS",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/congresso-prioriza-pauta-economica-e-reducao-da-maioridade-antes-de-recesso/"
     },
     {
       "id": "cgibs-2026-12-05-ato-tecnico-conjunto-14",
@@ -473,6 +488,21 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
+    },
+    {
+      "id": "fenacon-2026-12-04-pec-creditos-ibs-cultura-esporte",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-07T13:54:35-03:00",
+      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
+      "resumo": "Fenacon repercute a admissibilidade da PEC 13/26 na CCJ: o Comitê Gestor autorizaria os programas e definiria critérios, e estados e municípios poderiam instituí-los por lei própria; a proposta ainda depende de comissão especial e de dois turnos no Plenário.",
+      "fonte": "Fenacon",
+      "orgao": "Fenacon",
+      "tipo": "entidade",
+      "temas": [
+        "IBS",
+        "Créditos"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/"
     },
     {
       "id": "reformatributaria-2026-12-04-bpe-confirmacao-embarque",
@@ -810,19 +840,35 @@
       "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/"
     },
     {
-      "id": "fenacon-2026-12-04-pec-creditos-ibs-cultura-esporte",
-      "data": "2026-12-04",
+      "id": "camara-2026-12-03-pec-13-creditos-ibs-cultura-esporte",
+      "data": "2026-12-03",
       "adicionado_em": "2026-12-07T13:54:35-03:00",
       "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-      "resumo": "Fenacon repercute a admissibilidade da PEC 13/26 na CCJ: o Comitê Gestor autorizaria os programas e definiria critérios, e estados e municípios poderiam instituí-los por lei própria; a proposta ainda depende de comissão especial e de dois turnos no Plenário.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
+      "resumo": "A CCJ da Câmara aprovou em 2/12 a admissibilidade da PEC 13/26, que abre exceção à vedação de incentivos ligados ao IBS: estados e municípios poderão criar, por lei, programas que concedem créditos do imposto a patrocinadores de projetos culturais e esportivos, com critérios do Comitê Gestor. Segue para comissão especial.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
       "temas": [
         "IBS",
-        "Créditos"
+        "Créditos",
+        "Legislação"
       ],
-      "url": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/"
+      "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte"
+    },
+    {
+      "id": "correiodamanha-2026-12-03-pec-creditos-ibs-cultura-esporte",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-07T13:54:35-03:00",
+      "titulo": "PEC que libera créditos de IBS para patrocínio cultural e esportivo passa na CCJ da Câmara",
+      "resumo": "Texto admitido pela CCJ permite que estados e municípios mantenham incentivos a cultura e esporte após a troca do ICMS e do ISS pelo IBS, dando crédito do novo imposto a patrocinadores; a perda de arrecadação seria descontada na repartição do ente concedente.",
+      "fonte": "Correio da Manhã",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.correiodamanha.com.br/economia/2026/12/340666-ccj-admite-pec-sobre-creditos-para-cultura-e-esporte.html"
     },
     {
       "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
@@ -1059,37 +1105,6 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
-    },
-    {
-      "id": "camara-2026-12-03-pec-13-creditos-ibs-cultura-esporte",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-07T13:54:35-03:00",
-      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-      "resumo": "A CCJ da Câmara aprovou em 2/12 a admissibilidade da PEC 13/26, que abre exceção à vedação de incentivos ligados ao IBS: estados e municípios poderão criar, por lei, programas que concedem créditos do imposto a patrocinadores de projetos culturais e esportivos, com critérios do Comitê Gestor. Segue para comissão especial.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte"
-    },
-    {
-      "id": "correiodamanha-2026-12-03-pec-creditos-ibs-cultura-esporte",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-07T13:54:35-03:00",
-      "titulo": "PEC que libera créditos de IBS para patrocínio cultural e esportivo passa na CCJ da Câmara",
-      "resumo": "Texto admitido pela CCJ permite que estados e municípios mantenham incentivos a cultura e esporte após a troca do ICMS e do ISS pelo IBS, dando crédito do novo imposto a patrocinadores; a perda de arrecadação seria descontada na repartição do ente concedente.",
-      "fonte": "Correio da Manhã",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.correiodamanha.com.br/economia/2026/12/340666-ccj-admite-pec-sobre-creditos-para-cultura-e-esporte.html"
     },
     {
       "id": "cgibs-2026-12-02-resolucao-23-altera-regulamento-ibs",
