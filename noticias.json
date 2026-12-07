@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T08:53:04-03:00",
+  "atualizado_em": "2026-12-07T09:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -173,10 +173,22 @@
       "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
     },
     {
+      "data": "2027-03-22",
+      "titulo": "NF-e: NT 2025.002 v1.60 — 2ª etapa (novas validações)",
+      "detalhe": "Regras para os novos campos (cadastro, produtor rural, redução de base, estorno de crédito, referência a nota de pagamento antecipado); homologação em 22/02/2027",
+      "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
+    },
+    {
       "data": "2027-03-31",
       "titulo": "Simples Nacional — entrega da Defis 2026 (Res. CGSN 196/2026)",
       "detalhe": "Declaração relativa a 2026 entregue até 31/03/2027 pelo PGDAS-D 2018",
       "url": "https://www.contabeis.com.br/noticias/81103/simples-nacional-cgsn-atualiza-regras-para-adaptacao-a-reforma"
+    },
+    {
+      "data": "2027-04-26",
+      "titulo": "NF-e: NT 2025.002 v1.60 — 3ª etapa (regras complementares)",
+      "detalhe": "Data de perda obrigatória em notas de débito de perda de estoque, validação das alíquotas estadual e municipal do IBS em compras governamentais e rejeição do grupo antigo de pagamento antecipado; homologação em 29/03/2027",
+      "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
     },
     {
       "data": "2027-06-30",
@@ -186,6 +198,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-07-nfe-v160-tres-etapas",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T09:58:00-03:00",
+      "titulo": "NT 1.60 da NF-e escalona mudanças da reforma em três etapas: 14 de dezembro, 22 de março e 26 de abril",
+      "resumo": "Primeira etapa entra em produção em 14/12 com novo leiaute e campos opcionais (contranota do produtor rural, identificação de bens, redução de base); novas validações vêm em 22/03/2027 e regras complementares, como checagem de alíquotas do IBS em compras públicas, em 26/04/2027.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
+    },
     {
       "id": "contabeis-2026-12-06-escritorios-dificuldade-contratar-reforma",
       "data": "2026-12-06",
