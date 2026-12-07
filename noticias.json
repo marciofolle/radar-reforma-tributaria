@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T10:54:10-03:00",
+  "atualizado_em": "2026-12-07T11:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -30,9 +30,9 @@
   "prazos": [
     {
       "data": "2026-12-07",
-      "titulo": "NFS-e Nacional: releases 1 a 3 do leiaute da reforma em produção",
-      "detalhe": "Release 2 em produção restrita desde 24/11 (verCalcIBSCBS, ajuste de base no comércio exterior); release 4, do Simples Nacional, previsto para 24/12",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/nfse-libera-novas-funcoes-para-testes-de-adequacao-a-reforma-tributaria/"
+      "titulo": "NFS-e Nacional: releases 1 a 3 do leiaute da reforma entram em produção",
+      "detalhe": "Leiaute 1.02 (NT 009) com novos endpoints na Sefin Nacional e no ADN; endpoints da versão 1.01 seguem ativos na transição",
+      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
     },
     {
       "data": "2026-12-08",
@@ -111,6 +111,12 @@
       "titulo": "PGDAS-D — revisão das receitas anteriores à opção (novos optantes do Simples em 2027)",
       "detalhe": "Conferir RBT12 e folha de dez/2025 a nov/2026 pré-preenchidos; dezembro de 2026 até 20/01/2027. Sem revisão, os valores pré-preenchidos são considerados válidos",
       "url": "https://www.contabeis.com.br/noticias/81470/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d-confira-o-prazo/"
+    },
+    {
+      "data": "2026-12-24",
+      "titulo": "NFS-e Nacional: release 4 (Simples Nacional) em produção restrita e produção",
+      "detalhe": "Mudanças do item 2.4 da NT 009 no emissor nacional, DANFSe, leiautes e regras de negócio para optantes do Simples",
+      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
     },
     {
       "data": "2026-12-31",
@@ -199,6 +205,35 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-07-danfe-preco-ibs-cbs-xml",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T11:54:33-03:00",
+      "titulo": "Novo DANFE mostrará preço comercial já com IBS, CBS e IS, e poderá divergir do XML na transição",
+      "resumo": "A NT 2026.010 v1.10 manda exibir preço unitário e total do produto com os novos tributos embutidos, sem somá-los de novo ao total; bases, alíquotas e valores dos tributos devem bater com o XML. Produção prevista para janeiro de 2027, sem dia fixado.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/"
+    },
+    {
+      "id": "contabeis-2026-12-07-nfse-releases-producao",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-07T11:54:33-03:00",
+      "titulo": "NFS-e Nacional coloca em produção nesta segunda os releases 1 a 3 do leiaute da reforma, com novos endpoints",
+      "resumo": "Leiaute 1.02 da NT 009 passa a ter endpoints próprios na Sefin Nacional e no ADN, enquanto os da versão 1.01 seguem ativos na transição; entram o campo verCalcIBSCBS, ajuste de base no comércio exterior e nova chave da nota. O release 4, do Simples, vem em 24/12.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Simples Nacional"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
+    },
+    {
       "id": "contabeis-2026-12-07-nfe-v160-tres-etapas",
       "data": "2026-12-07",
       "adicionado_em": "2026-12-07T09:58:00-03:00",
@@ -255,6 +290,22 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.cnnbrasil.com.br/politica/congresso-prioriza-pauta-economica-e-reducao-da-maioridade-antes-de-recesso/"
+    },
+    {
+      "id": "cgibs-2026-12-05-ato-tecnico-conjunto-14",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-07T11:54:33-03:00",
+      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 14, de 03 de dezembro de 2026 — Dispõe sobre a aprovação da documentação técnica dos documentos fiscais que especifica",
+      "resumo": "Publicado no site do CGIBS em 5/12, aprova a NT 2025.002 v1.60 e a nova NT 2026.011 (eventos) da NF-e/NFC-e, a NT 2026.010 v1.10 do DANFE, o manual do DANFE NFC-e/QR Code v6.1 e a NT 2026.006 do BP-e, que cria a confirmação do embarque.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Legislação",
+        "Transporte"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf"
     },
     {
       "id": "reformatributaria-2026-12-05-ipi-2027-lista-zona-franca",
@@ -326,6 +377,20 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
+    },
+    {
+      "id": "reformatributaria-2026-12-04-bpe-confirmacao-embarque",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-07T11:54:33-03:00",
+      "titulo": "Bilhete de passagem eletrônico terá evento de confirmação de embarque para fechar IBS e CBS da viagem",
+      "resumo": "A NT 2026.006 do BP-e cria o evento 110130, que registra a viagem realizada e exige recalcular IBS e CBS se as alíquotas mudarem entre a venda e o embarque, e o 110131 para cancelá-lo. Vale para BP-e normal e aéreo; homologação em fevereiro e produção em março de 2027.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Transporte"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/bpe-nova-nota-tecnica-exige-confirmacao-de-embarque-para-consolidar-imposto-da-reforma-tributaria/"
     },
     {
       "id": "contabeis-2026-12-04-cinco-cuidados-empresas-2027",
