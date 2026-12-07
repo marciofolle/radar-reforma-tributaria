@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T22:54:48-03:00",
+  "atualizado_em": "2026-12-06T23:54:03-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -284,6 +284,20 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
+    },
+    {
+      "id": "contabeis-2026-12-04-cinco-cuidados-empresas-2027",
+      "data": "2026-12-04",
+      "adicionado_em": "2026-12-06T23:54:03-03:00",
+      "titulo": "Advogado lista cinco providências para as empresas antes da CBS de 2027, de contratos a créditos de PIS/Cofins",
+      "resumo": "Revisar contratos com cláusula de reequilíbrio, refazer preços e margens, organizar créditos, reforçar caixa e adequar sistemas. A matéria lembra que a Receita identificou cerca de 100 mil empresas com R$ 140 bilhões em créditos de PIS/Cofins, com divergências de R$ 44 bilhões.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/"
     },
     {
       "id": "reformatributaria-2026-12-04-adi-8053-noventena-cbs",
