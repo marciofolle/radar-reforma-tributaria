@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T17:58:00-03:00",
+  "atualizado_em": "2026-12-07T19:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -204,6 +204,66 @@
     }
   ],
   "itens": [
+    {
+      "id": "fazenda-2026-12-07-nfse-novo-modelo-reforma",
+      "data": "2026-12-07",
+      "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
+      "resumo": "Desde 7/12 a NFS-e segue leiaute ajustado ao IBS e à CBS e passa a cobrir locação de bens e condomínios; a parte do Simples funciona plenamente em janeiro. Até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas já conta como desconformidade.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Simples Nacional"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
+      "adicionado_em": "2026-12-07T19:05:00-03:00"
+    },
+    {
+      "id": "reformatributaria-2026-12-07-receita-ato-pagamento-cbs-segundo-mes",
+      "data": "2026-12-07",
+      "titulo": "Receita vai editar ato que leva o pagamento definitivo da CBS ao segundo mês, com ajuste de créditos",
+      "resumo": "Barreirinhas disse que o ato sai nos próximos dias: a CBS de janeiro de 2027 seria estimada em fevereiro e confirmada ou corrigida em março, com ajuste dos créditos. A regra substitui projeto de lei e valeria em 2027, até o split payment.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/iva/receita-deve-publicar-ato-que-libera-declarar-credito-de-cbs-com-ajuste-bimestral",
+      "adicionado_em": "2026-12-07T19:05:00-03:00"
+    },
+    {
+      "id": "reformatributaria-2026-12-07-atos-conjuntos-semana",
+      "data": "2026-12-07",
+      "titulo": "Receita anuncia leva de atos conjuntos com o Comitê Gestor a partir desta semana",
+      "resumo": "Segundo a subsecretária Adriana Gomes Rêgo, vários atos conjuntos RFB/CGIBS, já aprovados pelo Conselho Superior, saem nesta semana, incluindo crédito presumido do produtor rural e regras do setor imobiliário. O regulamento da CBS remete 112 vezes a esse tipo de ato.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/governo/receita-e-comite-gestor-devem-publicar-muitos-atos-conjuntos-sobre-a-reforma-a-partir-desta-semana",
+      "adicionado_em": "2026-12-07T19:05:00-03:00"
+    },
+    {
+      "id": "contabeis-2026-12-07-plp-330-cooperativas-credito",
+      "data": "2026-12-07",
+      "titulo": "PLP 330/2026 quer garantir alíquota zero de IBS e CBS a cooperativas de crédito também com associados fora do regime regular",
+      "resumo": "Projeto dos deputados Arnaldo Jardim e Sérgio Souza altera o art. 271 da LC 214/2025, por entender que o regulamento da CBS restringiu o benefício. Sem efeito imediato: até a aprovação, cooperativas devem segregar receitas por tipo de associado.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Legislação",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
+      "adicionado_em": "2026-12-07T19:05:00-03:00"
+    },
     {
       "id": "contabeis-2026-12-07-danfe-preco-ibs-cbs-xml",
       "data": "2026-12-07",
