@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T19:58:00-03:00",
+  "atualizado_em": "2026-12-08T21:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -222,6 +222,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-08-confaz-cgibs-carf-papeis",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T21:05:00-03:00",
+      "titulo": "Migalhas explica quem faz o quê na transição: Confaz, Comitê Gestor do IBS e Carf",
+      "resumo": "Explicativo mostra o Confaz preservando benefícios de ICMS até 2027–2028, o CGIBS com 54 conselheiros e regulamento revisado em 2/12, e o Carf julgando CBS e Imposto Seletivo na 3ª Seção; divergências comuns ficam com câmara nacional de 12 integrantes.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação",
+        "Judiciário"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-o-papel-dos-envolvidos-na-reforma-tributaria"
+    },
     {
       "id": "agencia-camara-2026-12-08-empresarios-defendem-mais-um-ano-de-testes-cbs",
       "data": "2026-12-08",
