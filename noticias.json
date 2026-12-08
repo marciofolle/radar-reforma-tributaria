@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T02:53:53-03:00",
+  "atualizado_em": "2026-12-08T03:53:13-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -384,6 +384,20 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+    },
+    {
+      "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-08T03:53:13-03:00",
+      "titulo": "Migalhas resume a disputa no STF sobre adiar a CBS: ADI 8.053 aguarda informações e OAB decide atuar no caso",
+      "resumo": "Com a liminar da ADI 8.053 (CNA, CNC e CNT) ainda pendente com Dias Toffoli, o texto lista as propostas de calendário: OAB e Fiesp querem cobrança em 2028, CNI até junho de 2027; o Conselho Pleno da OAB aprovou atuar no STF e a Fazenda mantém janeiro de 2027.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470006/stf-pode-adiar-a-reforma-tributaria-entenda-a-controversia"
     },
     {
       "id": "cnn-brasil-2026-12-06-congresso-cbs-is-antes-do-recesso",
