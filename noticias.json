@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T12:54:02-03:00",
+  "atualizado_em": "2026-12-08T13:53:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -216,6 +216,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "fazenda-2026-12-08-receita-influenciadores-reforma",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T13:53:35-03:00",
+      "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
+      "resumo": "Barreirinhas apresentou números da transição: cashback estimado em R$ 10 bilhões em 2027, R$ 40 bilhões esperados com o crédito condicionado ao pagamento e alívio mínimo de R$ 60 bilhões para a indústria com o fim do IPI. Em 30 dias, 87,6% dos documentos do regime regular destacaram a CBS.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria"
+    },
     {
       "id": "agencia-senado-2026-12-08-cae-adia-aliquota-cbs-quarta",
       "data": "2026-12-08",
