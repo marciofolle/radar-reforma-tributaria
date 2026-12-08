@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T20:55:00-03:00",
+  "atualizado_em": "2026-12-07T22:10:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -1105,6 +1105,20 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
+    },
+    {
+      "id": "reformatributaria-2026-12-03-nt-2026-006-vinculacao-pagamento-v1-02",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-07T22:10:00-03:00",
+      "titulo": "NT 2026.006 v1.02 adia para 14 de dezembro o evento que vincula NF-e e NFC-e ao pagamento, base do split payment",
+      "resumo": "Publicada em 2 de dezembro, a versão 1.02 da nota técnica de vinculação com a transação de pagamento leva de 16 de novembro para 14 de dezembro de 2026 a entrada em produção dos novos campos e do evento 110300, preparatórios para o split payment do IBS e da CBS.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Split payment"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-atualiza-nota-tecnica-sobre-vinculacao-de-pagamento/"
     },
     {
       "id": "cgibs-2026-12-02-resolucao-23-altera-regulamento-ibs",
