@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T17:52:58-03:00",
+  "atualizado_em": "2026-12-08T19:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -99,6 +99,12 @@
       "titulo": "DeRE — 2ª fase (eventos mensais de instituições financeiras)",
       "detalhe": "Eventos mensais recebidos em produção beta desde 4/12 (pacote de XSD de 4/12); entrega da competência novembro até 15/12. Demais eventos passam de 1º/1 para 15/02/2027",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
+    },
+    {
+      "data": "2026-12-16",
+      "titulo": "Câmara (CFT) — audiência com o secretário da Receita Federal sobre a reforma",
+      "detalhe": "Vice-presidente da comissão informou que Robinson Barreirinhas é esperado no colegiado no dia 16, após audiência em que empresas pediram mais um ano de testes da CBS",
+      "url": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos"
     },
     {
       "data": "2026-12-20",
@@ -216,6 +222,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-camara-2026-12-08-empresarios-defendem-mais-um-ano-de-testes-cbs",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T19:05:00-03:00",
+      "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
+      "resumo": "Em audiência na Comissão de Finanças e Tributação, entidades empresariais pediram que 2027 também seja ano de testes. A AFRAC disse que 38 das 40 normas esperadas não saíram; a Receita (Fernando Mombelli) prometeu não punir quem não foi informado a tempo e anunciou cerca de 90 atos nos próximos dias.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Legislação",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos"
+    },
+    {
+      "id": "migalhas-2026-12-08-decreto-13194-altera-regras-da-cbs",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T19:05:00-03:00",
+      "titulo": "Migalhas destrincha o Decreto 13.194: pagamento antecipado, troca de nota com erro e nova seção da DeRE no regulamento da CBS",
+      "resumo": "A revisão do regulamento da CBS vale desde 2/12, exceto as regras da Zona Franca (arts. 528 a 536), que valem a partir de 1º/1/2027. Muda a ordem de quitação de débitos, permite substituir documento com erro preservando o crédito do adquirente e exige memória item a item no crédito presumido de estoque.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação",
+        "Créditos"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470086/decreto-altera-regras-da-cbs-a-menos-de-um-mes-do-inicio-da-cobranca"
+    },
     {
       "id": "fazenda-2026-12-08-receita-influenciadores-reforma",
       "data": "2026-12-08",
