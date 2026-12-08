@@ -1,11 +1,11 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T10:53:49-03:00",
+  "atualizado_em": "2026-12-08T11:53:57-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
       "valor": "11,3%",
-      "nota": "Cálculo de 11,3468% aprovado em 28/10; Senado fixa até 15/12",
+      "nota": "Cálculo de 11,3468% (TCU); CAE vota em 9/12, relator defende cerca de 10%; prazo 15/12",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027"
     },
     {
@@ -36,12 +36,6 @@
     },
     {
       "data": "2026-12-08",
-      "titulo": "Senado (CAE) — análise da alíquota de referência da CBS",
-      "detalhe": "CAE examina na terça, às 10h, como 1º item da pauta, o AVS 1/2026 (Acórdão TCU 2.933/2026: 11,3% e redutor de 44,16% para compras públicas); relator Eduardo Braga. Prazo final para o Senado fixar a alíquota de 2027 é 15/12",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
-    },
-    {
-      "data": "2026-12-08",
       "titulo": "Comissão mista — votação do relatório da MP 1.399/2026 (Imposto Seletivo)",
       "detalhe": "Relator Reginaldo Lopes não deve alterar a MP salvo pedido da Fazenda; 179 emendas. MP tranca a pauta em 19/12 e o recesso começa em 23/12",
       "url": "https://eixos.com.br/politica/congresso/relator-nao-deve-mudar-mp-que-zera-imposto-seletivo-do-petroleo-em-2027/"
@@ -54,9 +48,9 @@
     },
     {
       "data": "2026-12-09",
-      "titulo": "Senado — votação da alíquota de referência da CBS prevista pelo relator",
-      "detalhe": "Eduardo Braga espera votar a resolução até 9/12 e propõe medição trimestral do hiato de conformidade; prazo legal 15/12, prorrogável a 22/12",
-      "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/"
+      "titulo": "Senado (CAE) — relatório e votação da alíquota de referência da CBS",
+      "detalhe": "Reunião extraordinária da CAE às 12h, adiada de 8/12 a pedido da Fazenda; relator Eduardo Braga defende cerca de 10% (TCU: 11,3%) e medição trimestral do hiato de conformidade. Prazo legal 15/12; sem votação até 22/12, vale provisoriamente o cálculo do TCU",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
     },
     {
       "data": "2026-12-09",
@@ -223,6 +217,49 @@
   ],
   "itens": [
     {
+      "id": "agencia-senado-2026-12-08-cae-adia-aliquota-cbs-quarta",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T11:53:57-03:00",
+      "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
+      "resumo": "A CAE transferiu para quarta (9/12), às 12h, a apresentação do relatório de Eduardo Braga sobre a alíquota de referência da CBS (11,3% pelo TCU). O relator pediu mais tempo para ajustar fundamentos com a Fazenda; sem votação até 22/12, vale provisoriamente o cálculo do TCU.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
+    },
+    {
+      "id": "infomoney-2026-12-08-cae-adia-votacao-cbs",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T11:53:57-03:00",
+      "titulo": "A pedido da Fazenda, CAE remarca para quarta a votação da CBS; Braga quer alíquota perto de 10%",
+      "resumo": "Segundo o relator Eduardo Braga, o ministro da Fazenda pediu reunião extraordinária da CAE na quarta (9/12), às 12h, para fechar ajustes com a Receita. Braga defende reduzir a CBS de 11,3% para cerca de 10% e medir o hiato de conformidade a cada trimestre.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.infomoney.com.br/politica/cae-do-senado-adia-votacao-de-analise-da-aliquota-referencia-da-cbs/"
+    },
+    {
+      "id": "exame-2026-12-08-relator-adia-relatorio-cbs",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T11:53:57-03:00",
+      "titulo": "Relator ganha 24 horas e CBS vai a voto na quarta; IFI calcula 7% sem as exceções da reforma",
+      "resumo": "Renan Calheiros aceitou o pedido de Braga e a CAE vota a alíquota de referência da CBS na quarta (9/12). A Exame cita a IFI: sem exceções, a CBS seria de 7%; cesta básica e regimes especiais somam 4,3 pontos, 1,9 deles ligados a alimentos.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://exame.com/economia/relator-adia-apresentacao-do-relatorio-sobre-aliquota-da-cbs-para-quarta-feira/"
+    },
+    {
       "id": "diariodotransporte-2026-12-08-in-rfb-2353-dirbi-reidi-reporto-cbs",
       "data": "2026-12-08",
       "adicionado_em": "2026-12-08T07:54:06-03:00",
@@ -236,6 +273,34 @@
         "Transporte"
       ],
       "url": "https://diariodotransporte.com.br/2026/12/08/reforma-tributaria-receita-federal-amplia-controle-sobre-beneficios-fiscais-de-ppps-e-adapta-incentivos-para-obras-de-transportes-a-cbs-a-partir-de-2027/"
+    },
+    {
+      "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-08T03:53:13-03:00",
+      "titulo": "Migalhas resume a disputa no STF sobre adiar a CBS: ADI 8.053 aguarda informações e OAB decide atuar no caso",
+      "resumo": "Com a liminar da ADI 8.053 (CNA, CNC e CNT) ainda pendente com Dias Toffoli, o texto lista as propostas de calendário: OAB e Fiesp querem cobrança em 2028, CNI até junho de 2027; o Conselho Pleno da OAB aprovou atuar no STF e a Fazenda mantém janeiro de 2027.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470006/stf-pode-adiar-a-reforma-tributaria-entenda-a-controversia"
+    },
+    {
+      "id": "contabeis-2026-12-07-nfe-14-novos-eventos-nt-2026-011",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-08T00:05:00-03:00",
+      "titulo": "NT 2026.011 cria 14 eventos de IBS e CBS na NF-e: quatro em produção em 18/1 e dez em 5/4 de 2027",
+      "resumo": "A nota técnica dos eventos da NF-e e da NFC-e, aprovada pelo ATC nº 14, libera quatro eventos em produção em 18 de janeiro de 2027 (testes a partir de 11/1) e outros dez em 5 de abril (testes em 8/3), além de alterar regras de 11 eventos existentes.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
     },
     {
       "id": "contabeis-2026-12-07-prazos-novo-regulamento-ibs-cbs",
@@ -387,32 +452,18 @@
       "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
     },
     {
-      "id": "contabeis-2026-12-07-nfe-14-novos-eventos-nt-2026-011",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-08T00:05:00-03:00",
-      "titulo": "NT 2026.011 cria 14 eventos de IBS e CBS na NF-e: quatro em produção em 18/1 e dez em 5/4 de 2027",
-      "resumo": "A nota técnica dos eventos da NF-e e da NFC-e, aprovada pelo ATC nº 14, libera quatro eventos em produção em 18 de janeiro de 2027 (testes a partir de 11/1) e outros dez em 5 de abril (testes em 8/3), além de alterar regras de 11 eventos existentes.",
-      "fonte": "Contábeis",
+      "id": "conjur-2026-12-06-revenda-veiculos-usados-credito-presumido",
+      "data": "2026-12-06",
+      "adicionado_em": "2026-12-08T11:53:57-03:00",
+      "titulo": "Revenda de carros usados: crédito presumido do art. 171 da LC 214 substitui a tributação pela margem",
+      "resumo": "Artigo na ConJur explica que, com o fim do PIS/Cofins sobre a margem (Lei 9.716/1998), revendedoras do regime regular passam a usar crédito presumido de IBS/CBS na compra de usados de pessoa física ou MEI; de 2027 a 2032, a CBS segue a alíquota da data de aquisição.",
+      "fonte": "ConJur",
       "tipo": "imprensa",
       "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
+        "Créditos",
+        "Setores"
       ],
-      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
-    },
-    {
-      "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-08T03:53:13-03:00",
-      "titulo": "Migalhas resume a disputa no STF sobre adiar a CBS: ADI 8.053 aguarda informações e OAB decide atuar no caso",
-      "resumo": "Com a liminar da ADI 8.053 (CNA, CNC e CNT) ainda pendente com Dias Toffoli, o texto lista as propostas de calendário: OAB e Fiesp querem cobrança em 2028, CNI até junho de 2027; o Conselho Pleno da OAB aprovou atuar no STF e a Fazenda mantém janeiro de 2027.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470006/stf-pode-adiar-a-reforma-tributaria-entenda-a-controversia"
+      "url": "https://conjur.com.br/2026-dez-06/revenda-de-veiculos-usados-na-reforma-tributaria"
     },
     {
       "id": "cnn-brasil-2026-12-06-congresso-cbs-is-antes-do-recesso",
@@ -456,6 +507,21 @@
         "Judiciário"
       ],
       "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/"
+    },
+    {
+      "id": "congressoemfoco-2026-12-05-senado-reta-final-aliquota-cbs",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-08T10:53:49-03:00",
+      "titulo": "Com relatório de Braga ainda pendente, Senado chega à semana decisiva da alíquota da CBS",
+      "resumo": "Congresso em Foco resume as posições antes da reunião da CAE de 8/12: a Fazenda defende os 11,3% do TCU (carga média de 8,5%), a CNI propõe 10% e a OAB pede adiamento; sem resolução até 15/12, vale o índice do TCU.",
+      "fonte": "Congresso em Foco",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://congressoemfoco.com.br/noticia/132212/senado-entra-na-reta-final-da-definicao-da-aliquota-da-cbs"
     },
     {
       "id": "cgibs-2026-12-05-ato-tecnico-conjunto-14",
@@ -543,21 +609,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
-    },
-    {
-      "id": "congressoemfoco-2026-12-05-senado-reta-final-aliquota-cbs",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-08T10:53:49-03:00",
-      "titulo": "Com relatório de Braga ainda pendente, Senado chega à semana decisiva da alíquota da CBS",
-      "resumo": "Congresso em Foco resume as posições antes da reunião da CAE de 8/12: a Fazenda defende os 11,3% do TCU (carga média de 8,5%), a CNI propõe 10% e a OAB pede adiamento; sem resolução até 15/12, vale o índice do TCU.",
-      "fonte": "Congresso em Foco",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://congressoemfoco.com.br/noticia/132212/senado-entra-na-reta-final-da-definicao-da-aliquota-da-cbs"
     },
     {
       "id": "fenacon-2026-12-04-pec-creditos-ibs-cultura-esporte",
@@ -910,6 +961,35 @@
       "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/"
     },
     {
+      "id": "ntc-2026-12-03-ct-e-nts-producao-14-12",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-08T00:53:56-03:00",
+      "titulo": "Novas Notas Técnicas do CT-e entram em produção em 14/12/2026",
+      "resumo": "A NTC&Logística alerta que as NTs 2026.004 v1.02 (valor líquido) e 2026.005 v1.01 (Simples Nacional), republicadas em 2/12, entram em produção em 14/12: a Sefaz passa a rejeitar o CT-e Globalizado e deixa de aceitar FS-DA (exceto MG) e EPEC, restando a contingência off-line.",
+      "fonte": "NTC&Logística",
+      "orgao": "Associação Nacional do Transporte de Cargas e Logística",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.portalntc.org.br/novas-notas-tecnicas-do-ct-e-entram-em-producao-em-14-12-2026/"
+    },
+    {
+      "id": "reformatributaria-2026-12-03-nt-2026-006-vinculacao-pagamento-v1-02",
+      "data": "2026-12-03",
+      "adicionado_em": "2026-12-07T22:10:00-03:00",
+      "titulo": "NT 2026.006 v1.02 adia para 14 de dezembro o evento que vincula NF-e e NFC-e ao pagamento, base do split payment",
+      "resumo": "Publicada em 2 de dezembro, a versão 1.02 da nota técnica de vinculação com a transação de pagamento leva de 16 de novembro para 14 de dezembro de 2026 a entrada em produção dos novos campos e do evento 110300, preparatórios para o split payment do IBS e da CBS.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Split payment"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-atualiza-nota-tecnica-sobre-vinculacao-de-pagamento/"
+    },
+    {
       "id": "camara-2026-12-03-pec-13-creditos-ibs-cultura-esporte",
       "data": "2026-12-03",
       "adicionado_em": "2026-12-07T13:54:35-03:00",
@@ -1175,35 +1255,6 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
-    },
-    {
-      "id": "reformatributaria-2026-12-03-nt-2026-006-vinculacao-pagamento-v1-02",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-07T22:10:00-03:00",
-      "titulo": "NT 2026.006 v1.02 adia para 14 de dezembro o evento que vincula NF-e e NFC-e ao pagamento, base do split payment",
-      "resumo": "Publicada em 2 de dezembro, a versão 1.02 da nota técnica de vinculação com a transação de pagamento leva de 16 de novembro para 14 de dezembro de 2026 a entrada em produção dos novos campos e do evento 110300, preparatórios para o split payment do IBS e da CBS.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Split payment"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-atualiza-nota-tecnica-sobre-vinculacao-de-pagamento/"
-    },
-    {
-      "id": "ntc-2026-12-03-ct-e-nts-producao-14-12",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-08T00:53:56-03:00",
-      "titulo": "Novas Notas Técnicas do CT-e entram em produção em 14/12/2026",
-      "resumo": "A NTC&Logística alerta que as NTs 2026.004 v1.02 (valor líquido) e 2026.005 v1.01 (Simples Nacional), republicadas em 2/12, entram em produção em 14/12: a Sefaz passa a rejeitar o CT-e Globalizado e deixa de aceitar FS-DA (exceto MG) e EPEC, restando a contingência off-line.",
-      "fonte": "NTC&Logística",
-      "orgao": "Associação Nacional do Transporte de Cargas e Logística",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.portalntc.org.br/novas-notas-tecnicas-do-ct-e-entram-em-producao-em-14-12-2026/"
     },
     {
       "id": "cgibs-2026-12-02-resolucao-23-altera-regulamento-ibs",
