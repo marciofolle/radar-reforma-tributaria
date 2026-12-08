@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T11:53:57-03:00",
+  "atualizado_em": "2026-12-08T12:54:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -507,6 +507,20 @@
         "Judiciário"
       ],
       "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/"
+    },
+    {
+      "id": "ndmais-2026-12-05-credito-condicionado-pesquisa",
+      "data": "2026-12-05",
+      "adicionado_em": "2026-12-08T12:54:02-03:00",
+      "titulo": "Crédito condicionado ao pagamento pelo fornecedor é a regra que mais preocupa grandes empresas, aponta pesquisa",
+      "resumo": "Levantamento da Thomson Reuters com 52 profissionais de grandes empresas pôs a exigência de quitação do IBS e da CBS para o aproveitamento de créditos no topo das preocupações (20,9% da pontuação). 86% esperam estar em conformidade em 2027, mas menos de 12% concluíram a análise de impactos.",
+      "fonte": "ND Mais",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Split payment"
+      ],
+      "url": "https://ndmais.com.br/economia/negocios/credito-ibs-cbs-fornecedor-nota-fiscal-reforma-tributaria-2027/"
     },
     {
       "id": "congressoemfoco-2026-12-05-senado-reta-final-aliquota-cbs",
