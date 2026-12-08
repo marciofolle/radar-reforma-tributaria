@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T23:00:00-03:00",
+  "atualizado_em": "2026-12-08T00:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -155,6 +155,12 @@
       "url": "https://www.in.gov.br/web/dou/-/portaria-mf-n-3.074-de-9-de-outubro-de-2026-737756370"
     },
     {
+      "data": "2027-01-18",
+      "titulo": "NF-e/NFC-e: NT 2026.011 — 1ª etapa de eventos de IBS/CBS em produção",
+      "detalhe": "Quatro eventos (211122, 211134, 412150, 412154); ambiente de testes a partir de 11/01/2027",
+      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+    },
+    {
       "data": "2027-02-02",
       "titulo": "Início da cobrança do Imposto Seletivo",
       "detalhe": "Alíquotas transitórias da MP 1.399/2026",
@@ -195,6 +201,12 @@
       "titulo": "Simples Nacional — entrega da Defis 2026 (Res. CGSN 196/2026)",
       "detalhe": "Declaração relativa a 2026 entregue até 31/03/2027 pelo PGDAS-D 2018",
       "url": "https://www.contabeis.com.br/noticias/81103/simples-nacional-cgsn-atualiza-regras-para-adaptacao-a-reforma"
+    },
+    {
+      "data": "2027-04-05",
+      "titulo": "NF-e/NFC-e: NT 2026.011 — 2ª etapa de eventos de IBS/CBS em produção",
+      "detalhe": "Dez eventos novos; ambiente de testes a partir de 08/03/2027",
+      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
     },
     {
       "data": "2027-04-26",
@@ -358,6 +370,20 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
+    },
+    {
+      "id": "contabeis-2026-12-07-nfe-14-novos-eventos-nt-2026-011",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-08T00:05:00-03:00",
+      "titulo": "NT 2026.011 cria 14 eventos de IBS e CBS na NF-e: quatro em produção em 18/1 e dez em 5/4 de 2027",
+      "resumo": "A nota técnica dos eventos da NF-e e da NFC-e, aprovada pelo ATC nº 14, libera quatro eventos em produção em 18 de janeiro de 2027 (testes a partir de 11/1) e outros dez em 5 de abril (testes em 8/3), além de alterar regras de 11 eventos existentes.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
     },
     {
       "id": "cnn-brasil-2026-12-06-congresso-cbs-is-antes-do-recesso",
