@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T06:54:12-03:00",
+  "atualizado_em": "2026-12-08T07:54:06-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -222,6 +222,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "diariodotransporte-2026-12-08-in-rfb-2353-dirbi-reidi-reporto-cbs",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-08T07:54:06-03:00",
+      "titulo": "IN RFB 2.353 leva Reidi e Reporto para a CBS na Dirbi a partir de janeiro de 2027 e inclui aportes públicos de PPPs",
+      "resumo": "Publicada em edição extra do DOU na noite de 7/12, a IN 2.353 encerra o registro de PIS/Cofins do Reidi na Dirbi em dezembro de 2026 e exige informar a CBS do Reidi e do Reporto (portos) a partir de janeiro de 2027; aportes públicos em PPPs também passam a ser declarados.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Transporte"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/08/reforma-tributaria-receita-federal-amplia-controle-sobre-beneficios-fiscais-de-ppps-e-adapta-incentivos-para-obras-de-transportes-a-cbs-a-partir-de-2027/"
+    },
     {
       "id": "contabeis-2026-12-07-prazos-novo-regulamento-ibs-cbs",
       "data": "2026-12-07",
