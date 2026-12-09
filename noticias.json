@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T14:53:02-03:00",
+  "atualizado_em": "2026-12-09T15:53:32-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada na CAE)",
@@ -307,6 +307,20 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+    },
+    {
+      "id": "exame-2026-12-09-appy-cbs-2027-mais-insegura",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T15:53:32-03:00",
+      "titulo": "Appy vê a CBS de 2027 como a alíquota mais incerta da transição e explica por que o TCU chegou a 11,3%",
+      "resumo": "Bernard Appy atribui o número do TCU à base de arrecadação de 2012–2021, ao espaço reservado ao Imposto Seletivo e à incerteza sobre o hiato de conformidade; diz que erros serão corrigidos no recálculo anual e defende teste mais longo.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://exame.com/economia/aliquota-da-cbs-de-2027-e-a-mais-insegura-de-todas-diz-appy/"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
@@ -7523,19 +7537,6 @@
         "CBS"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/reforma-tributaria-86-dos-documentos-fiscais-de-empresas-obrigadas-ja-trazem-destaque-da-cbs"
-    },
-    {
-      "id": "rfb-2026-10-07-dere130",
-      "data": "2026-10-07",
-      "titulo": "Receita Federal publica versão 1.3.0 da documentação técnica da DeRE",
-      "resumo": "Atualização do leiaute da Declaração de Regimes Específicos.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-publica-versao-1-3-0-da-documentacao-tecnica-da-dere"
     }
   ]
 }
