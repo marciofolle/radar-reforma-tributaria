@@ -1,18 +1,18 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T12:53:56-03:00",
+  "atualizado_em": "2026-12-09T13:54:20-03:00",
   "indicadores": [
     {
-      "rotulo": "CBS 2027 — alíquota de referência (TCU)",
-      "valor": "11,3%",
-      "nota": "Cálculo de 11,3468% (TCU); relator Braga propõe 10,5% em acordo com o governo, parecer na CAE em 9/12; prazo 15/12",
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/"
+      "rotulo": "CBS 2027 — alíquota de referência (aprovada na CAE)",
+      "valor": "10,5%",
+      "nota": "Parecer de Braga aprovado na CAE em 9/12; falta o Plenário (prazo 15/12). TCU calculou 11,3%; sem resolução até 22/12, vale o TCU",
+      "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/"
     },
     {
       "rotulo": "Redutor CBS — compras públicas",
-      "valor": "44,2%",
-      "nota": "Definido pelo TCU junto com a alíquota de referência",
-      "url": "https://noticias.iob.com.br/?p=90385"
+      "valor": "39,7%",
+      "nota": "Aprovado na CAE em 9/12 (TCU: 44,2%); depende do Plenário do Senado",
+      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
     },
     {
       "rotulo": "IBS em 2027",
@@ -48,15 +48,15 @@
     },
     {
       "data": "2026-12-09",
-      "titulo": "Senado (CAE) — relatório e votação da alíquota de referência da CBS",
-      "detalhe": "Reunião extraordinária da CAE às 12h, adiada de 8/12 a pedido da Fazenda; relator Eduardo Braga propõe 10,5% (TCU: 11,3%), em acordo com o governo, e medição trimestral do hiato de conformidade. Prazo legal 15/12; sem votação até 22/12, vale provisoriamente o cálculo do TCU",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
+      "titulo": "Senado (CAE) aprova alíquota de referência da CBS de 10,5%",
+      "detalhe": "Parecer de Eduardo Braga aprovado em votação simbólica, com redutor de 39,7% para compras públicas e urgência para o Plenário",
+      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
     },
     {
-      "data": "2026-12-09",
+      "data": "2026-12-14",
       "titulo": "Receita — consulta pública sobre produtos da ZFM que mantêm IPI em 2027",
-      "detalhe": "Contribuições às listas preliminares de produtos com alíquota positiva de IPI e novos ex-tarifários, de 1º a 9/12, pelo formulário de consultas públicas da Receita",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
+      "detalhe": "Prazo prorrogado de 9 para 14/12: contribuições às listas preliminares de produtos com alíquota positiva de IPI e novos ex-tarifários, por e-mail à Cotin",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi"
     },
     {
       "data": "2026-12-14",
@@ -90,8 +90,8 @@
     },
     {
       "data": "2026-12-15",
-      "titulo": "Senado fixa a alíquota de referência da CBS",
-      "detalhe": "Prazo pode ser estendido até 22/12; sem deliberação, prevalece provisoriamente o cálculo do TCU (11,3%)",
+      "titulo": "Senado (Plenário) fixa a alíquota de referência da CBS",
+      "detalhe": "Plenário precisa votar o projeto de resolução aprovado na CAE (10,5%); sem deliberação até 22/12, prevalece provisoriamente o cálculo do TCU (11,3%)",
       "url": "https://noticias.iob.com.br/?p=90385"
     },
     {
@@ -223,6 +223,34 @@
   ],
   "itens": [
     {
+      "id": "exame-2026-12-09-cae-aprova-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T13:54:20-03:00",
+      "titulo": "CAE aprova por unanimidade CBS de 10,5% para 2027 e manda parecer ao Plenário com urgência",
+      "resumo": "A comissão aprovou em votação simbólica o parecer de Eduardo Braga: técnicos do TCU recalcularam a alíquota em 10,4859%, com hiato de conformidade menor, e o redutor das compras públicas cai para 39,7%. Renan quer votar no Plenário ainda hoje; o prazo é 15/12.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
+    },
+    {
+      "id": "cnn-brasil-2026-12-09-comissao-aprova-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T13:54:20-03:00",
+      "titulo": "Comissão do Senado aprova CBS de 10,5%; texto ainda depende do Plenário",
+      "resumo": "Segundo a CNN, a CAE aprovou nesta quarta a alíquota de referência de 10,5% para a CBS em 2027, 0,8 ponto abaixo do cálculo do TCU, além de um redutor menor para as compras da administração pública. Sem resolução do Senado no prazo, vale o percentual do tribunal.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/"
+    },
+    {
       "id": "correio-braziliense-2026-12-09-nfse-novo-modelo",
       "data": "2026-12-09",
       "adicionado_em": "2026-12-09T11:53:57-03:00",
@@ -264,6 +292,21 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
+    {
+      "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-09T13:54:20-03:00",
+      "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI",
+      "resumo": "O prazo para contribuições às listas preliminares de produtos que manterão IPI a partir de 1º/1/2027, por causa da industrialização incentivada na ZFM, passou de 9 para 14 de dezembro. As propostas vão por e-mail, com NCM, descrição e fundamentação técnica e legal.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi"
     },
     {
       "id": "timesbrasil-2026-12-08-trabuco-reuniao-braga-cbs",
@@ -7491,48 +7534,6 @@
         "Créditos"
       ],
       "url": "https://amdjus.com.br/reforma-tributaria-muda-regras-de-credito-em-frete-terceirizado/"
-    },
-    {
-      "id": "reformatributaria-2026-10-05-portaria-conjunta-14-metodologia-combustiveis",
-      "data": "2026-10-05",
-      "adicionado_em": "2026-11-23T13:52:31-03:00",
-      "titulo": "Portaria conjunta MF/CGIBS define a metodologia das alíquotas específicas de IBS e CBS sobre combustíveis",
-      "resumo": "A Portaria Conjunta MF/CGIBS nº 14/2026 fixa o cálculo da carga de referência para as alíquotas por unidade de medida (CBS a partir de 2027, IBS a partir de 2029), com critérios conforme o ICMS seja específico, ad valorem ou por ST; gasolina A e diesel A servem de referência para etanol anidro e B100.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/combustiveis-terao-ibs-e-cbs-com-aliquotas-especificas-por-unidade-de-medida/"
-    },
-    {
-      "id": "rt-2026-10-01-atc8",
-      "data": "2026-10-01",
-      "titulo": "Ato Técnico Conjunto nº 8/2026 aprova pacote de cinco NTs da NF-e",
-      "resumo": "Inclui a NT 2026.008 (IBS, CBS e IS passam a compor o valor total da nota a partir de 2027) e a NT 2026.010 (novo DANFE com totais de IBS, CBS e IS).",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-e-nfce-publicado-pacote-com-5-notas-tecnicas-sobre-ibs-cbs/"
-    },
-    {
-      "id": "crcsp-2026-09-29-cgsn194",
-      "data": "2026-09-29",
-      "titulo": "CGSN altera prazos para opção pelo Simples Nacional e pelo regime regular do IBS e da CBS para 2027",
-      "resumo": "Resolução CGSN 194/2026: opção pelo regime regular até 30/10 e cancelamento, irretratável, de 3/11 a 20/12/2026.",
-      "fonte": "CRC-SP",
-      "orgao": "CRC-SP",
-      "tipo": "entidade",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11355"
     }
   ]
 }
