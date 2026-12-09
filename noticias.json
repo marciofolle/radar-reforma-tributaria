@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T19:53:56-03:00",
+  "atualizado_em": "2026-12-09T20:55:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -216,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-09-pgfn-ibs-cbs-fora-base-ipi",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T20:55:22-03:00",
+      "titulo": "Migalhas detalha parecer da PGFN que tira IBS e CBS da base do IPI e dispensa recursos da Fazenda",
+      "resumo": "O parecer SEI 3.207/26, aprovado por Durigan em 17/11, trata IBS e CBS como tributos 'por fora' e afasta o Tema 1.304 do STJ; procuradores ficam dispensados de contestar e recorrer. O efeito prático se concentra nos produtos da Zona Franca que mantêm IPI a partir de 2027.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470154/pgfn-afasta-inclusao-de-ibs-e-cbs-da-base-de-calculo-do-ipi"
+    },
     {
       "id": "agencia-senado-2026-12-09-plenario-aprova-cbs-10-5",
       "data": "2026-12-09",
@@ -7511,22 +7526,6 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/10/26/reforma-tributaria-aliquota-da-cbs-avanca-nesta-semana"
-    },
-    {
-      "id": "fecombustiveis-2026-10-15-aliquotas-cbs-combustiveis-cnc",
-      "data": "2026-10-15",
-      "adicionado_em": "2026-11-23T13:52:31-03:00",
-      "titulo": "Divulgação de alíquotas da CBS para combustíveis atende à demanda da CNC por previsibilidade",
-      "resumo": "A Fecombustíveis registra que a Portaria MF 3.074/2026 atende ao pedido da CNC por definição antecipada da tributação; na avaliação da federação, os valores equivalem em linhas gerais ao PIS/Cofins atual dos combustíveis, sem alterar a carga do setor.",
-      "fonte": "Fecombustíveis",
-      "orgao": "Federação Nacional do Comércio de Combustíveis e de Lubrificantes",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://www.fecombustiveis.org.br/noticia/divulgacao-de-aliquotas-da-cbs-para-combustiveis-atende-a-demanda-da-cnc-por-previisibilidade/266085"
     }
   ]
 }
