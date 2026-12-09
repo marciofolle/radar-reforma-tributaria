@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T13:54:20-03:00",
+  "atualizado_em": "2026-12-09T14:53:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada na CAE)",
       "valor": "10,5%",
       "nota": "Parecer de Braga aprovado na CAE em 9/12; falta o Plenário (prazo 15/12). TCU calculou 11,3%; sem resolução até 22/12, vale o TCU",
-      "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/"
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
     },
     {
       "rotulo": "Redutor CBS — compras públicas",
@@ -292,6 +292,21 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
+    {
+      "id": "agencia-senado-2026-12-09-cae-aprova-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T14:53:02-03:00",
+      "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
+      "resumo": "CAE aprovou alíquota de referência de 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% e redutor de 39,7% nas compras públicas; alíquota efetiva média estimada em 7,1%. Texto vai ao Plenário com urgência; sem resolução até 22/12, vale o cálculo do TCU.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
@@ -7521,19 +7536,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-publica-versao-1-3-0-da-documentacao-tecnica-da-dere"
-    },
-    {
-      "id": "amdjus-2026-10-06-frete-terceirizado",
-      "data": "2026-10-06",
-      "titulo": "Frete terceirizado: crédito de IBS/CBS passa a depender do regime e do CT-e do subcontratado",
-      "resumo": "Subcontratação e redespacho exigem análise do prestador; crédito é limitado com optantes do Simples, e o crédito presumido do TAC (art. 169 da LC 214/2025) vale a partir de 1º/01/2027.",
-      "fonte": "AmdJus",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Créditos"
-      ],
-      "url": "https://amdjus.com.br/reforma-tributaria-muda-regras-de-credito-em-frete-terceirizado/"
     }
   ]
 }
