@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T10:58:00-03:00",
+  "atualizado_em": "2026-12-09T11:53:57-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -222,6 +222,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "correio-braziliense-2026-12-09-nfse-novo-modelo",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T11:53:57-03:00",
+      "titulo": "Correio Braziliense: NFS-e nacional adota leiaute da reforma desde 7/12, com calculadora de IBS e CBS no emissor",
+      "resumo": "Novo modelo da NFS-e nacional, válido desde 7 de dezembro, traz campos de IBS e CBS e grupos para locação e condomínios; até o fim de 2026 notas sem esses dados não são rejeitadas, e o emissor público ganha a calculadora da Receita, que fará o cálculo do Simples a partir de janeiro de 2027.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7551467-nfs-e-muda-em-dezembro-veja-o-novo-modelo-da-reforma-tributaria.html"
+    },
     {
       "id": "cnn-brasil-2026-12-09-relator-cbs-10-5",
       "data": "2026-12-09",
@@ -7518,21 +7533,6 @@
         "CBS"
       ],
       "url": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11355"
-    },
-    {
-      "id": "ntc-2026-09-21-masterclass",
-      "data": "2026-09-21",
-      "titulo": "Sistema Transporte esclarece impactos da Reforma Tributária sobre o setor",
-      "resumo": "Masterclass da CNT detalhou passageiros (isenção no urbano, alíquota reduzida no intermunicipal) e cargas no regime regular com créditos amplos; lançado curso EaD gratuito do SEST SENAT.",
-      "fonte": "NTC&Logística",
-      "orgao": "NTC&Logística / CNT",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "Split payment"
-      ],
-      "url": "https://www.portalntc.org.br/sistema-transporte-esclarece-impactos-da-reforma-tributaria-sobre-o-setor/"
     }
   ]
 }
