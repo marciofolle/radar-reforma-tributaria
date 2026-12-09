@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T00:58:00-03:00",
+  "atualizado_em": "2026-12-09T01:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -223,6 +223,49 @@
   ],
   "itens": [
     {
+      "id": "timesbrasil-2026-12-08-trabuco-reuniao-braga-cbs",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-09T01:54:00-03:00",
+      "titulo": "Futuro ministro Trabuco entra na negociação da CBS com Braga na véspera da votação na CAE",
+      "resumo": "Luiz Carlos Trabuco, Durigan, Moretti e Barreirinhas se reuniram na terça (8) com o relator Eduardo Braga e líderes do Senado. Braga, que defende cerca de 10%, admitiu 'inconformidades' com a Fazenda; sem resolução até 15/12, valem os 11,3% do TCU.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/economia-brasileira/trabuco-se-reune-com-equipe-economica-e-relator-no-senado-para-discutir-aliquota-da-cbs/"
+    },
+    {
+      "id": "brasil247-2026-12-08-durigan-consenso-cbs-relator",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-09T01:54:00-03:00",
+      "titulo": "Durigan diz que Fazenda e relator caminham para consenso sobre a alíquota da CBS",
+      "resumo": "Após reunião com Eduardo Braga, o ministro afirmou que a equipe econômica apresentou o trabalho conjunto da Receita com o TCU e que as partes chegam a 'entendimentos comuns', mas a conversa segue antes da votação na CAE nesta quarta (9).",
+      "fonte": "Brasil 247",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan"
+    },
+    {
+      "id": "conjur-2026-12-08-fazenda-alivia-exigencias-calendario",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-09T00:58:00-03:00",
+      "titulo": "ConJur: Fazenda flexibiliza obrigações para manter a CBS em janeiro de 2027 e estuda mudar o vencimento",
+      "resumo": "Sem adiar a reforma, a Fazenda aceita obrigações acessórias transitórias, afasta multas de boa-fé e leva a março de 2027 a nota obrigatória em transporte de passageiros, saneamento e construção; o vencimento da CBS pode mudar por ato administrativo para reduzir o descasamento de créditos.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria"
+    },
+    {
       "id": "migalhas-2026-12-08-confaz-cgibs-carf-papeis",
       "data": "2026-12-08",
       "adicionado_em": "2026-12-08T21:05:00-03:00",
@@ -341,21 +384,6 @@
         "Transporte"
       ],
       "url": "https://diariodotransporte.com.br/2026/12/08/reforma-tributaria-receita-federal-amplia-controle-sobre-beneficios-fiscais-de-ppps-e-adapta-incentivos-para-obras-de-transportes-a-cbs-a-partir-de-2027/"
-    },
-    {
-      "id": "conjur-2026-12-08-fazenda-alivia-exigencias-calendario",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-09T00:58:00-03:00",
-      "titulo": "ConJur: Fazenda flexibiliza obrigações para manter a CBS em janeiro de 2027 e estuda mudar o vencimento",
-      "resumo": "Sem adiar a reforma, a Fazenda aceita obrigações acessórias transitórias, afasta multas de boa-fé e leva a março de 2027 a nota obrigatória em transporte de passageiros, saneamento e construção; o vencimento da CBS pode mudar por ato administrativo para reduzir o descasamento de créditos.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria"
     },
     {
       "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
