@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T23:53:00-03:00",
+  "atualizado_em": "2026-12-09T00:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
@@ -341,6 +341,21 @@
         "Transporte"
       ],
       "url": "https://diariodotransporte.com.br/2026/12/08/reforma-tributaria-receita-federal-amplia-controle-sobre-beneficios-fiscais-de-ppps-e-adapta-incentivos-para-obras-de-transportes-a-cbs-a-partir-de-2027/"
+    },
+    {
+      "id": "conjur-2026-12-08-fazenda-alivia-exigencias-calendario",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-09T00:58:00-03:00",
+      "titulo": "ConJur: Fazenda flexibiliza obrigações para manter a CBS em janeiro de 2027 e estuda mudar o vencimento",
+      "resumo": "Sem adiar a reforma, a Fazenda aceita obrigações acessórias transitórias, afasta multas de boa-fé e leva a março de 2027 a nota obrigatória em transporte de passageiros, saneamento e construção; o vencimento da CBS pode mudar por ato administrativo para reduzir o descasamento de créditos.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria"
     },
     {
       "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
