@@ -1,12 +1,12 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T09:53:31-03:00",
+  "atualizado_em": "2026-12-09T10:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (TCU)",
       "valor": "11,3%",
-      "nota": "Cálculo de 11,3468% (TCU); CAE vota em 9/12, relator defende cerca de 10%; prazo 15/12",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027"
+      "nota": "Cálculo de 11,3468% (TCU); relator Braga propõe 10,5% em acordo com o governo, parecer na CAE em 9/12; prazo 15/12",
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/"
     },
     {
       "rotulo": "Redutor CBS — compras públicas",
@@ -49,7 +49,7 @@
     {
       "data": "2026-12-09",
       "titulo": "Senado (CAE) — relatório e votação da alíquota de referência da CBS",
-      "detalhe": "Reunião extraordinária da CAE às 12h, adiada de 8/12 a pedido da Fazenda; relator Eduardo Braga defende cerca de 10% (TCU: 11,3%) e medição trimestral do hiato de conformidade. Prazo legal 15/12; sem votação até 22/12, vale provisoriamente o cálculo do TCU",
+      "detalhe": "Reunião extraordinária da CAE às 12h, adiada de 8/12 a pedido da Fazenda; relator Eduardo Braga propõe 10,5% (TCU: 11,3%), em acordo com o governo, e medição trimestral do hiato de conformidade. Prazo legal 15/12; sem votação até 22/12, vale provisoriamente o cálculo do TCU",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
     },
     {
@@ -222,6 +222,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnn-brasil-2026-12-09-relator-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T10:58:00-03:00",
+      "titulo": "Braga vai propor CBS de 10,5% em 2027, abaixo dos 11,3% do TCU, em acordo com o governo",
+      "resumo": "Segundo a CNN, o relator Eduardo Braga levará à CAE nesta quarta um parecer com alíquota de referência da CBS de 10,5%, valor acertado em reunião com Durigan, Moretti e Trabuco. O Senado tem até 15/12; sem resolução, vale o cálculo do TCU.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/"
+    },
+    {
+      "id": "metropoles-2026-12-09-relator-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T10:58:00-03:00",
+      "titulo": "Relator anuncia que vai pedir alíquota de 10,5% para a CBS no parecer à CAE",
+      "resumo": "Eduardo Braga afirmou que seu relatório na Comissão de Assuntos Econômicos fixará a alíquota de referência da nova contribuição federal em 10,5%, 0,8 ponto abaixo da projeção de 11,3%. A votação na CAE havia sido adiada de terça para quarta.",
+      "fonte": "Metrópoles",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
     {
       "id": "timesbrasil-2026-12-08-trabuco-reuniao-braga-cbs",
       "data": "2026-12-08",
@@ -7505,22 +7533,6 @@
         "Split payment"
       ],
       "url": "https://www.portalntc.org.br/sistema-transporte-esclarece-impactos-da-reforma-tributaria-sobre-o-setor/"
-    },
-    {
-      "id": "stf-2026-09-08-adi-8013-pv-fiscalizacao-ibs",
-      "data": "2026-09-08",
-      "titulo": "Partido Verde questiona no STF regras sobre fiscalização do Imposto sobre Bens e Serviços",
-      "resumo": "Na ADI 8013, relatada por Gilmar Mendes, o PV contesta dispositivos da LC 227/2026 que presumem delegada a competência para fiscalizar o IBS e exigem que a fiscalização seja feita por quem também constitui o crédito, por violarem a autonomia de estados, DF e municípios.",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/partido-verde-questiona-no-stf-regras-sobre-fiscalizacao-do-imposto-sobre-bens-e-servicos/",
-      "adicionado_em": "2026-11-29T17:30:06-03:00",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial"
     }
   ]
 }
