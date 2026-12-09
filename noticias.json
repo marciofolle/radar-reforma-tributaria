@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T16:54:33-03:00",
+  "atualizado_em": "2026-12-09T17:53:24-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada na CAE)",
@@ -321,6 +321,20 @@
         "Alíquotas"
       ],
       "url": "https://exame.com/economia/aliquota-da-cbs-de-2027-e-a-mais-insegura-de-todas-diz-appy/"
+    },
+    {
+      "id": "brasil247-2026-12-09-adiar-reforma-custa-655-bi",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T17:53:24-03:00",
+      "titulo": "Receita informa ao STF que adiar a reforma por um ano custaria R$ 65,5 bilhões em arrecadação",
+      "resumo": "Em cálculos enviados a Dias Toffoli, relator da ação das confederações que pedem para adiar a etapa de 1º/1/2027, a Receita estima perda de R$ 65,5 bilhões com adiamento de 12 meses e de R$ 24,1 bilhões com 90 dias, além do custo de desfazer sistemas já adaptados.",
+      "fonte": "Brasil 247",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.brasil247.com/economia/adiar-reforma-tributaria-custa-r-655-bilhoes-na-arrecadacao-calcula-receita"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
@@ -7523,20 +7537,6 @@
         "Legislação"
       ],
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13133.htm"
-    },
-    {
-      "id": "rfb-2026-10-09-86pct",
-      "data": "2026-10-09",
-      "titulo": "Reforma tributária: 86% dos documentos fiscais de empresas obrigadas já trazem destaque da CBS",
-      "resumo": "Indicador de adesão ao destaque da CBS nos DF-e durante o ano de testes.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "CBS"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/reforma-tributaria-86-dos-documentos-fiscais-de-empresas-obrigadas-ja-trazem-destaque-da-cbs"
     }
   ]
 }
