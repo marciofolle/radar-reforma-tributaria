@@ -1,18 +1,18 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T18:54:07-03:00",
+  "atualizado_em": "2026-12-09T19:53:56-03:00",
   "indicadores": [
     {
-      "rotulo": "CBS 2027 — alíquota de referência (aprovada na CAE)",
+      "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
       "valor": "10,5%",
-      "nota": "Parecer de Braga aprovado na CAE em 9/12; falta o Plenário (prazo 15/12). TCU calculou 11,3%; sem resolução até 22/12, vale o TCU",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+      "nota": "CAE e Plenário aprovaram o parecer de Braga em 9/12 (votação simbólica); vale com a publicação da resolução. TCU havia calculado 11,3%",
+      "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada"
     },
     {
       "rotulo": "Redutor CBS — compras públicas",
       "valor": "39,7%",
-      "nota": "Aprovado na CAE em 9/12 (TCU: 44,2%); depende do Plenário do Senado",
-      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
+      "nota": "Aprovado pelo Senado (CAE e Plenário) em 9/12; TCU havia calculado 44,2%",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs"
     },
     {
       "rotulo": "IBS em 2027",
@@ -48,9 +48,9 @@
     },
     {
       "data": "2026-12-09",
-      "titulo": "Senado (CAE) aprova alíquota de referência da CBS de 10,5%",
-      "detalhe": "Parecer de Eduardo Braga aprovado em votação simbólica, com redutor de 39,7% para compras públicas e urgência para o Plenário",
-      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
+      "titulo": "Senado (CAE e Plenário) aprova alíquota de referência da CBS de 10,5%",
+      "detalhe": "Parecer de Eduardo Braga aprovado na CAE e no Plenário em votação simbólica, com redutor de 39,7% para compras públicas; resolução não passa pela Câmara nem por sanção",
+      "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada"
     },
     {
       "data": "2026-12-14",
@@ -87,12 +87,6 @@
       "titulo": "Cooperativas — fim do prazo de opção pelo regime específico do IBS/CBS",
       "detalhe": "Prazo ampliado pela Receita em 3/12: opção no Portal de Serviços (Negócios › Regimes de Tributação › Outros Regimes) e envio da lista de associados, com efeitos em 2027",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
-    },
-    {
-      "data": "2026-12-15",
-      "titulo": "Senado (Plenário) fixa a alíquota de referência da CBS",
-      "detalhe": "Plenário precisa votar o projeto de resolução aprovado na CAE (10,5%); sem deliberação até 22/12, prevalece provisoriamente o cálculo do TCU (11,3%)",
-      "url": "https://noticias.iob.com.br/?p=90385"
     },
     {
       "data": "2026-12-15",
@@ -223,6 +217,92 @@
   ],
   "itens": [
     {
+      "id": "agencia-senado-2026-12-09-plenario-aprova-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T19:53:56-03:00",
+      "titulo": "Alíquota de 10,5% para a CBS em 2027",
+      "resumo": "O Plenário do Senado aprovou na noite de 9/12 a alíquota de referência de 10,5% para a CBS em 2027, horas depois da CAE. A contribuição substitui PIS e Cofins a partir de janeiro.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada"
+    },
+    {
+      "id": "money-times-2026-12-09-plenario-senado-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T19:53:56-03:00",
+      "titulo": "Plenário do Senado confirma CBS de 10,5% em 2027; resolução dispensa Câmara e sanção",
+      "resumo": "Plenário referendou no mesmo dia o parecer de Eduardo Braga: 10,5% contra 11,3% do TCU, com hiato de conformidade de 12,5% e só 2024 como base. Braga diz que 10,5% é o teto e a média fica em 6,7%; vale após publicação.",
+      "fonte": "Money Times",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://moneytimes.com.br/senado-aprova-relatorio-que-fixa-aliquota-de-105-para-cbs-ccgg"
+    },
+    {
+      "id": "sbt-news-2026-12-09-senado-aprova-cbs-redutor-compras-publicas",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T19:53:56-03:00",
+      "titulo": "Em votação simbólica, Senado fixa CBS de 10,5% e redutor de 39,7% para compras públicas",
+      "resumo": "Plenário aprovou o texto em votação simbólica após o aval da CAE. Compras de União, estados, municípios, autarquias e fundações terão redutor de 39,7% na CBS; sem a resolução até 22/12, valeria o cálculo do TCU.",
+      "fonte": "SBT News",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs"
+    },
+    {
+      "id": "brasil247-2026-12-09-adiar-reforma-custa-655-bi",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T17:53:24-03:00",
+      "titulo": "Receita informa ao STF que adiar a reforma por um ano custaria R$ 65,5 bilhões em arrecadação",
+      "resumo": "Em cálculos enviados a Dias Toffoli, relator da ação das confederações que pedem para adiar a etapa de 1º/1/2027, a Receita estima perda de R$ 65,5 bilhões com adiamento de 12 meses e de R$ 24,1 bilhões com 90 dias, além do custo de desfazer sistemas já adaptados.",
+      "fonte": "Brasil 247",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.brasil247.com/economia/adiar-reforma-tributaria-custa-r-655-bilhoes-na-arrecadacao-calcula-receita"
+    },
+    {
+      "id": "exame-2026-12-09-appy-cbs-2027-mais-insegura",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T15:53:32-03:00",
+      "titulo": "Appy vê a CBS de 2027 como a alíquota mais incerta da transição e explica por que o TCU chegou a 11,3%",
+      "resumo": "Bernard Appy atribui o número do TCU à base de arrecadação de 2012–2021, ao espaço reservado ao Imposto Seletivo e à incerteza sobre o hiato de conformidade; diz que erros serão corrigidos no recálculo anual e defende teste mais longo.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://exame.com/economia/aliquota-da-cbs-de-2027-e-a-mais-insegura-de-todas-diz-appy/"
+    },
+    {
+      "id": "agencia-senado-2026-12-09-cae-aprova-cbs-10-5",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T14:53:02-03:00",
+      "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
+      "resumo": "CAE aprovou alíquota de referência de 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% e redutor de 39,7% nas compras públicas; alíquota efetiva média estimada em 7,1%. Texto vai ao Plenário com urgência; sem resolução até 22/12, vale o cálculo do TCU.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
+    },
+    {
       "id": "exame-2026-12-09-cae-aprova-cbs-10-5",
       "data": "2026-12-09",
       "adicionado_em": "2026-12-09T13:54:20-03:00",
@@ -292,49 +372,6 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
-    },
-    {
-      "id": "agencia-senado-2026-12-09-cae-aprova-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T14:53:02-03:00",
-      "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
-      "resumo": "CAE aprovou alíquota de referência de 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% e redutor de 39,7% nas compras públicas; alíquota efetiva média estimada em 7,1%. Texto vai ao Plenário com urgência; sem resolução até 22/12, vale o cálculo do TCU.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
-    },
-    {
-      "id": "exame-2026-12-09-appy-cbs-2027-mais-insegura",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T15:53:32-03:00",
-      "titulo": "Appy vê a CBS de 2027 como a alíquota mais incerta da transição e explica por que o TCU chegou a 11,3%",
-      "resumo": "Bernard Appy atribui o número do TCU à base de arrecadação de 2012–2021, ao espaço reservado ao Imposto Seletivo e à incerteza sobre o hiato de conformidade; diz que erros serão corrigidos no recálculo anual e defende teste mais longo.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://exame.com/economia/aliquota-da-cbs-de-2027-e-a-mais-insegura-de-todas-diz-appy/"
-    },
-    {
-      "id": "brasil247-2026-12-09-adiar-reforma-custa-655-bi",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T17:53:24-03:00",
-      "titulo": "Receita informa ao STF que adiar a reforma por um ano custaria R$ 65,5 bilhões em arrecadação",
-      "resumo": "Em cálculos enviados a Dias Toffoli, relator da ação das confederações que pedem para adiar a etapa de 1º/1/2027, a Receita estima perda de R$ 65,5 bilhões com adiamento de 12 meses e de R$ 24,1 bilhões com 90 dias, além do custo de desfazer sistemas já adaptados.",
-      "fonte": "Brasil 247",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.brasil247.com/economia/adiar-reforma-tributaria-custa-r-655-bilhoes-na-arrecadacao-calcula-receita"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
@@ -7490,53 +7527,6 @@
         "Setores"
       ],
       "url": "https://www.fecombustiveis.org.br/noticia/divulgacao-de-aliquotas-da-cbs-para-combustiveis-atende-a-demanda-da-cnc-por-previisibilidade/266085"
-    },
-    {
-      "id": "reformatributaria-2026-10-13-cbs-gasolina-079-diesel-035",
-      "data": "2026-10-13",
-      "adicionado_em": "2026-11-23T13:52:31-03:00",
-      "titulo": "Fazenda fixa CBS de R$ 0,79 por litro na gasolina e R$ 0,35 no diesel a partir de 2027",
-      "resumo": "A portaria define alíquotas específicas para oito combustíveis; o Decreto 13.133/2026 delegou ao ministro da Fazenda a divulgação das alíquotas de 2027 e dos reajustes anuais, e a SPE monitorará preços até o fim de 2026 para propor subvenções se houver choques.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/iva/governo-define-cbs-de-r-079-por-litro-de-gasolina-leia-a-portaria/"
-    },
-    {
-      "id": "dou-2026-10-09-portaria-mf-3074-cbs-combustiveis",
-      "data": "2026-10-09",
-      "adicionado_em": "2026-11-23T13:52:31-03:00",
-      "titulo": "Portaria MF nº 3.074, de 9 de outubro de 2026: divulga as alíquotas da CBS incidentes sobre operações com combustíveis, ainda que iniciadas no exterior",
-      "resumo": "Alíquotas ad rem da CBS por unidade: gasolina R$ 0,7925/l; diesel R$ 0,3515/l; etanol anidro e hidratado R$ 0,1922/l; biodiesel B100 R$ 0,1480/l; GLP/GLGN R$ 0,1677/kg; QAV R$ 0,0712/l; óleo combustível R$ 0,3403/kg. Volume a 20 °C; efeitos a partir do 91º dia da publicação (jan/2027).",
-      "fonte": "Diário Oficial da União",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Transporte"
-      ],
-      "url": "https://www.in.gov.br/web/dou/-/portaria-mf-n-3.074-de-9-de-outubro-de-2026-737756370"
-    },
-    {
-      "id": "planalto-2026-10-09-decreto-13133-aliquotas-cbs-combustiveis",
-      "data": "2026-10-09",
-      "adicionado_em": "2026-11-23T12:18:16-03:00",
-      "titulo": "Decreto nº 13.133, de 9 de outubro de 2026: delega ao Ministro da Fazenda a divulgação das alíquotas da CBS sobre os combustíveis que especifica",
-      "resumo": "O ministro da Fazenda passa a divulgar, a partir de 2027, as alíquotas da CBS sobre gasolina, etanol, diesel, biodiesel, GLP, querosene de aviação e óleo combustível, nos limites dos arts. 174 e 175 da LC 214/2025. O decreto altera o Decreto 12.955/2026: biocombustíveis terão de 40% a 90% da alíquota do fóssil.",
-      "fonte": "Planalto",
-      "orgao": "Presidência da República",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13133.htm"
     }
   ]
 }
