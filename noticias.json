@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T14:05:00-03:00",
+  "atualizado_em": "2026-12-10T15:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -321,6 +321,21 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
+    {
+      "id": "portaldareformatributaria-2026-12-10-pec-26-creditos-pis-cofins-cbs-ipi-is",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T15:05:00-03:00",
+      "titulo": "PEC do ajuste fiscal aprovada no Senado garante uso de créditos de PIS/Cofins contra a CBS e estende o IPI aos produtos do Seletivo",
+      "resumo": "A PEC 26/2026, aprovada por 68 a 7 e 66 a 8 e enviada à Câmara, preserva a compensação de créditos acumulados de PIS/Cofins com débitos da CBS mesmo com o gatilho da dívida acionado e mantém o IPI sobre bens do Imposto Seletivo até as alíquotas do IS vigorarem (previsto para 2/2/2027).",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs"
     },
     {
       "id": "diariodotransporte-2026-12-09-cbs-105-impactos-transporte",
@@ -7525,19 +7540,6 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/depeso/467608/cbs-em-2027-cobranca-em-janeiro-ou-nao-risco-calculavel"
-    },
-    {
-      "id": "barbieri-2026-11-02-ribs",
-      "data": "2026-11-02",
-      "titulo": "Guia do Regulamento do IBS (Resolução CGIBS 6/2026)",
-      "resumo": "Análise do regulamento divulgado pelo CGIBS em 30/4, já alterado pela Resolução CGIBS 13/2026, e comparação com o regulamento da CBS (Decreto 12.955/2026 e alterações).",
-      "fonte": "Barbieri Advogados",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.barbieriadvogados.com/?p=14956"
     }
   ]
 }
