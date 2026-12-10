@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T22:53:29-03:00",
+  "atualizado_em": "2026-12-09T23:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -247,20 +247,6 @@
       "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada"
     },
     {
-      "id": "money-times-2026-12-09-plenario-senado-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T19:53:56-03:00",
-      "titulo": "Plenário do Senado confirma CBS de 10,5% em 2027; resolução dispensa Câmara e sanção",
-      "resumo": "Plenário referendou no mesmo dia o parecer de Eduardo Braga: 10,5% contra 11,3% do TCU, com hiato de conformidade de 12,5% e só 2024 como base. Braga diz que 10,5% é o teto e a média fica em 6,7%; vale após publicação.",
-      "fonte": "Money Times",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://moneytimes.com.br/senado-aprova-relatorio-que-fixa-aliquota-de-105-para-cbs-ccgg"
-    },
-    {
       "id": "sbt-news-2026-12-09-senado-aprova-cbs-redutor-compras-publicas",
       "data": "2026-12-09",
       "adicionado_em": "2026-12-09T19:53:56-03:00",
@@ -387,6 +373,20 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
+    {
+      "id": "agenciabrasil-2026-12-09-senado-aprova-cbs-105-2027",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T23:58:00-03:00",
+      "titulo": "Agência Brasil: Senado fixa CBS de 10,5% em 2027, com carga média de 7,1% e alíquota de 2028 a recalcular",
+      "resumo": "Plenário aprovou em votação simbólica a alíquota de referência de 10,5% (TCU calculou 11,3%), após reduzir o hiato de conformidade de 15,9% para 12,5% e usar só 2024 como base. Taxa vale apenas para 2027; a de 2028 será recalculada com a arrecadação do primeiro ano.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
