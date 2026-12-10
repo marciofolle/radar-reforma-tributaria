@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T11:05:00-03:00",
+  "atualizado_em": "2026-12-10T11:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -216,6 +216,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-10-remessas-internacionais-21-dias",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T11:55:00-03:00",
+      "titulo": "Remessas internacionais ganham até 21 dias para o recolhimento de CBS e IBS, em ato conjunto da Receita e do Comitê Gestor",
+      "resumo": "O Portal da Reforma Tributária detalha o Ato Conjunto nº 10, aprovado pelo Conselho Superior do CGIBS em 1º/12: o prazo conta do pagamento feito aos Correios ou da liberação da remessa expressa, e o benefício para couriers depende da certificação OEA.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/iva/receita-federal-e-comite-gestor-do-ibs-postergam-pagamento-de-cbs-e-ibs-sobre-importacoes-por-remessas-internacionais/"
+    },
+    {
+      "id": "contabeis-2026-12-10-nfe-nt-2025-002-v1-61",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T11:55:00-03:00",
+      "titulo": "Versão 1.61 da NT da NF-e mexe em 11 regras de validação de IBS e CBS, com aplicação imediata",
+      "resumo": "Publicada em 9/12, a NT 2025.002 v1.61 cria a regra UB122-12 (rejeição 1368 quando o crédito presumido não pode ser apropriado via nota), altera oito regras, como as de ZFM e de CBS/IBS monofásicos sobre combustíveis, e exclui duas validações da devolução da CBS.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/"
+    },
+    {
+      "id": "contabeis-2026-12-10-credito-pis-cofins-estoque-bebidas",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T11:55:00-03:00",
+      "titulo": "Ajuste fiscal aprovado na Câmara preserva crédito de PIS/Cofins sobre estoque de bebidas frias na virada para a CBS",
+      "resumo": "O art. 39 do PL 6.155/2026 altera a Lei 13.097/2015 para permitir o crédito de PIS/Cofins sobre bebidas frias compradas até 31/12/2026 e revendidas a partir de 2027. A regra depende ainda da aprovação no Senado e da publicação da lei.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81684/camara-aprova-credito-de-pis-cofins-para-estoque-de-bebidas/"
+    },
     {
       "id": "camara-2026-12-10-ajuste-fiscal-incorpora-imposto-seletivo",
       "data": "2026-12-10",
@@ -435,6 +480,22 @@
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
     },
     {
+      "id": "cgibs-2026-12-08-ato-conjunto-10-remessas-rts",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-10T11:55:00-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 10, de 4 de dezembro de 2026 — postergação do pagamento da CBS e do IBS na importação de bens em remessas internacionais (RTS)",
+      "resumo": "Publicado no DOU de 8/12, o ato permite recolher a CBS e o IBS das remessas no Regime de Tributação Simplificada até o 21º dia após o pagamento aos Correios (remessa postal) ou após a liberação no Siscomex Remessa, para couriers certificados como OEA enquanto a certificação vigorar.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf"
+    },
+    {
       "id": "contabeis-2026-12-08-simples-376-mil-opcoes-2027",
       "data": "2026-12-08",
       "adicionado_em": "2026-12-10T11:05:00-03:00",
@@ -626,6 +687,21 @@
         "Transporte"
       ],
       "url": "https://diariodotransporte.com.br/2026/12/08/reforma-tributaria-receita-federal-amplia-controle-sobre-beneficios-fiscais-de-ppps-e-adapta-incentivos-para-obras-de-transportes-a-cbs-a-partir-de-2027/"
+    },
+    {
+      "id": "reformatributaria-2026-12-07-rad-simples-puro",
+      "data": "2026-12-07",
+      "adicionado_em": "2026-12-10T11:55:00-03:00",
+      "titulo": "Receita diz que comprador poderá usar o recolhimento pelo adquirente (RAD) também em compras do Simples puro",
+      "resumo": "Em encontro na Fazenda, auditor da Receita afirmou que o RAD, em que o adquirente paga o IBS e a CBS de uma operação e o valor abate o débito do fornecedor, vale para fornecedores do Simples que recolhem tudo no DAS, e não só para os do regime híbrido.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Créditos",
+        "Split payment"
+      ],
+      "url": "https://www.reformatributaria.com/iva/adquirente-pode-usar-rad-em-compras-do-simples-nacional-puro-diz-receita/"
     },
     {
       "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
@@ -7458,79 +7534,6 @@
         "Simples Nacional"
       ],
       "url": "https://portalspedbrasil.com.br/forum/nfcom-nota-tecnica-2026-005-v1-00-simples-nacional-passa-a-alimentar-apuracao-assistida-do-ibs-e-da-cbs/"
-    },
-    {
-      "id": "bpmoney-2026-10-30-cargas-aviacao",
-      "data": "2026-10-30",
-      "titulo": "Transporte de cargas, portos e aviação: setores sem redução sentem a CBS de 11,3%",
-      "resumo": "Sem alíquota reduzida, esses segmentos tendem a ter custo maior; o efeito final depende dos créditos aproveitados e do repasse ao preço, segundo tributarista ouvida.",
-      "fonte": "BP Money",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://bpmoney.com.br/economia/cbs-de-113-pode-encarecer-transporte-de-cargas-e-aviacao/"
-    },
-    {
-      "id": "stf-2026-10-29-cestf-consulta-contencioso-fase2",
-      "data": "2026-10-29",
-      "titulo": "STF reabre consulta sobre propostas preliminares relativas ao contencioso judicial da reforma tributária do consumo",
-      "resumo": "O CESTF publicou a 2ª fase do Edital 05/2026: a proposta central é uma competência compartilhada entre Justiça estadual e federal, para que disputas de IBS e CBS sobre a mesma operação sejam decididas em um único processo. Instituições podiam contribuir até 16/11.",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/stf-abre-consulta-sobre-propostas-preliminares-relativas-ao-contencioso-judicial-da-reforma-tributaria-do-consumo/",
-      "adicionado_em": "2026-11-29T17:30:06-03:00",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial"
-    },
-    {
-      "id": "rfb-2026-10-29-1milhao",
-      "data": "2026-10-29",
-      "titulo": "Mais de 1 milhão de contribuintes já optaram pelo regime regular do IBS e da CBS",
-      "resumo": "Balanço da Receita Federal sobre as opções feitas no Portal do Simples Nacional para o regime regular em 2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/mais-de-1-milhao-de-contribuintes-ja-optaram-pelo-regime-regular-do-ibs-e-da-cbs"
-    },
-    {
-      "id": "rfb-2026-10-29-cooperativas",
-      "data": "2026-10-29",
-      "titulo": "Receita e CGIBS discutem ampliar até 30/11 o prazo de opção das cooperativas pelo regime específico",
-      "resumo": "Possível extensão do prazo para cooperativas aderirem ao regime específico da CBS e do IBS.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/outubro/receita-federal-e-cgibs-discutem-ampliacao-do-prazo-de-opcao-pelo-regime-especifico-da-cbs-e-do-ibs-para-as-cooperativas-ate-30-de-novembro"
-    },
-    {
-      "id": "iob-2026-10-29-tcu-cbs",
-      "data": "2026-10-29",
-      "titulo": "TCU: CBS de 11,3468% e redutor de 44,2% para compras públicas",
-      "resumo": "Cronograma até a vigência: Senado fixa por resolução até 15/12; se não deliberar, vale o cálculo do TCU a partir de 1º/01/2027.",
-      "fonte": "IOB Notícias",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://noticias.iob.com.br/?p=90385"
     }
   ]
 }
