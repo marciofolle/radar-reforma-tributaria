@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T19:05:00-03:00",
+  "atualizado_em": "2026-12-10T20:10:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -217,6 +217,21 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-10-quem-tera-aliquotas-reduzidas-2027",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T20:10:00-03:00",
+      "titulo": "Com a CBS-padrão de 10,4% em 2027, Contábeis calcula as alíquotas reduzidas: 7,28% para profissões regulamentadas e 4,16% para saúde e educação",
+      "resumo": "A partir da referência de 10,5% aprovada pelo Senado, a CBS fica em 7,28% para profissionais com redução de 30%, 4,16% nos setores com redução de 60%, 6,27% nas compras públicas e 3,12% em locação de imóveis; o redutor social do aluguel residencial é de R$ 600 mensais.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://contabeis.com.br/noticias/81696/reforma-tributaria-veja-quem-tera-aliquotas-reduzidas-em-2027"
+    },
+    {
       "id": "agencia-senado-2026-12-10-pec-ajuste-fiscal-ipi",
       "data": "2026-12-10",
       "adicionado_em": "2026-12-10T19:05:00-03:00",
@@ -260,6 +275,21 @@
         "Simples Nacional"
       ],
       "url": "https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/"
+    },
+    {
+      "id": "portaldareformatributaria-2026-12-10-pec-26-creditos-pis-cofins-cbs-ipi-is",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T15:05:00-03:00",
+      "titulo": "PEC do ajuste fiscal aprovada no Senado garante uso de créditos de PIS/Cofins contra a CBS e estende o IPI aos produtos do Seletivo",
+      "resumo": "A PEC 26/2026, aprovada por 68 a 7 e 66 a 8 e enviada à Câmara, preserva a compensação de créditos acumulados de PIS/Cofins com débitos da CBS mesmo com o gatilho da dívida acionado e mantém o IPI sobre bens do Imposto Seletivo até as alíquotas do IS vigorarem (previsto para 2/2/2027).",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs"
     },
     {
       "id": "contabeis-2026-12-10-imposto-seletivo-aliquotas-pacote-fiscal",
@@ -366,21 +396,6 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
-    },
-    {
-      "id": "portaldareformatributaria-2026-12-10-pec-26-creditos-pis-cofins-cbs-ipi-is",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T15:05:00-03:00",
-      "titulo": "PEC do ajuste fiscal aprovada no Senado garante uso de créditos de PIS/Cofins contra a CBS e estende o IPI aos produtos do Seletivo",
-      "resumo": "A PEC 26/2026, aprovada por 68 a 7 e 66 a 8 e enviada à Câmara, preserva a compensação de créditos acumulados de PIS/Cofins com débitos da CBS mesmo com o gatilho da dívida acionado e mantém o IPI sobre bens do Imposto Seletivo até as alíquotas do IS vigorarem (previsto para 2/2/2027).",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs"
     },
     {
       "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
@@ -7536,20 +7551,6 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/politica/relator-da-cbs-no-senado-diz-que-todos-foram-pegos-de-surpresa-com-aliquota-de-113/"
-    },
-    {
-      "id": "senado-2026-11-03-calculo-cbs",
-      "data": "2026-11-03",
-      "titulo": "Senado deve receber cálculo da CBS na próxima terça para definir alíquota",
-      "resumo": "O TCU envia o estudo em 10/11; a CAE elabora o projeto de resolução. Senadores pediram que o debate também considere o IBS e cobraram da Fazenda os dados usados no cálculo.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-deve-receber-calculo-da-cbs-na-proxima-terca-para-definir-aliquota"
     }
   ]
 }
