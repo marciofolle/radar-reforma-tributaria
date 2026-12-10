@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T09:54:03-03:00",
+  "atualizado_em": "2026-12-10T11:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -127,8 +127,8 @@
     {
       "data": "2026-12-31",
       "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
-      "detalhe": "Comissão mista instalada em 2/12 (presidente Eliziane Gama, relator Reginaldo Lopes); Câmara e Senado precisam votar até 31/12 para as alíquotas do IS valerem em 2027",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
+      "detalhe": "Câmara incorporou a MP ao PL 6.155/26 (ajuste fiscal), aprovado em 9/12; texto segue ao Senado. Votação precisa terminar até 31/12 para as alíquotas do IS valerem em 2027",
+      "url": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo"
     },
     {
       "data": "2027-01-01",
@@ -216,6 +216,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "camara-2026-12-10-ajuste-fiscal-incorpora-imposto-seletivo",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T11:05:00-03:00",
+      "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
+      "resumo": "O PL 6.155/26, aprovado em 9/12, absorve a MP 1.399/26: IS a partir de 2/2/2027 sobre bebidas, fumo, veículos, minério, petróleo, gás e loterias (0,5%); caminhões ficam fora, e pequenos produtores de bebidas têm redução de 10% a 40% em 2027. Texto vai ao Senado.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação",
+        "Transporte"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo"
+    },
     {
       "id": "migalhas-2026-12-10-reforma-ajuste-fiscal-2027",
       "data": "2026-12-10",
@@ -417,6 +433,21 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
+    {
+      "id": "contabeis-2026-12-08-simples-376-mil-opcoes-2027",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-10T11:05:00-03:00",
+      "titulo": "Receita aceita 57% dos pedidos de entrada no Simples para 2027; desistência do IBS/CBS por fora vai até 20/12",
+      "resumo": "Dos 657.355 pedidos de opção pelo Simples, 376.551 foram deferidos. O prazo de 20 de dezembro vale para cancelar a opção e para desistir do recolhimento de IBS e CBS pelo regime regular no 1º semestre de 2027; houve 1,09 milhão de pedidos dessa modalidade.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://contabeis.com.br/noticias/81575/receita-defere-376-mil-pedidos-de-opcao-pelo-simples-para-2027"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
@@ -7500,34 +7531,6 @@
         "Alíquotas"
       ],
       "url": "https://noticias.iob.com.br/?p=90385"
-    },
-    {
-      "id": "mundolog-2026-10-29-simples-transp",
-      "data": "2026-10-29",
-      "titulo": "Transportadoras do Simples: escolha entre modelo puro e híbrido afeta o preço do frete",
-      "resumo": "O regime do prestador define o crédito que o embarcador aproveita. O prazo de opção terminou em 30/10; o cancelamento pode ser feito de 3/11 a 20/12.",
-      "fonte": "Mundo Logística",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Simples Nacional",
-        "Créditos"
-      ],
-      "url": "https://mundologistica.com.br/noticias/transportadoras-simples-nacional-30-de-outubro-ibs-cbs"
-    },
-    {
-      "id": "senado-2026-10-28-tcu",
-      "data": "2026-10-28",
-      "titulo": "Reforma tributária: TCU calcula alíquota da CBS em 11,3% para 2027",
-      "resumo": "Cobertura oficial da sessão do TCU que aprovou a alíquota de referência e o encaminhamento ao Senado.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027"
     }
   ]
 }
