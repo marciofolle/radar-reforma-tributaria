@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T08:53:20-03:00",
+  "atualizado_em": "2026-12-10T09:54:03-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -216,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-10-reforma-ajuste-fiscal-2027",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T09:54:03-03:00",
+      "titulo": "Migalhas reúne o que muda para empresas em 2027: CBS efetiva de 10,4%, IBS de 0,1% e o pacote do ajuste fiscal",
+      "resumo": "Guia separa o que já está em lei (fim de PIS/Cofins, IBS de 0,1%, IPI zerado salvo ZFM), o que está em formalização (CBS de referência de 10,5%, efetiva de 10,4% pelo art. 347 da LC 214) e o PL 6.155/26, com Cide-Digital de 5% e CSLL de bancos a 25%.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
     {
       "id": "camara-2026-12-09-ajuste-fiscal-incorpora-mp-imposto-seletivo",
       "data": "2026-12-09",
@@ -7513,19 +7528,6 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/10/28/reforma-tributaria-tcu-calcula-aliquota-da-cbs-em-11-3-para-2027"
-    },
-    {
-      "id": "jota-2026-10-28-tcu",
-      "data": "2026-10-28",
-      "titulo": "JOTA: com CBS de 11,3%, IVA brasileiro pode chegar a 29%",
-      "resumo": "Cobertura da aprovação pelo TCU da alíquota de referência e do redutor de 44,2% para compras públicas, com avaliação de especialistas sobre o efeito na alíquota total.",
-      "fonte": "JOTA",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://jota.info/tributos/tcu-aprova-aliquota-de-referencia-de-113-para-cbs-e-redutor-de-442"
     }
   ]
 }
