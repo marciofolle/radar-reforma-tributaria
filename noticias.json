@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T17:54:15-03:00",
+  "atualizado_em": "2026-12-10T19:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -127,8 +127,8 @@
     {
       "data": "2026-12-31",
       "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
-      "detalhe": "Câmara incorporou a MP ao PL 6.155/26 (ajuste fiscal), aprovado em 9/12; texto segue ao Senado. Votação precisa terminar até 31/12 para as alíquotas do IS valerem em 2027",
-      "url": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo"
+      "detalhe": "MP incorporada ao PL 6.155/26 (ajuste fiscal): Câmara aprovou em 9/12 e Senado em 10/12 (47 a 25), com mudanças; texto volta à Câmara. Votação precisa terminar até 31/12 para as alíquotas do IS valerem em 2027",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
     },
     {
       "data": "2027-01-01",
@@ -216,6 +216,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-senado-2026-12-10-pec-ajuste-fiscal-ipi",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T19:05:00-03:00",
+      "titulo": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara",
+      "resumo": "A PEC 26/2026 passou por 68 a 7 e 66 a 8 e mantém a cobrança do IPI até o Imposto Seletivo entrar em vigor, para que janeiro de 2027 não fique sem nenhum dos dois tributos; o texto segue para a Câmara.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
+    },
+    {
+      "id": "agencia-senado-2026-12-10-pl-6155-imposto-seletivo-volta-camara",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T19:05:00-03:00",
+      "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
+      "resumo": "O Senado aprovou por 47 a 25 o PL 6.155/2026, que incorporou a MP 1.399 com as alíquotas do Imposto Seletivo de 2027 (veículos, cigarros, bebidas alcoólicas e açucaradas, apostas). Modificado, o texto retorna à Câmara antes do recesso.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+    },
     {
       "id": "contabeis-2026-12-10-calculadora-nfse-ibs-cbs",
       "data": "2026-12-10",
@@ -350,6 +381,22 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs"
+    },
+    {
+      "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-10T19:05:00-03:00",
+      "titulo": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
+      "resumo": "Fenacon resume o Decreto 13.194: optante do Simples híbrido que recebeu ressarcimento de CBS ou IBS fica no regime até o fim do ano seguinte, nota de adiantamento em até cinco dias; Sescon-SP pede 90 dias após a publicação da alíquota.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/"
     },
     {
       "id": "reformatributaria-2026-12-09-regulamento-cbs-lacunas-demarest",
@@ -7503,44 +7550,6 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-deve-receber-calculo-da-cbs-na-proxima-terca-para-definir-aliquota"
-    },
-    {
-      "id": "tagd-2026-11-03-alerta-senado",
-      "data": "2026-11-03",
-      "titulo": "Alíquota de 11,3% encontra resistência no Senado",
-      "resumo": "Eduardo Braga (MDB-AM), relator da reforma, disse que o percentual veio acima do esperado; a Frente Parlamentar do Empreendedorismo anunciou que defenderá a rejeição.",
-      "fonte": "TAGD Law",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://tagdlaw.com.br/?p=16930"
-    },
-    {
-      "id": "times-2026-11-03-is-fevereiro",
-      "data": "2026-11-03",
-      "titulo": "Imposto Seletivo começa em fevereiro; governo estuda PEC para manter IPI em janeiro",
-      "resumo": "Durigan explicou que as alíquotas foram calibradas para preservar em 2027 a carga hoje associada ao IPI nos setores alcançados.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/imposto-seletivo-deve-comecar-em-fevereiro-de-2027-governo-preve-manter-ipi-na-transicao/"
-    },
-    {
-      "id": "amdjus-2026-11-03-beneficios",
-      "data": "2026-11-03",
-      "titulo": "Fazenda quer rever benefícios fiscais da reforma em 2027 para baixar a CBS",
-      "resumo": "O ministro pretende abrir discussão com o Congresso ao longo de 2027 sobre os tratamentos favorecidos, que pressionam a alíquota de referência.",
-      "fonte": "AmdJus",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://amdjus.com.br/durigan-planeja-revisar-beneficios-fiscais-em-2027-para-reduzir-aliquota-da-cbs/"
     }
   ]
 }
