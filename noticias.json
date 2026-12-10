@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T11:55:00-03:00",
+  "atualizado_em": "2026-12-10T12:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -217,6 +217,36 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-10-imposto-seletivo-aliquotas-pacote-fiscal",
+      "data": "2026-12-10",
+      "titulo": "Pacote fiscal aprovado na Câmara traz as alíquotas do Imposto Seletivo de 2027: 66,7% mais R$ 3,50 no cigarro e 3,9% em veículos de carga",
+      "resumo": "O texto, que segue ao Senado, incorpora a MP 1.399: IS a partir de 2/2/2027 com 6,3% para automóveis, 4,2% para cerveja, 2,6% para bebidas açucaradas, alíquota zero para minério extraído em 2027 e apuração assistida pela Receita com base nas notas eletrônicas.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Alíquotas",
+        "Transporte"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
+      "adicionado_em": "2026-12-10T12:55:00-03:00"
+    },
+    {
+      "id": "contabeis-2026-12-10-cbs-decisoes-stf-meta-arrecadacao",
+      "data": "2026-12-10",
+      "titulo": "Base histórica com ICMS no PIS/Cofins pesa na CBS de 2027; IFI estimou 10,78% ao excluir o imposto do cálculo",
+      "resumo": "A Contábeis relaciona nove temas do STF que reduziram a base do PIS/Cofins e mostra que o relator usou só 2024 como ano-base e baixou o hiato de conformidade de 15,9% para 12,5%; as decisões não autorizam aplicar alíquota diferente dos 10,4% efetivos.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Judiciário"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/",
+      "adicionado_em": "2026-12-10T12:55:00-03:00"
+    },
+    {
       "id": "reformatributaria-2026-12-10-remessas-internacionais-21-dias",
       "data": "2026-12-10",
       "adicionado_em": "2026-12-10T11:55:00-03:00",
@@ -291,6 +321,20 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
+    {
+      "id": "reformatributaria-2026-12-09-credito-presumido-transporte-autonomo",
+      "data": "2026-12-09",
+      "titulo": "Frete contratado de autônomo: articulista compara o crédito presumido de IBS e CBS com o crédito integral",
+      "resumo": "Coluna no Portal da Reforma Tributária explica o crédito presumido do art. 169 da LC 214 na contratação de TAC não contribuinte ou MEI, pela fórmula do art. 253 do Decreto 12.955: com coeficiente ilustrativo de 3%, o crédito seria de 2,91% do frete.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/credito-presumido-ibs-cbs-transporte-autonomo/",
+      "adicionado_em": "2026-12-10T12:55:00-03:00"
     },
     {
       "id": "camara-2026-12-09-ajuste-fiscal-incorpora-mp-imposto-seletivo",
@@ -7493,47 +7537,6 @@
         "Simples Nacional"
       ],
       "url": "https://inventti.com.br/?p=25281"
-    },
-    {
-      "id": "fenacon-2026-11-02-cnc-cbs",
-      "data": "2026-11-02",
-      "titulo": "CNC critica CBS de 11,3% e alerta para aumento da carga",
-      "resumo": "A confederação do comércio aponta que prestadores hoje no PIS/Cofins cumulativo (3,65%) e empresas intensivas em mão de obra, cuja folha não gera crédito, são os mais expostos; pede transparência no cálculo.",
-      "fonte": "Fenacon",
-      "orgao": "CNC / Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/cnc-critica-aliquota-da-cbs-acima-das-expectativas-e-alerta-para-risco-de-aumento-da-carga-tributaria/"
-    },
-    {
-      "id": "nfe-2026-10-30-nt2026007",
-      "data": "2026-10-30",
-      "titulo": "NT 2026.007 v1.11 — Emissão de NF-e por contribuinte exclusivo do IBS/CBS",
-      "resumo": "Consolida validações para emitentes sem Inscrição Estadual, com consulta à LCC-RFB e ao CCC e autorização centralizada na SVRS. Produção a partir de 03/11/2026.",
-      "fonte": "Portal Nacional da NF-e",
-      "orgao": "Portal NF-e",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais"
-      ],
-      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
-    },
-    {
-      "id": "spedbrasil-2026-10-30-nfcom",
-      "data": "2026-10-30",
-      "titulo": "NFCom NT 2026.005: Simples Nacional passa a alimentar a apuração assistida",
-      "resumo": "Define o preenchimento de IBS e CBS na NFCom por optantes do Simples e cria evento de tributação específico para o regime.",
-      "fonte": "Portal SPED Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional"
-      ],
-      "url": "https://portalspedbrasil.com.br/forum/nfcom-nota-tecnica-2026-005-v1-00-simples-nacional-passa-a-alimentar-apuracao-assistida-do-ibs-e-da-cbs/"
     }
   ]
 }
