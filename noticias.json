@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T12:55:00-03:00",
+  "atualizado_em": "2026-12-10T14:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -321,6 +321,21 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
+    {
+      "id": "diariodotransporte-2026-12-09-cbs-105-impactos-transporte",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-10T14:05:00-03:00",
+      "titulo": "Diário do Transporte calcula efeito da CBS de 10,5% sobre passagens rodoviárias, ônibus novos e fretes",
+      "resumo": "Com a alíquota aprovada pelo Senado, ônibus intermunicipais e interestaduais (redução de 40%) passam de 6,78% para 6,30% de referência; numa passagem de R$ 200, a CBS bruta cai R$ 0,96. Cargas e fretamento seguem a regra geral de 10,5%, com créditos; transporte urbano não tem cobrança direta.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Alíquotas",
+        "CBS"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/09/senado-aprova-cbs-de-105-para-2027-abaixo-dos-113-calculados-pelo-tcu-veja-impactos-nas-passagens-empresas-de-onibus-industria-e-investimentos-em-transportes/"
     },
     {
       "id": "reformatributaria-2026-12-09-credito-presumido-transporte-autonomo",
@@ -7523,20 +7538,6 @@
         "Legislação"
       ],
       "url": "https://www.barbieriadvogados.com/?p=14956"
-    },
-    {
-      "id": "inventti-2026-11-02-cte-nt2026005",
-      "data": "2026-11-02",
-      "titulo": "CT-e NT 2026.005: regras de IBS e CBS para transportadoras do Simples Nacional",
-      "resumo": "Cria o campo tpRegimeIBSCBS e o grupo gTribSN no CT-e, CT-e OS e CT-e Simplificado. Novos campos entram em produção em 16/11/2026 e as regras de validação em 14/12/2026.",
-      "fonte": "Inventti",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais",
-        "Simples Nacional"
-      ],
-      "url": "https://inventti.com.br/?p=25281"
     }
   ]
 }
