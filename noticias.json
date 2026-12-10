@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T01:53:00-03:00",
+  "atualizado_em": "2026-12-10T03:10:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -217,6 +217,35 @@
   ],
   "itens": [
     {
+      "id": "camara-2026-12-09-ajuste-fiscal-incorpora-mp-imposto-seletivo",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-10T03:10:00-03:00",
+      "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
+      "resumo": "Sem tempo para votar a MP 1.399/2026 antes do recesso, o relator Claudio Cajado (PP-BA) incorporou ao PL 6.155/2026 o texto da medida que fixa as alíquotas do Imposto Seletivo para 2027. O projeto, que também cria a Cide-Digital de 5%, segue para o Senado.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
+    },
+    {
+      "id": "agenciabrasil-2026-12-09-senado-aprova-cbs-105-2027",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-09T23:58:00-03:00",
+      "titulo": "Agência Brasil: Senado fixa CBS de 10,5% em 2027, com carga média de 7,1% e alíquota de 2028 a recalcular",
+      "resumo": "Plenário aprovou em votação simbólica a alíquota de referência de 10,5% (TCU calculou 11,3%), após reduzir o hiato de conformidade de 15,9% para 12,5% e usar só 2024 como base. Taxa vale apenas para 2027; a de 2028 será recalculada com a arrecadação do primeiro ano.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
+    },
+    {
       "id": "migalhas-2026-12-09-pgfn-ibs-cbs-fora-base-ipi",
       "data": "2026-12-09",
       "adicionado_em": "2026-12-09T20:55:22-03:00",
@@ -373,20 +402,6 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
-    },
-    {
-      "id": "agenciabrasil-2026-12-09-senado-aprova-cbs-105-2027",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T23:58:00-03:00",
-      "titulo": "Agência Brasil: Senado fixa CBS de 10,5% em 2027, com carga média de 7,1% e alíquota de 2028 a recalcular",
-      "resumo": "Plenário aprovou em votação simbólica a alíquota de referência de 10,5% (TCU calculou 11,3%), após reduzir o hiato de conformidade de 15,9% para 12,5% e usar só 2024 como base. Taxa vale apenas para 2027; a de 2028 será recalculada com a arrecadação do primeiro ano.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
     },
     {
       "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
@@ -7511,21 +7526,6 @@
         "Alíquotas"
       ],
       "url": "https://jota.info/tributos/tcu-aprova-aliquota-de-referencia-de-113-para-cbs-e-redutor-de-442"
-    },
-    {
-      "id": "senado-2026-10-26-avanca",
-      "data": "2026-10-26",
-      "titulo": "Reforma tributária: alíquota da CBS avança nesta semana",
-      "resumo": "Explica o rito de fixação, as estimativas anteriores (CBS 9,21% e IBS 18,7%) e as travas legais de revisão em 2029 e 2035.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/10/26/reforma-tributaria-aliquota-da-cbs-avanca-nesta-semana"
     }
   ]
 }
