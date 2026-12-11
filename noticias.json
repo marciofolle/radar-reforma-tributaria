@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T19:58:00-03:00",
+  "atualizado_em": "2026-12-11T20:53:30-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -910,6 +910,20 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
+    {
+      "id": "times-brasil-2026-12-09-cbs-orcamento-2027-fazenda",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-11T20:53:30-03:00",
+      "titulo": "Fazenda diz que CBS de 10,5% não obriga a refazer o Orçamento de 2027",
+      "resumo": "Segundo o Ministério da Fazenda, a alíquota de referência abaixo dos 11,3% do TCU não exige mudar o PLOA 2027. O acordo com o relator Eduardo Braga reduziu de 15,9% para 12,5% a estimativa de queda da inadimplência e fixou redutor de 39,6% para as compras federais.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/reducao-da-cbs-nao-altera-orcamento-de-2027-diz-fazenda/"
     },
     {
       "id": "setcesp-2026-12-08-anp-tera-acesso-ao-ct-e",
@@ -7552,22 +7566,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1316363-medida-provisoria-regulamenta-o-imposto-seletivo-para-2027"
-    },
-    {
-      "id": "fenacon-2026-11-05-cnc-cbs-servicos-543",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-07T12:30:00-03:00",
-      "titulo": "CBS em 11,3% pode gerar aumento da carga do setor de serviços em até 54,3%, alerta CNC",
-      "resumo": "Segundo a CNC, a alíquota de 11,3% calculada pelo TCU pode elevar em até 54,3% a carga de segmentos de serviços do Lucro Presumido, atingindo 758.946 empresas e 3,2 milhões de empregos. A entidade pede ao Senado e ao Executivo rever as premissas do cálculo.",
-      "fonte": "Fenacon",
-      "orgao": "CNC / Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/cbs-em-113-pode-gerar-aumento-da-carga-do-setor-de-servicos-em-ate-543-alerta-cnc/"
     }
   ]
 }
