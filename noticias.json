@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T09:05:00-03:00",
+  "atualizado_em": "2026-12-11T09:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -210,6 +210,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnn-2026-12-11-camara-ajuste-fiscal-imposto-seletivo-sancao",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T09:53:00-03:00",
+      "titulo": "CNN: ajuste fiscal com as regras do Imposto Seletivo de 2027 vai à sanção após votação na Câmara",
+      "resumo": "O texto concluído na madrugada de 11/12 fixa alíquotas e regras de cobrança do Imposto Seletivo para 2027; o governo estimava, na versão original, R$ 18 bilhões de arrecadação em 2027 e R$ 76,2 bilhões entre 2027 e 2030.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-texto-do-ajuste-fiscal-que-taxa-big-techs-texto-vai-a-sancao/"
+    },
     {
       "id": "infomoney-2026-12-11-afrac-entregas-fisco-cbs",
       "data": "2026-12-11",
@@ -7542,20 +7556,6 @@
         "Legislação"
       ],
       "url": "https://conjur.com.br/2026-nov-04/deputada-protocola-pec-para-adiar-cobrancas-da-reforma-tributaria-para-2028/"
-    },
-    {
-      "id": "senado-2026-11-04-cae-debate",
-      "data": "2026-11-04",
-      "titulo": "Comissão vai debater alíquota da CBS",
-      "resumo": "Boletim da Rádio Senado sobre a audiência da CAE para discutir a alíquota de referência calculada pelo TCU.",
-      "fonte": "Rádio Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/audios/2026/11/comissao-vai-debater-aliquota-da-cbs"
     }
   ]
 }
