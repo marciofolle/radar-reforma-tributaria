@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T12:55:00-03:00",
+  "atualizado_em": "2026-12-11T13:53:37-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-camara-2026-12-11-pec-ajuste-fiscal-segundo-turno",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T13:53:37-03:00",
+      "titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno; proposta será promulgada hoje",
+      "resumo": "A PEC 26/26 passou em 2º turno por 362 a 121 e tinha promulgação marcada para as 17h de 11/12. Saíram os limites a repasses do FPE/FPM, a doações de empresas a campanhas e o trecho sobre precatórios; é a PEC que preserva o uso de créditos de PIS/Cofins contra a CBS.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje"
+    },
     {
       "id": "telesintese-2026-12-11-resolucao-senado-61-cbs",
       "data": "2026-12-11",
@@ -7542,19 +7557,6 @@
         "Legislação"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/imposto-do-pecado-destilados-terao-aliquota-de-ate-66-veja-as-taxas/"
-    },
-    {
-      "id": "exame-2026-11-05-durigan-sem-adiamento",
-      "data": "2026-11-05",
-      "titulo": "Durigan descarta adiar a reforma e mantém início em janeiro de 2027",
-      "resumo": "O ministro da Fazenda sinalizou que o governo pode flexibilizar prazos e penalidades para empresas que demonstrarem boa-fé na adaptação às novas obrigações.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo"
-      ],
-      "url": "https://exame.com/economia/reforma-tributaria-nao-sera-adiada-e-comeca-em-2027-diz-ministro-da-fazenda/"
     }
   ]
 }
