@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T23:58:00-03:00",
+  "atualizado_em": "2026-12-11T01:10:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -28,12 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-07",
-      "titulo": "NFS-e Nacional: releases 1 a 3 do leiaute da reforma entram em produção",
-      "detalhe": "Leiaute 1.02 (NT 009) com novos endpoints na Sefin Nacional e no ADN; endpoints da versão 1.01 seguem ativos na transição",
-      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
-    },
     {
       "data": "2026-12-08",
       "titulo": "Comissão mista — votação do relatório da MP 1.399/2026 (Imposto Seletivo)",
@@ -127,8 +121,8 @@
     {
       "data": "2026-12-31",
       "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
-      "detalhe": "MP incorporada ao PL 6.155/26 (ajuste fiscal): Câmara aprovou em 9/12 e Senado em 10/12 (47 a 25), com mudanças; texto volta à Câmara. Votação precisa terminar até 31/12 para as alíquotas do IS valerem em 2027",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
+      "detalhe": "O conteúdo da MP foi incorporado ao PL 6.155/2026, aprovado pela Câmara em 11/12 e enviado à sanção; a MP perde objeto se a lei for sancionada antes do recesso",
+      "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
     },
     {
       "data": "2027-01-01",
@@ -216,6 +210,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "camara-2026-12-11-pl-6155-ajuste-fiscal-imposto-seletivo-sancao",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T01:10:00-03:00",
+      "titulo": "Câmara conclui votação de projeto do ajuste fiscal que taxa big techs; texto segue para sanção",
+      "resumo": "Na madrugada de 11/12 a Câmara votou as emendas do Senado ao PL 6.155/2026, que absorveu a MP 1.399 com as alíquotas do Imposto Seletivo de 2027, e mandou o texto à sanção; só uma emenda do Senado foi aceita, a do IRRF de 5% sobre LCA e LCI.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    },
+    {
+      "id": "camara-2026-12-10-pec-ajuste-fiscal-1o-turno",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-11T01:10:00-03:00",
+      "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
+      "resumo": "Os deputados aprovaram em 1º turno a PEC 26/2026, vinda do Senado, que mantém o IPI sobre produtos do Seletivo até o IS vigorar e preserva o uso de créditos de PIS/Cofins contra a CBS; os destaques ficam para sexta-feira (11/12).",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
+    },
     {
       "id": "contabeis-2026-12-10-quem-tera-aliquotas-reduzidas-2027",
       "data": "2026-12-10",
@@ -7524,34 +7549,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/comissao-do-senado-fara-audiencia-publica-sobre-aliquota-da-cbs"
-    },
-    {
-      "id": "jornaldocomercio-2026-11-03-braga-cbs",
-      "data": "2026-11-03",
-      "titulo": "Relator no Senado considera elevada a CBS de 11,3% e fala em tributo de até 9%",
-      "resumo": "Eduardo Braga, relator da CBS na CAE, diz não estar convencido do cálculo do TCU: esperava 8% a 9%, enquanto projeções de empresas apontavam 9,5%. A alíquota deve ser fixada por resolução do Senado até 15/12.",
-      "fonte": "Jornal do Comércio",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.jornaldocomercio.com/economia/2026/11/1269092-relator-no-senado-diz-considerar-aliquota-da-cbs-elevada-e-fala-em-tributo-de-ate-9.html",
-      "adicionado_em": "2026-11-07T18:00:00-03:00"
-    },
-    {
-      "id": "mundologistica-2026-11-03-setcemg-frete-2027",
-      "data": "2026-11-03",
-      "adicionado_em": "2026-11-07T12:30:00-03:00",
-      "titulo": "Transportadoras de Minas estudam reajuste de até 40% no frete a partir de janeiro",
-      "resumo": "O Setcemg avalia reajustar o frete em 30% a 40% em janeiro, citando margem quase nula, ICMS do diesel, reoneração da folha, fim da escala 6x1 e a adaptação à reforma tributária entre os fatores de pressão sobre custos.",
-      "fonte": "Mundo Logística",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Setores"
-      ],
-      "url": "https://mundologistica.com.br/noticias/transportadoras-de-minas-estudam-reajuste-no-frete-a-partir-de-janeiro"
     }
   ]
 }
