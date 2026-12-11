@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T11:54:00-03:00",
+  "atualizado_em": "2026-12-11T12:55:00-03:00",
   "indicadores": [
     {
-      "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
+      "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
       "valor": "10,5%",
-      "nota": "CAE e Plenário aprovaram o parecer de Braga em 9/12 (votação simbólica); vale com a publicação da resolução. TCU havia calculado 11,3%",
+      "nota": "Resolução 61/2026 publicada no DOU em 11/12 e já em vigor; CBS-padrão efetiva de 10,4% em 2027. TCU havia calculado 11,3%",
       "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada"
     },
     {
       "rotulo": "Redutor CBS — compras públicas",
       "valor": "39,7%",
-      "nota": "Aprovado pelo Senado (CAE e Plenário) em 9/12; TCU havia calculado 44,2%",
+      "nota": "Fixado pela Resolução do Senado 61/2026 (DOU de 11/12); TCU havia calculado 44,2%",
       "url": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs"
     },
     {
@@ -43,7 +43,7 @@
     {
       "data": "2026-12-09",
       "titulo": "Senado (CAE e Plenário) aprova alíquota de referência da CBS de 10,5%",
-      "detalhe": "Parecer de Eduardo Braga ao PRS 76/2026 aprovado na CAE e no Plenário em votação simbólica, com redutor de 39,7% para compras públicas; resolução segue para promulgação, sem passar pela Câmara nem por sanção",
+      "detalhe": "Parecer de Eduardo Braga ao PRS 76/2026 aprovado na CAE e no Plenário em votação simbólica, com redutor de 39,7% para compras públicas; promulgado como Resolução do Senado 61/2026, publicada no DOU em 11/12",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
     },
     {
@@ -85,7 +85,7 @@
     {
       "data": "2026-12-15",
       "titulo": "DeRE — 2ª fase (eventos mensais de instituições financeiras)",
-      "detalhe": "Eventos mensais recebidos em produção beta desde 4/12 (pacote de XSD de 4/12); entrega da competência novembro até 15/12. Demais eventos passam de 1º/1 para 15/02/2027",
+      "detalhe": "Eventos mensais recebidos em produção beta desde 4/12 (pacote de XSD de 4/12); entrega da competência novembro até 15/12. Demais eventos passam de 1º/1 para 15/02/2027. Para eventos de novembro, códigos das versões 1.3.0 e 1.4.0 da Tabela 11 são aceitos até 15/12",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
     },
     {
@@ -210,6 +210,78 @@
     }
   ],
   "itens": [
+    {
+      "id": "telesintese-2026-12-11-resolucao-senado-61-cbs",
+      "data": "2026-12-11",
+      "titulo": "Resolução 61/2026 do Senado sai no Diário Oficial e oficializa CBS de referência de 10,5% para 2027",
+      "resumo": "Promulgada por Davi Alcolumbre e publicada no DOU de 11/12, a resolução já está em vigor: CBS-padrão efetiva de 10,4% em 2027 (redução de 0,1 p.p. pelo IBS) e redutor de 39,7% nas compras da administração direta, autarquias e fundações. O PLOA 2027 projeta R$ 636,8 bilhões de CBS.",
+      "fonte": "TeleSíntese",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/",
+      "adicionado_em": "2026-12-11T12:55:00-03:00"
+    },
+    {
+      "id": "contabeis-2026-12-11-cns-stf-noventena-cbs",
+      "data": "2026-12-11",
+      "titulo": "Confederação Nacional de Serviços vai ao STF para que a CBS só seja cobrada 90 dias após a resolução da alíquota",
+      "resumo": "Ação com pedido de cautelar, ajuizada em 9/12, pede distribuição por prevenção a Dias Toffoli, relator da ADI 8.053. A CNS sustenta que a noventena do art. 195, § 6º, da Constituição alcança a CBS; publicada a resolução em 11/12, o prazo empurraria a cobrança para março de 2027.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
+      "adicionado_em": "2026-12-11T12:55:00-03:00"
+    },
+    {
+      "id": "contabeis-2026-12-11-nt-008-danfse-especial",
+      "data": "2026-12-11",
+      "titulo": "Versão 1.03 da NT 008 da NFS-e cria DANFSe especial para locação, condomínios e bens móveis",
+      "resumo": "Publicada em 2/12 pelo Comitê Gestor da NFS-e, a versão traz no DANFSe padrão campos do Simples Nacional e as alíquotas e valores de IBS e CBS, e cria um modelo especial para os novos fatos geradores documentados por NFS-e, que o emissor web passa a suportar a partir de 11/12.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81714/nfs-e-nova-versao-da-nt-008-preve-danfse-especial/",
+      "adicionado_em": "2026-12-11T12:55:00-03:00"
+    },
+    {
+      "id": "reformatributaria-2026-12-11-dere-tabela-11-versoes",
+      "data": "2026-12-11",
+      "titulo": "DeRE aceita códigos das versões 1.3.0 e 1.4.0 da Tabela 11 até 15/12 para eventos de novembro",
+      "resumo": "Desde 10/12 os ambientes da DeRE recebem os códigos da versão 1.4.0; quem migrar deve enviar novo Plano Geral de Contas (D-1011) antes dos eventos mensais e não misturar versões, porque 15 códigos foram reaproveitados. Dos 759 códigos anteriores, 87 exigem revisão.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/dere-passa-a-aceitar-codigos-de-tributacao-das-versoes-1-3-0-e-1-4-0-da-tabela-11/",
+      "adicionado_em": "2026-12-11T12:55:00-03:00"
+    },
+    {
+      "id": "contabeis-2026-12-11-lc-241-anp-nfe-cte",
+      "data": "2026-12-11",
+      "titulo": "LC 241/2026 condiciona autorizações da ANP ao acesso a NF-e, NFC-e e CT-e dos agentes regulados",
+      "resumo": "Publicada no DOU de 8/12, a lei exige autorização permanente de acesso aos documentos fiscais, inclusive dados sob gestão do CGIBS, para novas outorgas e para quem já opera; regulamentos saem em até 180 dias e a consulta pública 29/2026 da ANP vai até 17/01/2027.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Transporte",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81720/anp-tera-acesso-a-notas-fiscais-de-empresas-reguladas/",
+      "adicionado_em": "2026-12-11T12:55:00-03:00"
+    },
     {
       "id": "fenacon-2026-12-11-estudo-cbs-953",
       "data": "2026-12-11",
@@ -7483,79 +7555,6 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/economia/reforma-tributaria-nao-sera-adiada-e-comeca-em-2027-diz-ministro-da-fazenda/"
-    },
-    {
-      "id": "omie-2026-11-05-simples-cancelamento",
-      "data": "2026-11-05",
-      "titulo": "Simples Nacional: aberta a janela para cancelar a opção pelo regime regular do IBS/CBS",
-      "resumo": "De 3/11 a 20/12/2026, optantes podem desistir do modelo híbrido e voltar a recolher IBS e CBS no DAS. O cancelamento é irretratável; o MEI não tem essa opção.",
-      "fonte": "Omie",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.omie.com.br/blog/modelo-hibrido-ibs-cbs-simples-nacional-reversao/"
-    },
-    {
-      "id": "centralvarejo-2026-11-05-zfm",
-      "data": "2026-11-05",
-      "titulo": "Fiesp recorre ao TRF1 contra créditos presumidos da Zona Franca de Manaus",
-      "resumo": "A federação tenta reverter a extinção, sem julgamento de mérito, da ação civil pública que questiona os créditos presumidos de IBS e CBS concedidos às indústrias de Manaus.",
-      "fonte": "Central do Varejo",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://centraldovarejo.com.br/fiesp-recorre-ao-trf1-e-zona-franca-de-manaus-volta-ao-centro-da-reforma-tributaria/"
-    },
-    {
-      "id": "mundologistica-2026-11-04-piso-minimo-frete-reforma",
-      "data": "2026-11-04",
-      "adicionado_em": "2026-11-08T12:00:00-03:00",
-      "titulo": "Piso mínimo de frete sob pressão da CBS em 2027",
-      "resumo": "Artigo do CEO da Rumo Brasil diz que o piso mínimo de frete ignora custos de conformidade fiscal e cita estudo que projeta alta média de 414% na carga tributária de transportadoras do agro com a CBS.",
-      "fonte": "Mundo Logística",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://mundologistica.com.br/artigos/piso-minimo-de-frete-os-desafios-que-a-reforma-tributaria-traz-para-2027"
-    },
-    {
-      "id": "migalhas-2026-11-04-oab-adiamento-2028",
-      "data": "2026-11-04",
-      "titulo": "OAB e as 27 seccionais pedem adiar para 2028 as etapas de 2027 da reforma",
-      "resumo": "Em manifesto, o Conselho Federal e as seccionais da OAB pedem que a troca de PIS/Cofins pela CBS e a criação do Imposto Seletivo passem para 1º/1/2028, alegando incertezas regulatórias, operacionais e econômicas.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/467893/oab-pede-adiamento-da-reforma-tributaria-para-2028",
-      "adicionado_em": "2026-11-07T18:00:00-03:00"
-    },
-    {
-      "id": "setcesp-2026-11-04-cte-adiado",
-      "data": "2026-11-04",
-      "titulo": "CT-e adaptado à Reforma Tributária é adiado",
-      "resumo": "A Nota Técnica 2026.004 v1.01 do CT-e, que entraria em vigor em 16/11/2026, foi prorrogada para 14/12/2026, segundo o Setcesp.",
-      "fonte": "Setcesp",
-      "orgao": "Setcesp",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais"
-      ],
-      "url": "http://setcesp.org.br/noticias/ct-e-adaptado-a-reforma-tributaria-e-adiado/",
-      "adicionado_em": "2026-11-07T18:00:00-03:00"
     }
   ]
 }
