@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T18:54:00-03:00",
+  "atualizado_em": "2026-12-11T19:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-senado-2026-12-11-congresso-promulga-emenda-do-ajuste",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T19:58:00-03:00",
+      "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
+      "resumo": "Promulgada a Emenda Constitucional 143/2026 (PEC 26/2026). O texto mantém a cobrança do IPI até a entrada em vigor do Imposto Seletivo, prevê corte de 20% em benefícios tributários não constitucionais se a dívida crescer e manda a União instituir Cide sobre serviços digitais de grandes empresas.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+    },
     {
       "id": "receita-2026-12-11-ambiente-beta-cbs-fechado-14-12",
       "data": "2026-12-11",
@@ -895,6 +910,21 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
+    },
+    {
+      "id": "setcesp-2026-12-08-anp-tera-acesso-ao-ct-e",
+      "data": "2026-12-08",
+      "adicionado_em": "2026-12-11T19:58:00-03:00",
+      "titulo": "ANP terá acesso ao CT-e",
+      "resumo": "Pela LC 241/2026, empresas reguladas pela ANP devem dar acesso permanente a NF-e, NFC-e e CT-e, inclusive dados de CBS e IBS, com regulamentação em até 180 dias. A assessoria do SETCESP observa que o Ato Conjunto 10/2026, que posterga o recolhimento, vale para importadores no RTS e não alcança o TRC.",
+      "fonte": "SETCESP",
+      "orgao": "Sindicato das Empresas de Transporte de Carga de São Paulo e Região",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais"
+      ],
+      "url": "http://setcesp.org.br/noticias/legislacao/anp-tera-acesso-ao-ct-e/"
     },
     {
       "id": "cgibs-2026-12-08-ato-conjunto-10-remessas-rts",
@@ -7538,34 +7568,6 @@
         "Setores"
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/cbs-em-113-pode-gerar-aumento-da-carga-do-setor-de-servicos-em-ate-543-alerta-cnc/"
-    },
-    {
-      "id": "reformatributaria-2026-11-05-pec-22-ipi-imposto-seletivo",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-06T21:44:56-03:00",
-      "titulo": "Governo envia PEC 22/2026 para manter o IPI até o início do Imposto Seletivo",
-      "resumo": "A PEC 22/2026, enviada em 4/11, mantém o IPI sobre cigarros e bebidas alcoólicas até o Imposto Seletivo valer, em 2/2/2027 pela MP 1.399/2026. Sem aprovação neste ano, haveria lacuna de tributação extrafiscal e risco de estoques antecipados.",
-      "fonte": "Portal Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/impostoseletivo/lula-envia-pec-para-manter-ipi-nos-produtos-do-imposto-seletivo-no-inicio-de-2027/"
-    },
-    {
-      "id": "brasil247-2026-11-05-cni-revisao-aliquota-cbs",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-06T14:50:35-03:00",
-      "titulo": "CNI pede ao Senado que revise a CBS de 11,3%",
-      "resumo": "A CNI questiona a base de 2012–2021 usada pelo TCU, que ignora o ganho de arrecadação após a exclusão do ICMS/ISS da base do PIS/Cofins, e pede ao Senado, que decide até 15/12, uma alíquota menor para 2027.",
-      "fonte": "brasil247.com",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.brasil247.com/economia/ni-pede-ao-senado-revisao-da-aliquota-de-113-da-cbs-por-risco-de-maior-carga-tributaria/"
     }
   ]
 }
