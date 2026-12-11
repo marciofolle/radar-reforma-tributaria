@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T21:05:00-03:00",
+  "atualizado_em": "2026-12-10T22:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -396,6 +396,21 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
+    {
+      "id": "infomoney-2026-12-10-pec-fiscal-senado-ponto-a-ponto",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T22:05:00-03:00",
+      "titulo": "InfoMoney explica a PEC fiscal do Senado: créditos de PIS/Cofins seguem valendo contra a CBS mesmo com o gatilho da dívida acionado",
+      "resumo": "Aprovada por 68 a 7 e 66 a 8, a PEC impede compensar contribuições previdenciárias e CSLL com créditos de outros tributos quando o gatilho for acionado, exceto PIS/Cofins usados na CBS, e mantém o IPI sobre produtos do Seletivo até as alíquotas do IS vigorarem. Texto vai à Câmara.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.infomoney.com.br/politica/da-trava-de-gastos-a-emendas-entenda-ponto-a-ponto-a-pec-fiscal-aprovada-no-senado/"
     },
     {
       "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
@@ -7537,20 +7552,6 @@
         "Setores"
       ],
       "url": "https://mundologistica.com.br/noticias/transportadoras-de-minas-estudam-reajuste-no-frete-a-partir-de-janeiro"
-    },
-    {
-      "id": "infomoney-2026-11-03-relator-cbs-surpresa",
-      "data": "2026-11-03",
-      "adicionado_em": "2026-11-06T18:45:33-03:00",
-      "titulo": "Relator da CBS no Senado diz que todos foram pegos de surpresa com alíquota de 11,3%",
-      "resumo": "Eduardo Braga, relator no Senado, afirmou que o cálculo do TCU (11,3468%) surpreendeu os parlamentares, acima dos 8,8% projetados pela Fazenda em 2024 e dos 9,21% estimados em julho. Sem resolução até 15/12, vale o valor do TCU.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.infomoney.com.br/politica/relator-da-cbs-no-senado-diz-que-todos-foram-pegos-de-surpresa-com-aliquota-de-113/"
     }
   ]
 }
