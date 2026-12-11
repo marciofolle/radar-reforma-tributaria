@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T01:10:00-03:00",
+  "atualizado_em": "2026-12-11T02:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -436,6 +436,22 @@
         "Legislação"
       ],
       "url": "https://www.infomoney.com.br/politica/da-trava-de-gastos-a-emendas-entenda-ponto-a-ponto-a-pec-fiscal-aprovada-no-senado/"
+    },
+    {
+      "id": "stf-2026-12-10-adi-8060-profissionais-beleza",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-11T02:05:00-03:00",
+      "titulo": "Profissionais de beleza pedem no STF redução de impostos para serviços de saúde",
+      "resumo": "Na ADI 8060, distribuída ao ministro Dias Toffoli, o Conselho Nacional dos Profissionais de Beleza pede que estética, acupuntura, massoterapia e outras terapias complementares tenham a redução de 60% do IBS e da CBS que a LC 214/2025 deu a serviços de saúde.",
+      "fonte": "STF",
+      "orgao": "Supremo Tribunal Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/"
     },
     {
       "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
@@ -7536,19 +7552,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://massa.com.br/servicos-informacoes-uteis/receita-federal-nova-obrigacao-15-novembro-2026"
-    },
-    {
-      "id": "rtcom-2026-11-04-cae-audiencia",
-      "data": "2026-11-04",
-      "titulo": "CAE aprova audiência pública sobre a alíquota da CBS",
-      "resumo": "A pedido do senador Izalci Lucas, a comissão vai ouvir o presidente do TCU, o secretário da Receita Federal e o presidente do Comitê Gestor do IBS antes de elaborar a resolução; relator é Eduardo Braga.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/comissao-do-senado-fara-audiencia-publica-sobre-aliquota-da-cbs"
     }
   ]
 }
