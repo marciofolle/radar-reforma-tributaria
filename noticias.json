@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T16:53:22-03:00",
+  "atualizado_em": "2026-12-11T17:53:45-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -354,6 +354,22 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    },
+    {
+      "id": "receita-2026-12-11-novas-apis-apuracao-cbs-darf",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T17:53:45-03:00",
+      "titulo": "Liberadas novas APIs para Apuração de CBS",
+      "resumo": "A Receita liberou, nos ambientes de produção restrita e beta, APIs de consulta de débitos, créditos, pagamentos e recolhimentos como adquirente, e duas novas para emitir DARF de pagamento pelo contribuinte (PCONT) e de recolhimento pelo adquirente (RAD); o leiaute de entrada para gerar o DARF mudou.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Split payment"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs"
     },
     {
       "id": "conjur-2026-12-10-cbs-tese-do-seculo",
@@ -7543,20 +7559,6 @@
         "Legislação"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
-    },
-    {
-      "id": "cnn-2026-11-05-mp1399",
-      "data": "2026-11-05",
-      "titulo": "MP 1.399/2026: cigarros a 66,7%, destilados a 24% e cerveja a 4,2%",
-      "resumo": "Publicada em edição extra do DOU na noite de 4/11, a MP converte a carga atual de IPI em alíquotas do Seletivo. Bebidas açucaradas pagam 2,6%, vinhos 8% e cigarros têm parcela fixa adicional de R$ 3,50; a cobrança começa em fevereiro de 2027.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/imposto-do-pecado-destilados-terao-aliquota-de-ate-66-veja-as-taxas/"
     }
   ]
 }
