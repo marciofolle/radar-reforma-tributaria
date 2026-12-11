@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T04:54:00-03:00",
+  "atualizado_em": "2026-12-11T06:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -211,6 +211,20 @@
   ],
   "itens": [
     {
+      "id": "infomoney-2026-12-11-afrac-entregas-fisco-cbs",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T06:05:00-03:00",
+      "titulo": "Afrac aponta que só 2 de 40 entregas técnicas do Fisco para a CBS estavam concluídas em 4/12",
+      "resumo": "Levantamento da associação de automação comercial citado pelo InfoMoney conta 32 entregas pendentes e 6 parciais; a entidade, que reúne mais de 350 empresas, alerta para risco ao faturamento e aos preços e pede que os testes sejam concluídos em 2027 antes da cobrança.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.infomoney.com.br/minhas-financas/cerca-de-95-das-entregas-do-fisco-estao-incompletas-alerta-setor-de-tecnologia/"
+    },
+    {
       "id": "camara-2026-12-11-pl-6155-ajuste-fiscal-imposto-seletivo-sancao",
       "data": "2026-12-11",
       "adicionado_em": "2026-12-11T01:10:00-03:00",
@@ -240,6 +254,22 @@
       "url": "https://www.reformatributaria.com/tax-capital/empresas-ja-renegociam-contratos-com-a-entrada-da-cbs/"
     },
     {
+      "id": "stf-2026-12-10-adi-8060-profissionais-beleza",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-11T02:05:00-03:00",
+      "titulo": "Profissionais de beleza pedem no STF redução de impostos para serviços de saúde",
+      "resumo": "Na ADI 8060, distribuída ao ministro Dias Toffoli, o Conselho Nacional dos Profissionais de Beleza pede que estética, acupuntura, massoterapia e outras terapias complementares tenham a redução de 60% do IBS e da CBS que a LC 214/2025 deu a serviços de saúde.",
+      "fonte": "STF",
+      "orgao": "Supremo Tribunal Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/"
+    },
+    {
       "id": "camara-2026-12-10-pec-ajuste-fiscal-1o-turno",
       "data": "2026-12-10",
       "adicionado_em": "2026-12-11T01:10:00-03:00",
@@ -254,6 +284,21 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
+    },
+    {
+      "id": "infomoney-2026-12-10-pec-fiscal-senado-ponto-a-ponto",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-10T22:05:00-03:00",
+      "titulo": "InfoMoney explica a PEC fiscal do Senado: créditos de PIS/Cofins seguem valendo contra a CBS mesmo com o gatilho da dívida acionado",
+      "resumo": "Aprovada por 68 a 7 e 66 a 8, a PEC impede compensar contribuições previdenciárias e CSLL com créditos de outros tributos quando o gatilho for acionado, exceto PIS/Cofins usados na CBS, e mantém o IPI sobre produtos do Seletivo até as alíquotas do IS vigorarem. Texto vai à Câmara.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.infomoney.com.br/politica/da-trava-de-gastos-a-emendas-entenda-ponto-a-ponto-a-pec-fiscal-aprovada-no-senado/"
     },
     {
       "id": "contabeis-2026-12-10-quem-tera-aliquotas-reduzidas-2027",
@@ -435,37 +480,6 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
-    },
-    {
-      "id": "infomoney-2026-12-10-pec-fiscal-senado-ponto-a-ponto",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T22:05:00-03:00",
-      "titulo": "InfoMoney explica a PEC fiscal do Senado: créditos de PIS/Cofins seguem valendo contra a CBS mesmo com o gatilho da dívida acionado",
-      "resumo": "Aprovada por 68 a 7 e 66 a 8, a PEC impede compensar contribuições previdenciárias e CSLL com créditos de outros tributos quando o gatilho for acionado, exceto PIS/Cofins usados na CBS, e mantém o IPI sobre produtos do Seletivo até as alíquotas do IS vigorarem. Texto vai à Câmara.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.infomoney.com.br/politica/da-trava-de-gastos-a-emendas-entenda-ponto-a-ponto-a-pec-fiscal-aprovada-no-senado/"
-    },
-    {
-      "id": "stf-2026-12-10-adi-8060-profissionais-beleza",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-11T02:05:00-03:00",
-      "titulo": "Profissionais de beleza pedem no STF redução de impostos para serviços de saúde",
-      "resumo": "Na ADI 8060, distribuída ao ministro Dias Toffoli, o Conselho Nacional dos Profissionais de Beleza pede que estética, acupuntura, massoterapia e outras terapias complementares tenham a redução de 60% do IBS e da CBS que a LC 214/2025 deu a serviços de saúde.",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Judiciário",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/"
     },
     {
       "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
@@ -7542,18 +7556,6 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/audios/2026/11/comissao-vai-debater-aliquota-da-cbs"
-    },
-    {
-      "id": "contabeis-2026-11-04-adiamento-2028",
-      "data": "2026-11-04",
-      "titulo": "Entidades tributárias pedem adiar a cobrança da CBS para 2028",
-      "resumo": "Carta aberta cita indefinição da alíquota e pouco tempo para adaptar sistemas. O pedido não altera o calendário legal: CBS cheia e extinção de PIS/Cofins seguem previstas para 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80576/reforma-tributaria-entidades-pedem-adiamento-da-cbs-para-2028/"
     }
   ]
 }
