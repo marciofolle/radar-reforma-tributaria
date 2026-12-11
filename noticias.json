@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T09:53:00-03:00",
+  "atualizado_em": "2026-12-11T10:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -211,6 +211,21 @@
   ],
   "itens": [
     {
+      "id": "fenacon-2026-12-11-estudo-cbs-953",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-11T10:54:00-03:00",
+      "titulo": "Estudo aponta que a alíquota da CBS pode ser de 9,53% sem perda de arrecadação",
+      "resumo": "Levantamento do IBPT com a PriceTax, sobre mais de 50 milhões de notas emitidas de 2023 a novembro de 2026, chega a 9,53%, abaixo dos 10,5% aprovados pelo Senado. Os maiores ajustes vêm de um hiato de conformidade menor (-0,67 p.p.) e da retirada do ICMS da base histórica do PIS/Cofins (-0,50 p.p.).",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/estudo-aponta-que-a-aliquota-da-cbs-pode-ser-de-953-sem-perda-de-arrecadacao/"
+    },
+    {
       "id": "cnn-2026-12-11-camara-ajuste-fiscal-imposto-seletivo-sancao",
       "data": "2026-12-11",
       "adicionado_em": "2026-12-11T09:53:00-03:00",
@@ -252,6 +267,21 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    },
+    {
+      "id": "conjur-2026-12-10-cbs-tese-do-seculo",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-11T10:54:00-03:00",
+      "titulo": "ConJur: CBS de 10,5% ainda carrega o efeito da exclusão do ICMS da base do PIS/Cofins, dizem tributaristas",
+      "resumo": "A calibragem usa a receita média de PIS/Cofins de 2012 a 2021 (4,986% do PIB) sem expurgar valores que o STF declarou indevidos; a arrecadação líquida recente gira em 4,3% a 4,4% do PIB. Especialistas defendem ajustar a série de referência na LC 214/2025.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Judiciário"
+      ],
+      "url": "https://conjur.com.br/2026-dez-10/com-cbs-definida-senado-mantem-distorcao-bilionaria-da-tese-do-seculo/"
     },
     {
       "id": "reformatributaria-2026-12-10-empresas-renegociam-contratos-cbs",
@@ -7526,36 +7556,6 @@
       ],
       "url": "http://setcesp.org.br/noticias/ct-e-adaptado-a-reforma-tributaria-e-adiado/",
       "adicionado_em": "2026-11-07T18:00:00-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-11-04-liminar-roit-ibs-cbs-iss",
-      "data": "2026-11-04",
-      "adicionado_em": "2026-11-07T16:45:58-03:00",
-      "titulo": "Justiça de SP concede liminar à ROIT para excluir IBS e CBS do cálculo do ISS a partir de 2027",
-      "resumo": "Em 3/11, a Justiça paulista deferiu liminar que retira IBS e CBS da base do ISS desde 2027 e impede o município de autuar ou multar a empresa. A juíza citou precedente do STF sobre PIS/Cofins; o mérito sai na sentença.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/justica/justica-de-sp-concede-liminar-a-roit-para-excluir-ibs-e-cbs-do-calculo-do-iss-a-partir-de-2027"
-    },
-    {
-      "id": "conjur-2026-11-04-pec-any-ortiz-2028",
-      "data": "2026-11-04",
-      "adicionado_em": "2026-11-07T12:00:00-03:00",
-      "titulo": "Deputada protocola PEC para adiar cobranças da reforma para 2028",
-      "resumo": "Any Ortiz (PP-RS) apresentou PEC que estende a adaptação até 2027 e adia para 2028 a cobrança definitiva de CBS e Imposto Seletivo; precisa de 171 assinaturas para tramitar.",
-      "fonte": "Conjur",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://conjur.com.br/2026-nov-04/deputada-protocola-pec-para-adiar-cobrancas-da-reforma-tributaria-para-2028/"
     }
   ]
 }
