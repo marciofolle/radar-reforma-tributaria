@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T02:54:09-03:00",
+  "atualizado_em": "2026-12-11T04:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (aprovada pelo Senado)",
@@ -224,6 +224,20 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    },
+    {
+      "id": "reformatributaria-2026-12-10-empresas-renegociam-contratos-cbs",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-11T04:05:00-03:00",
+      "titulo": "Com o crédito da CBS atrelado ao pagamento do fornecedor, empresas já revisam contratos de 2027 em diante",
+      "resumo": "Segundo diretora da ROIT ouvida pelo Portal da Reforma, empresas incluem preço, prazo e multa por falta de recolhimento nos contratos com fornecedores; uma empresa de segurança de SP com receita de R$ 1 bilhão estima renegociação de R$ 80 milhões entre 2027 e 2032.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/tax-capital/empresas-ja-renegociam-contratos-com-a-entrada-da-cbs/"
     },
     {
       "id": "camara-2026-12-10-pec-ajuste-fiscal-1o-turno",
@@ -7540,18 +7554,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/80576/reforma-tributaria-entidades-pedem-adiamento-da-cbs-para-2028/"
-    },
-    {
-      "id": "massa-2026-11-04-dere",
-      "data": "2026-11-04",
-      "titulo": "DeRE entra na 2ª fase em 15 de novembro",
-      "resumo": "Contribuintes sujeitos a regimes específicos passam a enviar informações periódicas na Declaração de Regimes Específicos; a 1ª fase (eventos de tabela) começou em 1º/10.",
-      "fonte": "Massa News",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://massa.com.br/servicos-informacoes-uteis/receita-federal-nova-obrigacao-15-novembro-2026"
     }
   ]
 }
