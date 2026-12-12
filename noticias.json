@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-12T07:53:42-03:00",
+  "atualizado_em": "2026-12-12T08:54:11-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -394,6 +394,20 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    },
+    {
+      "id": "migalhas-2026-12-11-imobiliario-ibs-cbs-planejamento",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-12T08:54:11-03:00",
+      "titulo": "Migalhas: alíquota reduzida do IBS e da CBS não garante carga menor a incorporadoras, e tributo deve entrar no estudo do empreendimento",
+      "resumo": "Tributarista e economista argumentam que, no regime regular, o imposto do setor imobiliário depende de preço, deduções, créditos e documentação de custos; por isso preço, margem e TIR precisam ser recalculados, com a análise tributária integrada ao comitê de investimentos desde a compra do terreno.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario"
     },
     {
       "id": "conjur-2026-12-10-cbs-tese-do-seculo",
@@ -7538,22 +7552,6 @@
       ],
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria",
       "adicionado_em": "2026-11-07T18:00:00-03:00"
-    },
-    {
-      "id": "camara-2026-11-05-mp-1399-imposto-seletivo",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-07T17:00:00-03:00",
-      "titulo": "Medida provisória regulamenta o Imposto Seletivo para 2027",
-      "resumo": "A MP 1.399/2026 fixa as alíquotas do Imposto Seletivo, que passa a valer em 2 de fevereiro de 2027 e substitui parte do IPI. Segundo o governo, a carga atual é mantida em 2027, com aumentos a partir de 2028.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1316363-medida-provisoria-regulamenta-o-imposto-seletivo-para-2027"
     }
   ]
 }
