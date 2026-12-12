@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-12T13:53:00-03:00",
+  "atualizado_em": "2026-12-12T14:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -708,6 +708,20 @@
         "Créditos"
       ],
       "url": "https://investnews.com.br/economia/simples-hibrido-cancelamento-ate-20-de-dez/"
+    },
+    {
+      "id": "conjur-2026-12-09-ibs-cbs-agronegocio-credito",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-12T14:58:00-03:00",
+      "titulo": "ConJur: no agronegócio, o peso do IBS e da CBS dependerá mais da fluidez do crédito que da alíquota",
+      "resumo": "Artigo de procuradora do DF argumenta que, para o agro, a questão central do IVA dual passa a ser a mecânica de créditos: onde o crédito não circula, o tributo vira custo cumulativo e recai sobre quem tem menor poder de repasse, em geral o pequeno produtor.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos"
+      ],
+      "url": "https://conjur.com.br/2026-dez-09/adubado-ou-ressecado-o-ibs-e-a-cbs-no-agronegocio/"
     },
     {
       "id": "times-brasil-2026-12-09-cbs-orcamento-2027-fazenda",
@@ -7538,20 +7552,6 @@
         "Setores"
       ],
       "url": "https://diariodotransporte.com.br/2026/11/05/reforma-tributaria-entidades-querem-adiar-novo-imposto-para-2028-veja-impactos-para-empresas-de-onibus-fabricantes-industria-ferroviaria-trabalhadores-e-passageiros/"
-    },
-    {
-      "id": "contabeis-2026-11-05-cni-questiona-cbs",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-09T08:45:32-03:00",
-      "titulo": "CNI contesta CBS de 11,3% e pede revisão do cálculo ao Senado",
-      "resumo": "A CNI questiona a média de arrecadação de 2012 a 2021 usada pelo TCU e pede que o Senado revise os critérios e estenda o período de testes da CBS por todo 2027; sem resolução até 15/12, vale o cálculo do TCU.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80614/cni-questiona-cbs-de-11-3-e-pede-revisao-ao-senado/"
     }
   ]
 }
