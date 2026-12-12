@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-12T11:55:00-03:00",
+  "atualizado_em": "2026-12-12T13:20:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -694,6 +694,20 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
+    {
+      "id": "investnews-2026-12-10-simples-hibrido-cancelamento-20-dez",
+      "data": "2026-12-10",
+      "adicionado_em": "2026-12-12T13:20:00-03:00",
+      "titulo": "InvestNews: Simples híbrido pode ser cancelado até domingo, 20/12, e Fiesp calcula alta de 6,2% no preço ao consumidor final",
+      "resumo": "Desistência do regime regular de IBS/CBS no Simples é irretratável e vai até 20/12, sem prorrogação para segunda-feira. Simulação da Fiesp: produto de R$ 100 sai a R$ 107,72 no híbrido, ante R$ 101,46 no Simples tradicional, mas fica mais barato para comprador que usa os créditos.",
+      "fonte": "InvestNews",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Créditos"
+      ],
+      "url": "https://investnews.com.br/economia/simples-hibrido-cancelamento-ate-20-de-dez/"
     },
     {
       "id": "times-brasil-2026-12-09-cbs-orcamento-2027-fazenda",
@@ -7538,20 +7552,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/80614/cni-questiona-cbs-de-11-3-e-pede-revisao-ao-senado/"
-    },
-    {
-      "id": "reformatributaria-2026-11-05-minuta-pec-adiamento",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-09T08:45:32-03:00",
-      "titulo": "Minuta de PEC que adia a reforma ainda não foi protocolada e tem baixa chance de aprovação",
-      "resumo": "Texto que adiaria a CBS para 2028 circula sem protocolo na Câmara e precisaria de 171 assinaturas e 308 votos em dois turnos; governo e líderes não apoiam, e a CBS segue prevista para 1º/01/2027.",
-      "fonte": "Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/minuta-de-pec-que-adia-reforma-nao-esta-protocolada-e-tem-baixa-chance-de-aprovacao/"
     }
   ]
 }
