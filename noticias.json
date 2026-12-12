@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T23:53:46-03:00",
+  "atualizado_em": "2026-12-12T00:54:07-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,18 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-08",
-      "titulo": "Comissão mista — votação do relatório da MP 1.399/2026 (Imposto Seletivo)",
-      "detalhe": "Relator Reginaldo Lopes não deve alterar a MP salvo pedido da Fazenda; 179 emendas. MP tranca a pauta em 19/12 e o recesso começa em 23/12",
-      "url": "https://eixos.com.br/politica/congresso/relator-nao-deve-mudar-mp-que-zera-imposto-seletivo-do-petroleo-em-2027/"
-    },
-    {
-      "data": "2026-12-08",
-      "titulo": "Câmara (CFT) — audiência sobre a implementação da reforma do consumo",
-      "detalhe": "Comissão de Finanças e Tributação debate às 14h, no Plenário 4, prazos de adaptação, regulamentação pendente, alíquotas e o impacto da CBS de 2027 no Simples Nacional",
-      "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo"
-    },
     {
       "data": "2026-12-09",
       "titulo": "Senado (CAE e Plenário) aprova alíquota de referência da CBS de 10,5%",
