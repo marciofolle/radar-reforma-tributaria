@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-12T16:54:08-03:00",
+  "atualizado_em": "2026-12-12T17:53:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -708,6 +708,20 @@
         "Créditos"
       ],
       "url": "https://investnews.com.br/economia/simples-hibrido-cancelamento-ate-20-de-dez/"
+    },
+    {
+      "id": "timesbrasil-2026-12-09-cns-adi-stf-noventena-cbs",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-12T17:53:33-03:00",
+      "titulo": "Times Brasil: CNS protocola ADI no STF horas após o Senado fixar a CBS e pede noventena antes da cobrança",
+      "resumo": "A Confederação Nacional de Serviços ajuizou ação com pedido de cautelar contra trechos da EC 132 e da LC 214 para que a CBS só seja exigida 90 dias após a norma que a fixa, e pediu distribuição a Dias Toffoli, relator da ADI 8.053.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/cns-aciona-stf-contra-cobranca-da-cbs-em-janeiro/"
     },
     {
       "id": "conjur-2026-12-09-ibs-cbs-agronegocio-credito",
@@ -7537,21 +7551,6 @@
         "Setores"
       ],
       "url": "https://www.mixvale.com.br/2026/11/06/aluguel-de-imoveis-com-ibs-e-cbs-aliquotas-de-teste-em-2026-e/"
-    },
-    {
-      "id": "diariodotransporte-2026-11-05-adiar-cbs-2028-transporte",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-10T11:45:43-03:00",
-      "titulo": "Reforma tributária: entidades querem adiar novo imposto para 2028; impactos para empresas de ônibus, fabricantes e passageiros",
-      "resumo": "Entidades jurídicas e empresariais defendem começar a CBS em 2028, mantendo 2027 como teste. A matéria lembra que ônibus urbano é isento de IBS/CBS, o intermunicipal e interestadual tem redução de 40% e a ANTT propõe recompor até 60% do impacto em pedágios federais.",
-      "fonte": "Diário do Transporte",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Transporte",
-        "Setores"
-      ],
-      "url": "https://diariodotransporte.com.br/2026/11/05/reforma-tributaria-entidades-querem-adiar-novo-imposto-para-2028-veja-impactos-para-empresas-de-onibus-fabricantes-industria-ferroviaria-trabalhadores-e-passageiros/"
     }
   ]
 }
