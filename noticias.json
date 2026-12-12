@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-12T10:53:51-03:00",
+  "atualizado_em": "2026-12-12T11:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -205,6 +205,49 @@
   ],
   "itens": [
     {
+      "id": "conjur-2026-12-12-competencia-judicial-cbs-ibs-indefinida",
+      "data": "2026-12-12",
+      "adicionado_em": "2026-12-12T11:55:00-03:00",
+      "titulo": "ConJur: a um mês da CBS, ainda não se sabe qual Justiça julgará as disputas de IBS e CBS",
+      "resumo": "Pela regra atual, a Justiça Federal julga a CBS e a estadual o IBS. Estão em debate o litigante único por valor do crédito, a competência compartilhada sugerida pelo grupo do CESTF e a jurisdição mista digital do CNJ; o ideal seria decidir até 2029.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/"
+    },
+    {
+      "id": "contabeis-2026-12-11-cnpj-tecnico-autonomos-inss-irrf",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-12T11:55:00-03:00",
+      "titulo": "CNPJ técnico obrigatório em 2027 não muda INSS nem IRRF de autônomos contribuintes de IBS e CBS",
+      "resumo": "Inscrição pelo aplicativo PFAE, aberta desde 30/11, passa a ser obrigatória em 1º/1/2027 para pessoas físicas contribuintes (art. 105, § 4º-A, do Decreto 12.955/2026). INSS de 11% e IRRF pela tabela progressiva continuam; nanoempreendedor fica dispensado até 2028.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://contabeis.com.br/artigos/81711/cnpj-tecnico-inss-e-irrf-continuam-para-autonomos"
+    },
+    {
+      "id": "migalhas-2026-12-11-imobiliario-ibs-cbs-planejamento",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-12T08:54:11-03:00",
+      "titulo": "Migalhas: alíquota reduzida do IBS e da CBS não garante carga menor a incorporadoras, e tributo deve entrar no estudo do empreendimento",
+      "resumo": "Tributarista e economista argumentam que, no regime regular, o imposto do setor imobiliário depende de preço, deduções, créditos e documentação de custos; por isso preço, margem e TIR precisam ser recalculados, com a análise tributária integrada ao comitê de investimentos desde a compra do terreno.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario"
+    },
+    {
       "id": "agencia-senado-2026-12-11-congresso-promulga-emenda-do-ajuste",
       "data": "2026-12-11",
       "adicionado_em": "2026-12-11T19:58:00-03:00",
@@ -394,20 +437,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    },
-    {
-      "id": "migalhas-2026-12-11-imobiliario-ibs-cbs-planejamento",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-12T08:54:11-03:00",
-      "titulo": "Migalhas: alíquota reduzida do IBS e da CBS não garante carga menor a incorporadoras, e tributo deve entrar no estudo do empreendimento",
-      "resumo": "Tributarista e economista argumentam que, no regime regular, o imposto do setor imobiliário depende de preço, deduções, créditos e documentação de custos; por isso preço, margem e TIR precisam ser recalculados, com a análise tributária integrada ao comitê de investimentos desde a compra do terreno.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Créditos"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario"
     },
     {
       "id": "conjur-2026-12-10-cbs-tese-do-seculo",
@@ -667,6 +696,20 @@
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
     },
     {
+      "id": "times-brasil-2026-12-09-cbs-orcamento-2027-fazenda",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-11T20:53:30-03:00",
+      "titulo": "Fazenda diz que CBS de 10,5% não obriga a refazer o Orçamento de 2027",
+      "resumo": "Segundo o Ministério da Fazenda, a alíquota de referência abaixo dos 11,3% do TCU não exige mudar o PLOA 2027. O acordo com o relator Eduardo Braga reduziu de 15,9% para 12,5% a estimativa de queda da inadimplência e fixou redutor de 39,6% para as compras federais.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/reducao-da-cbs-nao-altera-orcamento-de-2027-diz-fazenda/"
+    },
+    {
       "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
       "data": "2026-12-09",
       "adicionado_em": "2026-12-10T19:05:00-03:00",
@@ -912,20 +955,6 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
-    },
-    {
-      "id": "times-brasil-2026-12-09-cbs-orcamento-2027-fazenda",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-11T20:53:30-03:00",
-      "titulo": "Fazenda diz que CBS de 10,5% não obriga a refazer o Orçamento de 2027",
-      "resumo": "Segundo o Ministério da Fazenda, a alíquota de referência abaixo dos 11,3% do TCU não exige mudar o PLOA 2027. O acordo com o relator Eduardo Braga reduziu de 15,9% para 12,5% a estimativa de queda da inadimplência e fixou redutor de 39,6% para as compras federais.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/reducao-da-cbs-nao-altera-orcamento-de-2027-diz-fazenda/"
     },
     {
       "id": "setcesp-2026-12-08-anp-tera-acesso-ao-ct-e",
@@ -7523,35 +7552,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/minuta-de-pec-que-adia-reforma-nao-esta-protocolada-e-tem-baixa-chance-de-aprovacao/"
-    },
-    {
-      "id": "migalhas-2026-11-05-mp-do-pecado",
-      "data": "2026-11-05",
-      "adicionado_em": "2026-11-07T20:45:10-03:00",
-      "titulo": "MP do Pecado: dúvidas jurídicas sobre a MP 1.399/2026 e o Imposto Seletivo",
-      "resumo": "Artigo questiona a urgência da MP 1.399/2026, a presunção de concordância na apuração assistida e a conversão em lei até 31/12; aponta risco de vazio tributário em janeiro de 2027, com o IPI zerado e o IS só devido a partir de 2 de fevereiro.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/467901/a-mp-do-pecado--questoes-legais-e-polemicas"
-    },
-    {
-      "id": "fazenda-2026-11-05-mp-imposto-seletivo",
-      "data": "2026-11-05",
-      "titulo": "Governo Federal define alíquotas do Imposto Seletivo para 2027 por meio de medida provisória",
-      "resumo": "Lula assinou a MP 1.399/2026 com as alíquotas do IS. A cobrança começa em 2/2/2027 em regime transitório até 31/12/2027; bens minerais ficam com alíquota zero, concursos de prognósticos pagam 0,5%, e eventual variação de receita é compensada na CBS.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/governo-federal-define-aliquotas-do-imposto-seletivo-para-2027-por-meio-de-medida-provisoria",
-      "adicionado_em": "2026-11-07T18:00:00-03:00"
     }
   ]
 }
