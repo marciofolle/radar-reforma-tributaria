@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T16:54:14-03:00",
+  "atualizado_em": "2026-12-13T17:54:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -198,6 +198,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-13-juizes-competencia-ibs-cbs",
+      "data": "2026-12-13",
+      "adicionado_em": "2026-12-13T17:54:05-03:00",
+      "titulo": "ConJur: juízes de TRFs e do STJ ainda não sabem quem julgará a CBS e o IBS a partir de 2027",
+      "resumo": "Presidentes de tribunais federais divergem sobre onde vai crescer o contencioso; o TRF-3, que proferiu 409 mil decisões tributárias em 2025, teme decisões conflitantes entre Justiça estadual e federal. Reportagem lembra a proposta do STJ de dividir a competência pelo valor da causa, com corte de R$ 2 milhões.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-13/2003305/"
+    },
     {
       "id": "contabeis-2026-12-12-menos-de-12-das-empresas-analisaram-impacto",
       "data": "2026-12-12",
@@ -7533,20 +7548,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/80671/nf-e-ibs-e-cbs-ficam-fora-do-campo-vprod/"
-    },
-    {
-      "id": "contabeis-2026-11-06-durigan-sem-aumento-carga",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-07T11:45:15-03:00",
-      "titulo": "Durigan nega aumento da carga com novos impostos da reforma",
-      "resumo": "O ministro Dario Durigan afirmou que Imposto Seletivo e CBS substituem tributos existentes (\"dois novos, cinco extintos\"). O IS começa em 2/2/2027 pela MP 1.399/2026, com alíquotas iniciais equivalentes às do IPI.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80655/reforma-tributaria-ministro-nega-aumento-de-impostos/"
     }
   ]
 }
