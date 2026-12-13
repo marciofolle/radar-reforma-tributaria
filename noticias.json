@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T10:53:52-03:00",
+  "atualizado_em": "2026-12-13T11:53:53-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -476,6 +476,21 @@
         "CBS"
       ],
       "url": "https://contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro"
+    },
+    {
+      "id": "mundologistica-2026-12-11-cbs-10-5-tabela-de-frete",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-13T11:53:53-03:00",
+      "titulo": "Mundo Logística: com a CBS em 10,5%, transportadoras que precificaram 2027 a 11,3% precisam refazer tabelas de frete",
+      "resumo": "Artigo recomenda recalcular as tabelas de 2027 com a CBS-padrão efetiva de 10,4%, incluir cláusula de ajuste tributário em contratos que atravessam o ano e organizar créditos de diesel, pneus, manutenção e subcontratação; optantes do Simples no regime regular devem revisar a escolha até 20/12.",
+      "fonte": "Mundo Logística",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://mundologistica.com.br/artigos/cbs-problema-tabela-frete"
     },
     {
       "id": "capitalaberto-2026-12-10-cbs-105-eficiencia-arrecadacao",
@@ -7532,21 +7547,6 @@
         "Legislação"
       ],
       "url": "https://notagateway.com.br/blog/reforma-tributaria-adiada-calendario-2027/"
-    },
-    {
-      "id": "migalhas-2026-11-06-seguros-transporte-compliance",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-06T13:15:03-03:00",
-      "titulo": "Transportadoras: seguros obrigatórios e IBS/CBS formam nova agenda de compliance",
-      "resumo": "Artigo lembra que aderir a associação mutualista não substitui os seguros RCTR-C, RC-DC e RC-V exigidos pela Lei 11.442/07 e registra que a opção pelo regime regular do IBS/CBS fechou em 30/10 com 1.000.142 adesões; prazo extra das cooperativas ainda é só proposta.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Setores",
-        "CBS"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/467723/reforma-tributaria-seguros-e-transporte-a-nova-matriz-do-compliance"
     }
   ]
 }
