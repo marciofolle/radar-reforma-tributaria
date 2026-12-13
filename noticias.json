@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T04:54:31-03:00",
+  "atualizado_em": "2026-12-13T05:54:52-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -212,6 +212,22 @@
         "IBS"
       ],
       "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/"
+    },
+    {
+      "id": "cgibs-2026-12-11-atc-15-nfse-nt-008-v103",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-13T05:54:52-03:00",
+      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 15, de 9 de dezembro de 2026 — aprova a documentação técnica da NFS-e",
+      "resumo": "Receita e Comitê Gestor oficializam a versão 1.03 da Nota Técnica SE/CGNFS-e 008, com especificações e regras de negócio de CBS e IBS na NFS-e. O ato foi publicado no DOU de 11/12 e vale desde a publicação; a documentação fica em gov.br/nfse e cgibs.gov.br.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf"
     },
     {
       "id": "migalhas-2026-12-11-cbs-105-alivio-teto-265",
@@ -7532,20 +7548,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/80656/pec-para-adiar-reforma-minuta-ainda-depende-de-assinaturas"
-    },
-    {
-      "id": "reformatributaria-2026-11-06-pesquisa-profissionais-contabeis",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-06T12:02:16-03:00",
-      "titulo": "Pesquisa: 73% dos profissionais contábeis esperam mais demanda por consultoria com IBS e CBS",
-      "resumo": "Levantamento do Thomson Reuters Institute com 577 profissionais tributários e contábeis mostra que 52,9% dos escritórios estão no início da preparação para a reforma e só 8% já calcularam os custos de adaptação.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/iva/cbs-ibs-73-dos-profissionais-contabeis-esperam-maior-demanda-por-consultoria-diz-pesquisa/"
     }
   ]
 }
