@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T11:53:53-03:00",
+  "atualizado_em": "2026-12-13T12:54:44-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -198,6 +198,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-12-menos-de-12-das-empresas-analisaram-impacto",
+      "data": "2026-12-12",
+      "adicionado_em": "2026-12-13T12:54:44-03:00",
+      "titulo": "Pesquisa Thomson Reuters: 86% das empresas esperam sistemas prontos para a CBS, mas menos de 12% mediram o impacto financeiro",
+      "resumo": "Levantamento com grandes empresas e 34 escritórios tributários indica que só uma minoria concluiu a análise de efeitos financeiros e contratuais da reforma; 76,5% das bancas esperam mais ações judiciais e 79,4% mais disputas administrativas na transição.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/"
+    },
     {
       "id": "conjur-2026-12-12-competencia-judicial-cbs-ibs-indefinida",
       "data": "2026-12-12",
@@ -7533,20 +7547,6 @@
         "Legislação"
       ],
       "url": "https://www.cnnbrasil.com.br/blogs/caio-junqueira/economia/money/macroeconomia/governo-ja-considera-adiar-implementacao-da-reforma-tributaria/"
-    },
-    {
-      "id": "notagateway-2026-11-06-adiamento-2028",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-06T16:55:00-03:00",
-      "titulo": "Adiamento para 2028 ganha apoio, mas calendário de 2027 segue valendo",
-      "resumo": "Resumo do dia: OAB publicou manifesto (04/11) pedindo adiar as etapas de 2027, ex-secretário da reforma defendeu estender o ano de testes e a PEC segue sem protocolo. Sem norma nova, sistemas e contratos devem continuar preparados para 2027.",
-      "fonte": "Nota Gateway",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://notagateway.com.br/blog/reforma-tributaria-adiada-calendario-2027/"
     }
   ]
 }
