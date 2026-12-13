@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T09:53:36-03:00",
+  "atualizado_em": "2026-12-13T10:53:52-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -462,6 +462,20 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+    },
+    {
+      "id": "contabeis-2026-12-11-split-payment-caixa-2027",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-13T10:53:52-03:00",
+      "titulo": "Split payment opcional em 2027 já afeta o caixa das empresas, mesmo antes da obrigatoriedade",
+      "resumo": "Com a documentação técnica da plataforma pública aprovada por Receita e CGIBS em agosto, o split payment poderá ser usado de forma opcional, transação a transação, em 2027. No procedimento simplificado, erros de parametrização do percentual podem gerar diferenças a ajustar depois.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS"
+      ],
+      "url": "https://contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro"
     },
     {
       "id": "capitalaberto-2026-12-10-cbs-105-eficiencia-arrecadacao",
@@ -7533,21 +7547,6 @@
         "CBS"
       ],
       "url": "https://www.migalhas.com.br/depeso/467723/reforma-tributaria-seguros-e-transporte-a-nova-matriz-do-compliance"
-    },
-    {
-      "id": "contabeis-2026-11-06-minuta-pec-adiamento-cbs",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-06T12:02:16-03:00",
-      "titulo": "Minuta de PEC para adiar a CBS a 2028 ainda não foi protocolada; calendário segue valendo",
-      "resumo": "A deputada Any Ortiz (PP-RS) coleta assinaturas para uma PEC que levaria a cobrança da CBS e do Imposto Seletivo para 2028. São necessárias ao menos 171 assinaturas e, até sexta (6), o texto não havia sido protocolado na Câmara.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80656/pec-para-adiar-reforma-minuta-ainda-depende-de-assinaturas"
     }
   ]
 }
