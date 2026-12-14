@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T03:54:53-03:00",
+  "atualizado_em": "2026-12-14T04:53:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -242,6 +242,21 @@
         "IBS"
       ],
       "url": "https://conjur.com.br/2026-dez-13/2003305/"
+    },
+    {
+      "id": "contrafatos-2026-12-13-agua-mineral-cbs-10-5",
+      "data": "2026-12-13",
+      "adicionado_em": "2026-12-14T04:53:42-03:00",
+      "titulo": "ContraFatos: água mineral fica fora da cesta básica e passa a pagar 10,5% de CBS e IBS em 2027",
+      "resumo": "Hoje isenta de PIS, Cofins e IPI, a água mineral natural não entrou na cesta básica da reforma e será tributada pela alíquota padrão a partir de janeiro de 2027: 10,4% de CBS mais 0,1% de IBS, somando 10,5%.",
+      "fonte": "ContraFatos",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Alíquotas",
+        "CBS"
+      ],
+      "url": "https://contrafatos.com.br/agua-mineral-fica-fora-da-cesta-basica-e-passara-a-ter-imposto-de-105-em-2027"
     },
     {
       "id": "contabeis-2026-12-12-menos-de-12-das-empresas-analisaram-impacto",
@@ -7535,21 +7550,6 @@
         "CBS"
       ],
       "url": "https://contabeis.com.br/noticias/80674/nfgas-recebida-o-que-conferir-antes-de-pagar-a-conta"
-    },
-    {
-      "id": "contabeis-2026-11-06-efd-contribuicoes-creditos-cbs",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-08T08:45:09-03:00",
-      "titulo": "EFD-Contribuições terá mudanças para créditos da CBS em 2027",
-      "resumo": "A EFD-Contribuições passa a registrar créditos presumidos da CBS sobre depreciação, amortização e estoque de abertura, com novas validações de saldos de PIS/Pasep e Cofins. O estoque de abertura (F150), de 31/12/2026, deve ser transmitido até 30/06/2027.",
-      "fonte": "Contabeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80653/efd-contribuicoes-tera-mudancas-para-creditos-da-cbs-em-2027/"
     }
   ]
 }
