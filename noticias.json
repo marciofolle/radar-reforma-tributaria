@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T19:54:27-03:00",
+  "atualizado_em": "2026-12-14T20:54:31-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "ntc-2026-12-14-comunicado-cbs-frete",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T20:54:31-03:00",
+      "titulo": "Comunicado NTC&Logística ao mercado",
+      "resumo": "NTC&Logística estima que a troca de PIS/Cofins pela CBS eleva a carga efetiva do transporte em 3,68 p.p. em média (até 9,33 p.p. no Simples) e recomenda manter a base dos fretes e destacar a CBS de 10,5% à parte; crédito do diesel cai para R$ 0,3515/litro em 8/1/2027.",
+      "fonte": "NTC&Logística",
+      "orgao": "Associação Nacional do Transporte de Cargas e Logística",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "http://setcesp.org.br/entidade/comunicado-ntclogistica-ao-mercado/"
+    },
     {
       "id": "migalhas-2026-12-14-in-2355-creditos-pis-cofins-cbs",
       "data": "2026-12-14",
@@ -7552,20 +7568,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-libera-acesso-as-novas-apis-de-apuracao-da-cbs"
-    },
-    {
-      "id": "contabeis-2026-11-09-ato-tecnico-10",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-09T12:00:00-03:00",
-      "titulo": "Ato Técnico nº 10 aprova versões de nove modelos de documentos fiscais para IBS e CBS",
-      "resumo": "O Ato Técnico Conjunto nº 10, publicado no DOU em 29/10, aprova as especificações de IBS/CBS de NF-e, NFC-e, CT-e, CT-e OS, NFCom, BP-e, NF3e, NFAg e NFGas, incluindo as NTs 2026.004 v1.01 e 2026.005 do CT-e; aprovar a versão não fixa data de obrigatoriedade.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Transporte"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80686/ato-tecnico-no-10-2026-veja-as-versoes-fiscais-aprovadas-para-ibs-e-cbs/"
     }
   ]
 }
