@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T11:53:00-03:00",
+  "atualizado_em": "2026-12-14T13:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-14-puc-saldos-credores-pis-cofins-cbs",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T13:05:00-03:00",
+      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
+      "resumo": "A IN RFB 2.355/2026 cria o Pedido de Utilização de Créditos (PUC), feito no PER/DCOMP com base na EFD-Contribuições: saldos não usados até 31/12/2026, uma vez deferidos, vão para a Apuração Assistida e abatem automaticamente a CBS do período e dos seguintes.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+    },
+    {
+      "id": "contabeis-2026-12-14-puc-creditos-pis-cofins-quitar-cbs",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T13:05:00-03:00",
+      "titulo": "PUC só pode ser enviado após a EFD-Contribuições de dezembro, um por trimestre e por tributo, e não suspende a CBS",
+      "resumo": "Contábeis detalha a IN 2.355/2026: o pedido sai pela matriz, exclui créditos em litígio ou de pagamento indevido, não quita a CBS até o deferimento e respeita o prazo de cinco anos do trimestre de origem (crédito do 3º tri de 2023 vence em 30/09/2028).",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/"
+    },
     {
       "id": "receita-2026-12-14-ato-conjunto-12-documentos-fiscais",
       "data": "2026-12-14",
@@ -7536,35 +7567,6 @@
         "Setores"
       ],
       "url": "https://www.contabeis.com.br/noticias/80659/imposto-seletivo-sobre-carros-veja-o-que-pesa-no-calculo/"
-    },
-    {
-      "id": "contabeis-2026-11-06-iva-30-margem",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-08T23:45:13-03:00",
-      "titulo": "IVA próximo de 30% pode reduzir a margem das empresas; simulação por operação é recomendada",
-      "resumo": "Artigo mostra que, com CBS de 11,3% e IBS estimado em 18,7%, R$ 3.000 a mais de tributo sobre R$ 100 mil de receita derrubam a margem de 15% para 12%, e recomenda simular o impacto operação a operação.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/80615/iva-de-30-como-avaliar-o-impacto-na-margem-da-empresa/"
-    },
-    {
-      "id": "reformatributaria-2026-11-06-sem-adiamento-cbs-janeiro",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-08T13:00:00-03:00",
-      "titulo": "Fazenda e Receita descartam adiar a CBS e mantêm cobrança em janeiro de 2027",
-      "resumo": "Segundo o portal, Fazenda e Receita não pretendem alongar a transição; Durigan admite apenas flexibilizar prazos de multas e obrigações acessórias, enquanto OAB e CNI pedem adiamento.",
-      "fonte": "Portal Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/sem-adiamento-receita-e-fazenda-querem-manter-cbs-a-partir-de-janeiro/"
     }
   ]
 }
