@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T20:54:20-03:00",
+  "atualizado_em": "2026-12-13T21:56:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -199,6 +199,36 @@
   ],
   "itens": [
     {
+      "id": "reformatributaria-2026-12-13-governo-revisar-218-mil-contratos",
+      "data": "2026-12-13",
+      "adicionado_em": "2026-12-13T21:56:00-03:00",
+      "titulo": "Portal da Reforma Tributária: União terá de rever 218 mil contratos, que somam R$ 538 bilhões por ano, por causa da CBS",
+      "resumo": "Com base em reportagem da Folha, o portal relata que contratos federais de limpeza, vigilância, manutenção e TI precisarão de revisão. Nas compras públicas, CBS e IBS caem a 6,3%; simulação do TCU indica contrato de limpeza até 5,3% mais barato ou 2,4% mais caro, conforme o regime do prestador.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/governo/governo-revisar-218-mil-contratos-reforma-tributaria/"
+    },
+    {
+      "id": "reformatributaria-2026-12-13-ec-143-ipi-imposto-seletivo",
+      "data": "2026-12-13",
+      "adicionado_em": "2026-12-13T21:56:00-03:00",
+      "titulo": "Emenda 143, promulgada na sexta, mantém o IPI sobre os produtos do Imposto Seletivo até a cobrança do novo tributo",
+      "resumo": "Sem a EC 143 (PEC 26/2026), o IPI de veículos, cigarros, bebidas alcoólicas e açucaradas zeraria em janeiro, um mês antes do Seletivo começar. O texto também preserva a compensação de créditos acumulados de PIS/Cofins com débitos da CBS e obriga a União a criar a Cide sobre serviços digitais.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/pec-26-promulgada-ipi-imposto-seletivo/"
+    },
+    {
       "id": "conjur-2026-12-13-juizes-competencia-ibs-cbs",
       "data": "2026-12-13",
       "adicionado_em": "2026-12-13T17:54:05-03:00",
@@ -241,6 +271,21 @@
         "IBS"
       ],
       "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/"
+    },
+    {
+      "id": "conjur-2026-12-11-verbas-comerciais-tema-1412-cbs",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-13T21:56:00-03:00",
+      "titulo": "ConJur: rebates e descontos por volume reduzem o preço de compra e não deveriam gerar CBS e IBS para o varejista",
+      "resumo": "Artigo relaciona o Tema 1.412 do STJ à CBS de 2027: verbas comerciais ligadas à compra seriam redução do preço de aquisição, não contraprestação de fornecimento do varejista. Ressalva que verbas que remuneram serviço autônomo prestado pelo varejista, como publicidade, continuam tributáveis.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-11/verbas-comerciais-tema-1-412-do-stj-e-a-cbs-a-partir-de-2027"
     },
     {
       "id": "acritica-2026-12-11-cbs-simulacoes-2027",
@@ -7505,49 +7550,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/80653/efd-contribuicoes-tera-mudancas-para-creditos-da-cbs-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-11-06-cgibs-equipe-aplicacoes",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-07T12:30:00-03:00",
-      "titulo": "Comitê Gestor do IBS cria equipe técnica para assessorar aplicações financeiras",
-      "resumo": "A Portaria CGIBS 12/2026 designou dois servidores para assessorar a Diretoria do Tesouro na gestão de investimentos, avaliando segurança, liquidez e rentabilidade, sem poder de aprovar ou executar aplicações até a política de investimentos ser aprovada pelo Conselho Superior.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80652/comite-do-ibs-cria-equipe-para-gerir-aplicacoes-financeiras/"
-    },
-    {
-      "id": "poder360-2026-11-06-appy-testes-cbs",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-07T12:00:00-03:00",
-      "titulo": "Appy defende estender até o fim de 2027 o período de testes da CBS",
-      "resumo": "O ex-secretário da Reforma Tributária Bernard Appy defende prolongar o teste só da CBS até o fim de 2027, mantendo 2029 para o início da transição do IBS, e cita pendências como a segunda versão do regulamento.",
-      "fonte": "Poder360",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.poder360.com.br/reforma-tributaria-2027/bernard-appy-defende-prolongar-periodo-de-testes-da-cbs/"
-    },
-    {
-      "id": "conjur-2026-11-06-funrural-ibs-cbs",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-07T12:00:00-03:00",
-      "titulo": "Artigo: IBS e CBS ficariam fora da base do Funrural e do Senar",
-      "resumo": "Opinião publicada na Conjur sustenta que, a partir de 2027, IBS e CBS não integram a base de cálculo do Funrural e do Senar, com apoio na Constituição e na LC 214/2025; trata-se de tese, não de decisão.",
-      "fonte": "Conjur",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://conjur.com.br/2026-nov-06/funrural-e-reforma-tributaria-o-ibs-e-a-cbs-nao-integram-a-base-de-calculo/"
     }
   ]
 }
