@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T07:54:03-03:00",
+  "atualizado_em": "2026-12-14T09:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -195,9 +195,31 @@
       "titulo": "EFD-Contribuições: estoque de abertura (F150) de créditos da CBS",
       "detalhe": "Transmissão do levantamento de 31/12/2026; créditos liberados em 12 parcelas mensais",
       "url": "https://www.contabeis.com.br/noticias/80653/efd-contribuicoes-tera-mudancas-para-creditos-da-cbs-em-2027/"
+    },
+    {
+      "data": "2028-01-01",
+      "titulo": "DF-e — prazos nacionais uniformizados de cancelamento (Ato Conjunto RFB/CGIBS 12/2026)",
+      "detalhe": "Para nove tipos de documentos fiscais eletrônicos, os prazos nacionais de cancelamento só produzem efeitos a partir de 2028; 2027 fica para adequações",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-14-ato-conjunto-12-documentos-fiscais",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T09:05:00-03:00",
+      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 12, de 9/12, reúne num só normativo as regras dos 18 documentos fiscais eletrônicos do IBS e da CBS (NF-e, NFC-e, NFS-e, CT-e e outros): quando emitir, quem emite e eventos. Prazos nacionais de cancelamento de nove documentos só valem a partir de 1º/1/2028.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Transporte"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    },
     {
       "id": "reformatributaria-2026-12-13-governo-revisar-218-mil-contratos",
       "data": "2026-12-13",
@@ -7535,21 +7557,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/pec-adiar-reforma-brecha-reduzir-beneficios-setoriais-aliquota-cbs/"
-    },
-    {
-      "id": "contabeis-2026-11-06-cte-schemas-simples",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-08T12:30:00-03:00",
-      "titulo": "CT-e: schemas incluem campo de IBS/CBS para o Simples",
-      "resumo": "O portal do CT-e disponibilizou o pacote de schemas da NT 2026.005 com o campo tpRegimeIBSCBS no emitente. Publicar o schema não significa obrigatoriedade imediata nem novas rejeições em produção; vale checar o cronograma com o fornecedor do emissor.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional",
-        "Transporte"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80648/ct-e-schemas-incluem-campo-de-ibs-cbs-para-o-simples/"
     }
   ]
 }
