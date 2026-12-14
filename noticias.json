@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T10:53:00-03:00",
+  "atualizado_em": "2026-12-14T11:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -125,6 +125,12 @@
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
     },
     {
+      "data": "2027-01-01",
+      "titulo": "Cashback-desconto da CBS nas contas de consumo",
+      "detalhe": "Faturas de energia, água, esgoto, gás canalizado e telecom (exceto pré-pago) emitidas a partir de 1º/1 aplicam o desconto da CBS a famílias elegíveis, conferidas na API da Receita; limite de R$ 37 por documento",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+    },
+    {
       "data": "2027-01-07",
       "titulo": "CBS sobre combustíveis: alíquotas da Portaria MF 3.074 passam a produzir efeitos",
       "detalhe": "91º dia contado da publicação (DOU extra de 9/10/2026); gasolina R$ 0,7925/l, diesel R$ 0,3515/l",
@@ -219,6 +225,22 @@
         "Transporte"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    },
+    {
+      "id": "receita-federal-2026-12-14-comunicado-cashback-desconto-cbs",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T11:53:00-03:00",
+      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
+      "resumo": "Receita orienta distribuidoras de energia, água, esgoto, gás canalizado e operadoras de telecom (exceto pré-pago) a aplicar, nas faturas emitidas a partir de 1º/1/2027, o desconto da CBS a famílias elegíveis, conferindo CPFs na API da Receita; limite de R$ 37 por documento fiscal.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
     },
     {
       "id": "reformatributaria-2026-12-13-governo-revisar-218-mil-contratos",
@@ -7543,20 +7565,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/iva/sem-adiamento-receita-e-fazenda-querem-manter-cbs-a-partir-de-janeiro/"
-    },
-    {
-      "id": "reformatributaria-2026-11-06-pec-adiar-beneficios-cbs",
-      "data": "2026-11-06",
-      "adicionado_em": "2026-11-08T13:00:00-03:00",
-      "titulo": "Regimes favorecidos explicam CBS de 11,3%; PEC de adiamento reabriria debate",
-      "resumo": "Isenções com alíquota zero custam R$ 126,3 bi (25,9%) da CBS e reduções setoriais R$ 61,9 bi (12,7%); Ipea estima 7,6% sem exceções. PEC de adiamento ainda não foi protocolada.",
-      "fonte": "Portal Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/pec-adiar-reforma-brecha-reduzir-beneficios-setoriais-aliquota-cbs/"
     }
   ]
 }
