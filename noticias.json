@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T15:55:00-03:00",
+  "atualizado_em": "2026-12-14T16:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-14-in-2355-creditos-pis-cofins-cbs",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T16:58:00-03:00",
+      "titulo": "Migalhas: IN RFB 2.355 define como saldos de PIS/Cofins serão usados para pagar a CBS",
+      "resumo": "A instrução normativa exige pedido de utilização de créditos (PUC) no PER/DCOMP Web, só depois da EFD-Contribuições de dezembro de 2026; os valores deferidos são compensados automaticamente com a CBS, e o pedido pode ser feito em até cinco anos do fim do trimestre de origem do crédito.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs"
+    },
+    {
+      "id": "administradores-2026-12-14-fim-ambiente-beta-cbs",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T16:58:00-03:00",
+      "titulo": "Administradores: Receita começa a desligar o ambiente Beta da CBS, mas testes seguem no piloto",
+      "resumo": "O Beta, aberto em janeiro de 2026, sai do ar a partir de 14/12 para limpeza das bases antes da operação de janeiro de 2027; as empresas continuam testando na Produção Restrita (piloto) e nas APIs de simulação, pagamento e integração.",
+      "fonte": "Administradores",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://administradores.com.br/noticias/reforma-tributaria-fecha-ambiente-beta-da-cbs-hoje-mas-testes-para-empresas-continuam"
+    },
     {
       "id": "portas-2026-12-14-empresas-risco-notas-janeiro",
       "data": "2026-12-14",
@@ -7537,36 +7566,6 @@
         "Transporte"
       ],
       "url": "https://www.contabeis.com.br/noticias/80686/ato-tecnico-no-10-2026-veja-as-versoes-fiscais-aprovadas-para-ibs-e-cbs/"
-    },
-    {
-      "id": "contabeis-2026-11-09-sem-adiamento-cbs",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-09T09:46:02-03:00",
-      "titulo": "Governo mantém CBS integral em janeiro de 2027, mas admite flexibilizar multas",
-      "resumo": "Receita e Fazenda descartam ampliar a transição da CBS apesar dos pedidos de OAB e CNI. O ministro Durigan admite flexibilizar prazos de multas e obrigações acessórias; a alíquota de 11,3% do TCU foi divulgada cerca de dois meses antes do início.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80689/sem-adiamento-cbs-comeca-em-janeiro-de-2027/"
-    },
-    {
-      "id": "fenacon-2026-11-08-exportacao-servicos",
-      "data": "2026-11-08",
-      "titulo": "IBS e CBS: A controvérsia sobre a exportação de serviços",
-      "resumo": "Artigo analisa se serviços executados no Brasil para tomadores estrangeiros são exportação, pela expressão \"nos demais casos\" do art. 80, §1º-A da LC 214/25. O autor defende a leitura ampla, sem IBS/CBS, mas alerta que o Fisco pode adotar a restritiva.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/ibs-e-cbs-a-controversia-sobre-a-exportacao-de-servicos/",
-      "adicionado_em": "2026-11-10T07:45:43-03:00"
     }
   ]
 }
