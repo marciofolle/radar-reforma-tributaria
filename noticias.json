@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T14:55:00-03:00",
+  "atualizado_em": "2026-12-14T15:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -211,6 +211,20 @@
   ],
   "itens": [
     {
+      "id": "portas-2026-12-14-empresas-risco-notas-janeiro",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T14:55:00-03:00",
+      "titulo": "Portas: com a CBS a duas semanas, empresas e fornecedores de software temem travar a emissão de notas em janeiro",
+      "resumo": "Com base no Estadão, o portal relata pedidos de adiamento de um ano ou de três meses; Afrac e TOTVS apontam ajustes e testes no pico de vendas, e a CNC cita a hotelaria. A Receita mantém o calendário e liberou em 11/12 APIs de apuração assistida, inclusive DARF do RAD.",
+      "fonte": "Portas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://portas.com.br/noticias/reforma-tributaria-empresas-veem-risco-na-emissao-de-notas-em-janeiro/"
+    },
+    {
       "id": "receita-2026-12-14-puc-saldos-credores-pis-cofins-cbs",
       "data": "2026-12-14",
       "adicionado_em": "2026-12-14T13:05:00-03:00",
@@ -242,22 +256,6 @@
       "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/"
     },
     {
-      "id": "receita-2026-12-14-ato-conjunto-12-documentos-fiscais",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T09:05:00-03:00",
-      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-      "resumo": "O Ato Conjunto RFB/CGIBS nº 12, de 9/12, reúne num só normativo as regras dos 18 documentos fiscais eletrônicos do IBS e da CBS (NF-e, NFC-e, NFS-e, CT-e e outros): quando emitir, quem emite e eventos. Prazos nacionais de cancelamento de nove documentos só valem a partir de 1º/1/2028.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Transporte"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
-    },
-    {
       "id": "receita-federal-2026-12-14-comunicado-cashback-desconto-cbs",
       "data": "2026-12-14",
       "adicionado_em": "2026-12-14T11:53:00-03:00",
@@ -274,18 +272,35 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
     },
     {
-      "id": "portas-2026-12-14-empresas-risco-notas-janeiro",
+      "id": "receita-2026-12-14-ato-conjunto-12-documentos-fiscais",
       "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T14:55:00-03:00",
-      "titulo": "Portas: com a CBS a duas semanas, empresas e fornecedores de software temem travar a emissão de notas em janeiro",
-      "resumo": "Com base no Estadão, o portal relata pedidos de adiamento de um ano ou de três meses; Afrac e TOTVS apontam ajustes e testes no pico de vendas, e a CNC cita a hotelaria. A Receita mantém o calendário e liberou em 11/12 APIs de apuração assistida, inclusive DARF do RAD.",
-      "fonte": "Portas",
+      "adicionado_em": "2026-12-14T09:05:00-03:00",
+      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 12, de 9/12, reúne num só normativo as regras dos 18 documentos fiscais eletrônicos do IBS e da CBS (NF-e, NFC-e, NFS-e, CT-e e outros): quando emitir, quem emite e eventos. Prazos nacionais de cancelamento de nove documentos só valem a partir de 1º/1/2028.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Transporte"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    },
+    {
+      "id": "contrafatos-2026-12-13-agua-mineral-cbs-10-5",
+      "data": "2026-12-13",
+      "adicionado_em": "2026-12-14T04:53:42-03:00",
+      "titulo": "ContraFatos: água mineral fica fora da cesta básica e passa a pagar 10,5% de CBS e IBS em 2027",
+      "resumo": "Hoje isenta de PIS, Cofins e IPI, a água mineral natural não entrou na cesta básica da reforma e será tributada pela alíquota padrão a partir de janeiro de 2027: 10,4% de CBS mais 0,1% de IBS, somando 10,5%.",
+      "fonte": "ContraFatos",
       "tipo": "imprensa",
       "temas": [
-        "CBS",
-        "Documentos fiscais"
+        "Setores",
+        "Alíquotas",
+        "CBS"
       ],
-      "url": "https://portas.com.br/noticias/reforma-tributaria-empresas-veem-risco-na-emissao-de-notas-em-janeiro/"
+      "url": "https://contrafatos.com.br/agua-mineral-fica-fora-da-cesta-basica-e-passara-a-ter-imposto-de-105-em-2027"
     },
     {
       "id": "reformatributaria-2026-12-13-governo-revisar-218-mil-contratos",
@@ -333,19 +348,18 @@
       "url": "https://conjur.com.br/2026-dez-13/2003305/"
     },
     {
-      "id": "contrafatos-2026-12-13-agua-mineral-cbs-10-5",
-      "data": "2026-12-13",
-      "adicionado_em": "2026-12-14T04:53:42-03:00",
-      "titulo": "ContraFatos: água mineral fica fora da cesta básica e passa a pagar 10,5% de CBS e IBS em 2027",
-      "resumo": "Hoje isenta de PIS, Cofins e IPI, a água mineral natural não entrou na cesta básica da reforma e será tributada pela alíquota padrão a partir de janeiro de 2027: 10,4% de CBS mais 0,1% de IBS, somando 10,5%.",
-      "fonte": "ContraFatos",
+      "id": "times-brasil-2026-12-12-empresas-temem-falhas-cbs",
+      "data": "2026-12-12",
+      "adicionado_em": "2026-12-14T15:55:00-03:00",
+      "titulo": "Times Brasil: a três semanas da CBS, indústria teme travar vendas e créditos e CNI pede estreia em junho de 2027",
+      "resumo": "Reportagem cruza a pesquisa da CNI (52% acham que os clientes não estão prontos) com o pedido de adiar a CBS para junho e as novas ferramentas da Receita para consultar débitos, créditos e pagamentos, enquanto o calendário oficial segue em 1º de janeiro.",
+      "fonte": "Times Brasil",
       "tipo": "imprensa",
       "temas": [
-        "Setores",
-        "Alíquotas",
-        "CBS"
+        "CBS",
+        "Créditos"
       ],
-      "url": "https://contrafatos.com.br/agua-mineral-fica-fora-da-cesta-basica-e-passara-a-ter-imposto-de-105-em-2027"
+      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-se-aproxima-com-empresas-temendo-falhas-em-vendas-e-creditos-em-2027/"
     },
     {
       "id": "contabeis-2026-12-12-menos-de-12-das-empresas-analisaram-impacto",
@@ -375,6 +389,36 @@
         "IBS"
       ],
       "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/"
+    },
+    {
+      "id": "cni-2026-12-11-pesquisa-adiamento-reforma",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-14T15:55:00-03:00",
+      "titulo": "8 em 10 indústrias pedem adiamento da reforma tributária, indica pesquisa da CNI",
+      "resumo": "Levantamento com 203 indústrias, feito de 7 a 9 de dezembro, mostra 77% a favor de adiar a CBS (nove em cada dez pedem ao menos seis meses) e 71% vendo risco à produção e às vendas; 45% duvidam que fornecedores emitam documentos fiscais corretos.",
+      "fonte": "CNI",
+      "orgao": "Confederação Nacional da Indústria",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://noticias.portaldaindustria.com.br/noticias/economia/8-em-10-industrias-pedem-adiamento-da-reforma-tributaria-indica-pesquisa-da-cni/"
+    },
+    {
+      "id": "contabeis-2026-12-11-credito-cbs-estoques-simples",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-14T05:54:24-03:00",
+      "titulo": "Optante do Simples que migrar para o regime regular da CBS pode ficar sem o crédito de 9,25% sobre estoques de 2026",
+      "resumo": "Artigo no Contábeis aponta que o crédito presumido do art. 381 da LC 214/2025 sobre estoques em 1º/1/2027 (9,25%, em 12 parcelas até 30/6/2027) não alcança, em regra, empresas vindas do Simples; o PLP 219/2025, que corrigiria isso, ainda aguarda despacho no Senado.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81737/credito-de-cbs-em-estoques-pode-afetar-empresas-do-simples/"
     },
     {
       "id": "conjur-2026-12-11-verbas-comerciais-tema-1412-cbs",
@@ -684,21 +728,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    },
-    {
-      "id": "contabeis-2026-12-11-credito-cbs-estoques-simples",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-14T05:54:24-03:00",
-      "titulo": "Optante do Simples que migrar para o regime regular da CBS pode ficar sem o crédito de 9,25% sobre estoques de 2026",
-      "resumo": "Artigo no Contábeis aponta que o crédito presumido do art. 381 da LC 214/2025 sobre estoques em 1º/1/2027 (9,25%, em 12 parcelas até 30/6/2027) não alcança, em regra, empresas vindas do Simples; o PLP 219/2025, que corrigiria isso, ainda aguarda despacho no Senado.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81737/credito-de-cbs-em-estoques-pode-afetar-empresas-do-simples/"
     },
     {
       "id": "sbtnews-2026-12-10-janeiro-2027-margens-servicos",
@@ -7538,34 +7567,6 @@
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/ibs-e-cbs-a-controversia-sobre-a-exportacao-de-servicos/",
       "adicionado_em": "2026-11-10T07:45:43-03:00"
-    },
-    {
-      "id": "exame-2026-11-08-adiamento-cbs-2028",
-      "data": "2026-11-08",
-      "adicionado_em": "2026-11-09T13:45:05-03:00",
-      "titulo": "Adiar a CBS para 2028? Quem defende e o que diz o governo",
-      "resumo": "Bernard Appy, entidades empresariais e a OAB pedem usar 2027 como ano de testes e iniciar a CBS em 2028. O governo mantém janeiro de 2027, admite alongar prazos de multas e obrigações, e adiar exigiria emenda constitucional.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://exame.com/economia/reforma-tributaria-pode-ser-adiada-veja-quem-defende-a-mudanca-e-o-que-diz-o-governo/"
-    },
-    {
-      "id": "contabeis-2026-11-07-nfe-rejeicao-producao",
-      "data": "2026-11-07",
-      "adicionado_em": "2026-11-08T13:00:00-03:00",
-      "titulo": "NF-e: como saber se uma rejeição de IBS/CBS já vale em produção",
-      "resumo": "Rejeição vista em homologação pode não estar ativa em produção; a equipe fiscal deve cruzar o código com a NT 2025.002 v1.52, prevista para produção em 16/11/2026 segundo o Portal da NF-e.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80561/nf-e-e-ibs-cbs-como-conferir-se-uma-rejeicao-ja-vale/"
     }
   ]
 }
