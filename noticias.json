@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T08:54:50-03:00",
+  "atualizado_em": "2026-12-15T09:54:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -390,6 +390,21 @@
         "Transporte"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    },
+    {
+      "id": "contabeis-2026-12-14-cbs-2027-aliquota-rad-split-payment",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T09:54:05-03:00",
+      "titulo": "Contábeis: com CBS-padrão de 10,4% em 2027, RAD e split payment mudam o capital de giro mais que a carga",
+      "resumo": "Artigo lembra que a Resolução 61/2026 fixou a referência em 10,5% (10,4% efetivos em 2027) e estima alíquota média de cerca de 7,1% na cesta de consumo familiar; aponta o recolhimento pelo adquirente (RAD) e o split payment gradual como principal risco ao caixa.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Split payment",
+        "Alíquotas"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81743/cbs-em-2027-aliquota-rad-e-split-payment/"
     },
     {
       "id": "contrafatos-2026-12-13-agua-mineral-cbs-10-5",
@@ -7554,20 +7569,6 @@
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/receita-estadual-do-rs-lanca-apuracao-assistida-do-simples-nacional/",
       "adicionado_em": "2026-11-10T07:45:43-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-11-09-is-classificacao-veiculos",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-10T05:45:53-03:00",
-      "titulo": "Imposto Seletivo: erros de classificação de veículos podem gerar prejuízo às empresas",
-      "resumo": "Especialista da ROIT alerta que, com as alíquotas da MP 1.399/2026, classificar errado o veículo (como flex em vez de gasolina) deixa imposto recolhido a menos, sem repasse retroativo ao preço. Distribuidores e varejo passam a lidar com débitos e créditos de CBS.",
-      "fonte": "Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Setores"
-      ],
-      "url": "https://www.reformatributaria.com/impostoseletivo/imposto-seletivo-erros-de-classificacao-podem-gerar-prejuizos-a-empresas-diz-especialista/"
     }
   ]
 }
