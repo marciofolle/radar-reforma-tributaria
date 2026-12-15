@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T11:54:02-03:00",
+  "atualizado_em": "2026-12-15T12:53:56-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -217,6 +217,22 @@
   ],
   "itens": [
     {
+      "id": "receita-2026-12-15-pagina-cnpj-tecnico-pessoa-fisica",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T12:53:56-03:00",
+      "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
+      "resumo": "Nova página no portal da Receita reúne regras, perguntas e respostas, vídeos, legislação e o guia interativo “Preciso de CNPJ?” sobre o CNPJ da pessoa física. A inscrição, apenas cadastral, identifica estabelecimentos para IBS e CBS e passa a ser obrigatória em 1º/1/2027 nas hipóteses legais.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
+    },
+    {
       "id": "receita-federal-2026-12-15-api-pgdas-d",
       "data": "2026-12-15",
       "adicionado_em": "2026-12-15T11:54:02-03:00",
@@ -230,6 +246,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "contabeis-2026-12-14-cbs-2027-aliquota-rad-split-payment",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T09:54:05-03:00",
+      "titulo": "Contábeis: com CBS-padrão de 10,4% em 2027, RAD e split payment mudam o capital de giro mais que a carga",
+      "resumo": "Artigo lembra que a Resolução 61/2026 fixou a referência em 10,5% (10,4% efetivos em 2027) e estima alíquota média de cerca de 7,1% na cesta de consumo familiar; aponta o recolhimento pelo adquirente (RAD) e o split payment gradual como principal risco ao caixa.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Split payment",
+        "Alíquotas"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81743/cbs-em-2027-aliquota-rad-e-split-payment/"
     },
     {
       "id": "ncnews-2026-12-14-receita-regras-chave-ate-janeiro",
@@ -411,21 +442,6 @@
         "Transporte"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
-    },
-    {
-      "id": "contabeis-2026-12-14-cbs-2027-aliquota-rad-split-payment",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T09:54:05-03:00",
-      "titulo": "Contábeis: com CBS-padrão de 10,4% em 2027, RAD e split payment mudam o capital de giro mais que a carga",
-      "resumo": "Artigo lembra que a Resolução 61/2026 fixou a referência em 10,5% (10,4% efetivos em 2027) e estima alíquota média de cerca de 7,1% na cesta de consumo familiar; aponta o recolhimento pelo adquirente (RAD) e o split payment gradual como principal risco ao caixa.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Split payment",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81743/cbs-em-2027-aliquota-rad-e-split-payment/"
     },
     {
       "id": "contrafatos-2026-12-13-agua-mineral-cbs-10-5",
@@ -7561,20 +7577,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senadores-avaliam-com-cautela-calculo-de-113-para-a-cbs/",
-      "adicionado_em": "2026-11-10T07:45:43-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-11-09-svrs-homologacao-2027",
-      "data": "2026-11-09",
-      "titulo": "Homologação da SVRS passa a simular regras de IBS e CBS previstas para 2027",
-      "resumo": "A SVRS informou que o ambiente de homologação da NT 2026.004 simulará as regras de alíquotas de 2027 em seis documentos: CT-e, BP-e, NF3e, NFCom, NFAg e NFGas. As validações aceitarão tanto valores de 2026 quanto as simulações de 2027.",
-      "fonte": "Portal Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/ambiente-de-homologacao-da-svrs-permitira-simular-regras-de-ibs-e-cbs-previstas-para-2027/",
       "adicionado_em": "2026-11-10T07:45:43-03:00"
     }
   ]
