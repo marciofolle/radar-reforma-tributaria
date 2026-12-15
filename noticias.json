@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T04:53:57-03:00",
+  "atualizado_em": "2026-12-15T05:54:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "ncnews-2026-12-14-receita-regras-chave-ate-janeiro",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T05:54:42-03:00",
+      "titulo": "NC News: a duas semanas da CBS, regras-chave da Receita ainda saem até janeiro e o percentual do crédito presumido do frete com autônomo segue indefinido",
+      "resumo": "Reportagem lista pendências para 2027: o percentual do crédito presumido na contratação de transportador autônomo ou MEI ainda não foi definido, a regulamentação dos créditos presumidos foi adiada para 15/12 e a Afrac pede ao menos três meses de testes.",
+      "fonte": "NC News",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://ncnews.com.br/2026/12/14/reforma-tributaria-2027-receita-libera-regras-chave-ate/"
+    },
+    {
+      "id": "fecomerciomg-2026-12-14-cbs-105-amicus-adi-8053",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T05:54:42-03:00",
+      "titulo": "Jurídico Informa – Reforma Tributária: Senado fixa alíquota de referência da CBS em 10,5% para 2027",
+      "resumo": "Fecomércio MG detalha a Resolução do Senado 61/2026 (CBS-padrão de 10,40% em 2027, redutor de 39,7% nas compras públicas) e informa que pediu ingresso como amicus curiae na ADI 8.053, que questiona o início da cobrança; orienta manter os preparativos para janeiro.",
+      "fonte": "Fecomércio MG",
+      "orgao": "Federação do Comércio de Bens, Serviços e Turismo de Minas Gerais",
+      "tipo": "entidade",
+      "temas": [
+        "Alíquotas",
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-senado-fixa-aliquota-de-referencia-da-cbs-em-105-para-2027/"
+    },
     {
       "id": "contabeis-2026-12-14-cancelamentos-dfe-2028",
       "data": "2026-12-14",
@@ -421,6 +452,21 @@
       "url": "https://conjur.com.br/2026-dez-13/2003305/"
     },
     {
+      "id": "monitordomercado-2026-12-12-fetcesp-cbs-10-5-fretes",
+      "data": "2026-12-12",
+      "adicionado_em": "2026-12-14T23:55:00-03:00",
+      "titulo": "Monitor do Mercado: FETCESP vê CBS de 10,5% como avanço, mas teme alta de custos e repasse aos fretes",
+      "resumo": "Presidente da FETCESP cita estudo da CNT segundo o qual só uma CBS entre 9,3% e 9,5% manteria a carga atual do transporte de cargas; a perda de crédito no diesel, de R$ 0,67 para R$ 0,32 por litro, pressiona os fretes de 2027.",
+      "fonte": "Monitor do Mercado",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://monitordomercado.com.br/noticias/440876-mesmo-com-reducao-cbs-preocupa-setor-de-transportes-e-pode-pressionar-fretes"
+    },
+    {
       "id": "times-brasil-2026-12-12-empresas-temem-falhas-cbs",
       "data": "2026-12-12",
       "adicionado_em": "2026-12-14T15:55:00-03:00",
@@ -464,19 +510,19 @@
       "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/"
     },
     {
-      "id": "monitordomercado-2026-12-12-fetcesp-cbs-10-5-fretes",
-      "data": "2026-12-12",
-      "adicionado_em": "2026-12-14T23:55:00-03:00",
-      "titulo": "Monitor do Mercado: FETCESP vê CBS de 10,5% como avanço, mas teme alta de custos e repasse aos fretes",
-      "resumo": "Presidente da FETCESP cita estudo da CNT segundo o qual só uma CBS entre 9,3% e 9,5% manteria a carga atual do transporte de cargas; a perda de crédito no diesel, de R$ 0,67 para R$ 0,32 por litro, pressiona os fretes de 2027.",
-      "fonte": "Monitor do Mercado",
+      "id": "acritica-2026-12-11-imposto-seletivo-carros-picape",
+      "data": "2026-12-11",
+      "adicionado_em": "2026-12-15T05:54:42-03:00",
+      "titulo": "A Crítica: Imposto Seletivo sobre veículos vai à sanção com 6,3% para carros e 3,9% para picapes; caminhões de carga ficam de fora",
+      "resumo": "Regras do IS de 2027 para veículos, incorporadas ao projeto do ajuste fiscal, partem de 6,3% (passeio) e 3,9% (picapes e furgões), com acréscimos por combustível e potência e fator 1,17 nos importados; caminhões de carga a partir de 3,5 t, inclusive baú, não pagam.",
+      "fonte": "A Crítica",
       "tipo": "imprensa",
       "temas": [
+        "Imposto Seletivo",
         "Transporte",
-        "CBS",
         "Alíquotas"
       ],
-      "url": "https://monitordomercado.com.br/noticias/440876-mesmo-com-reducao-cbs-preocupa-setor-de-transportes-e-pode-pressionar-fretes"
+      "url": "https://acritica.net/economia/imposto-seletivo-carros-picape-sancao-2027/"
     },
     {
       "id": "cni-2026-12-11-pesquisa-adiamento-reforma",
@@ -7522,50 +7568,6 @@
         "Setores"
       ],
       "url": "https://www.reformatributaria.com/impostoseletivo/imposto-seletivo-erros-de-classificacao-podem-gerar-prejuizos-a-empresas-diz-especialista/"
-    },
-    {
-      "id": "contabeis-2026-11-09-documentos-auditar-ibs-cbs",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-10T01:55:00-03:00",
-      "titulo": "Reforma Tributária: documentos que a auditoria deve pedir para IBS e CBS",
-      "resumo": "Texto lista o que a auditoria deve solicitar na transição: notas fiscais, contratos, cadastros, memórias de cálculo, parametrização de sistemas e conciliações. Cita o Programa Nacional de Conformidade Tributária, que comunica inconsistências e permite correção pelo contribuinte.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80716/reforma-tributaria-documentos-para-auditar-ibs-e-cbs/"
-    },
-    {
-      "id": "contabeis-2026-11-09-nfse-locacao",
-      "data": "2026-11-09",
-      "titulo": "Locação de bens móveis e imóveis exige adequação à NFS-e em dezembro",
-      "resumo": "A partir de 1º/12, locação de bens móveis e imóveis deve registrar IBS e CBS na NFS-e (Ato Conjunto RFB/CGIBS nº 4/2026). A NT 009 cria os grupos gLocacao e gUnidImob e novos códigos de operação; falta de dados até 31/12 não gera rejeição automática.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Setores",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80709/nfs-e-locacoes-terao-novas-regras-a-partir-de-dezembro/",
-      "adicionado_em": "2026-11-09T23:46:15-03:00"
-    },
-    {
-      "id": "contabeis-2026-11-09-nfe-sem-icms",
-      "data": "2026-11-09",
-      "titulo": "NF-e para não contribuinte do ICMS: regras de enquadramento no IBS e na CBS",
-      "resumo": "Empresas não contribuintes do ICMS sujeitas a IBS e CBS seguem regras próprias na NF-e desde 1º/12. A NT 2026.007 v1.11 permite emissão sem inscrição estadual e inclui validações cadastrais, com produção prevista para 16/11.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80708/nf-e-sem-icms-veja-as-regras-para-ibs-e-cbs/",
-      "adicionado_em": "2026-11-09T23:46:15-03:00"
     }
   ]
 }
