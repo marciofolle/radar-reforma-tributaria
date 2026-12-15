@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T10:55:03-03:00",
+  "atualizado_em": "2026-12-15T11:54:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -143,6 +143,12 @@
       "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
     },
     {
+      "data": "2027-02-01",
+      "titulo": "PGDAS-D — nova API disponível para as declarações de janeiro de 2027",
+      "detalhe": "Documentação técnica publicada no Receita Integra em 15/12; material de apoio ao PGDAS-D 2027 (nova classificação de atividades) no Portal do Simples Nacional",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
       "data": "2027-02-02",
       "titulo": "Início da cobrança do Imposto Seletivo",
       "detalhe": "Alíquotas transitórias da MP 1.399/2026",
@@ -210,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-federal-2026-12-15-api-pgdas-d",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T11:54:02-03:00",
+      "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D",
+      "resumo": "A Receita publicou no portal Receita Integra a documentação técnica da nova API do PGDAS-D e, no Portal do Simples, material de apoio ao PGDAS-D 2027 com a nova classificação de atividades. A API passa a valer em 1º/02/2027, para as declarações de janeiro de 2027.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
     {
       "id": "ncnews-2026-12-14-receita-regras-chave-ate-janeiro",
       "data": "2026-12-14",
@@ -7554,20 +7575,6 @@
         "Transporte"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/ambiente-de-homologacao-da-svrs-permitira-simular-regras-de-ibs-e-cbs-previstas-para-2027/",
-      "adicionado_em": "2026-11-10T07:45:43-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-11-09-rs-apuracao-assistida-simples",
-      "data": "2026-11-09",
-      "titulo": "Receita Estadual do RS lança apuração assistida do Simples Nacional",
-      "resumo": "O Decreto 59.045/2026 permite que a apuração assistida substitua a DeSTDA para fatos geradores a partir de 1º/11/2026. A medida vale apenas para o ICMS no Rio Grande do Sul e pré-calcula obrigações hoje declaradas pelo contribuinte.",
-      "fonte": "Portal Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-estadual-do-rs-lanca-apuracao-assistida-do-simples-nacional/",
       "adicionado_em": "2026-11-10T07:45:43-03:00"
     }
   ]
