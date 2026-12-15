@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T19:53:34-03:00",
+  "atualizado_em": "2026-12-15T20:54:38-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -217,6 +217,21 @@
   ],
   "itens": [
     {
+      "id": "blogdocaminhoneiro-2026-12-15-ntc-custos-frete-cbs-diesel",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T20:54:38-03:00",
+      "titulo": "Blog do Caminhoneiro: NTC prevê CBS somando 3,68 pontos ao custo das transportadoras e crédito fixo de diesel a partir de 8/1/2027",
+      "resumo": "Levantamento da NTC&Logística indica que 85,7% das transportadoras esperam alta de carga com a CBS (média de 3,68 pontos, até 9,33 no Simples). Grandes empresas do Lucro Real passam a ter crédito fixo de R$ 0,3515 por litro de diesel; a entidade sugere repassar os 10,5% de CBS por fora do frete.",
+      "fonte": "Blog do Caminhoneiro",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://blogdocaminhoneiro.com/2026/12/ntclogistica-alerta-para-alta-nos-custos-do-frete-com-fim-da-escala-6x1-reoneracao-e-cbs/"
+    },
+    {
       "id": "agencia-camara-2026-12-15-cft-debate-regulamentacao-reforma-barreirinhas",
       "data": "2026-12-15",
       "adicionado_em": "2026-12-15T19:53:34-03:00",
@@ -231,6 +246,22 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria"
+    },
+    {
+      "id": "fazenda-2026-12-15-cancelamento-simples-regime-regular-20-12",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T18:54:03-03:00",
+      "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)",
+      "resumo": "Fazenda lembra que micro e pequenas empresas podem cancelar até 20/12 a opção pelo Simples em 2027 ou pelo regime regular do IBS/CBS no 1º semestre (Simples híbrido); o cancelamento é irretratável e, no segundo caso, IBS e CBS passam a ser pagos no DAS.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
     },
     {
       "id": "oantagonista-2026-12-15-transicao-cbs-destaque-88",
@@ -338,22 +369,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
-    },
-    {
-      "id": "fazenda-2026-12-15-cancelamento-simples-regime-regular-20-12",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T18:54:03-03:00",
-      "titulo": "Prazo para cancelamento das opções pelo Simples Nacional e pelo regime regular do IBS e da CBS termina no domingo (20/12)",
-      "resumo": "Fazenda lembra que micro e pequenas empresas podem cancelar até 20/12 a opção pelo Simples em 2027 ou pelo regime regular do IBS/CBS no 1º semestre (Simples híbrido); o cancelamento é irretratável e, no segundo caso, IBS e CBS passam a ser pagos no DAS.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
     },
     {
       "id": "sinduscon-pr-2026-12-14-ato-conjunto-11-redutor-ajuste",
@@ -7571,20 +7586,6 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/10/senado-recebe-acordao-do-tcu-que-propoe-aliquota-de-11-3-para-a-cbs"
-    },
-    {
-      "id": "contabeis-2026-11-10-svrs-testes-nt-2026-004-cte",
-      "data": "2026-11-10",
-      "titulo": "SVRS detalha testes de IBS e CBS da NT 2026.004 no CT-e e em mais cinco DF-e",
-      "resumo": "A homologação da SVRS aceita cenários com regras de 2026 e de 2027 para CT-e, BP-e, NF3e, NFCom, NFAg e NFGás. No CT-e, o vTPrest segue sem IBS/CBS e, na simulação de 2027, o vTotDFe soma os tributos; a versão 1.01 entra em produção em 14/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80735/nt-2026-004-como-testar-ibs-e-cbs-na-svrs/",
-      "adicionado_em": "2026-11-10T17:46:00-03:00"
     }
   ]
 }
