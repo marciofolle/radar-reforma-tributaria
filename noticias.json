@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T13:55:20-03:00",
+  "atualizado_em": "2026-12-15T14:54:43-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "camara-2026-12-15-cancelada-audiencia-plp-16-icms",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T14:54:43-03:00",
+      "titulo": "Cancelado debate sobre transição da reforma tributária e impacto na base de cálculo do ICMS",
+      "resumo": "A Comissão de Finanças e Tributação cancelou a audiência pública desta terça (15) sobre o PLP 16/25, que exclui IBS e CBS da base do ICMS na transição de 2026 a 2032. Ainda não há nova data para o debate.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms"
+    },
+    {
+      "id": "estradas-2026-12-15-ntc-fretes-2027-cbs-6x1",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T14:54:43-03:00",
+      "titulo": "Estradas: NTC&Logística soma 7,62 pontos de custo extra em 2027 com CBS, reoneração e fim da escala 6×1",
+      "resumo": "Segundo a NTC, a troca de PIS/Cofins pela CBS pesa em média 3,68 pontos sobre a receita das transportadoras (até 9,33 no Simples). A entidade sugere manter o frete atual e somar 10,5% de CBS por fora, como parâmetro de negociação.",
+      "fonte": "Estradas",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://estradas.com.br/fim-escala-6x1-reforma-tributaria-aumento-fretes-2027/"
+    },
     {
       "id": "cgibs-2026-12-15-ato-conjunto-13-ipca",
       "data": "2026-12-15",
@@ -7551,35 +7582,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/80736/reforma-tributaria-no-aluguel-regras-para-pessoa-fisica-e-juridica"
-    },
-    {
-      "id": "conjur-2026-11-10-tjsp-suspende-decisoes-ibs-cbs-base-icms",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T15:50:00-03:00",
-      "titulo": "Presidente do TJ-SP suspende decisões que tiravam IBS e CBS da base do ICMS em 2027",
-      "resumo": "O desembargador Francisco Loureiro atendeu ao Estado de São Paulo e suspendeu decisões que afastavam IBS e CBS da base de cálculo do ICMS a partir de 2027. A Fazenda paulista estimou perda de R$ 10,2 bilhões, dos quais R$ 2,55 bilhões em repasses aos municípios.",
-      "fonte": "Conjur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-10/tj-sp-suspende-decisoes-que-afastavam-ibs-e-cbs-da-base-do-icms/"
-    },
-    {
-      "id": "reformatributaria-2026-11-10-split-payment-remuneracao-bancos",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T14:58:00-03:00",
-      "titulo": "Bancos pedem remuneração maior que R$ 0,39 por operação no início do split payment",
-      "resumo": "A presidente da Fin, Cristiane Coelho, defende que a tarifa paga às instituições pelo split payment comece acima dos R$ 0,39 propostos pelo governo e caia com a adesão; o setor estima R$ 3,5 bilhões de desenvolvimento e cerca de R$ 7 bilhões de manutenção em cinco anos.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/tecnologia/remuneracao-dos-bancos-deveria-superar-r-039-no-inicio-do-split-payment-diz-setor/"
     }
   ]
 }
