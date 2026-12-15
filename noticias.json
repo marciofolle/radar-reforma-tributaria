@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T20:54:31-03:00",
+  "atualizado_em": "2026-12-14T21:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-14-cancelamentos-dfe-2028",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T21:54:00-03:00",
+      "titulo": "Contábeis: prazos nacionais de cancelamento de nove documentos fiscais só valem em 2028, e 2027 será de adaptação",
+      "resumo": "Pelo Ato Conjunto RFB/CGIBS nº 12/2026, que reúne as regras de 18 DF-e do IBS e da CBS, a padronização dos prazos de cancelamento de nove modelos produz efeitos só em 1º/01/2028. O ato não muda incidência, base ou alíquotas nem obriga a refazer sistemas já adaptados.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/"
+    },
+    {
+      "id": "contabeis-2026-12-14-produtor-rural-nfe-transicao",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-14T21:54:00-03:00",
+      "titulo": "Contábeis: Ato Conjunto 12 mantém NF-e consolidada do produtor rural até 2027 e dispensas estaduais até 2028",
+      "resumo": "A emissão consolidada de NF-e fica permitida até 31/12/2027 onde a lei estadual já a autorizava em 31/10/2026, com ao menos uma nota por mês; dispensas de emissão pelo produtor ou pelo adquirente seguem até 31/12/2028. Não há dispensa geral para todos os produtores.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/"
+    },
     {
       "id": "ntc-2026-12-14-comunicado-cbs-frete",
       "data": "2026-12-14",
@@ -7538,36 +7566,6 @@
       ],
       "url": "https://mundologistica.com.br/noticias/zona-franca-de-manaus-volta-ao-radar-da-industria-e-da-logistica-com-a-reforma-tributaria",
       "adicionado_em": "2026-11-09T23:46:15-03:00"
-    },
-    {
-      "id": "contabeis-2026-11-09-medicos-clinicas",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-09T19:44:40-03:00",
-      "titulo": "Clínicas e consultórios devem revisar custos, preços e sistemas para IBS e CBS",
-      "resumo": "Matéria destaca que serviços de saúde terão redução de 60% nas alíquotas de IBS e CBS e recomenda que médicos e clínicas revisem custos, precificação, fluxo de caixa e emissão de notas com antecedência.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80683/reforma-tributaria-o-que-medicos-e-clinicas-precisam-saber"
-    },
-    {
-      "id": "receita-2026-11-09-apis-apuracao-cbs",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-09T17:44:54-03:00",
-      "titulo": "Receita Federal libera acesso às novas APIs de apuração da CBS",
-      "resumo": "Receita liberou a versão 2.0 das APIs de consulta da apuração da CBS, em produção restrita e produção beta. Contribuintes ou procuradores digitais precisam gerar nova credencial de acesso; chaves antigas devem ser canceladas.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-libera-acesso-as-novas-apis-de-apuracao-da-cbs"
     }
   ]
 }
