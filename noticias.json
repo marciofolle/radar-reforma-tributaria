@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T12:53:56-03:00",
+  "atualizado_em": "2026-12-15T13:55:20-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -217,6 +217,22 @@
   ],
   "itens": [
     {
+      "id": "cgibs-2026-12-15-ato-conjunto-13-ipca",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T13:55:20-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 13, de 14 de dezembro de 2026 — aplicação do IPCA na atualização monetária dos valores dos regulamentos da CBS e do IBS",
+      "resumo": "Receita e Comitê Gestor definem como o IPCA corrige limites e valores da CBS e do IBS (comercial exportadora, produtor rural, imóveis, UPF), com atualização mensal ou anual e divulgação até o último dia útil do mês. Se o IBGE atrasar, vale índice provisório, com DF-e de ajuste em até 30 dias.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+    },
+    {
       "id": "receita-2026-12-15-pagina-cnpj-tecnico-pessoa-fisica",
       "data": "2026-12-15",
       "adicionado_em": "2026-12-15T12:53:56-03:00",
@@ -246,6 +262,36 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "sinduscon-pr-2026-12-14-ato-conjunto-11-redutor-ajuste",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T13:55:20-03:00",
+      "titulo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS define como os contribuintes poderão calcular o valor dos imóveis para fins de aplicação de redutor de ajuste",
+      "resumo": "O Sinduscon-PR detalha os três caminhos do Ato Conjunto 11 com data-base de 31/12/2026: laudo pela NBR 14653, valor venal de IPTU, ITBI, ITCMD ou ITR, ou transações comparáveis entre 1º/7 e 31/12/2026 comprovadas em escritura. Anúncios não valem; a opção é feita na primeira venda, na NF-e ABI.",
+      "fonte": "Sinduscon-PR",
+      "orgao": "Sindicato da Indústria da Construção Civil no Estado do Paraná",
+      "tipo": "entidade",
+      "temas": [
+        "Setores",
+        "Documentos fiscais"
+      ],
+      "url": "https://sindusconpr.com.br/ato-conjunto-da-receita-federal-e-do-comite-gestor-do-ibs-define-como-os-contribuintes-poderao-calcular-o-valor-dos-imoveis-para-fins-de-aplicacao-de-redutor-de-ajuste/"
+    },
+    {
+      "id": "correio-braziliense-2026-12-14-aluguel-ibs-cbs-2027",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T13:55:20-03:00",
+      "titulo": "Correio Braziliense: maioria dos locadores pessoa física seguirá só com o IR; IBS e CBS alcançam quem tem mais de três imóveis e R$ 240 mil de aluguel",
+      "resumo": "A coluna Capital S/A explica que, em 2027, o locador pessoa física só vira contribuinte se tiver mais de três imóveis alugados e receita acima de R$ 240 mil (cerca de R$ 260 mil corrigidos), com redução de 70% na alíquota e redutor social de R$ 600 por imóvel residencial.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/14/veja-o-que-muda-para-quem-tem-imovel-alugado-ja-em-2027-com-a-reforma-tributaria/"
     },
     {
       "id": "contabeis-2026-12-14-cbs-2027-aliquota-rad-split-payment",
@@ -1228,6 +1274,21 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
+    },
+    {
+      "id": "cgibs-2026-12-09-ato-conjunto-11-valor-mercado-imovel",
+      "data": "2026-12-09",
+      "adicionado_em": "2026-12-15T13:55:20-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 11, de 9 de dezembro de 2026 — procedimento para estimar o valor de mercado de imóvel para o redutor de ajuste",
+      "resumo": "O ato disciplina como o contribuinte estima o valor de mercado do imóvel em 31/12/2026 para o redutor de ajuste do IBS e da CBS (art. 375 do Decreto 12.955/2026): por laudo de avaliação, por estimativa simplificada com base em valores venais ou por transações equivalentes.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
     },
     {
       "id": "timesbrasil-2026-12-09-cns-adi-stf-noventena-cbs",
@@ -7519,65 +7580,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/tecnologia/remuneracao-dos-bancos-deveria-superar-r-039-no-inicio-do-split-payment-diz-setor/"
-    },
-    {
-      "id": "contabeis-2026-11-10-creditos-cbs-uso-empresa-consumo-pessoal",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T14:58:00-03:00",
-      "titulo": "Créditos da CBS dependem da destinação da compra, não da conta contábil de uso e consumo",
-      "resumo": "Com base no art. 57 da LC 214/2025 e no Decreto 12.955/2026, o crédito de CBS exige documento idôneo, pagamento do débito na aquisição e uso na atividade; bens desviados para consumo pessoal de sócios exigem estorno, previsto no art. 64 do regulamento.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80726/creditos-da-cbs-o-que-distingue-uso-da-empresa-de-consumo-pessoal/"
-    },
-    {
-      "id": "fenacon-2026-11-10-presidente-jovem-pan-cbs-2027",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T05:45:53-03:00",
-      "titulo": "Presidente da Fenacon concede entrevista à Jovem Pan News sobre o início da CBS em 2027",
-      "resumo": "Reynaldo Lima Jr. falou sobre a cobrança da CBS, que substitui PIS e Cofins em 2027, e sobre os possíveis efeitos da alíquota de referência de 11,3% aprovada pelo TCU, que ainda será analisada pelo Senado.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://fenacon.org.br/noticias/presidente-da-fenacon-concede-entrevista-a-jovem-pan-news-sobre-o-inicio-da-cbs-em-2027/"
-    },
-    {
-      "id": "apet-2026-11-09-plp-16-audiencia-camara",
-      "data": "2026-11-09",
-      "adicionado_em": "2026-11-12T17:54:00-03:00",
-      "titulo": "Projeto que exclui IBS e CBS da base de tributos atuais será debatido em audiência na Câmara dos Deputados",
-      "resumo": "A Comissão de Finanças e Tributação aprovou em 4/11 requerimento de audiência pública sobre o PLP 16/2025, que mantém IBS e CBS fora da base de ICMS, ISS e IPI na transição; o projeto ainda aguarda parecer do relator e passa pela CCJ.",
-      "fonte": "APET",
-      "orgao": "Associação Paulista de Estudos Tributários",
-      "tipo": "entidade",
-      "temas": [
-        "Legislação",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://apet.org.br/?p=144128"
-    },
-    {
-      "id": "reformatributaria-2026-11-09-senadores-cautela-cbs",
-      "data": "2026-11-09",
-      "titulo": "Senadores avaliam com cautela o cálculo de 11,3% para a CBS",
-      "resumo": "Integrantes da CAE ainda não se posicionaram sobre a alíquota de 11,3% e aguardam a metodologia do TCU, prevista para 10/11. O Senado deve fixar o percentual até 15/12 (podendo ir a 22/12); sem votação, vale temporariamente o cálculo do TCU.",
-      "fonte": "Portal Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/senadores-avaliam-com-cautela-calculo-de-113-para-a-cbs/",
-      "adicionado_em": "2026-11-10T07:45:43-03:00"
     }
   ]
 }
