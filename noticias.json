@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T11:54:30-03:00",
+  "atualizado_em": "2026-12-16T12:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -228,6 +228,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-16-toffoli-nega-liminar-adiamento-reforma",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T12:54:33-03:00",
+      "titulo": "ConJur: Toffoli nega liminares das ADIs 8.053 e 8.071 e mantém CBS e IBS a partir de 1º de janeiro",
+      "resumo": "O relator rejeitou os pedidos de CNA, CNC, CNT e CNS para estender o regime de testes de 2026, por não ver perigo da demora nem omissão das autoridades, e pediu sessão extraordinária do Plenário Virtual para o referendo, ainda sem data.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Transporte"
+      ],
+      "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/"
+    },
+    {
+      "id": "cnn-brasil-2026-12-16-toffoli-nega-adiamento-nova-fase",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T12:54:33-03:00",
+      "titulo": "CNN Brasil: Toffoli recusa adiar a nova fase da reforma e leva o pedido das confederações ao Plenário Virtual",
+      "resumo": "Segundo o blog de Gustavo Uribe, o ministro reconheceu que a novidade gera incertezas, mas entendeu que os argumentos não justificavam cautelar e lembrou que as alíquotas de IBS e CBS poderão ser reavaliadas; a transição de 2026 termina em 31/12.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/toffoli-nega-adiamento-de-nova-fase-da-reforma-tributaria/"
+    },
     {
       "id": "contabeis-2026-12-16-calendario-pagamento-ibs-cbs-2027",
       "data": "2026-12-16",
@@ -7574,34 +7603,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.infomoney.com.br/politica/governo-descarta-adiar-reforma-tributaria-para-2028-e-promete-adaptacao-sem-multas/"
-    },
-    {
-      "id": "reformatributaria-2026-11-11-regulamento-ibs-cbs-versao-2",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T10:54:03-03:00",
-      "titulo": "Receita promete para esta semana a versão 2.0 dos regulamentos do IBS e da CBS",
-      "resumo": "Barreirinhas disse que a segunda versão dos regulamentos, publicados em 30/04, sai nesta semana ou no máximo na próxima. Técnicos da Receita e do Comitê Gestor mapearam as sugestões enviadas pelas entidades na consulta de maio e junho, e parte delas pode ter sido acolhida.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.reformatributaria.com/iva/versao-2-0-do-regulamento-de-ibs-cbs-deve-sair-esta-semana-diz-receita/"
-    },
-    {
-      "id": "contabeis-2026-11-11-dere-xsd-evento-pgcc",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T10:54:03-03:00",
-      "titulo": "DeRE: integradores precisam atualizar o XSD do evento PGCC após mudança no ambiente Beta",
-      "resumo": "A atualização do ambiente de Produção Beta da DeRE, programada pela Receita e pelo CGIBS para as 7h de 11/11, exige que os integradores revalidem o XML com o novo esquema do evento PGCC. O prazo de entrega não muda e o serviço segue disponível.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80760/dere-receita-orienta-atualizacao-do-xsd-do-evento-pgcc/"
     }
   ]
 }
