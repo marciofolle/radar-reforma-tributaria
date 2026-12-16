@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T12:54:33-03:00",
+  "atualizado_em": "2026-12-16T13:54:41-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -81,6 +81,12 @@
       "titulo": "Câmara (CFT) — audiência com o secretário da Receita Federal sobre a reforma",
       "detalhe": "Audiência confirmada para quarta, 16/12, às 10h30, no Plenário 4: Robinson Barreirinhas fala sobre a alíquota de referência da CBS e os efeitos do Imposto Seletivo, a pedido dos deputados Hildo Rocha e Luiz Carlos Hauly",
       "url": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria"
+    },
+    {
+      "data": "2026-12-18",
+      "titulo": "STF — plenário virtual vota referendo da decisão que manteve CBS e IBS em 2027 (ADIs 8.053 e 8.071)",
+      "detalhe": "Toffoli negou as liminares das confederações que pediam o adiamento; a sessão virtual extraordinária começa às 11h de 17/12 e vai até o fim de 18/12",
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027"
     },
     {
       "data": "2026-12-20",
@@ -228,6 +234,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "cgibs-2026-12-16-ato-conjunto-14-servicos-financeiros-importados",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T13:54:41-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 14, de 14 de dezembro de 2026 — fixa os fatores de redução e as margens presumidas aplicáveis à base de cálculo da CBS e do IBS na importação de serviços financeiros remunerados por margem",
+      "resumo": "Na importação de serviços financeiros remunerados por margem, a base da CBS e do IBS passa a ser só uma margem presumida da receita do fornecedor estrangeiro: 15% em crédito e títulos, 65% no leasing financeiro, 40% em securitização e factoring, 42% em seguros, 21% em previdência e 37% em capitalização. Os fatores usam 2025 como referência e valem a partir de 1º/1/2027.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Setores",
+        "Legislação",
+        "CBS"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf"
+    },
     {
       "id": "conjur-2026-12-16-toffoli-nega-liminar-adiamento-reforma",
       "data": "2026-12-16",
@@ -7588,21 +7610,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.metropoles.com/brasil/fazenda-reforca-implementacao-imediata-da-reforma-tributaria"
-    },
-    {
-      "id": "infomoney-2026-11-11-governo-descarta-adiar-2028",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T12:10:00-03:00",
-      "titulo": "Durigan descarta adiar a CBS para 2028 e promete transição sem multas para quem agir de boa-fé",
-      "resumo": "O ministro da Fazenda disse a deputados que a cobrança da CBS começa em 1º de janeiro de 2027 e prometeu programa de conformidade para corrigir erros de boa-fé em notas, cálculo e créditos sem multa, além de avaliar alternativas para o Simples Nacional.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Simples Nacional"
-      ],
-      "url": "https://www.infomoney.com.br/politica/governo-descarta-adiar-reforma-tributaria-para-2028-e-promete-adaptacao-sem-multas/"
     }
   ]
 }
