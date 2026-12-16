@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T01:54:47-03:00",
+  "atualizado_em": "2026-12-16T02:54:04-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -429,6 +429,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "contabeis-2026-12-14-credito-cbs-estoque-veiculos-monofasico",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-16T02:54:04-03:00",
+      "titulo": "Contábeis: concessionárias com veículos novos em estoque em 1º/1 terão crédito presumido de CBS de 9,25%, usado em 12 parcelas",
+      "resumo": "Artigo explica que veículos adquiridos sob PIS/Cofins monofásico e em estoque na virada geram crédito presumido de CBS de 9,25% da base (art. 381 da LC 214/2025), aproveitado em 12 meses, enquanto o débito surge na venda: um carro de R$ 200 mil rende R$ 18,5 mil.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/"
     },
     {
       "id": "infomoney-2026-12-14-inflacao-2027-cbs",
@@ -7573,21 +7588,6 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/economia/2026/11/7536315-presidente-do-tcu-entrega-calculo-da-aliquota-da-cbs-a-alcolumbre.html"
-    },
-    {
-      "id": "neofeed-2026-11-10-congresso-articula-mudar-aliquota-cbs-adiar-reforma",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-12T20:54:00-03:00",
-      "titulo": "Congresso se movimenta para baixar a CBS de 11,3% e adiar a reforma para 2028",
-      "resumo": "Parlamentares tentam reduzir a alíquota de referência proposta pelo TCU antes do prazo de 15/12; tributarista estima cerca de 9,8% se usados 2024 e 2025 como anos de referência. A deputada Any Ortiz coleta as 171 assinaturas para PEC de adiamento, e a Fazenda mantém o cronograma.",
-      "fonte": "NeoFeed",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://neofeed.com.br/poder/nem-113-nem-2027-congresso-articula-para-mudar-aliquota-da-cbs-e-adiar-a-reforma-tributaria/"
     }
   ]
 }
