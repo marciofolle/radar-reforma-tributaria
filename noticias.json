@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T17:58:00-03:00",
+  "atualizado_em": "2026-12-16T18:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -240,6 +240,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "stf-2026-12-16-relator-rejeita-adiar-cbs-ibs-2027",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T18:53:00-03:00",
+      "titulo": "Relator rejeita pedido para adiar cobrança de novos tributos sobre consumo a partir de janeiro de 2027",
+      "resumo": "Dias Toffoli negou as liminares nas ADIs 8.053 (CNA, CNC e CNT) e 8.071 (CNS): a anterioridade anual protege o contribuinte e o Senado já fixou a CBS de 2027 em 10,5%. O referendo ocorre em plenário virtual extraordinário de 17/12, às 11h, a 18/12, às 12h.",
+      "fonte": "STF",
+      "orgao": "Supremo Tribunal Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://noticias.stf.jus.br/postsnoticias/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/"
+    },
     {
       "id": "receita-2026-12-16-simples-2027-receitas-anteriores",
       "data": "2026-12-16",
@@ -7605,20 +7621,6 @@
         "Transporte"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/receita-e-comite-gestor-dao-novos-prazos-para-exigencia-de-documentos-fiscais-com-cbs-leia-cronograma/"
-    },
-    {
-      "id": "infomoney-2026-11-11-receita-boa-fe-multas-cbs",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T13:55:11-03:00",
-      "titulo": "Receita mantém a CBS em janeiro de 2027 e diz que erros de boa-fé não serão multados",
-      "resumo": "Robinson Barreirinhas afirmou que contribuintes com dúvidas fundamentadas, transparência e boa prática contábil não serão penalizados na adaptação. A CBS segue em janeiro, o Imposto Seletivo em fevereiro, e entidades empresariais pedem testes até dezembro de 2027.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.infomoney.com.br/politica/receita-confirma-reforma-tributaria-em-2027-e-promete-nao-multar-erros-de-boa-fe/"
     }
   ]
 }
