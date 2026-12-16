@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T10:54:04-03:00",
+  "atualizado_em": "2026-12-16T11:54:30-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -228,6 +228,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-16-calendario-pagamento-ibs-cbs-2027",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T11:54:30-03:00",
+      "titulo": "Contábeis: Ato Conjunto 15 tem calendário próprio de IBS e CBS em 2027, com saldo no dia 15 a partir de junho",
+      "resumo": "Pelo calendário, o IBS de janeiro a março vence no último dia útil de abril; de janeiro a maio, o saldo vence no último dia útil do 2º mês e, de junho a outubro, no dia 15 do 2º mês. Quem quitar tudo até o fim do mês seguinte dispensa a estimativa.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027"
+    },
     {
       "id": "receita-2026-12-16-prazo-pagamento-cbs-ibs-2027",
       "data": "2026-12-16",
@@ -7587,21 +7602,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/80760/dere-receita-orienta-atualizacao-do-xsd-do-evento-pgcc/"
-    },
-    {
-      "id": "conjur-2026-11-11-aluguel-nota-fiscal-reforma",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T08:50:00-03:00",
-      "titulo": "Aluguel com nota fiscal: NFS-e obrigatória em dezembro e a opção de 3,65% para contratos antigos",
-      "resumo": "Artigo na ConJur lembra que a locação de imóveis entra no IBS/CBS com NFS-e obrigatória a partir de 1º/12/2026 (Simples em 2027) e avalia o recolhimento opcional de 3,65% sobre a receita de contratos antigos, irretratável, mais vantajoso em locações comerciais longas.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Documentos fiscais",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-11/aluguel-de-imoveis-com-nota-fiscal-o-que-muda-na-reforma-tributaria/"
     }
   ]
 }
