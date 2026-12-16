@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T13:54:41-03:00",
+  "atualizado_em": "2026-12-16T14:54:47-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -234,6 +234,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "tvsimbrasil-2026-12-16-pagamento-cbs-ibs-janeiro",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T14:54:47-03:00",
+      "titulo": "TV Sim Brasil: regime de pagamento da CBS e do IBS até outubro de 2027 chega com 90 pendências técnicas apontadas pelo TCU",
+      "resumo": "Reportagem detalha o Ato Conjunto RFB/CGIBS 15: estimativa no último dia útil do mês seguinte e saldo no 2º mês. Também registra que o TCU listou cerca de 90 pontos técnicos pendentes, com risco de R$ 50 bilhões se não forem resolvidos até 1º/1.",
+      "fonte": "TV Sim Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/16/o-que-muda-pagamento-cbs-ibs-janeiro"
+    },
     {
       "id": "cgibs-2026-12-16-ato-conjunto-14-servicos-financeiros-importados",
       "data": "2026-12-16",
@@ -7595,21 +7610,6 @@
         "Legislação"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-vai-propor-regra-para-adiar-recolhimento-definitivo-da-cbs-em-1-mes/"
-    },
-    {
-      "id": "metropoles-2026-11-11-fazenda-implementacao-imediata",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T12:10:00-03:00",
-      "titulo": "Receita reafirma implementação imediata da reforma e MEIs terão de informar IBS e CBS em 2027",
-      "resumo": "Barreirinhas disse que a posição da Fazenda é de implementação imediata em 2027, apesar dos pedidos de adiamento. Os MEIs, dispensados em 2026, passam a preencher os novos tributos nas notas fiscais no ano que vem, e a NFS-e está sendo adaptada.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais",
-        "Simples Nacional"
-      ],
-      "url": "https://www.metropoles.com/brasil/fazenda-reforca-implementacao-imediata-da-reforma-tributaria"
     }
   ]
 }
