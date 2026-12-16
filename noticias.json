@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T08:54:47-03:00",
+  "atualizado_em": "2026-12-16T09:53:59-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -229,6 +229,21 @@
         "CBS"
       ],
       "url": "https://www.jornaldocomercio.com/cadernos/jc-contabilidade/2026/12/1273433-decreto-n-13-194-2026-redefine-regras-da-reforma-tributaria-as-vesperas-de-2027.html"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-15-atualizacao-ipca-valores-cbs-ibs",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-16T09:53:59-03:00",
+      "titulo": "Portal da Reforma Tributária: Ato Conjunto 13 corrige pelo IPCA dez valores da CBS e do IBS, de redutores de imóveis à UPF",
+      "resumo": "O ato da Receita e do CGIBS atualiza pelo IPCA limites como o patrimônio do exportador, a receita do produtor rural não contribuinte, redutores imobiliários e a UPF; sem IPCA publicado a tempo, vale a média dos últimos 12 meses, com ajuste por DF-e.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-definem-atualizacao-pelo-ipca-de-valores-da-cbs-e-do-ibs/"
     },
     {
       "id": "plox-2026-12-15-cbs-papel-higienico",
@@ -7574,20 +7589,6 @@
         "Documentos fiscais"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/reforma-tributaria-atualizacao-do-ambiente-beta-da-dere"
-    },
-    {
-      "id": "correiobraziliense-2026-11-10-tcu-entrega-calculo-cbs-alcolumbre",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-13T04:58:00-03:00",
-      "titulo": "Vital do Rêgo leva a Alcolumbre o cálculo de 11,3% da CBS; sem votação até 15/12, vale o número do TCU",
-      "resumo": "O presidente do TCU entregou ao presidente do Senado a metodologia e a proposta de alíquota de referência de 11,3% para a CBS. Se os senadores não aprovarem resolução até 15 de dezembro, o percentual do tribunal passa a valer automaticamente em 1º de janeiro de 2027.",
-      "fonte": "Correio Braziliense",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.correiobraziliense.com.br/economia/2026/11/7536315-presidente-do-tcu-entrega-calculo-da-aliquota-da-cbs-a-alcolumbre.html"
     }
   ]
 }
