@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T23:56:20-03:00",
+  "atualizado_em": "2026-12-16T00:55:14-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -217,6 +217,35 @@
   ],
   "itens": [
     {
+      "id": "jornal-do-comercio-2026-12-16-decreto-13194-inseguranca",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T00:55:14-03:00",
+      "titulo": "Jornal do Comércio: para vice-presidente jurídico da Federasul, mudanças do Decreto 13.194 às vésperas de 2027 elevam a insegurança jurídica",
+      "resumo": "Reportagem do JC Contabilidade ouve o tributarista Milton Terra Machado, professor da PUCRS e vice-presidente jurídico da Federasul, que vê nas alterações de última hora no regulamento da CBS um obstáculo ao planejamento das empresas e cobra mais previsibilidade antes da estreia do tributo em janeiro.",
+      "fonte": "Jornal do Comércio",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "CBS"
+      ],
+      "url": "https://www.jornaldocomercio.com/cadernos/jc-contabilidade/2026/12/1273433-decreto-n-13-194-2026-redefine-regras-da-reforma-tributaria-as-vesperas-de-2027.html"
+    },
+    {
+      "id": "plox-2026-12-15-cbs-papel-higienico",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-16T00:55:14-03:00",
+      "titulo": "Plox: CBS leva tributo federal do papel higiênico de 0,925% para 4,16% em 2027",
+      "resumo": "Com a CBS-padrão de 10,4% em 2027 e a redução de 60% prevista na LC 214/2025, o papel higiênico passa a pagar 4,16% de tributo federal, ante 0,925% hoje — alta de cerca de 350%. O produto era isento de PIS/Cofins até março de 2026; o repasse ao preço ainda é incerto.",
+      "fonte": "Plox",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://plox.com.br/noticia/15/12/2026/reforma-tributaria-eleva-imposto-federal-papel-higienico-2027"
+    },
+    {
       "id": "agencia-camara-2026-12-15-plp-321-incentivos-reciclaveis-aviacao-cultura",
       "data": "2026-12-15",
       "adicionado_em": "2026-12-15T22:53:45-03:00",
@@ -400,6 +429,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "infomoney-2026-12-14-inflacao-2027-cbs",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-16T00:55:14-03:00",
+      "titulo": "InfoMoney: Warren estima que a estreia da CBS some 0,27 ponto ao IPCA de 2027, e XP vê serviços pressionados pelo IVA perto de 30%",
+      "resumo": "Projeções de inflação para 2027 incorporam a reforma: a Warren calcula impacto direto de 0,27 p.p. no IPCA, supondo repasse de 70% do custo ao consumidor; a XP avalia que um IVA final próximo de 30% pode acrescentar até 0,15 p.p. via serviços, e já põe 0,05 p.p. no cenário-base.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/"
     },
     {
       "id": "conjur-2026-12-14-mendonca-enxurrada-processos-reforma",
@@ -7544,50 +7588,6 @@
         "Legislação"
       ],
       "url": "https://neofeed.com.br/poder/nem-113-nem-2027-congresso-articula-para-mudar-aliquota-da-cbs-e-adiar-a-reforma-tributaria/"
-    },
-    {
-      "id": "g1-2026-11-10-split-payment-98-operacoes-b2b",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-11T09:49:51-03:00",
-      "titulo": "Bancos estimam que o split payment cubra 98% dos pagamentos entre empresas a partir de outubro de 2027",
-      "resumo": "Segundo a presidente da Fin, Cristiane Coelho, 98% das transações B2B estarão no split payment a partir de outubro de 2027, com adesão opcional nesse ano; a Receita prevê obrigatoriedade só em 2028, e o governo propõe pagar R$ 0,39 por transação aos bancos.",
-      "fonte": "g1",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://g1.globo.com/economia/noticia/2026/11/10/split-payment-98percent-das-operacoes-devem-estar-cobertas-ate-outubro-de-2027-estima-confederacao-dos-bancos.ghtml"
-    },
-    {
-      "id": "reformatributaria-2026-11-10-receita-anuncia-flexibilizacao-multas-cbs",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T23:50:00-03:00",
-      "titulo": "Receita deve anunciar nesta quarta (11/11) alívio nas multas da CBS em 2027",
-      "resumo": "Segundo técnicos da Receita, o órgão deve divulgar em 11/11 novos prazos de flexibilização das penalidades por descumprimento de obrigações da CBS em 2027; o adiamento integral da cobrança no próximo ano segue descartado.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/receita-deve-anunciar-na-4a-feira-flexibilizacao-das-multas-da-cbs-em-2027/"
-    },
-    {
-      "id": "reformatributaria-2026-11-10-cni-cbs-10-3",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T23:50:00-03:00",
-      "titulo": "CNI propõe trocar o período de referência da carga para baixar a CBS a cerca de 10,3%",
-      "resumo": "Diretor da CNI sugere usar a carga de 2023–2025 (4,6% do PIB) em vez da média 2012–2021 (5% do PIB) no cálculo da CBS, o que reduziria em cerca de 1 ponto os 11,3% do TCU; a mudança exigiria alterar a LC 214/2025.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/industria-sugere-mudar-referencia-de-carga-tributaria-na-lei-para-levar-cbs-a-103/"
     }
   ]
 }
