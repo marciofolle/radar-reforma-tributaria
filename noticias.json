@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T21:53:53-03:00",
+  "atualizado_em": "2026-12-15T22:53:45-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-camara-2026-12-15-plp-321-incentivos-reciclaveis-aviacao-cultura",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T22:53:45-03:00",
+      "titulo": "Câmara aprova incentivos para compra de recicláveis e para setores como cultura, saúde e transporte aéreo",
+      "resumo": "O PLP 321/26, que segue ao Senado, altera a LC 214/2025: eleva em 30,76% o crédito presumido de IBS/CBS na compra de recicláveis de catadores, estende a redução de 40% da aviação regional a toda a malha doméstica e libera créditos de CBS a parceiros da Copa Feminina.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo"
+    },
     {
       "id": "gazetadopovo-2026-12-15-jpmorgan-varejo-caixa-cbs",
       "data": "2026-12-15",
@@ -7571,21 +7587,6 @@
         "Créditos"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/deputados-pedem-que-fazenda-facilite-acesso-a-creditos-de-ibs-cbs-pelo-simples-nacional/"
-    },
-    {
-      "id": "agenciabrasil-2026-11-10-deputados-rever-isencoes-iva-26-5",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T20:51:00-03:00",
-      "titulo": "Após reunião com Durigan, deputados descartam adiar a reforma e admitem rever isenções se o IVA passar de 26,5%",
-      "resumo": "Em encontro com o ministro da Fazenda em 10/11, Joaquim Passarinho, Augusto Coutinho e Cláudio Cajado disseram que não há negociação para adiar a CBS, prevista para 1º/1/2027, e que benefícios setoriais podem ser revistos se a alíquota de referência superar a trava de 26,5%.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/deputados-admitem-rever-isencoes-se-iva-superar-265"
     }
   ]
 }
