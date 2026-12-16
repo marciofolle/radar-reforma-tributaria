@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T19:54:00-03:00",
+  "atualizado_em": "2026-12-16T20:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -240,6 +240,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnc-2026-12-16-novos-prazos-recolhimento-cbs-ibs",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T20:54:00-03:00",
+      "titulo": "Reforma tributária: CNC destaca novos prazos de recolhimento da CBS e do IBS",
+      "resumo": "A CNC detalha o Ato Conjunto RFB/CGIBS 15: IBS de janeiro a março pago até o último dia útil de abril e CBS de janeiro a maio no 2º mês seguinte. Para a confederação, a medida atende só em parte o setor, que pedia adiar a CBS em ao menos 90 dias.",
+      "fonte": "CNC",
+      "orgao": "Confederação Nacional do Comércio de Bens, Serviços e Turismo",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://portaldocomercio.org.br/acoes-institucionais/reforma-tributaria-cnc-destaca-novos-prazos-de-recolhimento-da-cbs-e-do-ibs"
+    },
+    {
+      "id": "brasil247-2026-12-16-sebrae-simples-declaracoes-2027",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T20:54:00-03:00",
+      "titulo": "Brasil 247: Sebrae orienta empresas do Simples a ajustar PGDAS-D e Defis às regras de IBS e CBS de 2027",
+      "resumo": "Com a Resolução CGSN 196/2026, quem usa regime de caixa deve levar à apuração de dezembro de 2026 as vendas ainda não recebidas; valores retidos por split payment ou RAD podem ser deduzidos no PGDAS-D, e o declarado prevalece sobre o destacado na nota.",
+      "fonte": "Brasil 247",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias",
+        "Split payment"
+      ],
+      "url": "https://www.brasil247.com/sebrae/empresas-do-simples-devem-ajustar-declaracoes-para-regras-de-2027-diz-sebrae"
+    },
     {
       "id": "stf-2026-12-16-relator-rejeita-adiar-cbs-ibs-2027",
       "data": "2026-12-16",
@@ -7591,36 +7622,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/governo/receita-recomenda-que-empresas-iniciem-uso-do-rad-entenda/"
-    },
-    {
-      "id": "contabeis-2026-11-11-cnpj-tecnico-ibs-cbs",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T16:00:00-03:00",
-      "titulo": "CNPJ técnico para IBS e CBS não exige que a pessoa física abra empresa",
-      "resumo": "A inscrição prevista na LC 214/2025 vale para pessoas físicas contribuintes de IBS/CBS, como quem tem atividade habitual acima do limite do nanoempreendedor, sem criar pessoa jurídica. A exigência foi adiada para 1º/1/2027 e Receita e CGIBS preparam cadastro simplificado.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80790/cnpj-tecnico-nao-significa-abertura-de-empresa-entenda-a-regra/"
-    },
-    {
-      "id": "reformatributaria-2026-11-11-novos-prazos-documentos-fiscais-cbs",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T13:55:11-03:00",
-      "titulo": "Receita e Comitê Gestor adiam exigência de IBS/CBS em parte dos documentos fiscais para janeiro e março de 2027",
-      "resumo": "Na coletiva de 10/11, Receita e CGIBS mudaram o cronograma: NFS-e de locação, condomínios, gás e água passa de 1º/12 para 1º/1/2027; BP-e, NF-e ABI, NFS-e de plataformas digitais e de transporte coletivo e DF-e do Simples vão a 1º/3/2027; a 2ª fase da DeRE vai a 15/12.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/receita-e-comite-gestor-dao-novos-prazos-para-exigencia-de-documentos-fiscais-com-cbs-leia-cronograma/"
     }
   ]
 }
