@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T14:54:47-03:00",
+  "atualizado_em": "2026-12-16T15:54:20-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,7 +23,7 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "02/02/2027",
-      "nota": "Início da cobrança após a noventena da MP 1.399/2026",
+      "nota": "Início da cobrança após a noventena da MP 1.399/2026; Lei 15.588/2026 (DOU 16/12) isenta veículos de PcD até R$ 200 mil",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
     }
   ],
@@ -115,8 +115,8 @@
     {
       "data": "2026-12-31",
       "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
-      "detalhe": "O conteúdo da MP foi incorporado ao PL 6.155/2026, aprovado pela Câmara em 11/12 e enviado à sanção; a MP perde objeto se a lei for sancionada antes do recesso",
-      "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
+      "detalhe": "O conteúdo da MP foi incorporado ao PL 6.155/2026, sancionado sem vetos como Lei 15.588/2026 (DOU de 16/12), que também isenta do IS os veículos de PcD até R$ 200 mil; a MP tende a perder objeto",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
     },
     {
       "data": "2027-01-01",
@@ -234,6 +234,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "senado-2026-12-16-sancionada-lei-15588-big-techs-imposto-seletivo",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T15:54:20-03:00",
+      "titulo": "Sancionada taxação de big techs e de investimentos hoje isentos",
+      "resumo": "A Lei 15.588/2026 (PL 6.155), sancionada sem vetos e publicada no DOU de 16/12, cria a Cide-Digital de 5% e eleva a CSLL dos bancos, mas também mexe no Imposto Seletivo: PcD ficam isentas na compra de veículos de até R$ 200 mil e pequenos produtores de bebidas alcoólicas terão redução de 10% a 40% na alíquota.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    },
+    {
+      "id": "receita-2026-12-16-portal-rtc-indisponivel",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T15:54:20-03:00",
+      "titulo": "Portal Tributação sobre o Consumo fica temporariamente indisponível, mas acesso ao sistema de opção pelo regime regular permanece disponível",
+      "resumo": "A Receita tirou do ar o Portal RTC até 31/12 para preparar os sistemas da estreia da CBS. Cancelamentos da opção pelo regime regular do IBS/CBS e a consulta ao histórico seguem pelo Portal do Simples Nacional e pelo Portal de Serviços (Negócios › Regimes de Tributação › Outros Regimes).",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel"
+    },
     {
       "id": "tvsimbrasil-2026-12-16-pagamento-cbs-ibs-janeiro",
       "data": "2026-12-16",
@@ -7580,36 +7611,6 @@
         "Legislação"
       ],
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-orgaos-parceiros-detalham-proximos-passos-da-reforma-tributaria"
-    },
-    {
-      "id": "senado-2026-11-11-cas-creditos-filantropicas",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T12:10:00-03:00",
-      "titulo": "CAS garante créditos de tributos sobre consumo para entidades filantrópicas",
-      "resumo": "A Comissão de Assuntos Sociais aprovou o PLP 45/2026, que permite a entidades filantrópicas de educação, saúde e assistência social, imunes a IBS e CBS, recuperar ou compensar os créditos embutidos nas compras. O relator Flávio Arns restringiu o alcance; o texto segue para a CAE.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/11/cas-garante-creditos-de-tributos-sobre-consumo-para-entidades-filantropicas"
-    },
-    {
-      "id": "cnn-2026-11-11-plp-adiar-recolhimento-cbs-1-mes",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T12:10:00-03:00",
-      "titulo": "Governo enviará projeto para permitir adiar em um mês o recolhimento definitivo da CBS",
-      "resumo": "Em coletiva da Receita, Robinson Barreirinhas anunciou um PLP opcional: o contribuinte recolheria a CBS de fevereiro por estimativa e faria o ajuste no mês seguinte, glosando créditos de fornecedores que não pagaram o tributo. A medida depende do Congresso.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-vai-propor-regra-para-adiar-recolhimento-definitivo-da-cbs-em-1-mes/"
     }
   ]
 }
