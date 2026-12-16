@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T09:53:59-03:00",
+  "atualizado_em": "2026-12-16T10:54:04-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -161,6 +161,12 @@
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
     },
     {
+      "data": "2027-02-26",
+      "titulo": "CBS de janeiro/2027 — recolhimento do valor estimado",
+      "detalhe": "Ato Conjunto RFB/CGIBS 15: valor estimado até o último dia útil do mês seguinte; saldo definitivo até o último dia útil do 2º mês (31/03). Quem quitar o saldo integral até 26/02 fica dispensado do estimado",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+    },
+    {
       "data": "2027-03-01",
       "titulo": "BP-e, NF-e ABI, NFS-e de plataformas e transporte coletivo, DF-e do Simples",
       "detalhe": "BP-e TM e aéreo, NF-e de alienação de imóveis, NFS-e de plataformas digitais/software/processamento de dados e de transporte coletivo municipal; DF-e do Simples na venda de mercadorias (antes 1º/1/2027)",
@@ -203,6 +209,12 @@
       "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
     },
     {
+      "data": "2027-04-30",
+      "titulo": "IBS de janeiro a março/2027 — prazo do saldo a recolher",
+      "detalhe": "Regime transitório do Ato Conjunto RFB/CGIBS 15; a partir de junho, CBS e IBS passam a ter saldo no dia 15 do 2º mês seguinte",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+    },
+    {
       "data": "2027-06-30",
       "titulo": "EFD-Contribuições: estoque de abertura (F150) de créditos da CBS",
       "detalhe": "Transmissão do levantamento de 31/12/2026; créditos liberados em 12 parcelas mensais",
@@ -216,6 +228,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-16-prazo-pagamento-cbs-ibs-2027",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T10:54:04-03:00",
+      "titulo": "Receita Federal e Comitê Gestor ampliam prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "Ato Conjunto RFB/CGIBS 15, publicado em edição extra do DOU, cria regime transitório: valor estimado até o último dia útil do mês seguinte e saldo no 2º mês (dia 15 a partir de junho); IBS de janeiro a março pode ser quitado até o fim de abril. Não vale para importação de bens.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+    },
     {
       "id": "jornal-do-comercio-2026-12-16-decreto-13194-inseguranca",
       "data": "2026-12-16",
@@ -7574,21 +7602,6 @@
         "CBS"
       ],
       "url": "https://conjur.com.br/2026-nov-11/aluguel-de-imoveis-com-nota-fiscal-o-que-muda-na-reforma-tributaria/"
-    },
-    {
-      "id": "receita-2026-11-10-dere-beta-atualizacao",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-13T06:54:38-03:00",
-      "titulo": "Reforma Tributária: Atualização do Ambiente Beta da DeRE",
-      "resumo": "Receita e CGIBS atualizaram em 11/11, às 7h, o ambiente Beta de Produção da DeRE, sem interromper o serviço. Integradores devem atualizar o XSD do evento PGCC para que os eventos sejam enviados e processados corretamente.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/reforma-tributaria-atualizacao-do-ambiente-beta-da-dere"
     }
   ]
 }
