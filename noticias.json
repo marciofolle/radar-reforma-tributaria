@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T20:54:38-03:00",
+  "atualizado_em": "2026-12-15T21:53:53-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "gazetadopovo-2026-12-15-jpmorgan-varejo-caixa-cbs",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-15T21:53:53-03:00",
+      "titulo": "Gazeta do Povo: JPMorgan vê caixa do varejo pressionado pela CBS de 10,4% em 2027, com split payment B2B só no 2º semestre",
+      "resumo": "Análise do JPMorgan, feita a partir de webinar com Grupo Mateus e Lojas Renner, aponta aperto de capital de giro para varejistas na transição: CBS-padrão de 10,4% e IBS de 0,1% em 2027, split payment começando pelo B2B no segundo semestre e ainda sem cronograma para o consumidor final.",
+      "fonte": "Gazeta do Povo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Split payment",
+        "Setores"
+      ],
+      "url": "https://gazetadopovo.com.br/republica/reforma-tributaria-pode-apertar-caixa-de-varejistas-aponta-jpmorgan"
+    },
     {
       "id": "blogdocaminhoneiro-2026-12-15-ntc-custos-frete-cbs-diesel",
       "data": "2026-12-15",
@@ -7571,21 +7586,6 @@
         "Legislação"
       ],
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/deputados-admitem-rever-isencoes-se-iva-superar-265"
-    },
-    {
-      "id": "senado-2026-11-10-senado-recebe-acordao-tcu-cbs",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T18:55:00-03:00",
-      "titulo": "Senado recebe acórdão do TCU que propõe alíquota de 11,3% para a CBS",
-      "resumo": "Davi Alcolumbre recebeu do presidente do TCU, Vital do Rêgo, o acórdão com a alíquota de referência de 11,3% para a CBS. TCU e CAE formarão assessoramento técnico; o Senado pode manter ou alterar o percentual até 15 de dezembro.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/10/senado-recebe-acordao-do-tcu-que-propoe-aliquota-de-11-3-para-a-cbs"
     }
   ]
 }
