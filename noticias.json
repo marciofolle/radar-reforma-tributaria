@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T22:53:45-03:00",
+  "atualizado_em": "2026-12-15T23:56:20-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -400,6 +400,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "conjur-2026-12-14-mendonca-enxurrada-processos-reforma",
+      "data": "2026-12-14",
+      "adicionado_em": "2026-12-15T23:56:20-03:00",
+      "titulo": "ConJur: André Mendonça prevê que milhões de empresas irão à Justiça com a estreia da CBS e lembra que a fiscalização do IBS segue sem resposta no STF",
+      "resumo": "No fórum da Abat, em 11/12, o ministro do STF estimou uma enxurrada de ações em cerca de 20 dias, com o início da cobrança. Citou a ADI 8.053, de relatoria de Toffoli, e a ADI 8.013, sobre a fiscalização do IBS, da qual Gilmar Mendes não conheceu.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/"
     },
     {
       "id": "sinduscon-pr-2026-12-14-ato-conjunto-11-redutor-ajuste",
@@ -7573,20 +7588,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/iva/industria-sugere-mudar-referencia-de-carga-tributaria-na-lei-para-levar-cbs-a-103/"
-    },
-    {
-      "id": "reformatributaria-2026-11-10-deputados-creditos-simples",
-      "data": "2026-11-10",
-      "adicionado_em": "2026-11-10T23:50:00-03:00",
-      "titulo": "Deputados pedem à Fazenda caminho mais simples para o Simples Nacional gerar créditos de IBS/CBS",
-      "resumo": "Na reunião de 10/11 com Durigan, Joaquim Passarinho (PL-PA) criticou a complexidade do regime híbrido, única via para optantes do Simples transferirem créditos integrais de IBS/CBS; segundo ele, o ministro se mostrou aberto a buscar solução. Nova janela de opção abre em março de 2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/deputados-pedem-que-fazenda-facilite-acesso-a-creditos-de-ibs-cbs-pelo-simples-nacional/"
     }
   ]
 }
