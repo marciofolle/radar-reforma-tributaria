@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T23:51:00-03:00",
+  "atualizado_em": "2026-12-17T00:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -240,6 +240,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-senado-2026-12-17-produtor-rural-adia-ibs-cbs-in-natura",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T00:53:00-03:00",
+      "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
+      "resumo": "Senado aprovou por 48 a 8 o PLP 342/2026, de Jayme Campos, que deixa o produtor rural diferir IBS e CBS na venda de produtos agropecuários, pesqueiros e florestais in natura a empresas, com o comprador recolhendo depois; o produtor mantém créditos. Texto vai à Câmara.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
     {
       "id": "senado-2026-12-16-plp-321-reciclagem-copa-aviacao-regional",
       "data": "2026-12-16",
@@ -7611,21 +7627,6 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/11/criacao-do-dia-nacional-da-cachaca-brasileira-recebe-apoio-durante-audiencia"
-    },
-    {
-      "id": "metropoles-2026-11-11-governo-propoe-adiar-pagamento-definitivo-cbs",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-12T00:54:11-03:00",
-      "titulo": "Governo vai propor ao Congresso pagamento presumido da CBS com ajuste no mês seguinte",
-      "resumo": "Segundo Robinson Barreirinhas, as empresas poderiam recolher a CBS de forma presumida no início de fevereiro, abatendo créditos de janeiro das notas de fornecedores, com acerto no começo de março após a Receita checar o pagamento; a regra valeria ao menos em 2027.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.metropoles.com/brasil/reforma-tributaria-governo-vai-propor-adiar-pagamento-definitivo-da-cbs"
     }
   ]
 }
