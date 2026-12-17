@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T11:53:25-03:00",
+  "atualizado_em": "2026-12-17T12:54:32-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -240,6 +240,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-17-stf-julga-referendo-toffoli-cbs-ibs",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T12:54:32-03:00",
+      "titulo": "ConJur: plenário virtual do STF começa a julgar referendo da decisão de Toffoli que manteve CBS e IBS em 2027",
+      "resumo": "A sessão extraordinária sobre as ADIs 8.053 e 8.071, de CNA, CNC, CNT e CNS, vai até 12h de 18/12. As confederações pedem prorrogar as regras de transição de 2026 e tratar 2027 como período de conformidade, sem multas; até agora só há o voto do relator.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Transporte"
+      ],
+      "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
+    },
     {
       "id": "infomoney-2026-12-17-senado-aprova-adiamento-ibs-cbs-agro",
       "data": "2026-12-17",
@@ -593,6 +608,20 @@
         "CBS"
       ],
       "url": "https://www.jornaldocomercio.com/cadernos/jc-contabilidade/2026/12/1273433-decreto-n-13-194-2026-redefine-regras-da-reforma-tributaria-as-vesperas-de-2027.html"
+    },
+    {
+      "id": "exame-2026-12-15-ato-conjunto-12-credito-aceite-cliente",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-17T12:54:32-03:00",
+      "titulo": "Exame: com o Ato Conjunto 12, crédito de CBS e IBS após correção de nota passa a depender da confirmação do cliente",
+      "resumo": "O ato da Receita e do CGIBS fixa regras nacionais para 18 documentos fiscais eletrônicos; ao reduzir CBS e IBS numa nota corrigida, o ajuste do crédito do comprador só se conclui após o aceite dele. Prazos nacionais de cancelamento de nove documentos valem a partir de 1º/1/2028.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Créditos"
+      ],
+      "url": "https://exame.com/economia/as-vesperas-da-cbs-novas-regras-para-notas-fiscais-fazem-credito-depender-do-aceite-do-cliente/"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-15-atualizacao-ipca-valores-cbs-ibs",
@@ -7599,35 +7628,6 @@
         "Setores"
       ],
       "url": "https://sbtnews.sbt.com.br/noticia/economia/receita-boa-parte-nao-pagara-taxa-de-11-3-no-consumo"
-    },
-    {
-      "id": "valor-2026-11-11-pendencias-reforma-preocupam-empresas",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-14T05:58:00-03:00",
-      "titulo": "A dois meses da CBS, metade das 22 pendências da regulamentação segue sem solução, e CNI pede mais prazo",
-      "resumo": "Levantamento do Martinelli Advogados aponta que nenhum dos 22 temas pendentes desde junho foi concluído. A CNI enviou cartas à Fazenda e ao MDIC, o setor financeiro pede mais prazo para a DeRE, e a Fazenda promete fechar as pendências até o início de 2027.",
-      "fonte": "Valor Econômico",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação",
-        "Obrigações acessórias"
-      ],
-      "url": "https://valor.globo.com/legislacao/noticia/2026/11/11/serie-de-pendencias-na-reforma-tributaria-preocupa-empresas.ghtml"
-    },
-    {
-      "id": "congressoemfoco-2026-11-11-cae-ouvira-durigan-vital-cbs",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-14T03:54:12-03:00",
-      "titulo": "CAE do Senado marca duas audiências sobre a alíquota da CBS para 17 e 18 de novembro",
-      "resumo": "Durigan, Barreirinhas e Vital do Rêgo falam no dia 17; FGV, OAB e especialistas no dia 18. O relator Eduardo Braga contesta os 11,3% do TCU, acima dos 9,21% estimados antes pela Fazenda; sem resolução até 15/12, vale o cálculo do tribunal.",
-      "fonte": "Congresso em Foco",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.congressoemfoco.com.br/noticia/131494/cbs-senado-ouvira-durigan-e-vital-do-rego-na-proxima-semana"
     }
   ]
 }
