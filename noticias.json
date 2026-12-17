@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T20:54:00-03:00",
+  "atualizado_em": "2026-12-16T21:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -240,6 +240,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-senado-2026-12-16-plp-321-reciclagem-sancao",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-16T21:54:00-03:00",
+      "titulo": "Incentivo à reciclagem",
+      "resumo": "Senado aprovou o PLP 321/2026, já votado pela Câmara, que dá tratamento diferenciado de IBS e CBS na compra de resíduos sólidos de coletores e prevê benefícios para cultura, saúde e aviação. O texto segue para sanção presidencial.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/16/diferenciacao-de-ibs-e-cbs-em-residuos-solidos"
+    },
     {
       "id": "cnc-2026-12-16-novos-prazos-recolhimento-cbs-ibs",
       "data": "2026-12-16",
@@ -7607,21 +7623,6 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/colunas/andreza-matais/o-imposto-do-pecado-nao-vai-aumentar-o-preco-da-cerveja-durigan-explica"
-    },
-    {
-      "id": "reformatributaria-2026-11-11-receita-recomenda-rad",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-11T16:00:00-03:00",
-      "titulo": "Receita orienta empresas a começar já a usar o recolhimento pelo adquirente (RAD)",
-      "resumo": "Barreirinhas recomendou o RAD, modalidade opcional em que o comprador recolhe IBS e CBS da operação e o valor abate o débito do fornecedor. Disponível para testes, ele viabiliza créditos até o split payment ganhar robustez, previsto para outubro de 2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/governo/receita-recomenda-que-empresas-iniciem-uso-do-rad-entenda/"
     }
   ]
 }
