@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T18:54:08-03:00",
+  "atualizado_em": "2026-12-17T19:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -361,6 +361,22 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
+    {
+      "id": "receita-2026-12-17-regras-cadastrais-produtores-rurais-sp-al",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T19:55:00-03:00",
+      "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+      "resumo": "Com a inscrição no CNPJ do produtor rural pessoa física estendida a todos os estados, a Receita informa que quem já tem CNPJ e é contribuinte obrigatório do IBS/CBS não precisa alterar o cadastro. A obrigatoriedade vale, em regra, para receita anual a partir de R$ 3,6 milhões; abaixo disso, a opção pelo regime regular vale no mês seguinte ao pedido.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
     },
     {
       "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
@@ -7619,20 +7635,6 @@
         "Legislação"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-governo-e-setor-privado-disputam-calendario-entenda/"
-    },
-    {
-      "id": "infomoney-2026-11-12-relator-cbs-corte-gastos",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T11:55:00-03:00",
-      "titulo": "Aguinaldo Ribeiro: se o Senado baixar a CBS, o governo terá de cortar gastos",
-      "resumo": "Relator da reforma na Câmara diz que reduzir os 11,3% calculados pelo TCU exigiria compensação fiscal; a Fazenda estima alíquota efetiva média de 8,5% e a CNI propõe 10,3%. A CAE faz audiências em 17 e 18/11.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.infomoney.com.br/politica/reforma-tributaria-se-senado-reduzir-cbs-governo-tera-de-cortar-gastos-diz-relator/"
     }
   ]
 }
