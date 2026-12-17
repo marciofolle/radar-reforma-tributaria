@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T14:58:00-03:00",
+  "atualizado_em": "2026-12-17T16:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,21 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
+    {
+      "id": "migalhas-2026-12-17-tjsp-liminar-exclui-ibs-cbs-base-icms",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T16:05:00-03:00",
+      "titulo": "Migalhas: liminar da 2ª Vara da Fazenda Pública de SP tira IBS e CBS da base do ICMS na transição",
+      "resumo": "Em mandado de segurança de uma varejista e atacadista paulista, a juíza suspendeu a parcela do ICMS resultante da inclusão do IBS e da CBS na base de cálculo enquanto os tributos coexistirem. Ela viu silêncio eloquente da LC 227/2026, que só incluiu o Imposto Seletivo, e afastou o Tema 1.223 do STJ.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/470802/por-ausencia-de-previsao-legal-justica-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
     },
     {
       "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
@@ -7614,21 +7629,6 @@
         "Split payment"
       ],
       "url": "https://www.contabeis.com.br/noticias/80803/split-payment-formulario-para-testes-esta-previsto-para-esta-sexta-13/"
-    },
-    {
-      "id": "infomoney-2026-11-12-alivio-multas-risco-creditos",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T06:54:29-03:00",
-      "titulo": "Tolerância com erros de boa-fé não elimina o risco de perder créditos da CBS",
-      "resumo": "Tributaristas avaliam que a flexibilização anunciada pela Receita em 11/11 não protege o comprador de falhas do fornecedor: sem nota correta, o crédito pode se perder. Soluções como o crédito estimado e o adiamento de documentos para 1º/3/2027 ainda dependem do Congresso ou de regras detalhadas.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-alivio-nas-multas-nao-afasta-risco-de-perda-de-creditos/"
     }
   ]
 }
