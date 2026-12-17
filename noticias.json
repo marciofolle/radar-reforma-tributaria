@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T13:53:47-03:00",
+  "atualizado_em": "2026-12-17T14:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -837,6 +837,22 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "fenacon-2026-12-15-novas-regras-ibs-cbs-pequenas-exportadoras",
+      "data": "2026-12-15",
+      "adicionado_em": "2026-12-17T14:58:00-03:00",
+      "titulo": "Novas regras do IBS e da CBS ameaçam avanço de pequenas empresas no comércio exterior",
+      "resumo": "Segundo o MDIC, 11.822 micro e pequenas empresas exportaram em 2025, o que corresponde a 39,6% das exportadoras do país, com R$ 2,68 bilhões movimentados. Especialistas ouvidos pela Fenacon temem que as regras de IBS e CBS freiem esse crescimento.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/novas-regras-do-ibs-e-da-cbs-ameacam-avanco-de-pequenas-empresas-no-comercio-exterior/"
     },
     {
       "id": "contabeis-2026-12-14-credito-cbs-estoque-veiculos-monofasico",
@@ -7613,21 +7629,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-alivio-nas-multas-nao-afasta-risco-de-perda-de-creditos/"
-    },
-    {
-      "id": "sbtnews-2026-11-11-receita-maioria-nao-pagara-11-3",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-14T22:55:18-03:00",
-      "titulo": "Barreirinhas afirma que boa parte da economia ficará abaixo da CBS de 11,3%",
-      "resumo": "Ao SBT News, o secretário da Receita disse que os 11,3% são só a referência: construção terá redução de 50%, saúde e educação de 60%, profissionais liberais de 30% e a cesta básica fica com alíquota zero. Somada ao IBS projetado de 18,7%, a carga nominal chegaria a cerca de 30%.",
-      "fonte": "SBT News",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://sbtnews.sbt.com.br/noticia/economia/receita-boa-parte-nao-pagara-taxa-de-11-3-no-consumo"
     }
   ]
 }
