@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T17:05:00-03:00",
+  "atualizado_em": "2026-12-17T18:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -316,6 +316,21 @@
         "CBS"
       ],
       "url": "https://www.migalhas.com.br/quentes/470802/por-ausencia-de-previsao-legal-justica-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
+    },
+    {
+      "id": "contabeis-2026-12-17-stj-observatorio-competencia-ibs-cbs",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T18:05:00-03:00",
+      "titulo": "Contábeis: Observatório do STJ reúne-se para discutir competência e valor da causa em ações de IBS e CBS",
+      "resumo": "O Observatório da Reforma Tributária sobre o Consumo do STJ, presidido pela ministra Regina Helena Costa, debateu nesta quinta (17) valor da causa, competência territorial e prevenção de litígios; a proposta de litigante único segue em estudo e não altera regras de ajuizamento.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/"
     },
     {
       "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
@@ -7616,19 +7631,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/80798/receita-preve-abrir-piloto-da-reforma-tributaria-em-novembro/"
-    },
-    {
-      "id": "contabeis-2026-11-12-split-payment-formulario-psps",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T11:05:00-03:00",
-      "titulo": "Split payment: formulários para novos prestadores de pagamento saem nesta sexta (13)",
-      "resumo": "Receita e CGIBS devem divulgar em 13/11 os formulários e o manual para que novos PSPs entrem nos testes da plataforma pública; as inscrições começam em 16/11 e vão direto aos órgãos, sem intermediação de associações. Os testes não têm efeito tributário.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80803/split-payment-formulario-para-testes-esta-previsto-para-esta-sexta-13/"
     }
   ]
 }
