@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T03:54:00-03:00",
+  "atualizado_em": "2026-12-17T04:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -255,6 +255,22 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
+    {
+      "id": "fenacon-2026-12-17-senado-aprova-mudancas-regulamentacao",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T04:54:00-03:00",
+      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+      "resumo": "Fenacon resume os três PLPs aprovados pelo Senado em 16/12: o PLP 321/2026, que amplia crédito presumido e diferimento de IBS/CBS na reciclagem e segue à sanção; o PLP 342/2026, de diferimento para o produtor rural; e o PLP 45/2026, de créditos para filantrópicas, ambos à Câmara.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Legislação",
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/"
     },
     {
       "id": "senado-2026-12-16-plp-321-reciclagem-copa-aviacao-regional",
@@ -7612,21 +7628,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/80776/split-payment-exige-adaptacao-das-apis-de-pagamento/"
-    },
-    {
-      "id": "senado-2026-11-11-dia-nacional-cachaca-imposto-seletivo",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-12T03:54:44-03:00",
-      "titulo": "Criação do Dia Nacional da Cachaça Brasileira recebe apoio durante audiência",
-      "resumo": "Em audiência no Senado sobre o projeto que cria o Dia Nacional da Cachaça, o senador Carlos Portinho (PL-RJ) criticou o efeito do Imposto Seletivo, que começa a ser cobrado em 2027, sobre os produtores e defendeu poupar a bebida da nova cobrança.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Setores"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/11/criacao-do-dia-nacional-da-cachaca-brasileira-recebe-apoio-durante-audiencia"
     }
   ]
 }
