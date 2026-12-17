@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T05:58:00-03:00",
+  "atualizado_em": "2026-12-17T06:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -241,6 +241,22 @@
   ],
   "itens": [
     {
+      "id": "fenacon-2026-12-17-senado-aprova-mudancas-regulamentacao",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T04:54:00-03:00",
+      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
+      "resumo": "Fenacon resume os três PLPs aprovados pelo Senado em 16/12: o PLP 321/2026, que amplia crédito presumido e diferimento de IBS/CBS na reciclagem e segue à sanção; o PLP 342/2026, de diferimento para o produtor rural; e o PLP 45/2026, de créditos para filantrópicas, ambos à Câmara.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Legislação",
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/"
+    },
+    {
       "id": "agencia-senado-2026-12-17-produtor-rural-adia-ibs-cbs-in-natura",
       "data": "2026-12-17",
       "adicionado_em": "2026-12-17T00:53:00-03:00",
@@ -257,20 +273,33 @@
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
     },
     {
-      "id": "fenacon-2026-12-17-senado-aprova-mudancas-regulamentacao",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T04:54:00-03:00",
-      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-      "resumo": "Fenacon resume os três PLPs aprovados pelo Senado em 16/12: o PLP 321/2026, que amplia crédito presumido e diferimento de IBS/CBS na reciclagem e segue à sanção; o PLP 342/2026, de diferimento para o produtor rural; e o PLP 45/2026, de créditos para filantrópicas, ambos à Câmara.",
-      "fonte": "Fenacon",
-      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
-      "tipo": "entidade",
+      "id": "conjur-2026-12-16-adi-rfb-10-credito-presumido-cbs-estoques-simples",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-17T06:55:00-03:00",
+      "titulo": "ConJur: ADI RFB 10/2026 garante ao Simples no regime regular crédito presumido de CBS sobre estoques",
+      "resumo": "Ato Declaratório Interpretativo publicado no DOU de 16/12 confirma que optantes do Simples que recolherem CBS pelo regime regular têm crédito presumido de 9,25% sobre o estoque de 1º/1/2027, a apurar até 30/6/2027 e usar em 12 parcelas, só contra a CBS.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
       "temas": [
-        "Legislação",
         "Créditos",
-        "Setores"
+        "Simples Nacional",
+        "CBS"
       ],
-      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/"
+      "url": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-16-portal-rtc-fora-do-ar-31-dezembro",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-17T06:55:00-03:00",
+      "titulo": "Portal da Reforma Tributária: Portal RTC fica fora do ar até 31/12, mas opção pelo regime regular segue aberta",
+      "resumo": "Receita tirou o Portal Tributação sobre o Consumo do ar até 31 de dezembro para preparar os sistemas de 2027; opção e cancelamento do regime regular do IBS/CBS seguem pelo Portal do Simples e pelo Portal de Serviços, com janela de cancelamento até 20/12.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/governo/portal-tributacao-consumo-fora-do-ar-31-dezembro"
     },
     {
       "id": "senado-2026-12-16-plp-321-reciclagem-copa-aviacao-regional",
@@ -7597,37 +7626,6 @@
         "Alíquotas"
       ],
       "url": "https://www.metropoles.com/brasil/cbs-receita-diz-que-sem-isencoes-novo-imposto-cairia-de-113-para-85"
-    },
-    {
-      "id": "cfc-2026-11-11-nove-propostas-receita",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-12T05:54:19-03:00",
-      "titulo": "CFC e Fenacon entregam à Receita nove propostas para a reforma tributária",
-      "resumo": "Documento assinado pelo CFC, 27 CRCs e Fenacon pede implantação escalonada dos DF-e, nenhuma rejeição ou multa por IBS/CBS ausente ou incorreto na transição e sala de situação semanal. A Receita anunciou módulo simplificado de ajustes da apuração assistida, com protótipo em dezembro.",
-      "fonte": "CFC",
-      "orgao": "Conselho Federal de Contabilidade",
-      "tipo": "entidade",
-      "temas": [
-        "Obrigações acessórias",
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-entregam-a-receita-nove-propostas-para-a-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-11-11-split-payment-apis-fintechs",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-12T05:54:19-03:00",
-      "titulo": "Fintechs B2B adaptam APIs de pagamento ao split payment para evitar retenção a maior de IBS e CBS",
-      "resumo": "Instituições de pagamento integram ERPs às suas APIs de liquidação para segregar IBS e CBS corretamente; os testes com a plataforma pública começaram em 15/10. A Receita prevê adesão gradual de mais de 200 instituições ao longo de 2027 e uso obrigatório entre empresas em 2028.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80776/split-payment-exige-adaptacao-das-apis-de-pagamento/"
     }
   ]
 }
