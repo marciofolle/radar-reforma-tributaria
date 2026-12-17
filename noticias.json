@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T07:54:00-03:00",
+  "atualizado_em": "2026-12-17T08:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -241,6 +241,21 @@
   ],
   "itens": [
     {
+      "id": "infomoney-2026-12-17-senado-aprova-adiamento-ibs-cbs-agro",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T08:55:00-03:00",
+      "titulo": "InfoMoney: Senado aprova por 48 a 8 o PLP 342 que deixa adiar IBS e CBS sobre produtos agropecuários in natura",
+      "resumo": "O projeto permite ao fornecedor do regime regular optar, operação a operação, por diferir IBS e CBS na venda de produtos agropecuários, pesqueiros e florestais in natura, sem perda de créditos. O relator incluiu regras para cooperativas; o governo foi contra e o texto segue para a Câmara.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/"
+    },
+    {
       "id": "fenacon-2026-12-17-senado-aprova-mudancas-regulamentacao",
       "data": "2026-12-17",
       "adicionado_em": "2026-12-17T04:54:00-03:00",
@@ -271,6 +286,21 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
+    {
+      "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-17T08:55:00-03:00",
+      "titulo": "CNN Brasil: projeto da reciclagem vai à sanção com crédito presumido de IBS/CBS e R$ 1,54 bi em benefícios a outros setores",
+      "resumo": "O Senado aprovou por 61 a 8, sem mudanças, o PLP da Câmara que dá crédito presumido de IBS e CBS na compra de resíduos de catadores e cooperativas e cria regime da CBS para a Copa Feminina de 2027. Renúncias a Rouanet, esporte, SUS e audiovisual somam cerca de R$ 1,54 bilhão.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-sobre-catadores-com-r-154-bi-em-jabutis-fiscais/"
     },
     {
       "id": "conjur-2026-12-16-adi-rfb-10-credito-presumido-cbs-estoques-simples",
@@ -7598,34 +7628,6 @@
         "Alíquotas"
       ],
       "url": "https://www.congressoemfoco.com.br/noticia/131494/cbs-senado-ouvira-durigan-e-vital-do-rego-na-proxima-semana"
-    },
-    {
-      "id": "brasil61-2026-11-11-frentes-parlamentares-32-pontos",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-13T19:54:01-03:00",
-      "titulo": "Frentes parlamentares do setor produtivo levam à Receita 32 ajustes na regulamentação da reforma",
-      "resumo": "Lideradas pela FPA, cinco frentes entregaram a Barreirinhas pedidos de mudança no Decreto 12.955/2026, na Resolução CGIBS 6/2026 e em atos pendentes, como dispensar nota fiscal e CNPJ para produtor rural com receita de até R$ 3,6 milhões.",
-      "fonte": "Brasil 61",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "Setores"
-      ],
-      "url": "https://brasil61.com/n/frentes-parlamentares-levam-32-pontos-de-ajustes-da-reforma-tributaria-a-receita-cacb260283"
-    },
-    {
-      "id": "metropoles-2026-11-11-cbs-sem-isencoes-cairia-para-8-5",
-      "data": "2026-11-11",
-      "adicionado_em": "2026-11-13T16:54:05-03:00",
-      "titulo": "Sem regimes favorecidos, CBS cairia de 11,3% para cerca de 8,5%, diz secretário da Receita",
-      "resumo": "Robinson Barreirinhas afirmou que as exceções setoriais elevam a alíquota-padrão da CBS; sem elas, a média ficaria perto de 8,5%. A Fazenda chegou a estimar entre 8,53% e 9,05%, depois 9,21%, antes do cálculo de 11,3% validado pelo TCU.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.metropoles.com/brasil/cbs-receita-diz-que-sem-isencoes-novo-imposto-cairia-de-113-para-85"
     }
   ]
 }
