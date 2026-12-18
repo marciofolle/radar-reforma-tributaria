@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T13:53:47-03:00",
+  "atualizado_em": "2026-12-18T14:55:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -197,6 +197,12 @@
       "url": "https://www.contabeis.com.br/noticias/80653/efd-contribuicoes-tera-mudancas-para-creditos-da-cbs-em-2027/"
     },
     {
+      "data": "2027-06-30",
+      "titulo": "Drawback suspensão — fim da dispensa de habilitação para suspender CBS e IBS",
+      "detalhe": "Ato Conjunto RFB/CGIBS 17/2026: até 30/06/2027 basta o ato concessório de drawback válido para fruir a suspensão da CBS e do IBS nos insumos",
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf"
+    },
+    {
       "data": "2028-01-01",
       "titulo": "DF-e — prazos nacionais uniformizados de cancelamento (Ato Conjunto RFB/CGIBS 12/2026)",
       "detalhe": "Para nove tipos de documentos fiscais eletrônicos, os prazos nacionais de cancelamento só produzem efeitos a partir de 2028; 2027 fica para adequações",
@@ -204,6 +210,84 @@
     }
   ],
   "itens": [
+    {
+      "id": "diariodotransporte-2026-12-18-atos-conjuntos-16-17-18-drawback-reporto",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-18T14:55:26-03:00",
+      "titulo": "Diário do Transporte: atos da Receita e do Comitê Gestor facilitam o drawback de fabricantes de ônibus e regulam a venda de bens do Reporto",
+      "resumo": "Publicados em edição extra do DOU de 17/12, os Atos Conjuntos 16, 17 e 18 dispensam até junho de 2027 a habilitação extra no drawback, alcançando fabricantes de chassis e carrocerias, e fixam regras para transferir locomotivas, vagões, trilhos e máquinas portuárias do Reporto.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/18/reforma-tributaria-receita-federal-simplifica-acesso-a-beneficios-fiscais-para-exportadores-incluindo-fabricantes-de-onibus-e-regulamenta-transferencia-de-equipamentos-ferroviarios-e-portuarios/"
+    },
+    {
+      "id": "blogdocaminhoneiro-2026-12-18-cbs-frete-margens-contratacao",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-18T14:55:26-03:00",
+      "titulo": "Blog do Caminhoneiro: com a CBS, o mesmo frete pode deixar margens diferentes conforme quem a transportadora contrata",
+      "resumo": "Em evento com cerca de 200 transportadores, especialista em governança tributária alertou que autônomo, MEI, Simples ou regime regular geram créditos distintos e que nota fiscal sozinha não garante o crédito do diesel (arts. 47 e 180 da LC 214). Lista cinco decisões a tomar antes de 2027.",
+      "fonte": "Blog do Caminhoneiro",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
+    },
+    {
+      "id": "cgibs-2026-12-17-ato-conjunto-16-retorno-consignacao",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T14:55:26-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 16, de 15 de dezembro de 2026 — disciplina a justificação do retorno de bens materiais ao País e o prazo máximo de retorno dos bens enviados ao exterior em consignação, para fins de não incidência da CBS e do IBS",
+      "resumo": "Bens exportados em consignação e não vendidos podem voltar ao País sem CBS e IBS se retornarem em até 360 dias do desembaraço da exportação; para pedras preciosas e joias o prazo é de 720 dias, prorrogável. A declaração de importação do retorno deve trazer documentos que justifiquem o enquadramento.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf"
+    },
+    {
+      "id": "cgibs-2026-12-17-ato-conjunto-17-drawback-suspensao",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T14:55:26-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 17, de 15 de dezembro de 2026 — dispensa de habilitação para fruição da suspensão da CBS e do IBS no regime aduaneiro especial de drawback, na modalidade de suspensão",
+      "resumo": "Até 30/06/2027, empresas no drawback suspensão não precisam da habilitação prevista no regulamento da CBS e do IBS: basta ato concessório válido, emitido pela legislação aduaneira, para suspender os dois tributos na compra de insumos. Aprovado pelo Conselho Superior do CGIBS em 15/12.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf"
+    },
+    {
+      "id": "cgibs-2026-12-17-ato-conjunto-18-reporto-transferencia",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T14:55:26-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 18, de 15 de dezembro de 2026 — autorização para transferência de propriedade de bens adquiridos ao amparo do Reporto antes de cinco anos dos fatos geradores",
+      "resumo": "Equipamentos portuários e ferroviários comprados no Reporto só podem ser transferidos antes de cinco anos com autorização da Receita e do CGIBS. Para outro beneficiário, a suspensão da CBS e do IBS se mantém se o comprador assumir os tributos; para terceiros, paga-se com multa e juros. Até 2027, o aval do IBS é tácito em 10 dias úteis.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Transporte",
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf"
+    },
     {
       "id": "conjur-2026-12-17-stf-maioria-cronograma-reforma",
       "data": "2026-12-17",
@@ -7527,80 +7611,6 @@
         "CBS"
       ],
       "url": "https://mundologistica.com.br/noticias/inflacao-reforma-tributaria-conta-das-empresas"
-    },
-    {
-      "id": "camara-2026-11-12-cft-debate-regulamentacao-reforma-receita",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T19:55:00-03:00",
-      "titulo": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-      "resumo": "A Comissão de Finanças e Tributação da Câmara ouve o secretário especial da Receita, Robinson Barreirinhas, na quarta (18/11), às 10h. Na pauta: a alíquota de 11,3% da CBS calculada pelo TCU, a MP 1.399/2026 do Imposto Seletivo e os custos de conformidade para pequenas empresas.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Alíquotas"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1319043-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria"
-    },
-    {
-      "id": "reformatributaria-2026-11-12-cgibs-aprova-2a-versao-regulamento",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T19:05:00-03:00",
-      "titulo": "Comitê Gestor aprova ajustes da 2ª versão do regulamento do IBS; TAC e produtor rural ficam sem CNPJ até 2028",
-      "resumo": "Na reunião de 10/11 em Joinville, o CGIBS aprovou a versão 2 do regulamento: produtor rural e transportador autônomo fora do regime regular ficam dispensados de CNPJ de 2027 a 2028, e prazos de DF-e e da DeRE foram adiados. Publicação prevista até o fim da semana.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-aprova-a-2a-versao-do-regulamento-do-imposto-deve-sair-esta-semana/"
-    },
-    {
-      "id": "brasil247-2026-11-12-fazenda-flavio-bolsonaro-adiamento",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T19:05:00-03:00",
-      "titulo": "Fazenda atribui a Flávio Bolsonaro parte da pressão empresarial para adiar a reforma",
-      "resumo": "Equipe econômica avalia que empresas suspenderam investimentos de adaptação apostando no adiamento; manifesto de 1.491 entidades pede início em 2028. Durigan descarta adiar e propõe período de conformidade de seis meses sem multas para contribuintes de boa-fé.",
-      "fonte": "Brasil 247",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.brasil247.com/economia/fazenda-ve-digital-de-flavio-bolsonaro-em-pressao-para-adiar-reforma-tributaria"
-    },
-    {
-      "id": "conjur-2026-11-12-pronunciamento-reforma",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T17:54:00-03:00",
-      "titulo": "Artigo aponta lacunas no pronunciamento de Lula sobre a reforma: alíquota do IVA perto de 30% ficou de fora",
-      "resumo": "Em artigo de opinião, tributarista critica o discurso presidencial de 8/11: a cesta básica já tinha PIS/Cofins zerados, alíquota zero não garante preço menor e não se explicou como a arrecadação pode levar a alíquota de referência do IVA a cerca de 30%.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-12/reforma-tributaria-o-que-faltou-explicar-no-pronunciamento-presidencial/"
-    },
-    {
-      "id": "contabeis-2026-11-12-simples-notas-fiscais-marco",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T14:55:00-03:00",
-      "titulo": "Simples Nacional: exigência de DF-e com IBS/CBS na venda de mercadorias passa para 1º de março",
-      "resumo": "Receita adiou para 1º/3/2027 seis documentos fiscais, entre eles o DF-e do Simples na venda de mercadorias; prestadores de serviço seguem com NFS-e no Emissor Nacional e regras de CBS/IBS a partir de janeiro. Cerca de 1,1 milhão de MPEs vendem a contribuintes do regime regular.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80799/simples-receita-adia-exigencia-de-notas-fiscais-para-marco/"
     }
   ]
 }
