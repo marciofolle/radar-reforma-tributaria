@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T17:53:00-03:00",
+  "atualizado_em": "2026-12-18T18:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -284,6 +284,21 @@
         "CBS"
       ],
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
+    },
+    {
+      "id": "exame-2026-12-17-durigan-beneficios-senado-cbs-11",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T18:58:00-03:00",
+      "titulo": "Exame: Durigan diz que benefícios aprovados pelo Senado podem levar a CBS de 10,5% para 11%",
+      "resumo": "Segundo o ministro da Fazenda, Dario Durigan, as mudanças aprovadas pelo Senado, como o adiamento de IBS e CBS para produtos agro in natura (PLP 342) e os créditos para filantrópicas (PLP 45), podem elevar em 0,5 ponto a alíquota de referência da CBS em 2027 ou 2028.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/"
     },
     {
       "id": "cgibs-2026-12-17-ato-conjunto-16-retorno-consignacao",
@@ -7599,20 +7614,6 @@
         "Créditos"
       ],
       "url": "https://brasilemfolhas.com.br/2026/11/plp-299-dobra-acrescimo-sobre-lucro-presumido-e-altera-compensacoes/"
-    },
-    {
-      "id": "contabeis-2026-11-12-correcao-preventiva-2027",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-13T06:54:38-03:00",
-      "titulo": "Receita prevê correção preventiva de inconsistências em 2027 no programa de conformidade",
-      "resumo": "O Programa de Conformidade 2027, apresentado em 11/11, prevê orientação e correção preventiva de inconsistências em documentos fiscais para contribuintes de boa-fé. Segue valendo o prazo legal de 60 dias para autorregularização.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80808/reforma-tributaria-receita-preve-correcao-preventiva-em-2027/"
     }
   ]
 }
