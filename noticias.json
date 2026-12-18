@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T04:53:52-03:00",
+  "atualizado_em": "2026-12-18T05:53:59-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -205,6 +205,37 @@
   ],
   "itens": [
     {
+      "id": "conjur-2026-12-17-stf-maioria-cronograma-reforma",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T04:53:52-03:00",
+      "titulo": "ConJur: STF forma maioria de seis votos e mantém o cronograma da CBS e do IBS para janeiro de 2027",
+      "resumo": "Edson Fachin se juntou a Toffoli, Dino, Zanin, Cármen Lúcia e Moraes no referendo da decisão que negou as liminares das ADIs 8.053 e 8.071. A sessão virtual extraordinária termina ao meio-dia de sexta (18); o mérito das ações segue sem data.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+    },
+    {
+      "id": "receita-2026-12-17-regras-cadastrais-produtores-rurais-sp-al",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-17T19:55:00-03:00",
+      "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
+      "resumo": "Com a inscrição no CNPJ do produtor rural pessoa física estendida a todos os estados, a Receita informa que quem já tem CNPJ e é contribuinte obrigatório do IBS/CBS não precisa alterar o cadastro. A obrigatoriedade vale, em regra, para receita anual a partir de R$ 3,6 milhões; abaixo disso, a opção pelo regime regular vale no mês seguinte ao pedido.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
+    },
+    {
       "id": "migalhas-2026-12-17-stf-cinco-votos-cbs-ibs-2027",
       "data": "2026-12-17",
       "adicionado_em": "2026-12-17T18:54:08-03:00",
@@ -327,35 +358,20 @@
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
     },
     {
-      "id": "receita-2026-12-17-regras-cadastrais-produtores-rurais-sp-al",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T19:55:00-03:00",
-      "titulo": "Receita Federal esclarece regras cadastrais para produtores rurais de São Paulo e Alagoas",
-      "resumo": "Com a inscrição no CNPJ do produtor rural pessoa física estendida a todos os estados, a Receita informa que quem já tem CNPJ e é contribuinte obrigatório do IBS/CBS não precisa alterar o cadastro. A obrigatoriedade vale, em regra, para receita anual a partir de R$ 3,6 milhões; abaixo disso, a opção pelo regime regular vale no mês seguinte ao pedido.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
+      "id": "setcesp-2026-12-16-credito-cbs-subcontratacao-etc-tac",
+      "data": "2026-12-16",
+      "adicionado_em": "2026-12-18T05:53:59-03:00",
+      "titulo": "Crédito da CBS e a subcontratação de ETC e TAC",
+      "resumo": "Assessoria jurídica do SETCESP explica que a CBS de 10,5% sobre o frete de janeiro vence em fevereiro, com créditos estimados pela apuração assistida; subcontratação exige CT-e referenciando a chave do contratante, e o percentual do crédito presumido do TAC, que dependerá do CNPJ técnico, só deve sair em janeiro ou fevereiro de 2027.",
+      "fonte": "SETCESP",
+      "orgao": "Sindicato das Empresas de Transportes de Carga de São Paulo e Região",
+      "tipo": "entidade",
       "temas": [
-        "IBS",
-        "CBS",
-        "Obrigações acessórias"
+        "Transporte",
+        "Créditos",
+        "CBS"
       ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
-    },
-    {
-      "id": "conjur-2026-12-17-stf-maioria-cronograma-reforma",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T04:53:52-03:00",
-      "titulo": "ConJur: STF forma maioria de seis votos e mantém o cronograma da CBS e do IBS para janeiro de 2027",
-      "resumo": "Edson Fachin se juntou a Toffoli, Dino, Zanin, Cármen Lúcia e Moraes no referendo da decisão que negou as liminares das ADIs 8.053 e 8.071. A sessão virtual extraordinária termina ao meio-dia de sexta (18); o mérito das ações segue sem data.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+      "url": "http://setcesp.org.br/noticias/credito-da-cbs-e-a-subcontratacao-de-etc-e-tac/"
     },
     {
       "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
@@ -7584,21 +7600,6 @@
         "Legislação"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/aprovados-r-522-mi-para-modernizacao-fiscal-e-compromissos-internacionais"
-    },
-    {
-      "id": "contabeis-2026-11-12-nfe-nfce-pacotes-16-novembro",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T13:10:00-03:00",
-      "titulo": "NF-e e NFC-e: o que entra em produção em 16 de novembro, nota técnica por nota técnica",
-      "resumo": "Cinco NTs aprovadas pelo Ato Técnico Conjunto nº 10 (28/10) entram em produção em 16/11: devoluções (2025.002 v1.53), Simples (2026.005), split payment sem preenchimento em 2026 (2026.006) e emissão sem IE (2026.007); a regra NB01-30 da NT 2026.008 fica para 1º/03/2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional",
-        "Split payment"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80815/nf-e-e-nfc-e-veja-o-que-muda-em-16-de-novembro"
     }
   ]
 }
