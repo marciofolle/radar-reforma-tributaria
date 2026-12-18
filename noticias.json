@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T23:54:00-03:00",
+  "atualizado_em": "2026-12-18T00:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,42 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-14",
-      "titulo": "Receita — consulta pública sobre produtos da ZFM que mantêm IPI em 2027",
-      "detalhe": "Prazo prorrogado de 9 para 14/12: contribuições às listas preliminares de produtos com alíquota positiva de IPI e novos ex-tarifários, por e-mail à Cotin",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi"
-    },
-    {
-      "data": "2026-12-14",
-      "titulo": "CT-e: NT 2026.004 v1.02 e NT 2026.005 v1.01 em produção",
-      "detalhe": "Schemas e regras do Simples (gTribSN, rejeição 326), valor líquido, fim do CT-e globalizado, eventos 211110/211111 de crédito presumido do TAC e contingência offline — saíram de 16/11; confirmado pelo Ato Técnico Conjunto 13, de 30/11",
-      "url": "https://www.contabeis.com.br/noticias/80863/nf-e-e-ct-e-o-que-muda-em-16-11-e-o-que-fica-para-dezembro/"
-    },
-    {
-      "data": "2026-12-14",
-      "titulo": "NF-e/NFC-e: NTs 2026.005, 2026.006 e 2026.008 em produção",
-      "detalhe": "Campos do Simples, vínculo com a transação de pagamento e valor líquido (IBS/CBS/IS fora do vProd) — adiadas de 16/11; confirmado pelo Ato Técnico Conjunto 13, de 30/11",
-      "url": "https://www.contabeis.com.br/noticias/80863/nf-e-e-ct-e-o-que-muda-em-16-11-e-o-que-fica-para-dezembro/"
-    },
-    {
-      "data": "2026-12-14",
-      "titulo": "NF-e ABI (alienação de imóveis): NT 2026.001 em produção",
-      "detalhe": "Homologação desde 30/11; cria a NF-e ABI de 'Transição' e eventos de pagamento de parcela, apropriação de crédito e cancelamento da venda",
-      "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
-    },
-    {
-      "data": "2026-12-14",
-      "titulo": "NF-e: NT 2025.002 v1.60 — primeira etapa de implantação",
-      "detalhe": "Contranota do produtor rural (gContranotaPR), identificação de bens (identProd) e redução de base de bens de capital usados; demais etapas em 22/03 e 26/04/2027",
-      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-tem-nova-nota-tecnica-com-regras-para-produtor-rural-e-bens-usados-acesse/"
-    },
-    {
-      "data": "2026-12-14",
-      "titulo": "CBS — fechamento do Ambiente de Produção Beta",
-      "detalhe": "Beta sai do ar para limpeza das bases antes da operação oficial em janeiro de 2027; DeRE e DF-e seguem recebidos sem atualização visível. Testes continuam na Produção Restrita (Piloto)",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
-    },
     {
       "data": "2026-12-15",
       "titulo": "Cooperativas — fim do prazo de opção pelo regime específico do IBS/CBS",
