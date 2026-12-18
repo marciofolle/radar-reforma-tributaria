@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T03:53:00-03:00",
+  "atualizado_em": "2026-12-18T04:53:52-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -341,6 +341,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
+    },
+    {
+      "id": "conjur-2026-12-17-stf-maioria-cronograma-reforma",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T04:53:52-03:00",
+      "titulo": "ConJur: STF forma maioria de seis votos e mantém o cronograma da CBS e do IBS para janeiro de 2027",
+      "resumo": "Edson Fachin se juntou a Toffoli, Dino, Zanin, Cármen Lúcia e Moraes no referendo da decisão que negou as liminares das ADIs 8.053 e 8.071. A sessão virtual extraordinária termina ao meio-dia de sexta (18); o mérito das ações segue sem data.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
     },
     {
       "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
@@ -7584,21 +7599,6 @@
         "Split payment"
       ],
       "url": "https://www.contabeis.com.br/noticias/80815/nf-e-e-nfc-e-veja-o-que-muda-em-16-de-novembro"
-    },
-    {
-      "id": "cnn-2026-11-12-governo-setor-privado-calendario",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-12T11:55:00-03:00",
-      "titulo": "Governo e empresas disputam o calendário da reforma; CAE ouve Durigan sobre a CBS na terça (17)",
-      "resumo": "Enquanto 74 entidades pedem estender os testes até o fim de 2027, a Receita defende começar a CBS em janeiro e prepara projeto que permite adiar por um mês o recolhimento definitivo. O Senado precisa fixar a alíquota até 15/12.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-governo-e-setor-privado-disputam-calendario-entenda/"
     }
   ]
 }
