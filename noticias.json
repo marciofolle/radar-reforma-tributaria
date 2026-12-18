@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T18:58:00-03:00",
+  "atualizado_em": "2026-12-18T19:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -49,8 +49,8 @@
     {
       "data": "2026-12-18",
       "titulo": "STF — plenário virtual referenda decisão que manteve CBS e IBS em 2027 (ADIs 8.053 e 8.071)",
-      "detalhe": "Concluído: placar de 7 a 3 pelo referendo da decisão de Toffoli (Dino, Zanin, Moraes, Cármen Lúcia, Fachin e Gilmar Mendes acompanharam); Fux divergiu, seguido por André Mendonça e Nunes Marques",
-      "url": "https://exame.com/brasil/reforma-tributaria-tem-inicio-em-janeiro-mantido-pelo-stf-veja-os-proximos-passos/"
+      "detalhe": "Concluído em 18/12: o Plenário referendou por maioria (7 a 3) a decisão de Toffoli; Fux divergiu, seguido por André Mendonça e Nunes Marques",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/"
     },
     {
       "data": "2026-12-20",
@@ -210,6 +210,38 @@
     }
   ],
   "itens": [
+    {
+      "id": "stf-2026-12-18-stf-confirma-inicio-cbs-ibs-janeiro-2027",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-18T19:54:00-03:00",
+      "titulo": "STF confirma início da cobrança de CBS e IBS em janeiro de 2027",
+      "resumo": "Em sessão virtual extraordinária encerrada em 18/12, o Plenário referendou, por maioria, a decisão de Dias Toffoli que negou as cautelares das ADIs 8.053 e 8.071 (CNA, CNC, CNT e outras confederações). Fica mantido o início da cobrança da CBS e do IBS em 1º/1/2027.",
+      "fonte": "STF",
+      "orgao": "Supremo Tribunal Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/"
+    },
+    {
+      "id": "fazenda-2026-12-18-cartilha-receita-cbs-boatos",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-18T19:54:00-03:00",
+      "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
+      "resumo": "Cartilha confirma CBS padrão de 10,4% em 2027 (referência de 10,5% menos 0,1 ponto do IBS), cashback automático para famílias do CadÚnico com primeira devolução nas contas em abril de 2027, e desmente cobrança sobre Pix e salários e cadastros pagos para cashback.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
+    },
     {
       "id": "exame-2026-12-18-stf-7-votos-mantem-cbs-ibs-janeiro",
       "data": "2026-12-18",
@@ -7586,34 +7618,6 @@
         "Créditos"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado"
-    },
-    {
-      "id": "contabeis-2026-11-12-plp-299-beneficios-compensacoes",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-13T09:18:04-03:00",
-      "titulo": "PLP 299/2026: corte de benefícios e trava nas compensações podem render até R$ 37,8 bilhões",
-      "resumo": "Pelas estimativas do governo, a redução de 10% nos gastos tributários renderia R$ 15 bi, o teto pelos valores do DGT de 2026 corrigidos pelo IPCA mais R$ 4,5 bi, e a restrição às compensações entre R$ 12,8 bi e R$ 18,3 bi em 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80814/ajuste-fiscal-senado-pode-votar-projeto-que-reduz-beneficios-tributarios/"
-    },
-    {
-      "id": "brasilemfolhas-2026-11-12-plp-299-lucro-presumido-20",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-13T09:18:04-03:00",
-      "titulo": "PLP 299/2026 dobra para 20% o acréscimo na presunção do lucro presumido acima de R$ 5 milhões",
-      "resumo": "O texto original eleva de 10% (LC 224/2025) para 20% o acréscimo sobre os percentuais de presunção de IRPJ e CSLL na receita anual acima de R$ 5 milhões; em serviços, a presunção sobre o excedente passaria de 32% para 38,4%. O projeto também autoriza o Executivo a reduzir compensações.",
-      "fonte": "Brasil em Folhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "Créditos"
-      ],
-      "url": "https://brasilemfolhas.com.br/2026/11/plp-299-dobra-acrescimo-sobre-lucro-presumido-e-altera-compensacoes/"
     }
   ]
 }
