@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T11:57:00-03:00",
+  "atualizado_em": "2026-12-19T12:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -351,6 +351,21 @@
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
     },
     {
+      "id": "folhape-2026-12-17-simples-hibrido-cancelamento-20-12",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-19T10:20:00-03:00",
+      "titulo": "Folha de Pernambuco: optante do Simples que escolheu o modelo híbrido de CBS e IBS tem até domingo (20) para desistir",
+      "resumo": "Empresas que aderiram em outubro ao recolhimento de CBS e IBS pelo regime regular podem voltar ao DAS unificado até 20/12. A reportagem ressalta que os créditos do híbrido não chegam ao consumidor final e cita 18 milhões de optantes do Simples, segundo o IBPT.",
+      "fonte": "Folha de Pernambuco",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://folhape.com.br/economia/simples-nacional-prazo-para-cancelar-modelo-hibrido-de-cbs-e-ibs/530407"
+    },
+    {
       "id": "fenacon-2026-12-17-ampliado-prazo-pagar-cbs-ibs-2027",
       "data": "2026-12-17",
       "adicionado_em": "2026-12-19T06:54:02-03:00",
@@ -596,21 +611,6 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
-    },
-    {
-      "id": "folhape-2026-12-17-simples-hibrido-cancelamento-20-12",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-19T10:20:00-03:00",
-      "titulo": "Folha de Pernambuco: optante do Simples que escolheu o modelo híbrido de CBS e IBS tem até domingo (20) para desistir",
-      "resumo": "Empresas que aderiram em outubro ao recolhimento de CBS e IBS pelo regime regular podem voltar ao DAS unificado até 20/12. A reportagem ressalta que os créditos do híbrido não chegam ao consumidor final e cita 18 milhões de optantes do Simples, segundo o IBPT.",
-      "fonte": "Folha de Pernambuco",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://folhape.com.br/economia/simples-nacional-prazo-para-cancelar-modelo-hibrido-de-cbs-e-ibs/530407"
     },
     {
       "id": "setcesp-2026-12-16-credito-cbs-subcontratacao-etc-tac",
