@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T08:53:56-03:00",
+  "atualizado_em": "2026-12-19T10:20:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -596,6 +596,21 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
+    {
+      "id": "folhape-2026-12-17-simples-hibrido-cancelamento-20-12",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-19T10:20:00-03:00",
+      "titulo": "Folha de Pernambuco: optante do Simples que escolheu o modelo híbrido de CBS e IBS tem até domingo (20) para desistir",
+      "resumo": "Empresas que aderiram em outubro ao recolhimento de CBS e IBS pelo regime regular podem voltar ao DAS unificado até 20/12. A reportagem ressalta que os créditos do híbrido não chegam ao consumidor final e cita 18 milhões de optantes do Simples, segundo o IBPT.",
+      "fonte": "Folha de Pernambuco",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://folhape.com.br/economia/simples-nacional-prazo-para-cancelar-modelo-hibrido-de-cbs-e-ibs/530407"
     },
     {
       "id": "setcesp-2026-12-16-credito-cbs-subcontratacao-etc-tac",
@@ -7590,20 +7605,6 @@
         "CBS"
       ],
       "url": "https://conjur.com.br/2026-nov-13/empresa-do-df-obtem-exclusao-de-ibs-e-cbs-da-base-de-calculo-do-icms/"
-    },
-    {
-      "id": "grupoahora-2026-11-13-aliquota-indefinida-sescon-vt",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T08:05:00-03:00",
-      "titulo": "No Vale do Taquari, contadores dizem que CBS sem alíquota definida trava a precificação de 2027",
-      "resumo": "Em evento do Sescon Vale do Taquari em Lajeado (RS), com cerca de 170 participantes, a presidente do CRC-RS e o presidente do Sescon-VT relataram que os escritórios precisam fechar preços para janeiro sem saber se o Senado manterá os 11,3% do TCU; créditos e sistemas também seguem indefinidos.",
-      "fonte": "Grupo A Hora",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://grupoahora.net.br/conteudos/2026/11/13/reforma-tributaria-esbarra-em-aliquota-indefinida/"
     }
   ]
 }
