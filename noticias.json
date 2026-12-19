@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-18T23:53:00-03:00",
+  "atualizado_em": "2026-12-19T00:55:54-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,18 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-15",
-      "titulo": "Cooperativas — fim do prazo de opção pelo regime específico do IBS/CBS",
-      "detalhe": "Prazo ampliado pela Receita em 3/12: opção no Portal de Serviços (Negócios › Regimes de Tributação › Outros Regimes) e envio da lista de associados, com efeitos em 2027",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
-    },
-    {
-      "data": "2026-12-15",
-      "titulo": "DeRE — 2ª fase (eventos mensais de instituições financeiras)",
-      "detalhe": "Eventos mensais recebidos em produção beta desde 4/12 (pacote de XSD de 4/12); entrega da competência novembro até 15/12. Demais eventos passam de 1º/1 para 15/02/2027. Para eventos de novembro, códigos das versões 1.3.0 e 1.4.0 da Tabela 11 são aceitos até 15/12",
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
-    },
     {
       "data": "2026-12-16",
       "titulo": "Câmara (CFT) — audiência com o secretário da Receita Federal sobre a reforma",
@@ -316,6 +304,21 @@
         "CBS"
       ],
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
+    },
+    {
+      "id": "contabeis-2026-12-18-drawback-dispensa-habilitacao-ibs-cbs",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T00:55:54-03:00",
+      "titulo": "Contábeis: empresas no drawback suspensão ficam sem habilitação extra para IBS e CBS até junho de 2027",
+      "resumo": "Pelo Ato Conjunto RFB/CGIBS 17/2026, publicado no DOU de 17/12, basta o ato concessório de drawback válido para suspender CBS e IBS nos insumos até 30/06/2027, sem habilitação específica nos novos tributos.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
     },
     {
       "id": "exame-2026-12-17-durigan-beneficios-senado-cbs-11",
@@ -7603,21 +7606,6 @@
         "CBS"
       ],
       "url": "https://cfc.org.br/noticias/cfc-fenacon-e-receita-federal-instalam-sala-de-situacao-um-dia-apos-anuncio-de-joaquim-bezerra/"
-    },
-    {
-      "id": "agenciasenado-2026-11-12-plp-299-ajuste-fiscal-aprovado",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-13T09:18:04-03:00",
-      "titulo": "Texto principal do ajuste fiscal é aprovado pelo Senado",
-      "resumo": "O Senado aprovou por 45 a 31 o substitutivo de Eduardo Braga ao PLP 299/2026, que corta benefícios fiscais (isenções, créditos e regimes especiais) e permite novas restrições à compensação de tributos. Quatro destaques, entre eles o limite ao uso de créditos, serão votados em 17/11; depois o texto vai à Câmara.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Créditos"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado"
     }
   ]
 }
