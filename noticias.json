@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T17:55:00-03:00",
+  "atualizado_em": "2026-12-19T18:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -204,6 +204,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "agenciabrasil-2026-12-19-setor-produtivo-elogia-adiamento",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-19T18:55:00-03:00",
+      "titulo": "Agência Brasil: CNI, CNC, CNA e CNT elogiam proposta de adiar CBS e IBS para março, mas queriam seis meses",
+      "resumo": "Em nota conjunta, as quatro confederações, entre elas a CNT, chamaram de gesto responsável a proposta do governo de empurrar a cobrança de CBS e IBS para 1º/03/2027. Para elas, o prazo ideal seria de seis meses. A mudança depende de homologação do STF.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Transporte"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
+    },
     {
       "id": "fazenda-2026-12-19-nota-conjunta-acordo-stf-prorrogacao-marco",
       "data": "2026-12-19",
@@ -7599,21 +7614,6 @@
         "Transporte"
       ],
       "url": "https://www.contabeis.com.br/noticias/80863/nf-e-e-ct-e-o-que-muda-em-16-11-e-o-que-fica-para-dezembro/"
-    },
-    {
-      "id": "contabeis-2026-11-13-cte-schemas-credito-presumido",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T16:05:00-03:00",
-      "titulo": "CT-e: schemas republicados deixam opcional no XML a declaração de pagamento do evento de crédito presumido",
-      "resumo": "O Portal do CT-e republicou em 11/11 os schemas das NTs 2026.004 v1.01 e 2026.005. O campo xDecPag ficou opcional na estrutura, mas segue obrigatório ou vedado conforme o código do crédito, sob pena das rejeições 1070/1071; produção em 14/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80860/ct-e-corrige-schemas-das-nts-2026-004-e-2026-005/"
     }
   ]
 }
