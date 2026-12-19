@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T01:54:19-03:00",
+  "atualizado_em": "2026-12-19T02:53:59-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -319,6 +319,21 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
+    },
+    {
+      "id": "agenciabrasil-2026-12-18-stf-mantem-inicio-reforma-janeiro-2027",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T02:53:59-03:00",
+      "titulo": "Agência Brasil: Supremo fecha em 7 a 3 o placar que mantém a CBS e o IBS a partir de 1º de janeiro",
+      "resumo": "Toffoli foi acompanhado por Dino, Zanin, Cármen Lúcia, Moraes, Gilmar e Fachin no plenário virtual. Fux, seguido por Mendonça e Nunes Marques, queria adiar a CBS para março por causa da noventena, já que a alíquota de 10,5% saiu em 10/12.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
     },
     {
       "id": "exame-2026-12-17-durigan-beneficios-senado-cbs-11",
@@ -7590,22 +7605,6 @@
         "Transporte"
       ],
       "url": "https://cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville"
-    },
-    {
-      "id": "cfc-2026-11-12-sala-de-situacao-reforma",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-13T12:04:52-03:00",
-      "titulo": "CFC, Fenacon e Receita Federal instalam sala de situação um dia após anúncio de Joaquim Bezerra",
-      "resumo": "Primeira reunião ocorreu em 12/11 na sede do CFC, com o subsecretário de Arrecadação Gustavo Manrique. Encontros serão semanais, alternando CFC e Receita, com prioridade para Simples Nacional e transição de PIS/Cofins para a CBS; Sebrae também integra a iniciativa.",
-      "fonte": "CFC",
-      "orgao": "Conselho Federal de Contabilidade",
-      "tipo": "entidade",
-      "temas": [
-        "Obrigações acessórias",
-        "Simples Nacional",
-        "CBS"
-      ],
-      "url": "https://cfc.org.br/noticias/cfc-fenacon-e-receita-federal-instalam-sala-de-situacao-um-dia-apos-anuncio-de-joaquim-bezerra/"
     }
   ]
 }
