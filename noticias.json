@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T04:54:14-03:00",
+  "atualizado_em": "2026-12-19T05:54:06-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -199,6 +199,51 @@
   ],
   "itens": [
     {
+      "id": "transportemoderno-2026-12-18-west-cargo-2-mil-horas-preparacao",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T05:54:06-03:00",
+      "titulo": "Transporte Moderno: transportadora de comércio exterior gastou mais de 2 mil horas em 2026 para se preparar para CBS e IBS",
+      "resumo": "A West Cargo, que atua em cargas de importação e exportação e participou do piloto da Receita, envolveu sete departamentos em treinamentos e testes e já emite documentos fiscais com as alíquotas-teste de CBS e IBS desde janeiro, às vésperas da cobrança em 2027.",
+      "fonte": "Transporte Moderno",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://transportemoderno.com.br/2026/12/18/reforma-tributaria-exige-mais-de-2-mil-horas-de-preparacao-de-transportadora/"
+    },
+    {
+      "id": "agenciabrasil-2026-12-18-stf-mantem-inicio-reforma-janeiro-2027",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T02:53:59-03:00",
+      "titulo": "Agência Brasil: Supremo fecha em 7 a 3 o placar que mantém a CBS e o IBS a partir de 1º de janeiro",
+      "resumo": "Toffoli foi acompanhado por Dino, Zanin, Cármen Lúcia, Moraes, Gilmar e Fachin no plenário virtual. Fux, seguido por Mendonça e Nunes Marques, queria adiar a CBS para março por causa da noventena, já que a alíquota de 10,5% saiu em 10/12.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+    },
+    {
+      "id": "contabeis-2026-12-18-drawback-dispensa-habilitacao-ibs-cbs",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T00:55:54-03:00",
+      "titulo": "Contábeis: empresas no drawback suspensão ficam sem habilitação extra para IBS e CBS até junho de 2027",
+      "resumo": "Pelo Ato Conjunto RFB/CGIBS 17/2026, publicado no DOU de 17/12, basta o ato concessório de drawback válido para suspender CBS e IBS nos insumos até 30/06/2027, sem habilitação específica nos novos tributos.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
+    },
+    {
       "id": "stf-2026-12-18-stf-confirma-inicio-cbs-ibs-janeiro-2027",
       "data": "2026-12-18",
       "adicionado_em": "2026-12-18T19:54:00-03:00",
@@ -306,36 +351,6 @@
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
     },
     {
-      "id": "contabeis-2026-12-18-drawback-dispensa-habilitacao-ibs-cbs",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-19T00:55:54-03:00",
-      "titulo": "Contábeis: empresas no drawback suspensão ficam sem habilitação extra para IBS e CBS até junho de 2027",
-      "resumo": "Pelo Ato Conjunto RFB/CGIBS 17/2026, publicado no DOU de 17/12, basta o ato concessório de drawback válido para suspender CBS e IBS nos insumos até 30/06/2027, sem habilitação específica nos novos tributos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81945/drawback-dispensa-habilitacao-extra-para-ibs-e-cbs-ate-2027/"
-    },
-    {
-      "id": "agenciabrasil-2026-12-18-stf-mantem-inicio-reforma-janeiro-2027",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-19T02:53:59-03:00",
-      "titulo": "Agência Brasil: Supremo fecha em 7 a 3 o placar que mantém a CBS e o IBS a partir de 1º de janeiro",
-      "resumo": "Toffoli foi acompanhado por Dino, Zanin, Cármen Lúcia, Moraes, Gilmar e Fachin no plenário virtual. Fux, seguido por Mendonça e Nunes Marques, queria adiar a CBS para março por causa da noventena, já que a alíquota de 10,5% saiu em 10/12.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
-    },
-    {
       "id": "exame-2026-12-17-durigan-beneficios-senado-cbs-11",
       "data": "2026-12-17",
       "adicionado_em": "2026-12-18T18:58:00-03:00",
@@ -397,6 +412,21 @@
         "Setores"
       ],
       "url": "https://cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf"
+    },
+    {
+      "id": "infomoney-2026-12-17-stf-maioria-mantem-reforma-1-janeiro",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-18T07:54:05-03:00",
+      "titulo": "InfoMoney: com seis votos, STF tem maioria para manter a estreia da CBS e do IBS em 1º de janeiro",
+      "resumo": "Toffoli, Dino, Zanin, Cármen Lúcia, Moraes e Fachin votaram no plenário virtual para referendar a decisão que negou o adiamento pedido por CNA, CNC e CNT; o julgamento tinha encerramento previsto para as 12h de 18/12.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/"
     },
     {
       "id": "conjur-2026-12-17-stf-maioria-cronograma-reforma",
@@ -550,21 +580,6 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
-    },
-    {
-      "id": "infomoney-2026-12-17-stf-maioria-mantem-reforma-1-janeiro",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T07:54:05-03:00",
-      "titulo": "InfoMoney: com seis votos, STF tem maioria para manter a estreia da CBS e do IBS em 1º de janeiro",
-      "resumo": "Toffoli, Dino, Zanin, Cármen Lúcia, Moraes e Fachin votaram no plenário virtual para referendar a decisão que negou o adiamento pedido por CNA, CNC e CNT; o julgamento tinha encerramento previsto para as 12h de 18/12.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/"
     },
     {
       "id": "setcesp-2026-12-16-credito-cbs-subcontratacao-etc-tac",
@@ -7589,22 +7604,6 @@
         "Legislação"
       ],
       "url": "https://cnt.org.br/agencia-cnt/senado-aprova-texto-base-de-ajuste-fiscal-cnt-atuou-para-preservar-condies-do-transporte"
-    },
-    {
-      "id": "cgibs-2026-11-12-ajustes-regulamento-ibs-prorroga-dere",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-14T04:55:55-03:00",
-      "titulo": "CGIBS aprova ajustes ao Regulamento do Imposto Sobre Bens e Serviços e prorroga a DeRE em Reunião Ordinária",
-      "resumo": "Na 4ª reunião ordinária, em Joinville (SC), o Conselho Superior aprovou ajustes em três artigos do setor financeiro na versão 2 do regulamento do IBS e adiou a 2ª fase da DeRE para 15/12/2026. Produtor rural e transportador autônomo fora do regime regular ficam dispensados de CNPJ em 2027–2028, identificados pelo CPF.",
-      "fonte": "Comitê Gestor do IBS",
-      "orgao": "CGIBS",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "Obrigações acessórias",
-        "Transporte"
-      ],
-      "url": "https://cgibs.gov.br/cgibs-aprova-ajustes-ao-regulamento-do-ibs-e-prorroga-a-dere-em-reuniao-em-joinville"
     }
   ]
 }
