@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T05:54:06-03:00",
+  "atualizado_em": "2026-12-19T06:54:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -349,6 +349,22 @@
         "CBS"
       ],
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
+    },
+    {
+      "id": "fenacon-2026-12-17-ampliado-prazo-pagar-cbs-ibs-2027",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-19T06:54:02-03:00",
+      "titulo": "Ampliado o prazo para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "A Fenacon detalha o Ato Conjunto RFB/CGIBS nº 15: o valor estimado vence no último dia útil do mês seguinte e o saldo definitivo no segundo mês seguinte (último dia útil até maio; dia 15 de junho a outubro). Importação de bens fica fora.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/ampliado-o-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027/"
     },
     {
       "id": "exame-2026-12-17-durigan-beneficios-senado-cbs-11",
@@ -7588,22 +7604,6 @@
         "Alíquotas"
       ],
       "url": "https://grupoahora.net.br/conteudos/2026/11/13/reforma-tributaria-esbarra-em-aliquota-indefinida/"
-    },
-    {
-      "id": "cnt-2026-11-12-senado-aprova-texto-base-ajuste-fiscal-transporte",
-      "data": "2026-11-12",
-      "adicionado_em": "2026-11-14T20:54:15-03:00",
-      "titulo": "Senado aprova texto-base de ajuste fiscal; CNT atuou para preservar condições do transporte",
-      "resumo": "A CNT diz que o PLP 299/2026 manteve o limite só para compensação com créditos de outros tributos e afastou cortes por ato do Executivo; a desoneração da folha foi preservada, mas o acréscimo de 20% na presunção do lucro presumido eleva IRPJ/CSLL das transportadoras.",
-      "fonte": "CNT",
-      "orgao": "Confederação Nacional do Transporte",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://cnt.org.br/agencia-cnt/senado-aprova-texto-base-de-ajuste-fiscal-cnt-atuou-para-preservar-condies-do-transporte"
     }
   ]
 }
