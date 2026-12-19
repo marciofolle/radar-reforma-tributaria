@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T15:55:00-03:00",
+  "atualizado_em": "2026-12-19T16:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,7 +23,7 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "02/02/2027",
-      "nota": "Início da cobrança após a noventena da MP 1.399/2026; Lei 15.588/2026 (DOU 16/12) isenta veículos de PcD até R$ 200 mil",
+      "nota": "Início previsto após a noventena da MP 1.399/2026; acordo proposto ao STF em 19/12 levaria a cobrança plena de CBS, IBS e IS para 1º/03/2027, se homologado",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
     }
   ],
@@ -73,8 +73,8 @@
     {
       "data": "2027-01-01",
       "titulo": "Início da cobrança da CBS",
-      "detalhe": "CBS substitui PIS/Cofins; IBS a 0,1%",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/10/26/reforma-tributaria-aliquota-da-cbs-avanca-nesta-semana"
+      "detalhe": "CBS substitui PIS/Cofins; IBS a 0,1%. Fazenda, AGU e CGIBS propuseram ao STF acordo para estender os testes até 1º/03/2027; até a homologação, vale 1º de janeiro",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
     },
     {
       "data": "2027-01-01",
@@ -149,6 +149,12 @@
       "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
     },
     {
+      "data": "2027-03-01",
+      "titulo": "Cobrança plena de CBS, IBS e Imposto Seletivo, se o STF homologar o acordo",
+      "detalhe": "Acordo judicial proposto em 19/12 por Fazenda, AGU e CGIBS nas ações das confederações: janeiro e fevereiro como testes, PIS, Cofins, IPI e IOF-Seguros até 28/02/2027. Depende de homologação",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+    },
+    {
       "data": "2027-03-22",
       "titulo": "NF-e: NT 2025.002 v1.60 — 2ª etapa (novas validações)",
       "detalhe": "Regras para os novos campos (cadastro, produtor rural, redução de base, estorno de crédito, referência a nota de pagamento antecipado); homologação em 22/02/2027",
@@ -198,6 +204,52 @@
     }
   ],
   "itens": [
+    {
+      "id": "fazenda-2026-12-19-nota-conjunta-acordo-stf-prorrogacao-marco",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-19T16:55:00-03:00",
+      "titulo": "Nota conjunta da Fazenda, AGU e Comitê Gestor do IBS sobre o acolhimento de pedidos de setores econômicos para propor ao STF a prorrogação do início da Reforma Tributária",
+      "resumo": "Fazenda, AGU e CGIBS vão propor ao STF acordo judicial que estende o período de testes até 1º/03/2027, quando começaria a cobrança plena de CBS, IBS e Imposto Seletivo; PIS, Cofins, IPI e IOF-Seguros seguiriam até 28/02. Até a homologação, vale o calendário de 1º de janeiro.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+    },
+    {
+      "id": "cnnbrasil-2026-12-19-governo-propoe-acordo-adiar-marco",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-19T16:55:00-03:00",
+      "titulo": "CNN Brasil: um dia após vitória no STF, governo propõe acordo que empurra CBS, IBS e Imposto Seletivo para 1º de março",
+      "resumo": "O pedido das confederações foi acolhido e, se homologado pelo Supremo, janeiro e fevereiro de 2027 seguem como teste, com PIS, Cofins, IPI e IOF-Seguros exigíveis. Sem homologação, empresas devem manter a preparação para 1º de janeiro; a Receita promete priorizar orientação em 2027.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "infomoney-2026-12-19-acordo-adiar-novos-impostos-marco",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-19T16:55:00-03:00",
+      "titulo": "InfoMoney: acordo no STF adiaria em dois meses a cobrança dos novos tributos; Receita calculou perdas bilionárias em cenários de adiamento",
+      "resumo": "Proposta atende CNA, CNC, CNT e CNS, autoras das ADIs. A Receita estimou que adiar a CBS até 90 dias após a resolução do Senado reduziria a arrecadação em R$ 4,4 bilhões no 1º bimestre, e que adiar um ano custaria R$ 65,5 bilhões.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Alíquotas"
+      ],
+      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
     {
       "id": "transportemoderno-2026-12-18-west-cargo-2-mil-horas-preparacao",
       "data": "2026-12-18",
@@ -7560,51 +7612,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/iva/versao-2-0-dos-regulamentos-de-ibs-cbs-fica-para-o-inicio-da-proxima-semana-diz-auditor-fiscal/"
-    },
-    {
-      "id": "contabeis-2026-11-13-plp-282-reducao-cbs-excesso-arrecadacao",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T14:12:00-03:00",
-      "titulo": "Projeto de Izalci quer cortar a alíquota da CBS sempre que a arrecadação passar do teto",
-      "resumo": "O PLP 282/2026, do senador Izalci Lucas (PL-DF), altera a LC 214/2025 para antecipar a verificação de excesso de arrecadação da CBS e prever revisões anuais da alíquota de referência entre 2029 e 2033, com redução dois anos após o excesso apurado.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80847/projeto-preve-reducao-da-aliquota-da-cbs-se-arrecadacao-superar-limite/"
-    },
-    {
-      "id": "contabeis-2026-11-13-sala-de-situacao-primeira-reuniao",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T13:08:34-03:00",
-      "titulo": "Sala de situação da reforma, com CFC, Receita, Fenacon e Sebrae, faz a primeira reunião",
-      "resumo": "Grupo se reuniu pela primeira vez em 12/11, em Brasília, para recolher dúvidas e demandas dos contadores. Os encontros serão semanais, alternando entre CFC e Receita, com prioridade para o Simples Nacional e a transição de PIS/Cofins para a CBS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Simples Nacional",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80861/sala-de-situacao-comeca-a-discutir-desafios-da-reforma-tributaria/"
-    },
-    {
-      "id": "conjur-2026-11-13-tjdft-liminar-ibs-cbs-base-icms",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T10:01:05-03:00",
-      "titulo": "Justiça do DF concede liminar que tira IBS e CBS da base do ICMS de empresa de alimentação",
-      "resumo": "A 6ª Vara da Fazenda Pública de Brasília suspendeu a cobrança do ICMS sobre IBS e CBS a partir de 2027, por entender que a LC 227/2026 incluiu só o Imposto Seletivo na base; é a primeira decisão favorável ao contribuinte no TJDFT, após o TJ-SP suspender liminares semelhantes.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-13/empresa-do-df-obtem-exclusao-de-ibs-e-cbs-da-base-de-calculo-do-icms/"
     }
   ]
 }
