@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T16:55:00-03:00",
+  "atualizado_em": "2026-12-19T17:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -249,6 +249,37 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "planalto-2026-12-18-lc-242-2026-altera-lc-214",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T17:55:00-03:00",
+      "titulo": "Lei Complementar nº 242, de 18 de dezembro de 2026",
+      "resumo": "Sancionada a LC 242/2026, que altera a LC 214/2025: crédito presumido de CBS de 9,5% a partir de 2027 na compra de resíduos de coletores incentivados, diferimento de IBS/CBS na cadeia da reciclagem, alíquota do bilhete aéreo fixada na emissão e regras da CBS para a Copa do Mundo Feminina 2027. Efeitos a partir de 1º/01/2027.",
+      "fonte": "Planalto",
+      "orgao": "Presidência da República",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp242.htm"
+    },
+    {
+      "id": "diariodotransporte-2026-12-18-lc-242-transporte-internacional-passageiros",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-19T17:55:00-03:00",
+      "titulo": "Diário do Transporte: nova lei complementar trata transporte internacional de passageiros como exportação, com reciprocidade, e abre debate sobre os ônibus",
+      "resumo": "Segundo o Diário do Transporte, a LC 242/2026 muda o art. 80 da LC 214/2025 para equiparar o transporte internacional de passageiros a exportação, imune a IBS e CBS, se houver reciprocidade do país de destino. A extensão automática às linhas de ônibus (58 linhas regulares) ainda depende de confirmação do Fisco.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/18/lula-sanciona-lei-que-permite-desoneracao-do-transporte-internacional-de-passageiros-e-abre-discussao-sobre-aplicacao-do-beneficio-aos-onibus/"
     },
     {
       "id": "transportemoderno-2026-12-18-west-cargo-2-mil-horas-preparacao",
@@ -7583,35 +7614,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/80860/ct-e-corrige-schemas-das-nts-2026-004-e-2026-005/"
-    },
-    {
-      "id": "contabeis-2026-11-13-cgibs-dispensa-cnpj-tac-produtor",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T16:05:00-03:00",
-      "titulo": "Transportador autônomo e produtor rural pessoa física poderão operar com CPF, sem CNPJ, até o fim de 2028",
-      "resumo": "Segundo anúncio do CGIBS, a dispensa vale de 1º/1/2027 a 31/12/2028; para o produtor rural, só abaixo de R$ 3,6 milhões de receita e fora do regime regular. A medida não gera crédito ao contratante nem substitui o RNTRC, e o ato conjunto ainda não saiu.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80866/cgibs-anuncia-dispensa-de-cnpj-para-produtor-rural-e-autonomo/"
-    },
-    {
-      "id": "reformatributaria-2026-11-13-regulamentos-v2-proxima-semana",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T16:05:00-03:00",
-      "titulo": "Versão 2.0 dos regulamentos do IBS e da CBS atrasa e deve sair em 16 ou 17/11",
-      "resumo": "O auditor Fernando Mombelli, da Receita, disse que o texto já foi aprovado pelo Comitê Gestor, pela Receita e pela PGFN e só aguarda a assinatura do presidente Lula; a previsão anterior era publicar ainda nesta semana.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/iva/versao-2-0-dos-regulamentos-de-ibs-cbs-fica-para-o-inicio-da-proxima-semana-diz-auditor-fiscal/"
     }
   ]
 }
