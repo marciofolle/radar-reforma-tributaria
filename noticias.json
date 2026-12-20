@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T07:54:45-03:00",
+  "atualizado_em": "2026-12-20T08:54:12-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -264,6 +264,22 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "cfc-2026-12-19-cfc-fenacon-apoiam-extensao-prazo",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-20T08:54:12-03:00",
+      "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
+      "resumo": "CFC e Fenacon apoiam o acordo entre União, Comitê Gestor do IBS e as confederações CNI, CNA, CNC e CNT que leva para 1º de março de 2027 o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo; a posição se apoia em mais de 750 dúvidas de contadores analisadas pelo CFC.",
+      "fonte": "CFC",
+      "orgao": "Conselho Federal de Contabilidade",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/"
     },
     {
       "id": "setcesp-2026-12-18-credito-presumido-tac-2027",
@@ -7599,21 +7615,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-aprova-nova-documentacao-tecnica-de-declaracoes-de-importacao/"
-    },
-    {
-      "id": "contabeis-2026-11-13-plp-285-creditos-cbs",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T18:54:00-03:00",
-      "titulo": "PLP 285/2026 propõe usar créditos da CBS para quitar outros tributos federais",
-      "resumo": "Apresentado em 5/11 pelo deputado Julio Cesar Ribeiro (Republicanos-DF), o projeto altera a LC 214/2025 para permitir que certos créditos de CBS compensem outras obrigações com a Receita Federal; aguarda despacho do presidente da Câmara.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80882/projeto-preve-uso-de-creditos-da-cbs-para-pagar-tributos/"
     }
   ]
 }
