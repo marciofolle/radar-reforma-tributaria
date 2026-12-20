@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T06:53:00-03:00",
+  "atualizado_em": "2026-12-20T07:54:45-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -264,6 +264,37 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "setcesp-2026-12-18-credito-presumido-tac-2027",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-20T07:54:45-03:00",
+      "titulo": "NTC&Logística informa percentuais de crédito presumido da CBS e do IBS para contratação de transportadores autônomos em 2027",
+      "resumo": "A Portaria Conjunta MF/CGIBS nº 16, publicada no DOU de 17/12, fixa para 2027 crédito presumido de 4,48% de CBS e 0,054% de IBS na contratação de TAC pessoa física não contribuinte ou MEI. Vale o percentual da data da contratação do frete.",
+      "fonte": "SETCESP",
+      "orgao": "SETCESP / NTC&Logística",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://setcesp.org.br/noticias/ntclogistica-informa-percentuais-de-credito-presumido-da-cbs-e-do-ibs-para-contratacao-de-transportadores-autonomos-em-2027"
+    },
+    {
+      "id": "legisweb-2026-12-18-credito-presumido-produtor-rural-2027",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-20T07:54:45-03:00",
+      "titulo": "LegisWeb: portaria do MF e do Comitê Gestor fixa crédito presumido de 2027 na compra de produtor rural não contribuinte",
+      "resumo": "A Portaria Conjunta MF/CGIBS nº 17 (DOU extra de 17/12) define os percentuais de 2027: 3,12% de CBS e 0,029% de IBS como regra geral, de 2,32% a 4,36% de CBS conforme o grupo do Anexo II, e 1,58% para produtor rural integrado.",
+      "fonte": "LegisWeb",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://www.legisweb.com.br/noticia/?id=35297"
     },
     {
       "id": "planalto-2026-12-18-lc-242-2026-altera-lc-214",
@@ -7583,36 +7614,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/80882/projeto-preve-uso-de-creditos-da-cbs-para-pagar-tributos/"
-    },
-    {
-      "id": "contabeis-2026-11-13-ato-conjunto-7-prazos-dfe",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T18:05:00-03:00",
-      "titulo": "Ato Conjunto nº 7 entra em vigor e empurra para janeiro ou março de 2027 as notas com IBS/CBS previstas para dezembro",
-      "resumo": "Publicado nesta sexta (13), o Ato Conjunto RFB/CGIBS nº 7/2026 transfere para 1º/1 ou 1º/3/2027 as emissões de documentos fiscais com IBS e CBS que valeriam em 1º/12 e adia para 15/12 a primeira entrega mensal da DeRE.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80858/ibs-e-cbs-receita-e-cgibs-alteram-prazos-dos-documentos-fiscais/"
-    },
-    {
-      "id": "senado-2026-11-13-cae-ministro-da-fazenda-debate-aliquota-da-cbs",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T16:54:05-03:00",
-      "titulo": "CAE: ministro da Fazenda debate alíquota da CBS na terça-feira",
-      "resumo": "A CAE ouve na terça (17/11), às 10h, o ministro Dario Durigan, o presidente do TCU, Vital do Rêgo, e o secretário da Receita, Robinson Barreirinhas, sobre os 11,3% calculados para a CBS. O pedido é de Izalci Lucas, que vê alíquota conjunta com o IBS perto de 30%.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/cae-ministro-da-fazenda-debate-aliquota-da-cbs-na-terca-feira"
     }
   ]
 }
