@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T09:53:40-03:00",
+  "atualizado_em": "2026-12-20T11:20:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -770,6 +770,21 @@
         "Setores"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-17-durigan-is-definitivo-2028",
+      "data": "2026-12-17",
+      "adicionado_em": "2026-12-20T11:20:00-03:00",
+      "titulo": "Portal da Reforma Tributária: Imposto Seletivo definitivo será negociado com os setores no início de 2027, diz Durigan",
+      "resumo": "Em 2027 o IS repete as alíquotas do IPI (Lei 15.588/2026), com IPI em janeiro e IS a partir de fevereiro, mas passa a ter correção automática pela inflação. O governo tem até 31/05/2027 para enviar o projeto com as alíquotas que valem a partir de 2028.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/impostoseletivo/durigan-imposto-seletivo-2028-pergunta-portal/"
     },
     {
       "id": "setcesp-2026-12-16-credito-cbs-subcontratacao-etc-tac",
@@ -7600,21 +7615,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/justica/presidente-do-stj-anuncia-observatorio-para-enfrentar-duvidas-judiciais-da-reforma-tributaria/"
-    },
-    {
-      "id": "portaldareforma-2026-11-13-atc-11-12-duimp-dir",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T18:54:00-03:00",
-      "titulo": "Receita e Comitê Gestor aprovam leiautes da Duimp e da DIR para IBS e CBS na importação",
-      "resumo": "Os Atos Técnicos Conjuntos nº 11 e 12, aprovados em 12/11, oficializam o leiaute de atributos da Duimp (versão 77.0.0, ratificando a 75.0.0 e a 75.1.0) e da Declaração de Importação de Remessa (versão 1.0), com vigência imediata.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/fisco-aprova-nova-documentacao-tecnica-de-declaracoes-de-importacao/"
     }
   ]
 }
