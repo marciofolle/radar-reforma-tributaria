@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T14:54:02-03:00",
+  "atualizado_em": "2026-12-20T15:53:58-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -151,7 +151,7 @@
     {
       "data": "2027-03-01",
       "titulo": "Cobrança plena de CBS, IBS e Imposto Seletivo, se o STF homologar o acordo",
-      "detalhe": "Acordo judicial proposto em 19/12 por Fazenda, AGU e CGIBS nas ações das confederações: janeiro e fevereiro como testes, PIS, Cofins, IPI e IOF-Seguros até 28/02/2027. Depende de homologação",
+      "detalhe": "Acordo judicial proposto por Fazenda, AGU e CGIBS nas ações das confederações e protocolado no STF em 19/12: janeiro e fevereiro como testes, PIS, Cofins, IPI e IOF-Seguros até 28/02/2027. Depende de homologação do relator, Dias Toffoli",
       "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
     },
     {
