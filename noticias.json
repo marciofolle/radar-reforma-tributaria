@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T05:53:00-03:00",
+  "atualizado_em": "2026-12-20T06:53:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -447,6 +447,20 @@
         "CBS"
       ],
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
+    },
+    {
+      "id": "mundo-logistica-2026-12-18-abol-testes-cbs-2027",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-20T06:53:00-03:00",
+      "titulo": "Mundo Logística: ABOL pede que 2027 inteiro seja ano de testes da CBS e que crédito presumido de ICMS do transporte em SP dure até o fim do imposto",
+      "resumo": "A associação dos operadores logísticos propõe cobrança plena da CBS só a partir de 1º/01/2028 e a manutenção do crédito presumido de 20% do ICMS sobre transporte em São Paulo; o setor movimenta R$ 247 bilhões e paga R$ 57 bilhões em tributos por ano.",
+      "fonte": "Mundo Logística",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS"
+      ],
+      "url": "https://mundologistica.com.br/noticias/abol-ampliacao-periodo-testes-cbs"
     },
     {
       "id": "folhape-2026-12-17-simples-hibrido-cancelamento-20-12",
@@ -7599,22 +7613,6 @@
         "Alíquotas"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/13/cae-ministro-da-fazenda-debate-aliquota-da-cbs-na-terca-feira"
-    },
-    {
-      "id": "cgibs-2026-11-13-ato-conjunto-rfb-cgibs-7",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T16:05:00-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026 — altera o Ato Conjunto nº 4 (datas de obrigatoriedade dos documentos fiscais eletrônicos)",
-      "resumo": "Publicado em 13/11, formaliza o novo calendário: NFS-e de plataformas digitais, TI e processamento de dados, BP-e semiurbano/aéreo e NF-e ABI passam a 1º/3/2027; locação, condomínios, NFGas e NFAg a 1º/1/2027; DeRE mensal em 15/12/2026 e 15/2/2027. Simples: 1º/1 ou 1º/3/2027.",
-      "fonte": "Comitê Gestor do IBS",
-      "orgao": "RFB / CGIBS",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
     }
   ]
 }
