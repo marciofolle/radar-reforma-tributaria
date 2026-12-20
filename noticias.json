@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T11:20:00-03:00",
+  "atualizado_em": "2026-12-20T12:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -508,6 +508,20 @@
         "CBS"
       ],
       "url": "https://mundologistica.com.br/noticias/abol-ampliacao-periodo-testes-cbs"
+    },
+    {
+      "id": "portal-reforma-tributaria-2026-12-18-liminar-jfsp-noventena-cbs-confeccao",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-20T12:05:00-03:00",
+      "titulo": "Portal da Reforma Tributária: Justiça Federal em SP aplica noventena e adia CBS de confecção para março, contra tese de Toffoli",
+      "resumo": "A 26ª Vara Cível Federal de São Paulo concedeu liminar a uma confecção paulistana suspendendo a CBS por 90 dias contados da Resolução do Senado 61/2026 (DOU de 11/12), o que levaria a cobrança a março de 2027; a decisão vale só para a autora e contraria o entendimento do STF nas ADIs 8.053 e 8.071.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/justica/cbs-liminar-justica-federal-sp-noventena/"
     },
     {
       "id": "folhape-2026-12-17-simples-hibrido-cancelamento-20-12",
@@ -7600,21 +7614,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/80864/apis-da-cbs-exigem-nova-credencial-para-consulta-de-debitos-e-creditos/"
-    },
-    {
-      "id": "portaldareforma-2026-11-13-stj-observatorio-reforma",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T18:54:00-03:00",
-      "titulo": "STJ vai criar observatório para orientar a Justiça nas disputas sobre IBS e CBS",
-      "resumo": "No fórum da Ajufe em São Paulo (12/11), o presidente do STJ, Luis Felipe Salomão, anunciou um observatório com os órgãos que implementam a reforma para antecipar conflitos de interpretação e competência entre IBS e CBS, além de filtro de relevância e capacitação de juízes.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/justica/presidente-do-stj-anuncia-observatorio-para-enfrentar-duvidas-judiciais-da-reforma-tributaria/"
     }
   ]
 }
