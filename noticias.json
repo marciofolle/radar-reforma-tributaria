@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T18:54:20-03:00",
+  "atualizado_em": "2026-12-20T19:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -543,6 +543,21 @@
         "CBS"
       ],
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
+    },
+    {
+      "id": "mundologistica-2026-12-18-nstech-cte-sem-cbs",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-20T19:54:33-03:00",
+      "titulo": "Mundo Logística: levantamento da nstech aponta que 15,7% dos CT-e de novembro chegaram sem CBS ou com valor zerado",
+      "resumo": "Análise de 3,6 milhões de NF-e e CT-e recebidos por mais de 8 mil empresas mostra que 15,7% dos conhecimentos de transporte vieram sem CBS ou zerados (9,8% sem contar o Simples) e 50,6% das NF-e, a poucos dias da cobrança em 2027.",
+      "fonte": "Mundo Logística",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://mundologistica.com.br/noticias/nstech-lanca-hub-de-reforma-tributaria-para-guiar-setor-de-logistica"
     },
     {
       "id": "portal-da-reforma-tributaria-2026-12-17-durigan-is-definitivo-2028",
@@ -7605,21 +7620,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/80873/camara-debate-cbs-imposto-seletivo-e-creditos-tributarios/"
-    },
-    {
-      "id": "contabeis-2026-11-13-deposito-judicial-ibs-cbs-base-icms",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-13T22:53:52-03:00",
-      "titulo": "Com liminares suspensas pelo TJ-SP, depósito judicial vira saída para manter disputa sobre IBS e CBS na base do ICMS",
-      "resumo": "Após a Presidência do TJ-SP suspender, em 9/11, decisões favoráveis, empresas podem depositar em juízo o valor controverso em vez de recolhê-lo ao estado. Especialistas lembram que o depósito também pesa no caixa: numa venda de R$ 100 mil, a inclusão eleva o ICMS em R$ 1.975,61.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80828/ibs-e-cbs-na-base-do-icms-deposito-judicial/"
     }
   ]
 }
