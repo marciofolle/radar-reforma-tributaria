@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T19:54:32-03:00",
+  "atualizado_em": "2026-12-21T20:54:50-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,8 +23,8 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "01/03/2027",
-      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS; vale de imediato, com referendo do Plenário em sessão virtual de 21 a 22/12 (parcial: 2 a 0 pela confirmação)",
-      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
+      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. A decisão segue em vigor; o referendo saiu do plenário virtual por destaque de Dino (placar era 3 a 0) e irá ao presencial, sem data, segundo o Metrópoles",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
     }
   ],
   "prazos": [
@@ -48,9 +48,9 @@
     },
     {
       "data": "2026-12-22",
-      "titulo": "STF — referendo da homologação do acordo que adia CBS, IBS e IS para 1º/03/2027",
-      "detalhe": "Sessão virtual extraordinária convocada por Fachin, das 18h de 21/12 às 18h de 22/12. Placar parcial na noite de 21/12: 2 a 0 pela confirmação (Toffoli e Fux)",
-      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
+      "titulo": "STF — referendo do adiamento para 1º/03/2027: sessão virtual interrompida, julgamento presencial sem data",
+      "detalhe": "A sessão virtual iria das 18h de 21/12 às 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça), segundo o Metrópoles. A homologação de Toffoli continua valendo até o plenário presencial decidir",
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
     },
     {
       "data": "2026-12-24",
@@ -145,7 +145,7 @@
     {
       "data": "2027-03-01",
       "titulo": "Início da cobrança de CBS, IBS (novas alíquotas) e Imposto Seletivo — acordo homologado no STF",
-      "detalhe": "Toffoli homologou em 21/12 o acordo de Fazenda, AGU e CGIBS com as confederações (ADIs 8.053 e 8.071): PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Decisão vale de imediato; referendo em sessão virtual extraordinária de 21 a 22/12. Data definida como improrrogável",
+      "detalhe": "Toffoli homologou em 21/12 o acordo de Fazenda, AGU e CGIBS com as confederações (ADIs 8.053 e 8.071): PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Decisão vale de imediato; referendo pendente no plenário presencial, sem data, após destaque de Dino em 21/12. Data definida como improrrogável",
       "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
     },
     {
@@ -211,11 +211,41 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-21-simples-mei-2027",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T20:54:50-03:00",
+      "titulo": "Contábeis: o que muda para Simples e MEI em 2027, do regime de competência à segunda janela do híbrido em março",
+      "resumo": "MEI passa a emitir nota em todas as vendas e serviços em 1º/1, sem destacar IBS e CBS; o teto de R$ 110 mil depende da previsão da renúncia no Orçamento. Quem recolhe pelo DAS pode migrar ao regime regular de 1º a 31/03, com efeito em julho.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81660/simples-nacional-e-mei-em-2027-o-que-muda-com-a-reforma-tributaria/"
+    },
+    {
+      "id": "timesbrasil-2026-12-21-ibpt-dois-meses-insuficientes",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T20:54:50-03:00",
+      "titulo": "Times Brasil: para diretor do IBPT, dois meses a mais não bastam e pequenas e médias correm mais risco",
+      "resumo": "Carlos Alberto Pinto lembra que 83% das empresas do Simples e mais de 40% das demais ainda não destacam os novos tributos nas notas. Até março, ele recomenda rever contratos, recalcular preços, adaptar sistemas e medir o efeito no caixa.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/adiamento-de-dois-meses-nao-sera-suficiente-para-adaptacao-a-reforma-tributaria-alerta-diretor-do-ibpt-carlos-alberto-pinto/"
+    },
+    {
       "id": "migalhas-2026-12-21-stf-julga-acordo-votos",
       "data": "2026-12-21",
       "adicionado_em": "2026-12-21T18:54:44-03:00",
       "titulo": "Migalhas: começa o referendo do acordo no STF; Fux acompanha Toffoli, mas ressalva sua posição sobre o mérito",
-      "resumo": "A sessão virtual aberta às 18h de 21/12 vai até as 18h de 22/12. Os dois primeiros votos confirmam CBS, novas alíquotas do IBS e Imposto Seletivo só em 1º/03/2027. As ADIs 8.053 e 8.071 seguem sem julgamento de mérito.",
+      "resumo": "A sessão virtual foi aberta às 18h de 21/12, com fim previsto para as 18h de 22/12. Os três primeiros votos (Toffoli, Fux e André Mendonça) confirmam CBS, novas alíquotas do IBS e Imposto Seletivo só em 1º/03/2027. As ADIs 8.053 e 8.071 seguem sem julgamento de mérito.",
       "fonte": "Migalhas",
       "tipo": "imprensa",
       "temas": [
@@ -228,9 +258,9 @@
     {
       "id": "metropoles-2026-12-21-stf-2-a-0-adiamento",
       "data": "2026-12-21",
-      "adicionado_em": "2026-12-21T18:54:44-03:00",
-      "titulo": "Metrópoles: placar parcial no Supremo é de 2 a 0 pela cobrança dos novos tributos só a partir de março",
-      "resumo": "Toffoli e Fux votaram por validar a homologação do acordo entre União, Comitê Gestor do IBS e setor empresarial. Se confirmada, PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem com as regras atuais em janeiro e fevereiro de 2027.",
+      "adicionado_em": "2026-12-21T20:54:50-03:00",
+      "titulo": "Metrópoles: Dino pede destaque e leva ao plenário presencial o adiamento da reforma; início em 1º de março segue valendo",
+      "resumo": "O pedido, feito na noite de 21/12, interrompeu a sessão virtual quando o placar era de 3 a 0 (Toffoli, Fux e Mendonça) por confirmar o acordo. Não há data para o julgamento presencial; até lá, a decisão de Toffoli continua em vigor.",
       "fonte": "Metrópoles",
       "tipo": "imprensa",
       "temas": [
@@ -7598,37 +7628,6 @@
         "Alíquotas"
       ],
       "url": "https://cnnbrasil.com.br/economia/money/macroeconomia/durigan-defende-revisar-regimes-especiais-para-reduzir-cbs-em-2028"
-    },
-    {
-      "id": "receita-2026-11-17-api-emissao-rad",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T11:58:00-03:00",
-      "titulo": "Virando a Chave para a Reforma Tributária - API para emissão do RAD já está disponível",
-      "resumo": "Receita libera API do Recolhimento pelo Adquirente (RAD) para integrar sistemas de contribuintes e software houses: a primeira entrega permite consultar recolhimentos de CBS feitos como adquirente e gerar o DARF correspondente, agilizando a apropriação de créditos. Documentação em docs.receitafederal.gov.br/apuracao-cbs.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Split payment",
-        "Créditos"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/virando-a-chave-para-a-reforma-tributaria-api-para-emissao-do-rad-ja-esta-disponivel"
-    },
-    {
-      "id": "infomoney-2026-11-17-durigan-cae-cbs-split-agosto",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T10:54:00-03:00",
-      "titulo": "CBS de 11,3% vai à CAE; Fazenda prepara prazo extra de 30 dias e Receita prevê split payment em agosto de 2027",
-      "resumo": "Durigan, Vital do Rêgo e Barreirinhas são ouvidos na CAE sobre a alíquota de referência, que não se aplica de forma uniforme; a Fazenda prepara PLP com 30 dias a mais para pagar a CBS em 2027 e a Receita estima o split payment funcionando em agosto.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Split payment"
-      ],
-      "url": "https://www.infomoney.com.br/politica/reforma-tributaria-durigan-vai-ao-senado-explicar-aliquota-de-113-para-a-cbs/"
     }
   ]
 }
