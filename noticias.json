@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T09:58:00-03:00",
+  "atualizado_em": "2026-12-21T10:58:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "exame-2026-12-21-adiamento-custo-11-bilhoes",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T10:58:00-03:00",
+      "titulo": "Exame: AGU estima que adiar CBS, IBS e Seletivo para março custe até R$ 11,3 bilhões à União",
+      "resumo": "Em petição na ADI 8071, a AGU calcula que deixariam de entrar R$ 14,4 bi a R$ 16,9 bi em janeiro e fevereiro; descontados cortes de R$ 5,6 bi no fundo do IPI, o impacto líquido fica entre R$ 8,8 bi e R$ 11,3 bi. O acordo ainda depende do STF.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Imposto Seletivo"
+      ],
+      "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
+    },
     {
       "id": "metropoles-2026-12-20-impacto-adiamento-11-bilhoes",
       "data": "2026-12-20",
@@ -7602,22 +7617,6 @@
         "Créditos"
       ],
       "url": "https://conjur.com.br/2026-nov-13/propostas-da-receita-nao-resolvem-desafios-estruturais-da-tributaria-dizem-especialistas/"
-    },
-    {
-      "id": "fenacon-2026-11-13-cnc-reforca-pedido-ajustes-cronograma",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-15T07:58:00-03:00",
-      "titulo": "Reforma tributária: CNC reforça pedido por ajustes no cronograma de implementação",
-      "resumo": "Em nota republicada pela Fenacon, a CNC diz ser prematuro descartar ajustes no calendário: cita normas ainda pendentes a pouco mais de um mês de 2027, pede testes sem multas e critica o recolhimento pelo adquirente (RAD) baseado em estimativas e o módulo de ajuste previsto para dezembro.",
-      "fonte": "Fenacon",
-      "orgao": "CNC / Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/reforma-tributaria-cnc-reforca-pedido-por-ajustes-no-cronograma-de-implementacao/"
     }
   ]
 }
