@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T17:54:00-03:00",
+  "atualizado_em": "2026-12-21T18:54:44-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,7 +23,7 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "01/03/2027",
-      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS; vale de imediato, com referendo do Plenário em sessão virtual de 21 a 22/12",
+      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS; vale de imediato, com referendo do Plenário em sessão virtual de 21 a 22/12 (parcial: 2 a 0 pela confirmação)",
       "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
     }
   ],
@@ -49,7 +49,7 @@
     {
       "data": "2026-12-22",
       "titulo": "STF — referendo da homologação do acordo que adia CBS, IBS e IS para 1º/03/2027",
-      "detalhe": "Sessão virtual extraordinária convocada por Fachin, das 18h de 21/12 às 18h de 22/12",
+      "detalhe": "Sessão virtual extraordinária convocada por Fachin, das 18h de 21/12 às 18h de 22/12. Placar parcial na noite de 21/12: 2 a 0 pela confirmação (Toffoli e Fux)",
       "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
     },
     {
@@ -210,6 +210,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-21-stf-julga-acordo-votos",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T18:54:44-03:00",
+      "titulo": "Migalhas: começa o referendo do acordo no STF; Fux acompanha Toffoli, mas ressalva sua posição sobre o mérito",
+      "resumo": "A sessão virtual aberta às 18h de 21/12 vai até as 18h de 22/12. Os dois primeiros votos confirmam CBS, novas alíquotas do IBS e Imposto Seletivo só em 1º/03/2027. As ADIs 8.053 e 8.071 seguem sem julgamento de mérito.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria"
+    },
+    {
+      "id": "metropoles-2026-12-21-stf-2-a-0-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T18:54:44-03:00",
+      "titulo": "Metrópoles: placar parcial no Supremo é de 2 a 0 pela cobrança dos novos tributos só a partir de março",
+      "resumo": "Toffoli e Fux votaram por validar a homologação do acordo entre União, Comitê Gestor do IBS e setor empresarial. Se confirmada, PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem com as regras atuais em janeiro e fevereiro de 2027.",
+      "fonte": "Metrópoles",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
+    },
+    {
+      "id": "diariodotransporte-2026-12-21-adiamento-transportes-aliquotas",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T18:54:44-03:00",
+      "titulo": "Diário do Transporte: adiamento para março dá fôlego às empresas de ônibus, mas não altera alíquotas nem a pressão sobre tarifas",
+      "resumo": "Ônibus urbanos, semiurbanos e metropolitanos mantêm a isenção de CBS e IBS, mas os insumos continuam tributados; linhas intermunicipais e interestaduais têm redução de 40%. A tabela da CBS sobre o diesel ainda precisa ser compatibilizada com o novo calendário.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/21/urgente-toffoli-do-stf-homologa-adiamento-da-reforma-tributaria-para-marco-de-2027-transportes-ganham-tempo-mas-aliquotas-e-pressoes-sobre-tarifas-permanecem/"
+    },
     {
       "id": "reformatributaria-2026-12-21-prazos-contratos-marco",
       "data": "2026-12-21",
@@ -7580,51 +7625,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.reformatributaria.com/governo/pedidos-indeferidos-do-simples-nacional-para-2027-ainda-podem-ser-analisados/"
-    },
-    {
-      "id": "camara-2026-11-16-orcamento-aberto-8-reforma",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T21:54:00-03:00",
-      "titulo": "Orçamento Aberto #8: Reforma tributária ainda testa alíquotas e começa a valer, gradualmente, a partir de janeiro",
-      "resumo": "Programa da Rádio Câmara lembra que o projeto de Orçamento de 2027 estima R$ 600 bilhões de arrecadação com a CBS e R$ 42 bilhões com o Imposto Seletivo, com base na alíquota de 11,3% que o Senado ainda precisa validar.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Alíquotas"
-      ],
-      "url": "https://www.camara.leg.br/radio/programas/1319639-orcamento-aberto-8-reforma-tributaria-ainda-testa-aliquotas-e-comeca-a-valer-gradualmente-a-partir-de-janeiro"
-    },
-    {
-      "id": "agencia-senado-2026-11-16-plenario-retoma-ajuste-fiscal",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T20:58:00-03:00",
-      "titulo": "Plenário retoma votação de medidas de ajuste fiscal nesta terça",
-      "resumo": "O Senado conclui na terça (17) a votação do PLP 299/2026, com quatro destaques da oposição pendentes após o texto-base aprovado por 45 a 31. O projeto corta benefícios tributários, prevê ganho de até R$ 56,1 bilhões em 2027 e segue depois para a Câmara.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/16/plenario-retoma-votacao-de-medidas-de-ajuste-fiscal-nesta-terca"
-    },
-    {
-      "id": "contabeis-2026-11-16-justica-mantem-ibs-cbs-base-icms",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T20:05:00-03:00",
-      "titulo": "Levantamento da JUIT: 70% de 64 decisões mantêm IBS e CBS na base do ICMS",
-      "resumo": "Em SP, MG e SC, a maioria das decisões até outubro favoreceu os estados, muitas por falta de urgência; das cinco sentenças de mérito, quatro deram ganho às empresas. O TJ-SP suspendeu dez decisões e a Fazenda paulista estima perda de R$ 10,2 bi em 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80910/justica-mantem-ibs-e-cbs-na-base-do-icms-em-maioria-das-acoes/"
     }
   ]
 }
