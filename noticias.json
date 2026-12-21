@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T15:10:00-03:00",
+  "atualizado_em": "2026-12-21T15:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -22,9 +22,9 @@
     },
     {
       "rotulo": "Imposto Seletivo",
-      "valor": "02/02/2027",
-      "nota": "Início previsto após a noventena da MP 1.399/2026; acordo proposto ao STF em 19/12 levaria a cobrança plena de CBS, IBS e IS para 1º/03/2027, se homologado",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/05/mp-define-as-aliquotas-do-imposto-seletivo-para-2027"
+      "valor": "01/03/2027",
+      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS; vale de imediato, com referendo do Plenário em sessão virtual de 21 a 22/12",
+      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
     }
   ],
   "prazos": [
@@ -47,6 +47,12 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
     },
     {
+      "data": "2026-12-22",
+      "titulo": "STF — referendo da homologação do acordo que adia CBS, IBS e IS para 1º/03/2027",
+      "detalhe": "Sessão virtual extraordinária convocada por Fachin, das 18h de 21/12 às 18h de 22/12",
+      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
+    },
+    {
       "data": "2026-12-24",
       "titulo": "NFS-e Nacional: release 4 (Simples Nacional) em produção restrita e produção",
       "detalhe": "Mudanças do item 2.4 da NT 009 no emissor nacional, DANFSe, leiautes e regras de negócio para optantes do Simples",
@@ -66,12 +72,6 @@
     },
     {
       "data": "2027-01-01",
-      "titulo": "Início da cobrança da CBS",
-      "detalhe": "CBS substitui PIS/Cofins; IBS a 0,1%. Fazenda, AGU e CGIBS propuseram ao STF acordo para estender os testes até 1º/03/2027; até a homologação, vale 1º de janeiro",
-      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
-    },
-    {
-      "data": "2027-01-01",
       "titulo": "NFS-e com IBS/CBS: locação, condomínios, bens imateriais, gás e água",
       "detalhe": "Adiada de 1º/12/2026 pela Receita e CGIBS (coletiva de 10/11)",
       "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
@@ -85,7 +85,7 @@
     {
       "data": "2027-01-07",
       "titulo": "CBS sobre combustíveis: alíquotas da Portaria MF 3.074 passam a produzir efeitos",
-      "detalhe": "91º dia contado da publicação (DOU extra de 9/10/2026); gasolina R$ 0,7925/l, diesel R$ 0,3515/l",
+      "detalhe": "91º dia contado da publicação (DOU extra de 9/10/2026); gasolina R$ 0,7925/l, diesel R$ 0,3515/l. Com o adiamento homologado no STF, a cobrança efetiva da CBS começa em 1º/03/2027",
       "url": "https://www.in.gov.br/web/dou/-/portaria-mf-n-3.074-de-9-de-outubro-de-2026-737756370"
     },
     {
@@ -113,12 +113,6 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
     },
     {
-      "data": "2027-02-02",
-      "titulo": "Início da cobrança do Imposto Seletivo",
-      "detalhe": "Alíquotas transitórias da Lei 15.588/2026 (ex-MP 1.399); tabelas de NCM e cClassTribIS na NF-e publicadas no Informe Técnico 2026.004 (18/12). Pode passar a 1º/03 se o STF homologar o acordo",
-      "url": "https://www.mixvale.com.br/2026/11/05/impostodo-pecado-2027-cerveja-42-vinho-8-e-cigarros-667-mais-r-350/"
-    },
-    {
       "data": "2027-02-15",
       "titulo": "DeRE — eventos mensais (demais etapas)",
       "detalhe": "Antes previstos para 1º/1/2027",
@@ -127,7 +121,7 @@
     {
       "data": "2027-02-26",
       "titulo": "CBS de janeiro/2027 — recolhimento do valor estimado",
-      "detalhe": "Ato Conjunto RFB/CGIBS 15: valor estimado até o último dia útil do mês seguinte; saldo definitivo até o último dia útil do 2º mês (31/03). Quem quitar o saldo integral até 26/02 fica dispensado do estimado",
+      "detalhe": "Ato Conjunto RFB/CGIBS 15: valor estimado até o último dia útil do mês seguinte; saldo definitivo até o último dia útil do 2º mês (31/03). Quem quitar o saldo integral até 26/02 fica dispensado do estimado. Com o acordo homologado em 21/12, a CBS só passa a ser cobrada a partir das operações de março",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
     },
     {
@@ -150,9 +144,9 @@
     },
     {
       "data": "2027-03-01",
-      "titulo": "Cobrança plena de CBS, IBS e Imposto Seletivo, se o STF homologar o acordo",
-      "detalhe": "Acordo judicial proposto por Fazenda, AGU e CGIBS nas ações das confederações e protocolado no STF em 19/12: janeiro e fevereiro como testes, PIS, Cofins, IPI e IOF-Seguros até 28/02/2027. Depende de homologação no STF; no recesso, a análise cabe à Presidência (Fachin), sem referendo do Plenário",
-      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
+      "titulo": "Início da cobrança de CBS, IBS (novas alíquotas) e Imposto Seletivo — acordo homologado no STF",
+      "detalhe": "Toffoli homologou em 21/12 o acordo de Fazenda, AGU e CGIBS com as confederações (ADIs 8.053 e 8.071): PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Decisão vale de imediato; referendo em sessão virtual extraordinária de 21 a 22/12. Data definida como improrrogável",
+      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
     },
     {
       "data": "2027-03-20",
@@ -210,6 +204,52 @@
     }
   ],
   "itens": [
+    {
+      "id": "stf-2026-12-21-sessao-extraordinaria-acordo-adia-cobranca",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T15:55:00-03:00",
+      "titulo": "Reforma tributária: STF convoca sessão extraordinária para analisar acordo que adia cobrança de novos tributos",
+      "resumo": "Toffoli homologou o acordo entre União, CGIBS e confederações que leva para 1º/03/2027 o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo. Fachin convocou sessão virtual extraordinária das 18h de 21/12 às 18h de 22/12 para o referendo.",
+      "fonte": "STF",
+      "orgao": "Supremo Tribunal Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
+    },
+    {
+      "id": "infomoney-2026-12-21-toffoli-valida-acordo-cbs-ibs-marco",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T15:55:00-03:00",
+      "titulo": "InfoMoney: Toffoli homologa acordo e CBS, IBS e Seletivo passam a 1º de março; PIS/Cofins e IPI seguem até 28/02",
+      "resumo": "A decisão vale de imediato, mas depende de referendo do Plenário; Toffoli chamou a nova data de improrrogável. Levantamento citado na decisão indica que 43% das empresas fora do Simples não destacaram a CBS em todas as notas emitidas até 17/12.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "agenciabrasil-2026-12-21-toffoli-homologa-acordo-adia-dois-meses",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T15:55:00-03:00",
+      "titulo": "Agência Brasil: adiamento de dois meses custa de R$ 8,8 bi a R$ 11,3 bi à União em 2027, segundo a AGU",
+      "resumo": "A perda de arrecadação em janeiro e fevereiro vai de R$ 14,4 bilhões a R$ 16,9 bilhões, compensada em parte por cerca de R$ 10,2 bilhões a menos em repasses aos fundos de compensação do IPI e de benefícios do ICMS.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses"
+    },
     {
       "id": "migalhas-2026-12-21-tjsp-iss-sem-ibs-cbs",
       "data": "2026-12-21",
@@ -7574,49 +7614,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.contabeis.com.br/noticias/80895/simples-nacional-2027-processamento-final-dos-pedidos-sai-nesta-sexta-20/"
-    },
-    {
-      "id": "contabeis-2026-11-16-pgdas-d-competencia-fs12-ibs-cbs",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T10:56:36-03:00",
-      "titulo": "PGDAS-D muda para o Simples: fim da opção pelo regime de caixa e folha de 12 meses passa a ser exigida",
-      "resumo": "Para preparar o cálculo das alíquotas efetivas de IBS e CBS a destacar nos documentos fiscais, o PGDAS-D deixa de aceitar o regime de caixa a partir de 2027 e passa a pedir, já nas apurações de 11 e 12/2026, a folha de salários dos últimos 12 meses (FS12) para todas as atividades.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80892/pgdas-d-muda-em-2026-e-exige-atencao-dos-contadores/"
-    },
-    {
-      "id": "portalrt-2026-11-16-plp-299-art-6f-trava-creditos-pis-cofins",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T10:56:36-03:00",
-      "titulo": "Artigo: PLP 299 pode deixar o governo limitar a compensação de saldos de PIS/Cofins na virada para a CBS",
-      "resumo": "Tributaristas alertam que o art. 6º-F do PLP 299/2026, aprovado no texto-base do Senado por 45 a 31, permite ao Executivo restringir sem piso nem prazo a compensação via DCOMP, justamente quando PIS e Cofins acabam em 1º/1/2027; defendem aprovar o destaque que suprime o dispositivo.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/senado-governo-trave-creditos-pis-cofins/"
-    },
-    {
-      "id": "diariosp-2026-11-15-cashback-cbs-70-milhoes",
-      "data": "2026-11-15",
-      "adicionado_em": "2026-11-15T17:54:28-03:00",
-      "titulo": "Cashback da CBS começa em janeiro e deve alcançar 70 milhões de pessoas do CadÚnico",
-      "resumo": "Com dados da Receita, a reportagem estima R$ 10 bilhões devolvidos em 2027 a 27,7 milhões de famílias de baixa renda: 100% da CBS em contas de luz, água, gás, esgoto e telefone e 20% nas demais compras, com primeira parcela até 25 de abril.",
-      "fonte": "Diário de São Paulo",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://spdiario.com.br/noticias/economia/cashback-da-reforma-tributaria-comeca-em-janeiro-para-70-milhoes-de-pessoas.html"
     }
   ]
 }
