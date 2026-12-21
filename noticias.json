@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T10:58:00-03:00",
+  "atualizado_em": "2026-12-21T12:05:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "cgibs-2026-12-21-atc-17-split-payment",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T12:05:00-03:00",
+      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 17, de 17 de dezembro de 2026 — aprova a documentação técnica sobre procedimentos e padrões operacionais da Plataforma Pública do Split Payment",
+      "resumo": "Publicado pelo Comitê Gestor em 21/12, o ato oficializa novo pacote de documentos da plataforma do split payment da CBS e do IBS, com Manual de Integração e OpenAPI 1.2.0 e manuais de Operações, Segurança e Tempos 1.1.0. Versões posteriores só poderão corrigir erros materiais e redação.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Split payment",
+        "Legislação"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf"
+    },
+    {
+      "id": "portal-reforma-tributaria-2026-12-21-split-payment-atc-17",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T12:05:00-03:00",
+      "titulo": "Portal da Reforma Tributária: Receita e Comitê Gestor atualizam os manuais técnicos da plataforma do split payment",
+      "resumo": "Aprovado em 17/12 e publicado nesta segunda (21), o Ato Técnico Conjunto 17 traz Guia Introdutório 1.0.0, Manual de Integração e OpenAPI 1.2.0 e outros três manuais na versão 1.1.0; revisões futuras ficam restritas a correções sem criar ou alterar requisitos.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/tecnologia/split-payment-documentacao-tecnica-ato-17/"
+    },
     {
       "id": "exame-2026-12-21-adiamento-custo-11-bilhoes",
       "data": "2026-12-21",
@@ -7586,37 +7615,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.contabeis.com.br/noticias/80823/nfs-e-adesao-municipal-e-preenchimento-de-ibs-e-cbs/"
-    },
-    {
-      "id": "receita-federal-2026-11-13-pgdas-d-atualizado-reforma",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-16T17:54:17-03:00",
-      "titulo": "PGDAS-D é atualizado para atender à Reforma Tributária a partir de novembro de 2026",
-      "resumo": "A partir dos períodos de apuração 11/2026 e 12/2026, o PGDAS-D calcula os dados para os DF-e e as alíquotas efetivas de IBS e CBS; acaba a escolha entre regime de caixa e competência e, nesses dois meses, é preciso informar a folha dos 12 meses anteriores.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/pgdas-d-e-atualizado-para-atender-a-reforma-tributaria-a-partir-de-novembro-de-2026"
-    },
-    {
-      "id": "conjur-2026-11-13-propostas-receita-pontos-criticos",
-      "data": "2026-11-13",
-      "adicionado_em": "2026-11-15T08:57:00-03:00",
-      "titulo": "Tributaristas dizem que fim das multas de boa-fé não resolve split payment nem créditos da CBS",
-      "resumo": "Especialistas ouvidos pela ConJur avaliam que as medidas da Receita para 2027 — sem multa para erros de boa-fé e projeto para flexibilizar o recolhimento da CBS — atacam o medo de autuação, mas deixam abertos split payment, ressarcimento de créditos e normas infralegais pendentes.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Split payment",
-        "Créditos"
-      ],
-      "url": "https://conjur.com.br/2026-nov-13/propostas-da-receita-nao-resolvem-desafios-estruturais-da-tributaria-dizem-especialistas/"
     }
   ]
 }
