@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T16:54:00-03:00",
+  "atualizado_em": "2026-12-21T17:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -210,6 +210,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-21-prazos-contratos-marco",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T17:54:00-03:00",
+      "titulo": "Portal da Reforma Tributária: com a CBS em março, Simples híbrido fica dois meses sem gerar crédito e reajuste de contratos também deve esperar",
+      "resumo": "Especialistas ouvidos pelo portal entendem que só o pagamento foi adiado e que as obrigações acessórias seguem no prazo. Também pedem a reabertura da opção pelo regime híbrido, encerrada em 30/10, e defendem que revisões de preço ocorram só a partir de março.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Simples Nacional",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/iva/adiamento-cbs-marco-prazos-empresas-contratos/"
+    },
+    {
+      "id": "reformatributaria-2026-12-21-seguranca-juridica-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T17:54:00-03:00",
+      "titulo": "Portal da Reforma Tributária: para tributarista do Demarest, mudar o calendário por acordo no STF, e não por emenda, levanta dúvidas de segurança jurídica",
+      "resumo": "Fabio Florentino observa que as datas da reforma estão na Constituição e que o caminho usual seria uma PEC. Ele recomenda usar os dois meses extras para concluir ajustes de tecnologia, rever processos e testar sistemas, sem interromper a implantação.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/justica/adiamento-da-reforma-tributaria-gera-questionamentos-sobre-seguranca-juridica-avalia-advogado/"
+    },
+    {
+      "id": "camara-2026-12-21-simples-fica-para-2027",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T17:54:00-03:00",
+      "titulo": "Projetos sobre Simples, misoginia e redução da maioridade penal ficam para 2027, diz Motta",
+      "resumo": "O presidente da Câmara disse que a atualização do Simples Nacional (PLP 108/21, relatado por Jorge Goetten) será discutida em 2027, com base no trabalho da comissão especial, e só irá ao Plenário com garantia de que não haverá impacto fiscal.",
+      "fonte": "Agência Câmara",
+      "orgao": "Câmara dos Deputados",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta"
+    },
     {
       "id": "setcesp-2026-12-21-stf-homologa-acordo",
       "data": "2026-12-21",
@@ -7580,51 +7625,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/80910/justica-mantem-ibs-e-cbs-na-base-do-icms-em-maioria-das-acoes/"
-    },
-    {
-      "id": "reformatributaria-2026-11-16-receita-sem-discussoes-setoriais",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T20:05:00-03:00",
-      "titulo": "Auditor da Receita diz que Fisco não vai reabrir pleitos setoriais durante a transição",
-      "resumo": "Em evento da CACB em Brasília, Fernando Mombelli afirmou que discutir demandas de cada setor agora comprometeria a transição e que ajustes devem vir depois de a reforma produzir efeitos, embora o Congresso seja soberano para rever exceções e a alíquota de 11,3%.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/fisco-nao-quer-abrir-discussoes-setoriais-da-reforma-durante-a-transicao-diz-auditor-da-receita/"
-    },
-    {
-      "id": "reformatributaria-2026-11-16-rad-janeiro-2027",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T20:05:00-03:00",
-      "titulo": "Receita garante que o recolhimento pelo adquirente (RAD) estará operando em janeiro de 2027",
-      "resumo": "Segundo o auditor Fernando Mombelli, o comprador escolhe o RAD a cada pagamento, quitando o IBS e a CBS daquela operação do fornecedor fora da ordem cronológica; a Receita recomenda negociar desde já as condições com fornecedores.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/iva/rad-deve-funcionar-perfeitamente-em-janeiro-de-2027-diz-auditor-da-receita/"
-    },
-    {
-      "id": "migalhas-2026-11-16-cbs-2027-escritorios-advocacia",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T18:53:45-03:00",
-      "titulo": "Artigo: com CBS de 11,3% e redutor de 30%, escritórios de advocacia teriam carga nominal de cerca de 7,9% em 2027",
-      "resumo": "Artigo no Migalhas calcula alíquota nominal de aproximadamente 7,91% da CBS para serviços jurídicos, aplicando a redução de 30% sobre a referência de 11,3% do TCU, e alerta que a carga efetiva depende dos créditos, já que folha de salários não gera crédito e o ISS segue na transição.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/468689/a-cbs-em-2027-e-a-tributacao-dos-servicos-os-reflexos-nos-escritorio"
     }
   ]
 }
