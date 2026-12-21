@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T15:55:00-03:00",
+  "atualizado_em": "2026-12-21T16:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -79,7 +79,7 @@
     {
       "data": "2027-01-01",
       "titulo": "Cashback-desconto da CBS nas contas de consumo",
-      "detalhe": "Faturas de energia, água, esgoto, gás canalizado e telecom (exceto pré-pago) emitidas a partir de 1º/1 aplicam o desconto da CBS a famílias elegíveis, conferidas na API da Receita; limite de R$ 37 por documento",
+      "detalhe": "Faturas de energia, água, esgoto, gás canalizado e telecom (exceto pré-pago) emitidas a partir de 1º/1 aplicam o desconto da CBS a famílias elegíveis, conferidas na API da Receita; limite de R$ 37 por documento. Com o adiamento da CBS homologado no STF, a aplicação deve passar a 1º/03/2027, segundo o Portal da Reforma Tributária; falta novo comunicado da Receita",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
     },
     {
@@ -149,6 +149,12 @@
       "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
     },
     {
+      "data": "2027-03-01",
+      "titulo": "CNPJ técnico — obrigatoriedade para pessoas físicas contribuintes de IBS/CBS",
+      "detalhe": "Antes 1º/01/2027; nova data conforme a leitura do governo sobre o acordo homologado no STF, relatada pelo Portal da Reforma Tributária. Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
+      "url": "https://www.reformatributaria.com/iva/cnpj-tecnico-adiamento-1-marco-2027/"
+    },
+    {
       "data": "2027-03-20",
       "titulo": "Dirbi — declaração de janeiro/2027 com a CBS e os 38 novos benefícios",
       "detalhe": "IN RFB 2.353/2026 amplia a lista de 173 para 211 benefícios e inclui a CBS; os novos itens são obrigatórios a partir do período de janeiro de 2027",
@@ -204,6 +210,82 @@
     }
   ],
   "itens": [
+    {
+      "id": "setcesp-2026-12-21-stf-homologa-acordo",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T16:54:00-03:00",
+      "titulo": "STF homologa acordo sobre Reforma Tributária",
+      "resumo": "Assessoria jurídica do SETCESP informa às transportadoras que o acordo, do qual a CNT é parte, leva a CBS (10,5%), o IBS (0,1%) e o Imposto Seletivo para 1º/03/2027. Em janeiro e fevereiro seguem PIS e Cofins; a decisão já produz efeitos, mas depende do Plenário.",
+      "fonte": "SETCESP",
+      "orgao": "Sindicato das Empresas de Transportes de Carga de São Paulo e Região",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "http://setcesp.org.br/noticias/setcesp-em-acao/stf-homologa-acordo-sobre-reforma-tributaria/"
+    },
+    {
+      "id": "fenacon-2026-12-21-amicus-curiae-adi-8053",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T16:54:00-03:00",
+      "titulo": "Fenacon e CFC solicitam ingresso como amicus curiae no STF em ação sobre a Reforma Tributária",
+      "resumo": "As duas entidades contábeis pediram para participar da ADI 8.053 e levar ao Supremo subsídios técnicos sobre o impacto da CBS e do IBS na rotina de empresas e contadores. A admissão ainda depende de decisão do STF.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ingresso-como-amicus-curiae-no-stf-em-acao-sobre-a-reforma-tributaria/"
+    },
+    {
+      "id": "reformatributaria-2026-12-21-cnpj-tecnico-marco",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T16:54:00-03:00",
+      "titulo": "Portal da Reforma Tributária: obrigação do CNPJ técnico para pessoas físicas também vai para março; autônomo de cargas terá versão própria",
+      "resumo": "Pela leitura do governo relatada pelo portal, a exigência passa de 1º/01 para 1º/03/2027 e alcança profissionais liberais e locadores com quatro ou mais imóveis e renda acima de R$ 260,5 mil por ano. A categoria do transportador autônomo é esperada para o 1º trimestre.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Transporte",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/iva/cnpj-tecnico-adiamento-1-marco-2027/"
+    },
+    {
+      "id": "reformatributaria-2026-12-21-ipi-todos-produtos",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T16:54:00-03:00",
+      "titulo": "Portal da Reforma Tributária: com o acordo no STF, IPI continua para todos os produtos da TIPI em janeiro e fevereiro",
+      "resumo": "A alíquota zero para a maioria dos produtos só viria em março, quando o IPI ficaria restrito a itens da Zona Franca de Manaus e do Imposto Seletivo. Segundo a apuração, o cashback da CBS para famílias de baixa renda também passaria a março.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.reformatributaria.com/ipi-mantido-todos-produtos-janeiro-fevereiro-2027-acordo-stf/"
+    },
+    {
+      "id": "reformatributaria-2026-12-21-fnp-prazo-timido",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T16:54:00-03:00",
+      "titulo": "Portal da Reforma Tributária: prefeitos da FNP apoiam o adiamento, mas acham dois meses pouco",
+      "resumo": "A Frente Nacional de Prefeitas e Prefeitos quer que a cobrança só comece com obrigações claras e sistemas testados. Cálculos preliminares citados indicam perda de até R$ 5,6 bilhões em repasses a estados e municípios.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/governo/fnp-apoia-adiamento-reforma-tributaria-prazo-2-meses/"
+    },
     {
       "id": "stf-2026-12-21-sessao-extraordinaria-acordo-adia-cobranca",
       "data": "2026-12-21",
@@ -487,6 +569,21 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "nfse-2026-12-18-nt-011-nfse-digi",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-21T16:54:00-03:00",
+      "titulo": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
+      "resumo": "A NT 011 v1.00 traz o layout preliminar da NFS-e Digi, que reúne várias operações em um só documento e começa pelo streaming (subitens 1.03, 1.05 e 1.09 da LC 116). Não substitui a NFS-e convencional; adesão, testes e cronograma ainda serão divulgados.",
+      "fonte": "Portal NFS-e",
+      "orgao": "Comitê Gestor da NFS-e",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais"
     },
     {
       "id": "mundologistica-2026-12-18-nstech-cte-sem-cbs",
@@ -7528,92 +7625,6 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/depeso/468689/a-cbs-em-2027-e-a-tributacao-dos-servicos-os-reflexos-nos-escritorio"
-    },
-    {
-      "id": "contabeis-2026-11-16-reciclagem-veiculos-creditos-ipi-is",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T17:54:17-03:00",
-      "titulo": "Portaria do MDIC cria créditos de reciclagem de veículos que reduzem IPI e Imposto Seletivo de carros novos",
-      "resumo": "A Portaria GM/MDIC nº 325 permite que montadoras e importadores comprem créditos de recicladoras credenciadas para abater a alíquota do IPI ou do Imposto Seletivo de modelos do Programa Mover; a meta é reaproveitar 80% do peso dos veículos em 2027–2028 e 95% a partir de 2033.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80905/reciclagem-de-veiculos-podera-gerar-creditos-para-reduzir-ipi-e-is/"
-    },
-    {
-      "id": "contabeis-2026-11-16-cashback-cbs-regras-2027",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T15:53:46-03:00",
-      "titulo": "Cashback da CBS: primeiro pagamento trimestral está previsto até 25 de abril de 2027",
-      "resumo": "Famílias do CadÚnico com renda per capita abaixo de meio salário mínimo terão 100% da CBS devolvida em contas de luz, água, gás e telefone e 20% nas demais compras com CPF na nota; estimativa de R$ 10 bilhões a 27,7 milhões de famílias em 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80900/cashback-da-reforma-tributaria-comeca-em-2027-veja-regras"
-    },
-    {
-      "id": "congressoemfoco-2026-11-16-hauly-plp-304-cashback-integral",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T14:54:06-03:00",
-      "titulo": "Hauly apresenta PLP 304/2026 para devolver todo o IBS e a CBS a famílias de renda até a média nacional",
-      "resumo": "O projeto do deputado Luiz Carlos Hauly amplia o cashback: devolução de 100% da CBS e do IBS para famílias com renda per capita até R$ 2.316, caindo a 50% em R$ 3.474 e zerando em R$ 4.632. Hoje o benefício se limita ao CadÚnico.",
-      "fonte": "Congresso em Foco",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.congressoemfoco.com.br/noticia/131622/hauly-propoe-devolucao-integral-do-ibs-e-cbs-conforme-a-renda-familiar"
-    },
-    {
-      "id": "contabeis-2026-11-16-minuta-pec-adiar-cbs-2028",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T14:54:06-03:00",
-      "titulo": "Minuta de PEC de integrante do Comitê Gestor propõe fazer de 2027 mais um ano de testes da CBS",
-      "resumo": "Texto do auditor Antônio Alcoforado, do CGIBS, adia a cobrança efetiva da CBS para 2028, mantendo 0,9% em 2027, e muda pesos do FNDR (critério populacional de 30% para 10%) e do FPE. A minuta ainda não foi protocolada no Congresso.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80896/minuta-propoe-adiar-cobranca-da-cbs-para-2028"
-    },
-    {
-      "id": "receita-2026-11-16-codigo-fonte-calculadora-github",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T13:54:25-03:00",
-      "titulo": "Receita Federal publica primeiro código-fonte aberto no GitHub e amplia transparência da Reforma Tributária",
-      "resumo": "Portaria Cotec nº 342/2026 autoriza publicar, sob licença MIT, o código da Calculadora de Tributos da RTC em três repositórios (regime regular, Simples Nacional e gerador de DANFSe), com hashes das versões iniciais para conferir integridade.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Documentos fiscais",
-        "Legislação"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria"
-    },
-    {
-      "id": "contabeis-2026-11-16-simples-2027-resultado-definitivo",
-      "data": "2026-11-16",
-      "adicionado_em": "2026-11-16T13:54:25-03:00",
-      "titulo": "Situação definitiva dos pedidos de opção pelo Simples Nacional para 2027 sai na sexta-feira (20)",
-      "resumo": "Receita libera em 20/11 o resultado final das solicitações de ingresso no Simples para 2027; pedidos indeferidos mesmo com débitos regularizados até 30/10 podem refletir atraso na alocação de pagamentos e parcelamentos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80895/simples-nacional-2027-processamento-final-dos-pedidos-sai-nesta-sexta-20/"
     }
   ]
 }
