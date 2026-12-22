@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T15:55:57-03:00",
+  "atualizado_em": "2026-12-22T16:55:16-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-22-receitas-financeiras-seguradoras",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T16:55:16-03:00",
+      "titulo": "Portal da Reforma Tributária: rendimento de ativo que garante provisões de seguradora entra na base de CBS e IBS e terá evento próprio na DeRE",
+      "resumo": "Pelo Ato Conjunto 23, o ativo segue informado na DeRE até a liquidação ou resgate, mas os períodos em que não garantiu provisões ficam fora da tributação. Sem vínculo com um ramo específico, o valor é rateado conforme a necessidade de cobertura.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/iva/ibs-cbs-receitas-financeiras-seguradoras/"
+    },
+    {
+      "id": "reformatributaria-2026-12-22-veiculos-pcd-autorizacao",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T16:55:16-03:00",
+      "titulo": "Portal da Reforma Tributária: autorização para PcD comprar carro com CBS e IBS zerados valerá 270 dias; pedidos de isenção de IPI pendentes serão convertidos",
+      "resumo": "O Ato Conjunto 22 prevê recurso em 10 dias úteis contra a negativa e concessão tácita do IBS se o estado não responder no mesmo prazo após o aval na CBS. Pedidos de IPI em aberto em 31/12/2026 migram para a nova regra.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/iva/ibs-cbs-zero-veiculos-pessoas-com-deficiencia/"
+    },
+    {
+      "id": "metropoles-2026-12-22-dino-inseguranca-juridica",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T16:55:16-03:00",
+      "titulo": "Metrópoles: Dino vê insegurança jurídica na virada do STF em três dias e aponta falta do Congresso no acordo que adiou a reforma",
+      "resumo": "Segundo a coluna, o ministro questiona a mudança de posição logo após o STF rejeitar o mesmo adiamento e vê possível extrapolação do papel da Corte no controle de constitucionalidade. A cobrança segue prevista para 1º/03/2027 até o julgamento presencial.",
+      "fonte": "Metrópoles",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.metropoles.com/colunas/manoela-alcantara/dino-ve-inseguranca-juridica-em-mudanca-do-stf-sobre-adiamento-de-tributos"
+    },
     {
       "id": "reformatributaria-2026-12-22-recalculo-venda-imoveis",
       "data": "2026-12-22",
@@ -7602,49 +7647,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81004/orgaos-discutem-acoes-conjuntas-para-implementar-a-reforma-tributaria/"
-    },
-    {
-      "id": "migalhas-2026-11-19-reforma-mesa-de-negociacao",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-20T05:53:43-03:00",
-      "titulo": "Artigo: troca do PIS/Cofins pela CBS em 2027 transforma o reajuste de preços dos contratos em disputa pelo ganho econômico",
-      "resumo": "Autores mostram que a mesma regra tributária gera resultados muito diferentes conforme o preço é reestruturado, alertam que retenções de IRRF e CSLL não devem ser abatidas do preço-base e lembram que contratos privados não têm reequilíbrio automático.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/468870/quando-a-reforma-tributaria-chega-a-mesa-de-negociacao"
-    },
-    {
-      "id": "reformatributaria-2026-11-19-cnpj-tecnico-tac-produtor-rural-2028",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-19T22:54:47-03:00",
-      "titulo": "Ato Conjunto 8 livra produtor rural pessoa física e transportador autônomo não contribuinte do 'CNPJ técnico' até o fim de 2028",
-      "resumo": "Receita e CGIBS dispensam, de 1º/1/2027 a 31/12/2028, a inscrição no CNPJ de produtores rurais pessoas físicas e TACs que não são contribuintes de IBS/CBS nem optaram pelo regime regular; para contribuintes, a exigência segue sem adiamento.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-dispensam-cnpj-tecnicos-para-produtores-rurais-e-transportadores-nao-contribuintes-de-ibs-cbs-ate-2028/"
-    },
-    {
-      "id": "senado-2026-11-19-leis-522-milhoes-gestao-fiscal",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-19T19:54:46-03:00",
-      "titulo": "Leis destinam R$ 522 milhões para gestão fiscal e encargos de fundos internacionais",
-      "resumo": "Sancionada e publicada no DOU, a Lei 15.532 destina R$ 34 milhões, via Profisco III (BID), à modernização dos sistemas da Fazenda para a reforma tributária do consumo; o pedido original era de R$ 240 milhões. A Lei 15.538 remaneja R$ 288,1 milhões antes previstos para sistemas da Receita e do Carf.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/19/leis-destinam-r-522-milhoes-para-gestao-fiscal-e-encargos-de-fundos-internacionais"
     }
   ]
 }
