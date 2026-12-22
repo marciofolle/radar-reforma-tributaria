@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T21:54:29-03:00",
+  "atualizado_em": "2026-12-21T22:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,8 +23,8 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "01/03/2027",
-      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. A decisão segue em vigor; o referendo saiu do plenário virtual por destaque de Dino (placar era 3 a 0) e irá ao presencial, sem data, segundo o Metrópoles",
-      "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
+      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. A decisão segue em vigor; o referendo saiu do plenário virtual por destaque de Dino (placar era 3 a 0) e irá ao presencial, sem data marcada; pelo recesso, só deve ocorrer em fevereiro, segundo o Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558133-dino-pede-destaque-mas-adiamento-da-reforma-tributaria-segue-valendo.html"
     }
   ],
   "prazos": [
@@ -49,7 +49,7 @@
     {
       "data": "2026-12-22",
       "titulo": "STF — referendo do adiamento para 1º/03/2027: sessão virtual interrompida, julgamento presencial sem data",
-      "detalhe": "A sessão virtual iria até as 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça). A votação recomeça no plenário físico, em data a definir por Fachin; a homologação de Toffoli continua valendo até lá",
+      "detalhe": "A sessão virtual iria até as 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça). A votação recomeça no plenário físico, em data a definir por Fachin (só em fevereiro, por causa do recesso, segundo o Correio Braziliense); a homologação de Toffoli continua valendo até lá",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
     },
     {
@@ -627,6 +627,21 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/iva/piaui-fundo-fndr-subvencao-ibs/"
+    },
+    {
+      "id": "timesbrasil-2026-12-19-argumentos-empresas-adiamento",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-21T22:54:33-03:00",
+      "titulo": "Times Brasil: testes de sistemas, risco de caixa e dúvida sobre CBS na base do ICMS pesaram no pedido de adiamento",
+      "resumo": "Empresas alegaram falta de tempo para testar o cálculo dos créditos, já que a API do recolhimento pelo adquirente só saiu em 11/12, e mudanças seguidas no leiaute das notas. Segundo especialistas ouvidos, só nove estados haviam se posicionado sobre a CBS na base do ICMS.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Documentos fiscais"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/"
     },
     {
       "id": "contabeis-2026-12-19-mesmo-setor-cbs-diferente",
@@ -7616,20 +7631,6 @@
         "IBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/receita-quer-lancar-correcao-simplificada-da-apuracao-assistida-ate-dezembro/"
-    },
-    {
-      "id": "reformatributaria-2026-11-17-cashback-10-bi-adiamento",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T15:54:00-03:00",
-      "titulo": "Receita diz na CAE que adiar a reforma tiraria R$ 10 bi de cashback dos mais pobres em 2027",
-      "resumo": "Barreirinhas argumentou no Senado que adiar a CBS por um ano eliminaria R$ 10 bilhões de devolução a famílias do CadÚnico com renda de até meio salário mínimo por pessoa; a resolução da alíquota deve ser aprovada até 15/12, com possível extensão a 22/12.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/governo/mais-pobres-perdem-r-10-bi-de-cashback-com-adiamento-da-reforma-diz-receita/"
     }
   ]
 }
