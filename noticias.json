@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T11:54:26-03:00",
+  "atualizado_em": "2026-12-22T12:55:21-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnn-2026-12-22-setor-automotivo-adiamento",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T12:55:21-03:00",
+      "titulo": "CNN Brasil: colunista vê alívio curto para montadoras com o adiamento, mas mais incerteza sobre preços e investimentos",
+      "resumo": "Jorge Moraes lembra que o Imposto Seletivo provisório de 2027 soma 6,5 pontos à alíquota-base de carros só a gasolina e 12 pontos aos a diesel, e corta 2 pontos de elétricos e híbridos plug-in flex. As penalidades do Mover não foram suspensas.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Imposto Seletivo",
+        "CBS"
+      ],
+      "url": "https://www.cnnbrasil.com.br/blogs/jorge-moraes/auto/reforma-tributaria-adiada-que-brasil-confuso-e-inseguro-e-esse/"
+    },
     {
       "id": "migalhas-2026-12-22-clinicas-reducao-60",
       "data": "2026-12-22",
@@ -454,6 +469,22 @@
         "Obrigações acessórias"
       ],
       "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/"
+    },
+    {
+      "id": "cnm-2026-12-21-adiamento-orientacoes-municipios",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T12:55:21-03:00",
+      "titulo": "STF adia para 1º de março de 2027 cobrança da CBS, do IBS e do Imposto Seletivo; confira as orientações da CNM",
+      "resumo": "A Confederação Nacional de Municípios avisa que ISS e ICMS seguem cobrados em janeiro e fevereiro e que o adiamento não libera as prefeituras das adequações locais. A decisão também manda ajustar as leis orçamentárias de 2027 ao novo cronograma.",
+      "fonte": "CNM",
+      "orgao": "Confederação Nacional de Municípios",
+      "tipo": "entidade",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://cnm.org.br/comunicacao/noticias/stf-adia-para-1o-de-marco-de-2027-cobranca-da-cbs-do-ibs-e-do-imposto-seletivo-confira-as-orientacoes-da-cnm"
     },
     {
       "id": "diariodocomercio-2026-12-21-trimestre-duas-regras",
@@ -7619,37 +7650,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/80951/cbs-em-2027-empresas-pedem-mais-prazo-para-adaptacao/"
-    },
-    {
-      "id": "rfb-2026-11-18-rfb-cgibs-alinham-proximos-passos",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-18T22:05:00-03:00",
-      "titulo": "RFB e CGIBS alinham próximos passos da implementação da Reforma e reforçam compromisso com a conformidade tributária",
-      "resumo": "Em reunião de trabalho nesta quarta (18), Receita Federal e Comitê Gestor do IBS discutiram a governança da gestão conjunta do IVA dual e reafirmaram um programa de conformidade com manuais, perguntas e respostas e outros canais de orientação para a transição.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/rfb-e-cgibs-alinham-proximos-passos-da-implementacao-da-reforma-e-reforcam-compromisso-com-a-conformidade-tributaria"
-    },
-    {
-      "id": "camara-2026-11-18-ajuste-fiscal-pauta-segunda",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-18T22:05:00-03:00",
-      "titulo": "Proposta de ajuste fiscal entra na pauta de sessão extraordinária da Câmara na próxima segunda-feira",
-      "resumo": "Hugo Motta convocará sessão extraordinária na segunda (23) para votar o PLP do ajuste fiscal aprovado pelo Senado, que mantém a trava à compensação cruzada de créditos; o relator Mauro Benevides Filho deve apresentar parecer o quanto antes.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1320935-proposta-de-ajuste-fiscal-entra-na-pauta-de-sessao-extraordinaria-da-camara-na-proxima-segunda-feira"
     }
   ]
 }
