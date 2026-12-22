@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T23:53:54-03:00",
+  "atualizado_em": "2026-12-22T00:54:31-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,12 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-18",
-      "titulo": "STF — plenário virtual referenda decisão que manteve CBS e IBS em 2027 (ADIs 8.053 e 8.071)",
-      "detalhe": "Concluído em 18/12: o Plenário referendou por maioria (7 a 3) a decisão de Toffoli; Fux divergiu, seguido por André Mendonça e Nunes Marques",
-      "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/"
-    },
     {
       "data": "2026-12-20",
       "titulo": "Simples Nacional — fim da janela de cancelamento",
@@ -210,6 +204,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnn-2026-12-21-trabuco-articulacao-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T00:54:31-03:00",
+      "titulo": "CNN Brasil: futuro ministro da Fazenda, Trabuco articulou com Lula, Toffoli e a CNI o adiamento da reforma para março",
+      "resumo": "Segundo a coluna de Jussara Soares, Lula hesitou antes de concordar e Toffoli resistiu de início; a CNI então pediu mais prazo à Fazenda, o que abriu caminho para o acordo. A Receita avaliava que os problemas previstos nos sistemas não impediriam o início.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.cnnbrasil.com.br/blogs/jussara-soares/politica/trabuco-convenceu-lula-e-procurou-toffoli-para-adiar-a-reforma-tributaria/"
+    },
+    {
+      "id": "cnn-2026-12-21-utumi-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T00:54:31-03:00",
+      "titulo": "CNN Brasil: tributarista Ana Cláudia Utumi vê alívio no adiamento, mas considera dois meses pouco para testar sistemas",
+      "resumo": "A advogada critica as regras publicadas só em dezembro e lembra que faltam normas e a conclusão da apuração assistida, ferramenta que dirá quanto cada empresa deve de IBS e CBS. Para ela, o setor de serviços será o mais afetado.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-para-marco-foi-uma-boa-decisao-advogada-avalia/"
+    },
     {
       "id": "agenciabrasil-2026-12-21-dino-destaque-plenario-fisico",
       "data": "2026-12-21",
@@ -555,6 +579,51 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
+    },
+    {
+      "id": "reformatributaria-2026-12-20-puc-risco-estimativa",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-22T00:54:31-03:00",
+      "titulo": "Portal da Reforma Tributária: abater da CBS estimada um crédito de PIS/Cofins ainda em análise pode gerar multa e juros, alerta tributarista",
+      "resumo": "Em artigo, Márcio Robson Costa observa que o pedido de uso dos créditos (PUC) depende de aprovação, sem prazo fixado, e não suspende a cobrança. Créditos do 4º trimestre de 2021 expiram em 31/12/2026. O texto foi concluído antes do anúncio do adiamento.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/puc-credito-pis-cofins-cbs/"
+    },
+    {
+      "id": "reformatributaria-2026-12-20-ibs-cbs-base-icms-tese",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-22T00:54:31-03:00",
+      "titulo": "Portal da Reforma Tributária: vencer a tese do IBS e da CBS fora da base do ICMS pode render menos do que parece",
+      "resumo": "Em artigo, Bruno Carvalho e Daniel Cunha Salomão calculam cerca de R$ 24 a mais de ICMS por operação de R$ 1.000 em 2027 e 2028. Revisão de créditos, contratos e parcelamento em até 240 meses podem reduzir ou anular o ganho.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "Créditos",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/ibs-cbs-base-icms-tese-vencedora/"
+    },
+    {
+      "id": "reformatributaria-2026-12-20-santi-acordo-constituicao",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-22T00:54:31-03:00",
+      "titulo": "Portal da Reforma Tributária: para Eurico de Santi, adiar a CBS por acordo no STF não tem fundamento e exigiria emenda constitucional",
+      "resumo": "O professor da FGV sustenta que o acordo pede a suspensão de trechos da EC 132 sem apontar inconstitucionalidade, que a lei não admite desistência em ADI e que os cortes em fundos atingem estados que não o assinaram.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "Legislação",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/acordo-adiamento-cbs-constituicao-stf/"
     },
     {
       "id": "contabeis-2026-12-20-imposto-por-fora-preco-margem",
@@ -7557,80 +7626,6 @@
         "Legislação"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo"
-    },
-    {
-      "id": "contabeis-2026-11-17-calculadora-rtc-github",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T17:58:00-03:00",
-      "titulo": "Portaria Cotec 342 abre no GitHub o código da calculadora de tributos da reforma",
-      "resumo": "A Receita publicou sob licença MIT três repositórios da Calculadora RTC (regime regular, Simples Nacional e gerador do DANFSe), com registro de hashes das versões iniciais; o código pode ser integrado a ERPs e usado por contadores para conferir os cálculos de CBS e IBS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Simples Nacional"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80925/receita-libera-calculadora-de-tributos-da-reforma-tributaria-no-github/"
-    },
-    {
-      "id": "contabeis-2026-11-17-plp-303-veterinarios",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T17:10:00-03:00",
-      "titulo": "PLP 303/2026 quer dobrar para 60% a redução de IBS e CBS sobre serviços veterinários",
-      "resumo": "Projeto do deputado Rodrigo Gambale (Pode-SP), apresentado em 13/11, altera a LC 214/2025 para levar serviços hospitalares, de atendimento e de prevenção para animais domésticos ao redutor de 60%. Banho, tosa, adestramento e hospedagem ficam de fora; até lá vale o corte atual de 30%.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80937/veterinarios-podem-ter-reducao-maior-de-ibs-e-cbs/"
-    },
-    {
-      "id": "infomoney-2026-11-17-adiamento-cashback-10-bi",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T17:10:00-03:00",
-      "titulo": "Barreirinhas diz na CAE que adiar a reforma um ano custaria R$ 10 bi em cashback às famílias pobres",
-      "resumo": "Na audiência da CAE, o secretário da Receita citou cálculo do TCU segundo o qual um adiamento impediria cerca de R$ 10 bilhões em devoluções de CBS a famílias de baixa renda em 2027. A Fazenda reiterou alíquota média efetiva abaixo de 8,5%.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-tiraria-r-10-bilhoes-dos-mais-pobres-diz-receita/"
-    },
-    {
-      "id": "metropoles-2026-11-17-durigan-judiciario-aliquota",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T17:10:00-03:00",
-      "titulo": "Durigan diz na CAE que decisões judiciais que ampliam isenções pressionam a alíquota da CBS e do IBS",
-      "resumo": "O ministro da Fazenda afirmou que o Judiciário divide a responsabilidade pela alíquota: citou decisão do STF que ampliou isenções logo após a regulamentação e disse que cada nova desoneração reduz a base e exige compensação no cálculo, elevando a carga dos demais setores.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Alíquotas",
-        "CBS"
-      ],
-      "url": "https://www.metropoles.com/brasil/decisoes-do-judiciario-tambem-vao-impactar-aliquota-da-cbs-diz-durigan"
-    },
-    {
-      "id": "senado-2026-11-17-aliquota-cbs-divide-opinioes-cae",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T15:54:00-03:00",
-      "titulo": "Reforma tributária: alíquota da CBS divide opiniões em debate na CAE",
-      "resumo": "A CAE abriu nesta terça a série de audiências públicas sobre a alíquota de 11,3% da CBS calculada pelo TCU, acima da previsão inicial; a palavra final é do Senado, e a cobrança da contribuição começa em janeiro de 2027.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/videos/2026/11/reforma-tributaria-aliquota-da-cbs-divide-opinioes-em-debate-na-cae"
     }
   ]
 }
