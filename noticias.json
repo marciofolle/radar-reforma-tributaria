@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T06:54:04-03:00",
+  "atualizado_em": "2026-12-22T07:55:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,66 @@
     }
   ],
   "itens": [
+    {
+      "id": "portalrt-2026-12-22-roit-preco-liquido-compras",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T07:55:26-03:00",
+      "titulo": "Portal da Reforma Tributária: ROIT orienta áreas de compras a negociar pelo preço sem tributos em 2027",
+      "resumo": "A consultoria estima em 2,68%, em média, o resíduo tributário embutido nos preços, variando de 0,2% a 9% conforme o setor. Também recomenda definir em contrato quem paga o tributo e comparar o custo efetivo de fornecedores do Simples.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Simples Nacional"
+      ],
+      "url": "https://www.reformatributaria.com/iva/time-de-compras-deve-negociar-pelo-preco-liquido-a-partir-de-2027-orientam-especialistas-da-roit/"
+    },
+    {
+      "id": "portalrt-2026-12-22-nota-fiscal-eventos-apuracao",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T07:55:26-03:00",
+      "titulo": "Portal da Reforma Tributária: autorizar a nota não encerra a operação; eventos posteriores mudam débitos e créditos",
+      "resumo": "Artigo de especialista da Omie mostra como pagamento antecipado, juros e multas, imobilização de bens e recusa de entrega geram notas de débito ou eventos que alimentam a apuração assistida de IBS e CBS, exigindo sistemas que relacionem os registros.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/nota-fiscal-reforma-tributaria-eventos-apuracao/"
+    },
+    {
+      "id": "portalrt-2026-12-22-planos-saude-boleto",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T07:55:26-03:00",
+      "titulo": "Portal da Reforma Tributária: boleto único de plano de saúde coletivo mistura receitas e traz risco em CBS e IBS",
+      "resumo": "Em artigo, Eurico de Santi usa um boleto hipotético de R$ 1.000 em que só R$ 80 são receita da administradora. Ele recomenda separar as parcelas na origem e formalizar a cobrança por conta de terceiros, para evitar tributação e split payment sobre valores alheios.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/planos-de-saude-boleto-cbs-ibs/"
+    },
+    {
+      "id": "fenacon-2026-12-22-lc-242-passagens-aereas-cultura",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T07:55:26-03:00",
+      "titulo": "Sancionada lei que altera tributação de passagens aéreas e projetos culturais",
+      "resumo": "A Fenacon resume a LC 242/2026: IBS e CBS da passagem aérea seguem a alíquota da data de emissão, e cobranças adicionais na remarcação usam a vigente no dia. Recursos para projetos culturais saem da receita bruta do Simples a partir de 2027.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Legislação",
+        "Transporte",
+        "Simples Nacional"
+      ],
+      "url": "https://fenacon.org.br/noticias/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais/"
+    },
     {
       "id": "portalrt-2026-12-22-cosit-23-indebitos-pis-cofins",
       "data": "2026-12-22",
@@ -7583,66 +7643,6 @@
         "Legislação"
       ],
       "url": "https://www12.senado.leg.br/noticias/audios/2026/11/governo-e-senadores-defendem-inicio-da-cbs-em-janeiro-sem-adiamento"
-    },
-    {
-      "id": "conjur-2026-11-18-iss-base-ibs-cbs",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-18T08:53:47-03:00",
-      "titulo": "Artigo: inclusão de IBS e CBS na base do ISS vira o novo foco de disputa da reforma",
-      "resumo": "Na ConJur, a tributarista Elidie Palma Bifano afirma que a LC 214/2025 já exclui IBS e CBS da base do ISS e relata que a Prefeitura de São Paulo publicou em 5/11 fórmulas incluindo os tributos a partir de 2027 e retirou o texto no dia seguinte.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Legislação",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-18/saga-da-reforma-tributaria-agora-o-iss-e-o-novo-susto-dos-contribuintes/"
-    },
-    {
-      "id": "fenacon-2026-11-17-cbs-2027-escritorios-de-advocacia",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-19T08:54:20-03:00",
-      "titulo": "A CBS em 2027 e a tributação dos serviços: Os reflexos nos escritórios de advocacia",
-      "resumo": "Artigo divulgado pela Fenacon simula o efeito da CBS de 11,3% calculada pelo TCU sobre escritórios de advocacia, que têm redução de 30%, mas não tomam crédito sobre salários; os autores alertam que manter a arrecadação federal não garante carga igual para cada escritório.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Setores",
-        "Alíquotas"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/a-cbs-em-2027-e-a-tributacao-dos-servicos-os-reflexos-nos-escritorios-de-advocacia/"
-    },
-    {
-      "id": "jota-2026-11-17-procuradoria-municipal-iss-ibs",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-19T06:54:41-03:00",
-      "titulo": "Artigo: gestão centralizada do IBS pode enfraquecer a cobrança em municípios sem procuradoria estruturada",
-      "resumo": "Artigo no JOTA analisa o papel das procuradorias municipais na transição, quando convivem a cobrança do estoque de ISS e a do IBS, e alerta que a coordenação centralizada do novo imposto pode reduzir a capacidade de cobrança de municípios sem estrutura jurídica própria.",
-      "fonte": "JOTA",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Judiciário"
-      ],
-      "url": "https://www.jota.info/opiniao-e-analise/artigos/a-procuradoria-municipal-entre-o-estoque-de-iss-e-a-cobranca-do-ibs"
-    },
-    {
-      "id": "camara-2026-11-17-relator-defende-ajuste-fiscal-sem-mudancas",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-19T02:05:00-03:00",
-      "titulo": "Relator defende aprovação do ajuste fiscal sem mudanças para evitar retorno ao Senado",
-      "resumo": "Mauro Benevides Filho (União-CE), relator do PLP 299/2026 na Câmara, quer votar o texto do Senado sem alterações para evitar nova rodada no Senado; o pacote revisa incentivos tributários, que somam cerca de R$ 800 bilhões, e inclui a trava à compensação cruzada de créditos.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Créditos"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1320366-relator-defende-aprovacao-do-ajuste-fiscal-sem-mudancas-para-evitar-retorno-ao-senado"
     }
   ]
 }
