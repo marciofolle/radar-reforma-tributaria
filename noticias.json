@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T01:54:08-03:00",
+  "atualizado_em": "2026-12-22T02:54:43-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -107,6 +107,12 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
     },
     {
+      "data": "2027-02-02",
+      "titulo": "NF-e/NFC-e: NT 2026.013 — campos do Imposto Seletivo em produção",
+      "detalhe": "Testes a partir de 25/01/2027. Datas da versão 1.00, publicada antes do adiamento do IS para 1º/03/2027; podem ser revistas",
+      "url": "https://notagateway.com.br/blog/nt-2026-013-imposto-seletivo-ganha-nota-tecnica-propria-na-nf-e-e-na-nfc-e/"
+    },
+    {
       "data": "2027-02-15",
       "titulo": "DeRE — eventos mensais (demais etapas)",
       "detalhe": "Antes previstos para 1º/1/2027",
@@ -147,6 +153,12 @@
       "titulo": "CNPJ técnico — obrigatoriedade para pessoas físicas contribuintes de IBS/CBS",
       "detalhe": "Antes 1º/01/2027; nova data conforme a leitura do governo sobre o acordo homologado no STF, relatada pelo Portal da Reforma Tributária. Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
       "url": "https://www.reformatributaria.com/iva/cnpj-tecnico-adiamento-1-marco-2027/"
+    },
+    {
+      "data": "2027-03-15",
+      "titulo": "NF-e/NFC-e: NT 2026.013 — regras de validação do Imposto Seletivo em produção",
+      "detalhe": "Conferência de base, alíquota, valor por item e total do IS; testes a partir de 25/01/2027",
+      "url": "https://notagateway.com.br/blog/nt-2026-013-imposto-seletivo-ganha-nota-tecnica-propria-na-nf-e-e-na-nfc-e/"
     },
     {
       "data": "2027-03-20",
@@ -204,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "neofeed-2026-12-21-prazo-marco-empresas",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T02:53:46-03:00",
+      "titulo": "NeoFeed: prazo até março ajuda nos sistemas, mas integração com fornecedores e clientes segue como gargalo da reforma",
+      "resumo": "Tributaristas ouvidos dizem que dois meses não resolvem a integração com parceiros, ainda mais com férias em janeiro e Carnaval em fevereiro. Varejo, construção, agronegócio, alimentos, transporte e logística aparecem entre os setores mais expostos.",
+      "fonte": "NeoFeed",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Transporte"
+      ],
+      "url": "https://neofeed.com.br/economia/reforma-tributaria-o-que-o-prazo-ate-marco-muda-e-nao-muda-nas-empresas/"
+    },
     {
       "id": "gazetadopovo-2026-12-21-adiamento-pros-contras",
       "data": "2026-12-21",
@@ -849,6 +876,21 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "nfe-2026-12-18-nt-2026-013-imposto-seletivo",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-22T02:54:43-03:00",
+      "titulo": "Nota Técnica 2026.013 - RTC - Versão 1.00 — Adequações NF-e / NFC-e: Imposto Seletivo",
+      "resumo": "Reúne em nota própria os campos e as regras de validação do Imposto Seletivo, substituindo esse trecho da NT 2025.002. Testes a partir de 25/01/2027; campos em produção em 02/02 e validações em 15/03. A nota não menciona o adiamento do IS para 1º/03.",
+      "fonte": "Portal NF-e",
+      "orgao": "Portal Nacional da NF-e",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=04BIflQt1aY="
     },
     {
       "id": "mundologistica-2026-12-18-caminhoes-fora-imposto-seletivo",
@@ -7597,35 +7639,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/80869/simples-hibrido-calculo-da-cbs-em-11-3-exige-revisar-a-escolha-dos-clientes-ate-20-de-dezembro/"
-    },
-    {
-      "id": "radiosenado-2026-11-17-destaques-ajuste-fiscal-adiados",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T00:55:10-03:00",
-      "titulo": "Votação dos destaques ao ajuste fiscal é adiada para quarta-feira",
-      "resumo": "Sem acordo, o Senado adiou para quarta (18) a análise dos destaques ao PLP 299/2026; um deles, da oposição, retira do governo a autorização para limitar o uso de créditos tributários pelas empresas na compensação de outros tributos federais. Depois, o texto segue para a Câmara.",
-      "fonte": "Rádio Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/radio/1/noticia/2026/11/17/votacao-dos-destaques-ao-ajuste-fiscal-e-adiada-para-quarta-feira"
-    },
-    {
-      "id": "cnn-2026-11-17-tcu-atribui-cbs-113-excecoes",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T21:54:02-03:00",
-      "titulo": "Na CAE, presidente do TCU diz que exceções da reforma explicam a CBS de 11,3%",
-      "resumo": "Vital do Rêgo defendeu a metodologia do cálculo e afirmou que isenções, reduções e regimes específicos aprovados pelo Congresso elevaram a alíquota; o TCU deve propor a alíquota de 2028 no próximo ano e o PLOA 2027 prevê R$ 636,8 bi de arrecadação com a CBS.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/presidente-do-tcu-atribui-cbs-em-113-as-excecoes-da-reforma-tributaria/"
     }
   ]
 }
