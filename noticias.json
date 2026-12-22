@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T20:54:50-03:00",
+  "atualizado_em": "2026-12-21T21:54:29-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -49,8 +49,8 @@
     {
       "data": "2026-12-22",
       "titulo": "STF — referendo do adiamento para 1º/03/2027: sessão virtual interrompida, julgamento presencial sem data",
-      "detalhe": "A sessão virtual iria das 18h de 21/12 às 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça), segundo o Metrópoles. A homologação de Toffoli continua valendo até o plenário presencial decidir",
-      "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
+      "detalhe": "A sessão virtual iria até as 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça). A votação recomeça no plenário físico, em data a definir por Fachin; a homologação de Toffoli continua valendo até lá",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
     },
     {
       "data": "2026-12-24",
@@ -210,6 +210,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "agenciabrasil-2026-12-21-dino-destaque-plenario-fisico",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T21:54:29-03:00",
+      "titulo": "Agência Brasil: destaque de Dino zera a votação do adiamento, que recomeça no plenário físico; Toffoli deixou aberta a via para novos pedidos",
+      "resumo": "O pedido veio cerca de duas horas após o início da sessão virtual; Fachin definirá a nova data e o início em 1º/03/2027 continua valendo. Toffoli não validou a cláusula do acordo que impedia novos pedidos de suspensão, admitidos diante de fatos relevantes.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
+    },
     {
       "id": "contabeis-2026-12-21-simples-mei-2027",
       "data": "2026-12-21",
@@ -719,6 +734,21 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
+    },
+    {
+      "id": "agenciainfra-2026-12-18-lc-242-aviacao-regional",
+      "data": "2026-12-18",
+      "adicionado_em": "2026-12-21T21:54:29-03:00",
+      "titulo": "Agência iNFRA: LC 242 estende a redução de 40% de IBS e CBS à malha doméstica de aéreas voltadas a destinos regionais",
+      "resumo": "Vale para companhias com maior parte da oferta doméstica ligada à Amazônia, ao Nordeste ou a cidades de influência regional e local, listadas em ato conjunto da Receita e do CGIBS. Quem compra a passagem com alíquota reduzida não toma crédito.",
+      "fonte": "Agência iNFRA",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://agenciainfra.com/blog/governo-sanciona-lei-que-amplia-beneficio-tributario-para-aereas/"
     },
     {
       "id": "cgibs-2026-12-18-ato-tecnico-conjunto-16",
@@ -7600,34 +7630,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/governo/mais-pobres-perdem-r-10-bi-de-cashback-com-adiamento-da-reforma-diz-receita/"
-    },
-    {
-      "id": "agenciabrasil-2026-11-17-durigan-media-efetiva-cbs",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T14:53:53-03:00",
-      "titulo": "Na CAE, Durigan chama 11,3% de teto da CBS e estima alíquota média efetiva de 8,5%",
-      "resumo": "Em audiência no Senado, o ministro disse que a alíquota de referência só vale para quem não tem regime favorecido, que a média efetiva ficará em 8,5% e que a taxa será revista todo ano; o presidente do TCU atribuiu o percentual aos benefícios aprovados pelo Congresso.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/durigan-defende-aliquota-da-reforma-e-estima-media-efetiva-de-85"
-    },
-    {
-      "id": "cnn-2026-11-17-durigan-cae-regimes-especiais-cbs-2028",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T12:58:00-03:00",
-      "titulo": "Na CAE, Durigan propõe rever regimes especiais para baixar a alíquota da CBS a partir de 2028",
-      "resumo": "Em audiência no Senado, o ministro da Fazenda defendeu revisar isenções e regimes diferenciados para reduzir a alíquota de referência da CBS em 2028. A Fazenda estima alíquota média efetiva de 8,5% ante o teto de 11,3% calculado pelo TCU; o Senado tem até 15/12 para decidir.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://cnnbrasil.com.br/economia/money/macroeconomia/durigan-defende-revisar-regimes-especiais-para-reduzir-cbs-em-2028"
     }
   ]
 }
