@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T16:55:16-03:00",
+  "atualizado_em": "2026-12-22T17:56:49-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -75,6 +75,12 @@
       "titulo": "Cashback-desconto da CBS nas contas de consumo",
       "detalhe": "Faturas de energia, água, esgoto, gás canalizado e telecom (exceto pré-pago) emitidas a partir de 1º/1 aplicam o desconto da CBS a famílias elegíveis, conferidas na API da Receita; limite de R$ 37 por documento. Com o adiamento da CBS homologado no STF, a aplicação deve passar a 1º/03/2027, segundo o Portal da Reforma Tributária; falta novo comunicado da Receita",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+    },
+    {
+      "data": "2027-01-01",
+      "titulo": "ISS no Rio de Janeiro — IBS e CBS passam a integrar a base de cálculo (Resolução SMF 3.443/2026)",
+      "detalhe": "Vale para fatos geradores a partir de 1º/01/2027, exceto Simples Nacional e ISS com critérios próprios (fixo ou variável); com o adiamento homologado no STF, o efeito prático é esperado a partir de 1º/03/2027",
+      "url": "https://www.martinelli.adv.br/reforma-tributaria-municipio-do-rio-de-janeiro-determina-a-inclusao-do-ibs-e-da-cbs-na-base-de-calculo-do-iss-em-2027/"
     },
     {
       "data": "2027-01-07",
@@ -216,6 +222,94 @@
     }
   ],
   "itens": [
+    {
+      "id": "diario-de-niteroi-2026-12-22-rio-ibs-cbs-base-iss",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "Diário de Niterói: Prefeitura do Rio manda incluir IBS e CBS na base de cálculo do ISS",
+      "resumo": "A Resolução SMF 3.443/2026, publicada em 22/12, vale para fatos geradores a partir de 1º/01/2027, mesmo sem destaque na nota. Simples Nacional e ISS fixo ficam de fora; na prática, segundo o escritório Martinelli, o efeito vem em 1º de março.",
+      "fonte": "Diário de Niterói",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.diariodeniteroi.com.br/noticias/rio-de-janeiro-inclui-ibs-e-cbs-na-base-de-calculo-do-iss/"
+    },
+    {
+      "id": "megawhat-2026-12-22-aneel-adia-marco",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "MegaWhat: Aneel vai adiar para 1º de março as regras que adaptam o setor elétrico à reforma",
+      "resumo": "A agência acompanhará o adiamento homologado no STF para aplicar as medidas de adequação à CBS e ao IBS. Falta publicar a decisão do diretor-geral, Sandoval Feitosa, que formaliza a nova data, segundo o site.",
+      "fonte": "MegaWhat",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://megawhat.uol.com.br/economia-e-politica/aneel-adia-efeitos-da-reforma-tributaria-no-setor-eletrico-para-marco/"
+    },
+    {
+      "id": "oglobo-2026-12-22-adiamento-folga-meta-fiscal",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "O Globo: adiar a reforma pode consumir de 25% a 32% da folga do governo na meta fiscal de 2027",
+      "resumo": "O Orçamento prevê superávit R$ 35,3 bilhões acima do centro da meta, e a perda estimada vai de R$ 8,8 bilhões a R$ 11,3 bilhões. A Fazenda acha que o custo pode ser menor e pretende refazer a conta em março.",
+      "fonte": "O Globo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/22/adiamento-da-reforma-tributaria-pode-custar-quase-um-terco-da-folga-do-governo-em-relacao-ao-centro-da-meta-de-2027.ghtml"
+    },
+    {
+      "id": "cnnbrasil-2026-12-22-bichara-neutralidade-cbs",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "CNN Brasil: tributarista Bichara contesta a neutralidade da reforma e calcula R$ 65 bilhões a mais com a CBS",
+      "resumo": "Pela conta do advogado, o orçamento indica CBS com R$ 120 bilhões acima de PIS e Cofins; sem o crescimento vegetativo da economia, sobrariam R$ 65 bilhões. Ele considera insuficiente o adiamento de dois meses.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/reforma-tributaria-nao-e-neutra-e-cbs-vai-arrecadar-r-65-bilhoes-a-mais-diz-bichara/"
+    },
+    {
+      "id": "cbn-2026-12-22-appy-adiamento",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "CBN: Appy aprova o adiamento para março e pede mais comunicação com pequenos contribuintes",
+      "resumo": "O ex-secretário da reforma diz que começar em 1º de janeiro traria risco relativamente alto de problemas. Ele ressalta que só a primeira etapa mudou: a transição de ICMS e ISS até 2033 segue igual.",
+      "fonte": "CBN",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://cbn.globo.com/economia/entrevista/2026/12/22/adiamento-da-reforma-tributaria-reduz-risco-de-problemas-na-implementacao-avalia-bernard-appy.ghtml"
+    },
+    {
+      "id": "sebrae-2026-12-22-pequenos-negocios-mais-tempo",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "Pequenos negócios ganham mais tempo para se preparar para a Reforma Tributária",
+      "resumo": "Para o Sebrae, o Simples híbrido também só passa a ser exigido em março de 2027, e o CGSN deve publicar norma nos próximos dias para formalizar a mudança. Até 28/02 seguem PIS, Cofins, IPI e IOF-Seguros.",
+      "fonte": "Agência Sebrae",
+      "orgao": "Sebrae",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://agenciasebrae.com.br/economia-e-politica/pequenos-negocios-ganham-mais-tempo-para-se-preparar-para-a-reforma-tributaria/"
+    },
     {
       "id": "reformatributaria-2026-12-22-receitas-financeiras-seguradoras",
       "data": "2026-12-22",
@@ -648,6 +742,36 @@
         "Obrigações acessórias"
       ],
       "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/"
+    },
+    {
+      "id": "setcemg-2026-12-21-caminhoes-fora-imposto-seletivo",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "Caminhões ficam fora do Imposto Seletivo a partir de 2027",
+      "resumo": "A Lei 15.588/2026 livra do IS veículos de carga com PBT a partir de 3.500 kg, inclusive cavalos mecânicos e furgões. Picapes e modelos mais leves pagam, com alíquota-base de 3,9%; CBS e IBS continuam devidos na compra do caminhão.",
+      "fonte": "SETCEMG",
+      "orgao": "SETCEMG",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Imposto Seletivo"
+      ],
+      "url": "https://setcemg.org.br/caminhoes-ficam-fora-do-imposto-seletivo-a-partir-de-2027/"
+    },
+    {
+      "id": "rotadajurisprudencia-2026-12-21-adi-rfb-9-habilitacoes",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T17:56:49-03:00",
+      "titulo": "Rota da Jurisprudência: ADI RFB 9/2026 mantém na CBS as habilitações de Reidi, Reporto, Repetro e outros regimes",
+      "resumo": "Quem já tem ato de habilitação válido não precisa de novo pedido à Receita quando a CBS substituir PIS e Cofins, desde que o regime esteja previsto na nova legislação. O prazo original da concessão é preservado.",
+      "fonte": "Rota da Jurisprudência",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://rotadajurisprudencia.com.br/2026/12/ato-declaratorio-interpretativo-dispensa-novo-requerimento-de-habilitacao-para-fruicao-de-beneficios-na-cbs/"
     },
     {
       "id": "migalhas-2026-12-21-defesa-acordo-stf",
@@ -7528,125 +7652,6 @@
         "Setores"
       ],
       "url": "https://www.reformatributaria.com/opiniao/locacao-de-imoveis-a-nota-fiscal-antecipou-o-tributo/"
-    },
-    {
-      "id": "receita-2026-11-20-piloto-cbs-producao-restrita-aberto",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-20T21:54:12-03:00",
-      "titulo": "Receita Federal amplia acesso ao Ambiente de Produção Restrita do Piloto da CBS",
-      "resumo": "Qualquer pessoa jurídica que cumpra os requisitos operacionais pode testar os serviços da reforma em piloto-cbs.tributos.gov.br, sem indicação de entidade nem pedido prévio; basta procuração digital específica. O piloto, antes restrito a cerca de 500 empresas, inclui a DeRE e não gera documentos com validade jurídica.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-amplia-acesso-ao-ambiente-de-producao-restrita-do-piloto-da-cbs"
-    },
-    {
-      "id": "conjur-2026-11-20-abraham-justica-competente-ibs-cbs",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-20T21:54:12-03:00",
-      "titulo": "Desembargador do TRF-2 alerta que ainda não se sabe qual Justiça julgará disputas de IBS e CBS",
-      "resumo": "Em fórum em Buenos Aires, Marcus Abraham disse que o IVA dual pode exigir duas ações, multiplicar execuções e custas e complicar o cumprimento de liminares no split payment; ele também criticou a fixação do Imposto Seletivo por MP e projetou alíquota conjunta perto de 30%.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-20/indefinicao-sobre-justica-competente-para-ibs-e-cbs-preocupa-desembargador/"
-    },
-    {
-      "id": "correiobraziliense-2026-11-20-durigan-inflacao-cbs",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-20T21:54:12-03:00",
-      "titulo": "Durigan admite efeito inflacionário pequeno e temporário na largada da CBS",
-      "resumo": "Segundo o ministro da Fazenda, o impacto nos preços deve se diluir à medida que as empresas ajustarem a precificação com créditos plenos; ele estima peso médio abaixo de 8,5% ao consumidor, descarta adiar para 2028 e prevê cerca de R$ 10 bilhões em cashback ao CadÚnico em 2027.",
-      "fonte": "Correio Braziliense",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.correiobraziliense.com.br/cbradar/durigan-sobre-a-reforma-tributaria-impacto-na-inflacao-deve-ser-pequeno/"
-    },
-    {
-      "id": "reformatributaria-2026-11-20-flexibilizacoes-especialistas",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-20T17:54:10-03:00",
-      "titulo": "Especialistas aprovam alívio a erros de boa-fé e CBS paga no 2º mês, mas cobram definição de regras",
-      "resumo": "Tributaristas veem como positivas as medidas anunciadas pela Receita em 11/11 — dispensa de multa para quem errar de boa-fé e recolhimento definitivo da CBS no segundo mês, com estimativa no primeiro —, mas lembram que dependem de regulamentação e de PLP e não adiam a reforma.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/governo/flexibilizacoes-da-reforma-sao-bem-vistas-por-especialistas-mas-ainda-ha-ressalvas/"
-    },
-    {
-      "id": "conjur-2026-11-20-autonomia-federativa-ibs",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-20T06:53:37-03:00",
-      "titulo": "Artigo: centralização do IBS no Comitê Gestor pode esbarrar na autonomia de estados e municípios",
-      "resumo": "Advogado argumenta que a legislação uniforme e a administração centralizada do IBS no CGIBS, enquanto a União mantém estrutura própria para a CBS, podem converter o federalismo cooperativo em dependência e ferir a cláusula pétrea federativa, embora a paridade no Comitê atenue o risco.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Judiciário"
-      ],
-      "url": "https://conjur.com.br/2026-nov-20/reforma-tributaria-nao-pode-restringir-autonomia-federativa/"
-    },
-    {
-      "id": "cnn-2026-11-19-relator-ajuste-fiscal-camara-mantem-texto",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-22T09:54:38-03:00",
-      "titulo": "Relator do ajuste fiscal na Câmara mantém texto do Senado e diz que créditos de PIS/Cofins seguem usáveis na CBS",
-      "resumo": "Mauro Benevides Filho apresentou parecer sem alterações ao PLP 299/2026. Segundo ele, mesmo com limites à compensação cruzada, créditos acumulados de PIS/Cofins poderão abater a CBS ou ser restituídos em dinheiro, conforme emenda de Tereza Cristina aprovada no Senado.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/relator-do-ajuste-fiscal-na-camara-mantem-texto-aprovado-pelo-senado/"
-    },
-    {
-      "id": "setcesp-2026-11-19-senado-ajuste-fiscal-creditos-pis-cofins",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-21T21:56:01-03:00",
-      "titulo": "Senado aprova mudanças no pacote de ajuste fiscal e preserva créditos de PIS/Cofins",
-      "resumo": "Texto da CNT reproduzido pelo SETCESP: a emenda de Tereza Cristina mantém os créditos de PIS/Cofins não aproveitados, que poderão compensar a CBS ou ser ressarcidos em dinheiro. A CPRB ficou fora dos cortes de benefícios, o que preserva a desoneração da folha do transporte. O PLP 299/2026 segue para a Câmara.",
-      "fonte": "Setcesp",
-      "orgao": "SETCESP / CNT",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "http://setcesp.org.br/noticias/senado-aprova-mudancas-no-pacote-de-ajuste-fiscal-e-preserva-creditos-de-pis-cofins/"
-    },
-    {
-      "id": "contabeis-2026-11-19-rfb-cgibs-acoes-conjuntas",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-20T07:54:05-03:00",
-      "titulo": "Receita e Comitê Gestor do IBS combinam programa de conformidade e materiais de apoio para a transição",
-      "resumo": "Em reunião no dia 18, Receita Federal e CGIBS discutiram a governança conjunta do IVA dual e a criação de um programa de conformidade com manuais, documentos explicativos e perguntas e respostas para orientar contribuintes; não foram anunciados prazos nem datas.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81004/orgaos-discutem-acoes-conjuntas-para-implementar-a-reforma-tributaria/"
     }
   ]
 }
