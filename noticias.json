@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T00:54:31-03:00",
+  "atualizado_em": "2026-12-22T01:54:08-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -204,6 +204,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "gazetadopovo-2026-12-21-adiamento-pros-contras",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T01:54:08-03:00",
+      "titulo": "Gazeta do Povo: adiamento alivia quem estava atrasado, mas empresas que já ajustaram sistemas terão de desfazer mudanças",
+      "resumo": "A Receita alertou para gastos inesperados de quem já se adaptou à CBS, sem quantificá-los. Do outro lado, sondagem da CNI indica 77% dos industriais favoráveis ao adiamento, com 45% apontando fornecedores despreparados e 52%, clientes na mesma situação.",
+      "fonte": "Gazeta do Povo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.gazetadopovo.com.br/economia/adiamento-reforma-tributaria-pros-e-contras/"
+    },
     {
       "id": "cnn-2026-12-21-trabuco-articulacao-adiamento",
       "data": "2026-12-21",
@@ -696,6 +711,22 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/iva/piaui-fundo-fndr-subvencao-ibs/"
+    },
+    {
+      "id": "cfc-2026-12-19-orientacoes-tecnicas-03-04",
+      "data": "2026-12-19",
+      "adicionado_em": "2026-12-22T01:54:08-03:00",
+      "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
+      "resumo": "A OT 03/2026 trata da contabilização de IBS e CBS em seguros, resseguros, previdência aberta e capitalização; a OT 04/2026 é voltada às microentidades, sobretudo do Simples Nacional, e traz anexo com exemplos de lançamentos, como vendas e devoluções.",
+      "fonte": "CFC",
+      "orgao": "Conselho Federal de Contabilidade",
+      "tipo": "entidade",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Simples Nacional"
+      ],
+      "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/"
     },
     {
       "id": "timesbrasil-2026-12-19-argumentos-empresas-adiamento",
@@ -7595,37 +7626,6 @@
         "Alíquotas"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/presidente-do-tcu-atribui-cbs-em-113-as-excecoes-da-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-11-17-cgibs-ajustes-regulamento-ibs-setor-financeiro",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T20:53:43-03:00",
-      "titulo": "Comitê Gestor muda três artigos do regulamento do IBS que tratam do setor financeiro",
-      "resumo": "Na reunião de 10/11 em Joinville, o Conselho Superior do CGIBS acolheu sugestões da PGFN e da Receita e alterou três artigos da 2ª versão do regulamento ligados às instituições financeiras; a 1ª entrega mensal da DeRE passou para 15/12/2026.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Setores",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80929/ibs-comite-gestor-aprova-ajustes-para-o-setor-financeiro/"
-    },
-    {
-      "id": "senado-2026-11-17-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-17T17:58:00-03:00",
-      "titulo": "No Senado, ministro da Fazenda defende novo tributo sobre o consumo",
-      "resumo": "Na CAE, Durigan estimou alíquota efetiva média de 8,5% para a CBS e lembrou que, sem resolução do Senado até 15/12, vale provisoriamente o índice de 11,3% do TCU. O relator Eduardo Braga cobrou os critérios técnicos e a comissão aprovou a cessão de dois servidores do TCU para analisar o cálculo.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/17/no-senado-ministro-da-fazenda-defende-novo-tributo-sobre-o-consumo"
     }
   ]
 }
