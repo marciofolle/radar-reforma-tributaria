@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T08:55:57-03:00",
+  "atualizado_em": "2026-12-22T09:54:53-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -217,6 +217,21 @@
   ],
   "itens": [
     {
+      "id": "portal-reforma-2026-12-22-sachsida-adiamento-stf",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T09:54:53-03:00",
+      "titulo": "Portal da Reforma Tributária: ex-ministro Sachsida diz que manter PIS e Cofins em janeiro e fevereiro exigiria lei, não acordo no STF",
+      "resumo": "Para Adolfo Sachsida, o art. 126 do ADCT e o art. 542 da LC 214/2025 encerram as duas contribuições em 1º/01/2027, e só o Congresso poderia mudar a data. A crítica é ao procedimento; a homologação de Toffoli segue em vigor até o julgamento presencial.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/justica/sachsida-adiamento-reforma-tributaria-stf-ilegal-inconstitucional/"
+    },
+    {
       "id": "valor-2026-12-22-icms-guerra-fiscal",
       "data": "2026-12-22",
       "adicionado_em": "2026-12-22T08:55:57-03:00",
@@ -424,6 +439,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/"
+    },
+    {
+      "id": "mirian-gasparin-2026-12-21-dois-meses-extras",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T09:54:53-03:00",
+      "titulo": "Mirian Gasparin: notas saem com CBS de 0,9% e IBS de 0,1% até fevereiro; tributarista sugere manter o plano de janeiro",
+      "resumo": "Edna Dias, do Duarte Tonetti Advogados, recomenda testar emissão e apuração e rever contratos, preços e caixa do primeiro trimestre. Segundo a AGU, até 17/12 não destacavam a CBS em todas as notas 43% das empresas fora do Simples e 83,8% das optantes.",
+      "fonte": "Mirian Gasparin",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://miriangasparin.com.br/2026/12/cbs-fica-para-marco-o-que-as-empresas-devem-fazer-nos-dois-meses-extras/"
     },
     {
       "id": "cgibs-2026-12-21-ato-conjunto-19",
@@ -7620,36 +7650,6 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-nov-18/os-custos-da-mao-de-obra-na-reforma-tributaria/"
-    },
-    {
-      "id": "senado-2026-11-18-ajuste-fiscal-concluido",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-18T19:55:00-03:00",
-      "titulo": "Ajuste fiscal",
-      "resumo": "O Plenário aprovou a versão final do PLP 299/2026, com cortes de despesas, aumento de arrecadação e revisão de benefícios fiscais, encerrando a votação dos destaques adiada desde terça. O texto segue agora para a Câmara dos Deputados.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/11/18/ajuste-fiscal"
-    },
-    {
-      "id": "cnn-2026-11-18-senado-conclui-plp-299-creditos-pis-cofins",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-18T19:55:00-03:00",
-      "titulo": "Senado mantém trava à compensação cruzada e protege créditos de PIS/Cofins para uso na CBS",
-      "resumo": "Destaque que proibia restringir o uso de créditos para quitar tributos federais caiu por 49 a 31. Emenda de Tereza Cristina, aprovada em turno suplementar por 69 a 2, garante que créditos acumulados de PIS/Cofins possam pagar a CBS ou ser ressarcidos. Câmara deve votar em 23 ou 24/11.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/senado-faz-acordo-sobre-lei-kandir-e-conclui-votacao-do-plp-ajuste-fiscal/"
     }
   ]
 }
