@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T05:54:12-03:00",
+  "atualizado_em": "2026-12-22T06:54:04-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "portalrt-2026-12-22-cosit-23-indebitos-pis-cofins",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T06:54:04-03:00",
+      "titulo": "Portal da Reforma Tributária: indébito de PIS/Cofins, como o da \"tese do século\", não abate CBS; Dcomp entre tributos será tida por não declarada",
+      "resumo": "O Parecer Cosit 23/2026 também proíbe a Receita de reter crédito de outro tributo para quitar CBS, e vice-versa. Saldos da não cumulatividade de PIS/Cofins seguem aproveitáveis por pedido específico; pagamentos a maior só compensam os demais tributos federais.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/iva/receita-restringe-compensacao-cruzada-da-cbs-mas-mantem-uso-de-creditos-de-pis-e-cofins/"
+    },
+    {
+      "id": "portalrt-2026-12-22-rateio-custos-licenciamento",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T06:54:04-03:00",
+      "titulo": "Portal da Reforma Tributária: reembolso de custos rateados em programas de licenciamento pode virar operação tributada por IBS e CBS",
+      "resumo": "Em artigo, Rafael Moumdjian observa que os regulamentos não tratam de rateio. Pelo art. 12 da LC 214/2025, o repasse só sai da base se a nota for emitida em nome do terceiro; custo interno de pessoal pode gerar débito sem crédito.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/rateio-custos-licenciamento-ibs-cbs/"
+    },
     {
       "id": "diariodotransporte-2026-12-22-dino-plenario-contratos",
       "data": "2026-12-22",
@@ -7614,35 +7643,6 @@
         "Créditos"
       ],
       "url": "https://www.camara.leg.br/noticias/1320366-relator-defende-aprovacao-do-ajuste-fiscal-sem-mudancas-para-evitar-retorno-ao-senado"
-    },
-    {
-      "id": "agenciabrasil-2026-11-17-receita-35-bilhoes-documentos-apuracao-assistida",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T12:20:00-03:00",
-      "titulo": "Na CAE, Receita diz que ambiente de testes já processou 35 bilhões de documentos e que apuração assistida será aberta a todos",
-      "resumo": "Barreirinhas informou que mais de 70% dos documentos do ambiente de testes já destacam IBS e CBS, que a apuração assistida, hoje testada por 500 empresas, será liberada a todas nos próximos dias e que erros de boa-fé na adaptação não serão punidos.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/reforma-tributaria-receita-descarta-punicao-erros-de-boa-fe"
-    },
-    {
-      "id": "jota-2026-11-17-destaques-lei-kandir-compensacao-plp-299",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T05:55:08-03:00",
-      "titulo": "Lei Kandir e trava à compensação de créditos são os pontos em disputa no Senado antes de o PLP 299 ir à Câmara",
-      "resumo": "Os destaques pendentes do pacote de ajuste fiscal (PLP 299/2026) concentram a disputa em dois temas: os repasses da Lei Kandir e a restrição ao uso de créditos para compensar tributos federais. Concluída a votação no Senado, o texto segue para a Câmara.",
-      "fonte": "JOTA",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.jota.info/legislativo/destaques-sobre-lei-kandir-e-compensacao-tributaria-concentram-disputas-no-senado-antes-de-pacote-fiscal-seguir-a-camara"
     }
   ]
 }
