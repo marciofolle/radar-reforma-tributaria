@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T09:54:53-03:00",
+  "atualizado_em": "2026-12-22T10:55:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,7 +23,7 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "01/03/2027",
-      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. A decisão segue em vigor; o referendo saiu do plenário virtual por destaque de Dino (placar era 3 a 0) e irá ao presencial, sem data marcada; pelo recesso, só deve ocorrer em fevereiro, segundo o Correio Braziliense",
+      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. A decisão segue em vigor; o referendo saiu do plenário virtual por destaque de Dino (placar era 3 a 0) e irá ao presencial, sem data marcada; o plenário físico só retoma as sessões em 1º/02/2027, segundo a ConJur",
       "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558133-dino-pede-destaque-mas-adiamento-da-reforma-tributaria-segue-valendo.html"
     }
   ],
@@ -43,7 +43,7 @@
     {
       "data": "2026-12-22",
       "titulo": "STF — referendo do adiamento para 1º/03/2027: sessão virtual interrompida, julgamento presencial sem data",
-      "detalhe": "A sessão virtual iria até as 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça). A votação recomeça no plenário físico, em data a definir por Fachin (só em fevereiro, por causa do recesso, segundo o Correio Braziliense); a homologação de Toffoli continua valendo até lá",
+      "detalhe": "A sessão virtual iria até as 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça). A votação recomeça no plenário físico, em data a definir por Fachin; o plenário físico só retoma as sessões em 1º/02/2027, segundo a ConJur; a homologação de Toffoli continua valendo até lá",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
     },
     {
