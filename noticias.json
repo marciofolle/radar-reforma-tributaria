@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T03:54:19-03:00",
+  "atualizado_em": "2026-12-22T04:54:44-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "fenacon-2026-12-22-adiamento-nao-interromper-preparacao",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T04:54:44-03:00",
+      "titulo": "Adiamento da Reforma Tributária não deve interromper preparação das empresas, afirma diretor da Fenacon",
+      "resumo": "Wilson Gimenez Junior, diretor técnico da Fenacon, defende usar o prazo até 1º de março de 2027 para seguir com a adaptação. Ele também cobra critérios claros para dispensar multas por erros de boa-fé e aponta efeitos sobre preços e contratos.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/"
+    },
     {
       "id": "investidor10-2026-12-21-adiamento-impactos-bolsa",
       "data": "2026-12-21",
@@ -7625,20 +7641,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/nao-e-adequado-comparar-diz-presidente-do-tcu-sobre-cbs-de-113-e-aliquota-esperada-pelas-empresas/"
-    },
-    {
-      "id": "reformatributaria-2026-11-17-base-2024-2025-cbs",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T01:54:40-03:00",
-      "titulo": "Barreirinhas diz na CAE que usar a base de 2024–2025 mudaria pouco a CBS de 11,3%",
-      "resumo": "O secretário da Receita afirmou que o TCU usou dados de 2023–2024 por falta de informação suficiente de 2025, que só chega em julho; executivos da ROIT estimam 9,8% com a base exigida em lei. O Senado tem até 15/12, prorrogável a 22/12, para fixar a alíquota.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/base-de-2024-e-2025-nao-mudaria-tanto-a-aliquota-da-cbs-diz-receita/"
     }
   ]
 }
