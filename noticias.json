@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T02:54:43-03:00",
+  "atualizado_em": "2026-12-22T03:54:19-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "investidor10-2026-12-21-adiamento-impactos-bolsa",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-22T03:54:19-03:00",
+      "titulo": "Investidor10: na Bolsa, exportadores e indústria tendem a ganhar com a reforma; transporte, serviços e parte do varejo são os mais pressionados",
+      "resumo": "Para a CEO da Magno Investimentos, cadeias longas, como celulose, mineração e agro, aproveitam melhor os créditos. Setores intensivos em mão de obra perdem porque a folha de pagamento não gera crédito. O Itaú BBA projeta carga maior para o saneamento.",
+      "fonte": "Investidor10",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos",
+        "Transporte"
+      ],
+      "url": "http://investidor10.com.br/noticias/reforma-tributaria-sera-adiada-veja-impactos-na-bolsa-124607/"
+    },
     {
       "id": "neofeed-2026-12-21-prazo-marco-empresas",
       "data": "2026-12-21",
@@ -7624,21 +7639,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/iva/base-de-2024-e-2025-nao-mudaria-tanto-a-aliquota-da-cbs-diz-receita/"
-    },
-    {
-      "id": "contabeis-2026-11-17-simples-hibrido-cbs-11-3",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T01:54:40-03:00",
-      "titulo": "Com CBS de 11,3%, contadores devem refazer simulações do Simples Híbrido antes de 20 de dezembro",
-      "resumo": "A alíquota calculada pelo TCU, acima dos 8,8% estimados em 2024, muda a conta de quem optou por recolher IBS e CBS no regime regular; a Resolução CGSN 194/2026 permite cancelar a opção entre 3/11 e 20/12, e a recomendação é fechar a decisão com o cliente até 18/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80869/simples-hibrido-calculo-da-cbs-em-11-3-exige-revisar-a-escolha-dos-clientes-ate-20-de-dezembro/"
     }
   ]
 }
