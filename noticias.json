@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T17:56:49-03:00",
+  "atualizado_em": "2026-12-22T18:54:43-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -222,6 +222,52 @@
     }
   ],
   "itens": [
+    {
+      "id": "opovo-2026-12-22-adiamento-nao-deve-frear-testes",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T18:54:43-03:00",
+      "titulo": "O Povo: especialistas do Ceará recomendam usar janeiro e fevereiro para testar notas e rever contratos",
+      "resumo": "Dirigentes do CRC-CE defendem manter o planejamento apesar do adiamento da CBS para 1º/03. Tributarista lembra que as notas de janeiro devem indicar 0,9% de CBS e 0,1% de IBS e sugere revisar preços, contratos e o caixa do primeiro bimestre.",
+      "fonte": "O Povo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/22/reforma-tributaria-adiamento-a-marco-nao-deve-frear-testes.html"
+    },
+    {
+      "id": "cqcs-2026-12-22-corretores-seguros-adiamento",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T18:54:43-03:00",
+      "titulo": "CQCS: corretores de seguros ganham dois meses de adaptação, com IOF-Seguros mantido até 28 de fevereiro",
+      "resumo": "O portal do mercado de seguros informa que Fenacor e Sincor-SP atuaram como amicus curiae no STF. O texto observa que notas fiscais e obrigações acessórias não foram adiadas expressamente e que faltam orientações da Receita e do Comitê Gestor.",
+      "fonte": "CQCS",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://cqcs.com.br/noticia/reforma-tributaria-decisao-do-stf-da-mais-tempo-para-corretores-se-adaptarem-a-cobranca-de-novos-tributos/"
+    },
+    {
+      "id": "crosp-2026-12-22-adiamento-odontologia",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T18:54:43-03:00",
+      "titulo": "Reforma Tributária: Toffoli homologa acordo e adia nova fase para março; veja o que muda na Odontologia",
+      "resumo": "O CROSP calcula carga de 4,2% de CBS e IBS para dentistas no regime regular, já com a redução de 60%: R$ 42 em um serviço de R$ 1.000, antes dos créditos. Como não há confirmação de adiamento do CNPJ e da nota eletrônica, recomenda manter a preparação.",
+      "fonte": "CROSP",
+      "orgao": "Conselho Regional de Odontologia de São Paulo",
+      "tipo": "entidade",
+      "temas": [
+        "Setores",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://crosp.org.br/noticia/reforma-tributaria-toffoli-homologa-acordo-e-adia-nova-fase-para-marco-veja-o-que-muda-na-odontologia"
+    },
     {
       "id": "diario-de-niteroi-2026-12-22-rio-ibs-cbs-base-iss",
       "data": "2026-12-22",
@@ -7609,49 +7655,6 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-nov-21/credito-presumido-na-compra-de-produtor-rural-quem-responde-quando-o-fornecedor-muda-de-condicao"
-    },
-    {
-      "id": "conjur-2026-11-21-locacao-pessoas-fisicas-ibs-cbs",
-      "data": "2026-11-21",
-      "adicionado_em": "2026-11-21T15:53:58-03:00",
-      "titulo": "Artigo: maioria dos pequenos locadores pessoa física fica fora de IBS e CBS; grandes devem migrar para holdings",
-      "resumo": "Advogado lembra que a pessoa física só vira contribuinte com mais de três imóveis e receita de aluguel acima de R$ 240 mil; com CBS de 11,3%, estima carga de cerca de 3,4% na locação longa e 6,8% na de curta temporada.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://conjur.com.br/2026-nov-21/a-tributacao-da-locacao-de-imoveis-por-pessoas-fisicas-na-reforma-tributaria-e-o-impacto-no-mercado-imobiliario/"
-    },
-    {
-      "id": "migalhas-2026-11-20-quem-tem-medo-da-reforma",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-21T21:56:01-03:00",
-      "titulo": "Artigo: o risco da reforma está na implementação instável, não no modelo do IBS e da CBS",
-      "resumo": "Para o tributarista Alessandro Rostagno, o temor das empresas vem de normas que mudam após o fato, prazos adiados na última hora e interpretações divergentes. Ele cita a LC 227 sancionada já no ano de teste e a fase 2 da DeRE adiada para 15/12, e propõe estabilidade normativa e harmonização entre a Receita e o Comitê Gestor.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/468943/quem-tem-medo-da-reforma-tributaria"
-    },
-    {
-      "id": "reformatributaria-2026-11-20-locacao-nfse-nao-antecipa-ibs-cbs",
-      "data": "2026-11-20",
-      "adicionado_em": "2026-11-21T14:53:30-03:00",
-      "titulo": "Artigo: emissão de NFS-e na locação não antecipa IBS e CBS, defendem advogados",
-      "resumo": "Para Fernanda Lains e Matheus Bueno, o fato gerador do IBS e da CBS na locação de imóveis ocorre só no pagamento do aluguel; a NFS-e apenas documenta o período coberto e não basta, sozinha, para antecipar a cobrança.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Setores"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/locacao-de-imoveis-a-nota-fiscal-antecipou-o-tributo/"
     }
   ]
 }
