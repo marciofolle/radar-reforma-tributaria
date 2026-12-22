@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T04:54:44-03:00",
+  "atualizado_em": "2026-12-22T05:54:12-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -109,7 +109,7 @@
     {
       "data": "2027-02-02",
       "titulo": "NF-e/NFC-e: NT 2026.013 — campos do Imposto Seletivo em produção",
-      "detalhe": "Testes a partir de 25/01/2027. Datas da versão 1.00, publicada antes do adiamento do IS para 1º/03/2027; podem ser revistas",
+      "detalhe": "Testes a partir de 25/01/2027. As tabelas do IS (Informe Técnico 2026.004) entram em homologação em 21/01 e em produção também em 02/02, segundo a Fenacon. Datas publicadas antes do adiamento do IS para 1º/03/2027; podem ser revistas",
       "url": "https://notagateway.com.br/blog/nt-2026-013-imposto-seletivo-ganha-nota-tecnica-propria-na-nf-e-e-na-nfc-e/"
     },
     {
@@ -216,6 +216,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "diariodotransporte-2026-12-22-dino-plenario-contratos",
+      "data": "2026-12-22",
+      "titulo": "Diário do Transporte: ida do caso ao plenário físico não mexe em tarifas; contratos só são reequilibrados se a mudança de carga for comprovada",
+      "resumo": "O portal lembra que os arts. 374 a 376 da LC 214/2025 permitem recompor contratos e concessões quando a carga efetiva mudar, para mais ou para menos. Empresas de fretamento devem checar o enquadramento, sem presumir as regras do transporte público regular.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/22/dino-leva-julgamento-da-reforma-tributaria-ao-plenario-presencial-do-stf-mas-adiamento-para-marco-de-2027-continua-valendo/",
+      "adicionado_em": "2026-12-22T05:54:12-03:00"
+    },
+    {
+      "id": "fenacon-2026-12-22-informe-tecnico-tabelas-is",
+      "data": "2026-12-22",
+      "titulo": "Informe Técnico divulga tabelas do Imposto Seletivo para documentos fiscais eletrônicos",
+      "resumo": "A Fenacon detalha o Informe Técnico 2026.004 (v1.00, de 18/12): tabelas cClassTribIS, CST-IS e NCMIS e orientações de preenchimento da NF-e e da NFC-e. O cronograma prevê homologação a partir de 21/01/2027 e produção em 02/02/2027.",
+      "fonte": "Fenacon",
+      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
+      "tipo": "entidade",
+      "temas": [
+        "Imposto Seletivo",
+        "Documentos fiscais"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/informe-tecnico-divulga-tabelas-do-imposto-seletivo-para-documentos-fiscais-eletronicos/",
+      "adicionado_em": "2026-12-22T05:54:12-03:00"
+    },
     {
       "id": "fenacon-2026-12-22-adiamento-nao-interromper-preparacao",
       "data": "2026-12-22",
@@ -7613,34 +7643,6 @@
         "Legislação"
       ],
       "url": "https://www.jota.info/legislativo/destaques-sobre-lei-kandir-e-compensacao-tributaria-concentram-disputas-no-senado-antes-de-pacote-fiscal-seguir-a-camara"
-    },
-    {
-      "id": "reformatributaria-2026-11-17-barreirinhas-cbs-por-fora",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T02:54:38-03:00",
-      "titulo": "Barreirinhas diz na CAE que CBS de 11,3% \"por fora\" pesa pouco mais que os 9,25% de PIS/Cofins \"por dentro\"",
-      "resumo": "Na audiência da CAE, o secretário da Receita disse que a não cumulatividade e a queda da sonegação podem reduzir a carga atual e que a alíquota de 11,3% da CBS, calculada fora do preço, não fica muito acima dos 9,25% de PIS/Cofins calculados por dentro.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/governo/receita-conformidade-da-reforma-reduz-carga-tributaria-pornograficamente-alta-do-brasil/"
-    },
-    {
-      "id": "reformatributaria-2026-11-17-tcu-nao-e-adequado-comparar",
-      "data": "2026-11-17",
-      "adicionado_em": "2026-11-18T02:54:38-03:00",
-      "titulo": "Vital do Rêgo diz que comparar CBS de 11,3% com as estimativas de 9% não faz sentido; IVA total chegaria perto de 30%",
-      "resumo": "Para o presidente do TCU, as projeções de cerca de 9% ignoravam os regimes diferenciados e as reduções setoriais aprovadas pelo Congresso. Com IBS de referência próximo de 18,7%, uma CBS de 11,3% levaria o IVA a quase 30%; o Senado decide até 15/12, prorrogável a 22/12.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/nao-e-adequado-comparar-diz-presidente-do-tcu-sobre-cbs-de-113-e-aliquota-esperada-pelas-empresas/"
     }
   ]
 }
