@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T13:55:18-03:00",
+  "atualizado_em": "2026-12-22T14:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -216,6 +216,50 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-22-adiamento-o-que-fazer",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T14:54:33-03:00",
+      "titulo": "Portal da Reforma Tributária: ainda não há orientação oficial sobre as notas de janeiro e fevereiro nem sobre a retenção de 4,65%",
+      "resumo": "Coluna de Francinele Lima (Bravo) sugere tratar março como cenário principal e janeiro como contingência, com cálculo nos dois regimes. Seguem sem resposta o preenchimento de IBS e CBS no bimestre, a retenção de PIS, Cofins e CSLL e o novo calendário de recolhimento.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais",
+        "Judiciário"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/adiamento-reforma-tributaria-o-que-fazer-empresas/"
+    },
+    {
+      "id": "cnn-2026-12-22-setor-produtivo-prazo-apertado",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T14:54:33-03:00",
+      "titulo": "CNN Brasil: Fiemg diz que pedido de adiamento admite erro do governo; tributaristas consideram curto o prazo até março",
+      "resumo": "Para a federação mineira, o adiamento era indispensável. O tributarista Luiz Gustavo Bichara o vê como consolo insuficiente, e Ana Cláudia Utumi cita normas pendentes e a apuração assistida inacabada. CNI, CNC, CNA e CNT dizem que os 60 dias reduzem riscos.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/setor-produtivo-ve-adiamento-da-tributaria-como-positivo-mas-ressalta-prazo-apertado/"
+    },
+    {
+      "id": "reformatributaria-2026-12-22-cgibs-comissao-etica-membros",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T14:54:33-03:00",
+      "titulo": "Portal da Reforma Tributária: Comitê Gestor do IBS nomeia os 12 titulares da Comissão de Ética, com mandato até 31 de março",
+      "resumo": "A Portaria CGIBS nº 15/2026 designa oito conselheiros, divididos entre estados e municípios, e quatro servidores, cada um com suplente; duas suplências seguem vagas. A reunião de instalação foi convocada para a tarde de 22/12, por videoconferência.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comissao-de-etica-comite-gestor-do-ibs-membros/"
+    },
     {
       "id": "fenacon-2026-12-22-stf-admite-amicus-curiae",
       "data": "2026-12-22",
@@ -1075,6 +1119,19 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
+    },
+    {
+      "id": "cnn-2026-12-20-frigorifico-3-irmaos",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-22T14:54:33-03:00",
+      "titulo": "CNN Brasil: frigorífico catarinense 3 Irmãos fecha as portas e cita a reforma tributária entre os motivos",
+      "resumo": "Com quase três décadas de atividade, a empresa atribui o encerramento ao cenário econômico, à reforma tributária, à redução da jornada e à escala 5x2. A reportagem não traz estimativa do peso dos novos tributos na decisão.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores"
+      ],
+      "url": "https://www.cnnbrasil.com.br/agro/frigorifico-3-imraos-de-sc-encerra-atividades-e-atribui-dificuldades-a-reforma-tributaria-e-escala-5x2/"
     },
     {
       "id": "gazetadopovo-2026-12-20-responsabilidade-autonomos",
@@ -7591,67 +7648,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81003/receita-vai-mapear-falhas-na-emissao-de-notas-com-cbs/"
-    },
-    {
-      "id": "infomoney-2026-11-19-ifi-cbs-imposto-seletivo-riscos-receita",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-19T12:55:03-03:00",
-      "titulo": "IFI vê risco de R$ 50 bi na CBS e de R$ 46,8 bi se a MP do Imposto Seletivo não virar lei até 31/12",
-      "resumo": "A IFI do Senado diz que a CBS de 11,3% supõe queda de sonegação que pode não ocorrer em 2027, com frustração de cerca de R$ 50 bi; sem conversão da MP 1.399, a União perde R$ 46,8 bi, e a noventena já custa R$ 4,2 bi sem a PEC 22.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Alíquotas"
-      ],
-      "url": "https://www.infomoney.com.br/economia/plp-299-2026-ifi-orcamento-2027-receitas-incertas/"
-    },
-    {
-      "id": "conjur-2026-11-19-cbs-base-icms-guerra-de-teses",
-      "data": "2026-11-19",
-      "adicionado_em": "2026-11-19T07:54:49-03:00",
-      "titulo": "Artigo: estados apoiam CBS na base do ICMS no Tema 1.223 do STJ, mas a LC 214 não autoriza a inclusão, diz advogado",
-      "resumo": "Alex Stratmann Cordeiro sustenta que o Tema 1.223 tratou só de PIS/Cofins e que a consulta 32.505/2025 de SP extrapola a lei: a LC 214 não exclui a CBS da base do ICMS, mas omissão não é autorização. Ele prevê onda de autuações e ações.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-19/reforma-tributaria-o-inicio-de-uma-nova-guerra-judicial-de-teses/"
-    },
-    {
-      "id": "setcesp-2026-11-18-painel-fenatran-reforma",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-21T04:54:12-03:00",
-      "titulo": "Na Fenatran, SETCESP promove painel para discutir os impactos da Reforma Tributária no transporte",
-      "resumo": "No painel \"Reforma Tributária 2027\" na Fenatran, o Setcesp orientou transportadoras a se antecipar e negociar com clientes os créditos de CBS, lembrou a troca de PIS/Cofins/IPI pela CBS em janeiro de 2027 e reforçou que todo documento fiscal do transporte deve ser emitido antes do início da viagem.",
-      "fonte": "Setcesp",
-      "orgao": "Setcesp",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://setcesp.org.br/noticias/na-fenatran-setcesp-promove-painel-para-discutir-os-impactos-da-reforma-tributaria-no-transporte/"
-    },
-    {
-      "id": "cgibs-2026-11-18-ato-conjunto-8-dispensa-cnpj-tac-produtor-rural",
-      "data": "2026-11-18",
-      "adicionado_em": "2026-11-19T21:55:03-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 8, de 13 de novembro de 2026 — dispensa temporária de inscrição no CNPJ para o produtor rural pessoa física e o transportador autônomo de carga não contribuintes do IBS e da CBS",
-      "resumo": "Publicado em 18/11, o ato formaliza que o produtor rural pessoa física e o TAC que não optaram pelo regime regular ficam dispensados do CNPJ (cadastro com identificação única) de 1º/1/2027 a 31/12/2028, podendo seguir operando com CPF.",
-      "fonte": "Comitê Gestor do IBS",
-      "orgao": "RFB/CGIBS",
-      "tipo": "oficial",
-      "temas": [
-        "Transporte",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf"
     }
   ]
 }
