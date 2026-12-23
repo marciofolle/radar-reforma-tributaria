@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T03:54:41-03:00",
+  "atualizado_em": "2026-12-23T04:54:20-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -236,6 +236,21 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "tecnospeed-2026-12-22-cronograma-notas-tecnicas-adiamento",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T04:54:20-03:00",
+      "titulo": "TecnoSpeed: adiamento para março não prorroga sozinho os prazos das notas técnicas dos documentos fiscais",
+      "resumo": "A empresa de software fiscal alerta que cada leiaute, campo e regra de validação segue cronograma próprio, apesar do acordo no STF. Algumas validações de janeiro e fevereiro de 2027 podem precisar seguir as condições do período de testes de 2026, que vai até 28/02.",
+      "fonte": "TecnoSpeed",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://blog.tecnospeed.com.br/adiamento-reforma-tributaria-2027/"
     },
     {
       "id": "marinsbertoldi-2026-12-22-risco-antecipacao-cobranca",
@@ -7645,20 +7660,6 @@
         "Legislação"
       ],
       "url": "https://infomoney.com.br/politica/camara-aprova-pacote-fiscal-proposto-pelo-governo-lula"
-    },
-    {
-      "id": "reformatributaria-2026-11-23-piloto-cbs-dere-todas-empresas",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-24T00:54:03-03:00",
-      "titulo": "Piloto da CBS aberto a todas as empresas passa a incluir a DeRE, com procuração digital específica",
-      "resumo": "O ambiente de produção restrita do piloto da CBS, agora sem indicação de entidades, inclui a DeRE, declaração dos regimes específicos. Para usar a API e a DeRE, a empresa precisa outorgar procuração digital com poderes próprios a cada ferramenta.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.reformatributaria.com/iva/receita-libera-para-todas-as-empresas-ambiente-piloto-da-cbs-com-inclusao-da-dere-acesse"
     }
   ]
 }
