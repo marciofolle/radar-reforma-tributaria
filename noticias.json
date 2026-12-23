@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T04:54:20-03:00",
+  "atualizado_em": "2026-12-23T05:55:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -236,6 +236,20 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "conjur-2026-12-22-noventena-cbs-26-vara",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T05:55:05-03:00",
+      "titulo": "ConJur: juíza federal de SP entende que a EC 132 não dispensou a CBS da espera de 90 dias e suspende a cobrança para confecção",
+      "resumo": "Liminar de 16/12 da 26ª Vara Cível Federal de São Paulo conta a noventena a partir da resolução do Senado que fixou a alíquota. Para a juíza, a exceção do art. 130 do ADCT não menciona a regra própria das contribuições sociais. Vale só para a empresa autora.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://conjur.com.br/2026-dez-22/cobranca-da-cbs-deve-respeitar-anterioridade-nonagesimal-decide-juiza/"
     },
     {
       "id": "tecnospeed-2026-12-22-cronograma-notas-tecnicas-adiamento",
@@ -952,6 +966,21 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.reformatributaria.com/opiniao/emenda-132-constituicao-data-marcada-adiamento/"
+    },
+    {
+      "id": "portal-reforma-2026-12-21-credito-presumido-produtor-rural",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-23T05:55:05-03:00",
+      "titulo": "Portal da Reforma Tributária: compra de produtor rural não contribuinte dará crédito presumido de CBS entre 1,58% e 4,36% em 2027, conforme o produto",
+      "resumo": "Portaria conjunta 17/2026 separa os bens em quatro grupos por NCM: soja em grão tem 2,59% de CBS e 0,025% de IBS; milho e suínos vivos, 4,08% e 0,038%. Produtor integrado fica com 1,58%, e itens fora da lista e serviços, com 3,12%.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/iva/credito-presumido-cbs-ibs-produtor-rural-2027/"
     },
     {
       "id": "cartacapital-2026-12-21-compras-restaurantes-credito",
@@ -7632,34 +7661,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://setcesp.org.br/noticias/piloto-de-acesso-a-cbs-esta-disponivel/"
-    },
-    {
-      "id": "contabeis-2026-11-23-orientacao-25-mil-contadores-cbs-ibs",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-25T14:54:22-03:00",
-      "titulo": "Receita entrega ao CFC lista de 25 mil contadores ligados a 72 mil empresas com CBS e IBS ausentes ou incompletos nas notas",
-      "resumo": "Levantamento considerou documentos emitidos nos 30 dias anteriores a 15/11: empresas com mais de 150 notas sem destaque ou com menos de 86% dos campos preenchidos. CFC e CRCs vão orientar os profissionais sobre os emissores; a Receita diz que a falta de destaque não prova irregularidade.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81047/receita-vai-orientar-25-mil-contadores-sobre-cbs-e-ibs/"
-    },
-    {
-      "id": "infomoney-2026-11-23-camara-aprova-ajuste-fiscal-353-votos",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-24T07:53:59-03:00",
-      "titulo": "Ajuste fiscal passa na Câmara por 353 a 128, sem mudanças, e vai à sanção com aval para limitar uso de créditos tributários",
-      "resumo": "A Câmara aprovou o PLP 299/2026 por 353 votos a 128 e rejeitou os sete destaques. O texto permite ao governo restringir o uso de créditos tributários pelas empresas, dobra o corte linear de benefícios para 20% e prevê economia de até R$ 70 bilhões em 2027.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://infomoney.com.br/politica/camara-aprova-pacote-fiscal-proposto-pelo-governo-lula"
     }
   ]
 }
