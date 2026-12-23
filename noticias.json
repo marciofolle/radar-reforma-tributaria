@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T18:56:21-03:00",
+  "atualizado_em": "2026-12-23T19:55:13-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -252,6 +252,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-23-cronograma-documentos-fiscais-mantido",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T19:55:13-03:00",
+      "titulo": "Portal da Reforma Tributária: adiar a cobrança não suspende o cronograma das notas; Ato Conjunto 27 leva locações e condomínios para março",
+      "resumo": "NFS-e de demais serviços, NFGas, NFAg e Duimp seguem obrigatórias em 1º/01; locações, condomínios e bens imateriais passam a 1º/03. Até 28/02, erros no destaque de CBS e IBS não geram responsabilização para quem cumprir o Programa de Conformidade.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/cronograma-documentos-fiscais-cbs-ibs-2027/"
+    },
+    {
+      "id": "reformatributaria-2026-12-23-cnpj-tecnico-autonomos-28-fevereiro",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T19:55:13-03:00",
+      "titulo": "Portal da Reforma Tributária: Receita recomenda que autônomos obtenham o CNPJ técnico até 28 de fevereiro",
+      "resumo": "Vale para profissionais liberais, locadores com quatro ou mais imóveis e renda acima de R$ 260,5 mil por ano e titulares de cartórios. Transportador de carga e produtor rural não contribuintes ficam dispensados até 31/12/2028; o comunicado não detalha as penalidades.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "Transporte"
+      ],
+      "url": "https://www.reformatributaria.com/iva/cnpj-tecnico-autonomos-prazo-28-fevereiro-2027/"
+    },
     {
       "id": "cgibs-2026-12-23-comunicado-conjunto-adiamento",
       "data": "2026-12-23",
@@ -7666,37 +7696,6 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/parlamentares-vao-a-fazenda-na-quinta-feira-destravar-impasses-da-reforma-tributaria/"
-    },
-    {
-      "id": "senado-2026-11-25-relatorio-receita-2027",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T02:55:14-03:00",
-      "titulo": "Relatório eleva em R$ 37,1 bilhões a previsão de receita para 2027",
-      "resumo": "Relator da receita do Orçamento de 2027 diz que será o primeiro com a CBS no lugar de PIS/Cofins e com o Imposto Seletivo, com estimativa que mantém a carga; corte adicional de 20% em benefícios da LC 239/2026 tem impacto de R$ 15,4 bilhões.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/25/relatorio-eleva-em-r-37-1-bilhoes-a-previsao-de-receita-para-2027"
-    },
-    {
-      "id": "reformatributaria-2026-11-25-nfse-release-2-producao-restrita",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T01:53:57-03:00",
-      "titulo": "NFS-e Nacional libera release 2 em produção restrita, com versão da calculadora e ajuste de base no comércio exterior",
-      "resumo": "O Comitê Gestor da NFS-e abriu em 24/11 o release 2 para testes, com campos como verCalcIBSCBS e vAjusteBCIBSCBSComExt e nota do tomador na importação de serviços. Releases 1 a 3 vão à produção em 7/12; o do Simples, em 24/12.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/nfse-libera-novas-funcoes-para-testes-de-adequacao-a-reforma-tributaria/"
     }
   ]
 }
