@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T14:54:26-03:00",
+  "atualizado_em": "2026-12-23T15:55:28-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -228,6 +228,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "infomoney-2026-12-23-anuncios-digitais-mais-caros",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T15:55:28-03:00",
+      "titulo": "InfoMoney: anunciar em plataformas digitais deve ficar mais caro em 2027 com a reforma e a Cide-Digital",
+      "resumo": "Pesquisa da LCA para a Câmara Brasileira de Economia Digital projeta alta de cerca de 9% nos preços de serviços digitais em 2027 e de 21% em 2033. O Google já anunciou reajuste de 2,9% para janeiro, separado de IBS e CBS, que virão destacados na nota.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.infomoney.com.br/business/anuncios-em-midias-digitais-devem-ficar-mais-caros-em-2027/"
+    },
+    {
+      "id": "agenciabrasil-2026-12-23-trabuco-equipe-fazenda-barreirinhas",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T15:55:28-03:00",
+      "titulo": "Agência Brasil: Trabuco anuncia equipe da Fazenda e mantém Barreirinhas na Receita e Anelize Almeida na PGFN durante a implantação da reforma",
+      "resumo": "George Santoro, hoje ministro dos Transportes, será o secretário-executivo; Felipe Salto assume o Tesouro e Laura Carvalho, as Reformas Econômicas. A implantação da reforma tributária está entre as prioridades listadas para a nova equipe, que assume em 2027.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda"
+    },
     {
       "id": "jota-2026-12-23-acordo-cbs-inseguranca-juridica-uniao",
       "data": "2026-12-23",
@@ -7643,35 +7672,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/publicadas-as-novas-regras-para-o-simples-nacional-e-a-transicao-da-reforma-tributaria/"
-    },
-    {
-      "id": "nacaotruck-2026-11-24-sindicamp-credito-diesel-cbs",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-27T03:55:04-03:00",
-      "titulo": "Sindicamp calcula que crédito de CBS sobre o diesel cai cerca de 52% e prevê revisão de fretes em 2027",
-      "resumo": "Pela simulação do sindicato de Campinas, com o S10 a R$ 7,30/l o crédito passa de cerca de R$ 0,68/l (PIS/Cofins) para R$ 0,32/l no regime de valores fixos da Portaria MF 3.074/2026; a entidade também acompanha o crédito presumido na contratação de TACs.",
-      "fonte": "Nação Truck",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.nacaotruck.com.br/noticia/sindicamp-alerta-para-a-pressao-de-custos-no-transporte-rodoviario-de-cargas-em-2027"
-    },
-    {
-      "id": "migalhas-2026-11-24-misabel-indefinicoes-reforma",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-26T16:55:29-03:00",
-      "titulo": "Misabel Derzi vê insegurança na falta de alíquotas finais da CBS e do IBS e de definição sobre qual Justiça julgará os litígios",
-      "resumo": "Na Conferência Nacional da Advocacia, em Salvador, a conselheira federal da OAB apontou que ainda não há alíquotas finais de CBS e IBS nem regras processuais para o contencioso, e questionou se ações e mandados de segurança irão à Justiça Federal ou à Estadual.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Alíquotas"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/469195/misabel-critica-indefinicoes-na-reforma-tributaria--inseguranca"
     }
   ]
 }
