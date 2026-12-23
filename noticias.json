@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T05:55:05-03:00",
+  "atualizado_em": "2026-12-23T06:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -223,6 +223,21 @@
   ],
   "itens": [
     {
+      "id": "infomoney-2026-12-23-caixa-empresas-2027",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T06:55:00-03:00",
+      "titulo": "InfoMoney: só 24% das empresas tinham ERP plenamente adaptado à reforma, e 81% esperam efeito no fluxo de caixa",
+      "resumo": "Pesquisa Grant Thornton/Anefac com 115 empresas, feita entre abril e junho, mostra 77% simulando impactos e 71% prevendo mudança de preços. A reportagem repassa o que muda no caixa em 2027, com cobrança a partir de 1º de março e split payment gradual no segundo semestre.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Split payment"
+      ],
+      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-sai-da-fase-de-testes-e-desafia-o-caixa-das-empresas-em-2027/"
+    },
+    {
       "id": "fenacon-2026-12-23-teto-mei-110-mil",
       "data": "2026-12-23",
       "adicionado_em": "2026-12-23T00:55:02-03:00",
@@ -236,6 +251,21 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "fazenda-2026-12-22-perdao-dividas-mei",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T06:55:00-03:00",
+      "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa",
+      "resumo": "A baixa começa em 1º/01/2027 e alcança débitos vencidos até 13/10/2026, com base na LC 238/2026, que alterou a lei do Simples Nacional, e na Portaria Conjunta PGFN/RFB 740/2026. A PGFN estima cerca de 4 milhões de beneficiados.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa"
     },
     {
       "id": "conjur-2026-12-22-noventena-cbs-26-vara",
@@ -7632,35 +7662,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1322152-camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao-presidencial"
-    },
-    {
-      "id": "fenacon-2026-11-23-escritorios-contabeis-apagao-mao-de-obra",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-26T08:56:16-03:00",
-      "titulo": "Às vésperas da reforma tributária, escritórios contábeis têm apagão de mão de obra",
-      "resumo": "Sondagem de RH contábil do Sescon-SP com a Omie mostra que 87% dos escritórios paulistas têm dificuldade para contratar diante das demandas da reforma; a falta de qualificação técnica é o principal obstáculo, citado por 74%.",
-      "fonte": "Fenacon",
-      "orgao": "Sescon-SP",
-      "tipo": "entidade",
-      "temas": [
-        "Setores"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/as-vesperas-da-reforma-tributaria-escritorios-contabeis-tem-apagao-de-mao-de-obra/"
-    },
-    {
-      "id": "setcesp-2026-11-23-piloto-cbs-disponivel",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-26T08:56:16-03:00",
-      "titulo": "Piloto de acesso à CBS está disponível",
-      "resumo": "Assessoria jurídica do SETCESP orienta transportadoras sobre a Portaria RFB 763/2026: qualquer empresa com CNPJ pode testar o piloto da CBS, sem custo, desde que tenha procuração eletrônica específica e cumpra a habilitação; o teste não altera obrigações tributárias.",
-      "fonte": "SETCESP",
-      "orgao": "SETCESP",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://setcesp.org.br/noticias/piloto-de-acesso-a-cbs-esta-disponivel/"
     }
   ]
 }
