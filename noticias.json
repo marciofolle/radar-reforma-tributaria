@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T20:55:10-03:00",
+  "atualizado_em": "2026-12-22T21:54:56-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -222,6 +222,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "ndmais-2026-12-22-chapeco-iss-sem-ibs-cbs",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T21:54:56-03:00",
+      "titulo": "ND Mais: decreto de Chapecó (SC) deixa CBS e IBS fora da base de cálculo do ISS a partir de 2027",
+      "resumo": "O município seguiu caminho oposto ao do Rio: o ISS incidirá só sobre o valor do serviço, sem os montantes de CBS e IBS destacados na nota, e a alíquota municipal não muda. O imposto será reduzido aos poucos de 2029 a 2032 e dará lugar ao IBS em 2033.",
+      "fonte": "ND Mais",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://ndmais.com.br/politica/decisao-antecipada-evita-pagamento-de-impostos-sob-efeito-cascata-com-a-reforma-tributaria-em-chapeco/"
+    },
     {
       "id": "opovo-2026-12-22-adiamento-nao-deve-frear-testes",
       "data": "2026-12-22",
@@ -7641,21 +7656,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1321186-camara-deve-votar-ajuste-fiscal-proposta-do-governo-pretende-economizar-r-70-bilhoes"
-    },
-    {
-      "id": "contabeis-2026-11-21-rotina-escritorios-contabeis-2027",
-      "data": "2026-11-21",
-      "adicionado_em": "2026-11-21T18:54:04-03:00",
-      "titulo": "Guia lista o que muda na rotina dos escritórios contábeis em 2027 com a CBS",
-      "resumo": "Com a CBS no lugar de PIS/Cofins, escritórios terão NFS-e com IBS/CBS em 1º/1 e 1º/3/2027 (Ato Conjunto 7), PGDAS-D por competência exigindo a folha de 12 meses (FS12) e EFD-Contribuições mantida para créditos acumulados até 31/12/2026.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Simples Nacional",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/80949/reforma-tributaria-veja-o-que-muda-na-rotina-dos-escritorios-contabeis-em-2027/"
     }
   ]
 }
