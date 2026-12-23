@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T23:54:41-03:00",
+  "atualizado_em": "2026-12-23T00:55:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -222,6 +222,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "fenacon-2026-12-23-teto-mei-110-mil",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T00:55:02-03:00",
+      "titulo": "Teto do MEI sobe para R$ 110 mil em 2027, mas regras de 2026 exigem atenção",
+      "resumo": "O limite anual passa de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028, sem anistiar quem o ultrapassou em 2026: acima de R$ 97,2 mil, o desenquadramento retroage. O retorno ao MEI ainda depende de regulamentação do CGSN.",
+      "fonte": "Fenacon",
+      "orgao": "Fenacon",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "cruzeiro-do-sul-2026-12-22-precos-lucro-presumido",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T00:55:02-03:00",
+      "titulo": "Cruzeiro do Sul: tributarista da OAB Sorocaba prevê alta de preços onde os créditos não cobrirem a CBS",
+      "resumo": "Empresas do lucro presumido pagam hoje 3,65% de PIS e Cofins e terão CBS de 10,4%, diferença que os créditos podem não compensar. A advogada lembra que o crédito depende do pagamento do tributo ao longo da cadeia e que o adiamento para março ainda pode ser revertido.",
+      "fonte": "Jornal Cruzeiro do Sul",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2026/12/770218-reforma-tributaria-pode-elevar-precos-de-produtos-e-servicos.html"
+    },
     {
       "id": "diariodotransporte-2026-12-22-cinco-atos-reflexos-transportes",
       "data": "2026-12-22",
@@ -7627,34 +7656,6 @@
         "Alíquotas"
       ],
       "url": "https://www.dgabc.com.br/Noticia/4370245/galipolo-reforma-tributaria-so-entrara-na-avaliacao-do-bc-quando-houver-aliquota"
-    },
-    {
-      "id": "infomoney-2026-11-23-camara-urgencia-ajuste-fiscal",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T12:54:22-03:00",
-      "titulo": "Câmara põe urgência do ajuste fiscal na pauta desta segunda e pode votar o mérito em seguida",
-      "resumo": "Hugo Motta pautou para segunda (23) o requerimento de urgência do PLP 299/2026, o que abre caminho para votar o mérito na mesma sessão. O relator Mauro Benevides Filho manteve sem mudanças o texto do Senado, que limita compensações; até agora só PSOL-Rede propôs alteração.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.infomoney.com.br/politica/camara-dos-deputados-vota-urgencia-para-ajuste-fiscal-e-pode-aprovar-merito/"
-    },
-    {
-      "id": "reformatributaria-2026-11-23-plp-299-art-6f-camara",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T11:54:08-03:00",
-      "titulo": "Artigo: Câmara pode derrubar artigo do ajuste fiscal que deixa o governo travar compensações e o caixa das empresas",
-      "resumo": "Advogados defendem que os deputados rejeitem o art. 6º-F do PLP 299/2026, que permite ao Executivo limitar a compensação de créditos federais sem piso nem prazo. O Senado manteve o trecho por 49 a 31; o ganho estimado, de R$ 12,8 bi a R$ 18,3 bi, sairia do capital de giro dos contribuintes.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/deputados-rejeitar-proposta-governo-trava-caixa-empresas/"
     }
   ]
 }
