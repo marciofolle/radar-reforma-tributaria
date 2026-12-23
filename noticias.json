@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T17:54:13-03:00",
+  "atualizado_em": "2026-12-23T18:56:21-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -23,8 +23,8 @@
     {
       "rotulo": "Imposto Seletivo",
       "valor": "01/03/2027",
-      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. A decisão segue em vigor; o referendo saiu do plenário virtual por destaque de Dino (placar era 3 a 0) e irá ao presencial, sem data marcada; o plenário físico só retoma as sessões em 1º/02/2027, segundo a ConJur",
-      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558133-dino-pede-destaque-mas-adiamento-da-reforma-tributaria-segue-valendo.html"
+      "nota": "Acordo homologado por Toffoli em 21/12 adia de 02/02 para 1º/03/2027 o início do IS, junto com CBS e IBS. Receita e CGIBS confirmaram a data em 23/12 e a tratam como improrrogável; até lá, só o IPI é destacado e recolhido. O referendo irá ao plenário presencial do STF, sem data marcada",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     }
   ],
   "prazos": [
@@ -66,21 +66,27 @@
     },
     {
       "data": "2027-01-01",
-      "titulo": "NFS-e com IBS/CBS: locação, condomínios, bens imateriais, gás e água",
-      "detalhe": "Adiada de 1º/12/2026 pela Receita e CGIBS (coletiva de 10/11)",
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
-    },
-    {
-      "data": "2027-01-01",
-      "titulo": "Cashback-desconto da CBS nas contas de consumo",
-      "detalhe": "Faturas de energia, água, esgoto, gás canalizado e telecom (exceto pré-pago) emitidas a partir de 1º/1 aplicam o desconto da CBS a famílias elegíveis, conferidas na API da Receita; limite de R$ 37 por documento. Com o adiamento da CBS homologado no STF, a aplicação deve passar a 1º/03/2027, segundo o Portal da Reforma Tributária; falta novo comunicado da Receita",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
+      "titulo": "NFS-e dos demais serviços, NFGas, NFAg, Duimp e NF-e de importação e combustíveis com IBS/CBS",
+      "detalhe": "Início da obrigatoriedade mantido no cronograma oficial atualizado em 23/12, que passou locações, condomínios e bens imateriais para 1º/03/2027. O destaque é em caráter de teste até 28/02",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
     },
     {
       "data": "2027-01-01",
       "titulo": "ISS no Rio de Janeiro — IBS e CBS passam a integrar a base de cálculo (Resolução SMF 3.443/2026)",
       "detalhe": "Vale para fatos geradores a partir de 1º/01/2027, exceto Simples Nacional e ISS com critérios próprios (fixo ou variável); com o adiamento homologado no STF, o efeito prático é esperado a partir de 1º/03/2027",
       "url": "https://www.martinelli.adv.br/reforma-tributaria-municipio-do-rio-de-janeiro-determina-a-inclusao-do-ibs-e-da-cbs-na-base-de-calculo-do-iss-em-2027/"
+    },
+    {
+      "data": "2027-01-01",
+      "titulo": "Notas fiscais passam a destacar as alíquotas reais: CBS 10,4% e IBS 0,1%",
+      "detalhe": "Com eventuais redutores aplicados, em caráter de teste e sem recolhimento até 28/02/2027. Não se aplica ao Simples Nacional fora do regime regular",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
+      "data": "2027-01-04",
+      "titulo": "Ambiente BETA da CBS reabre para visualização e testes",
+      "detalhe": "Fechado desde 14/12/2026; volta a fechar em meados de fevereiro para virar sistema definitivo em 1º/03. O PILOTO segue aberto, com pausa na virada do ano",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
       "data": "2027-01-07",
@@ -115,7 +121,7 @@
     {
       "data": "2027-02-02",
       "titulo": "NF-e/NFC-e: NT 2026.013 — campos do Imposto Seletivo em produção",
-      "detalhe": "Testes a partir de 25/01/2027. As tabelas do IS (Informe Técnico 2026.004) entram em homologação em 21/01 e em produção também em 02/02, segundo a Fenacon. Datas publicadas antes do adiamento do IS para 1º/03/2027; podem ser revistas",
+      "detalhe": "Testes a partir de 25/01/2027. As tabelas do IS (Informe Técnico 2026.004) entram em homologação em 21/01 e em produção também em 02/02, segundo a Fenacon. O destaque do IS só é obrigatório a partir de 1º/03/2027 (comunicado conjunto de 23/12); as datas técnicas podem ser ajustadas",
       "url": "https://notagateway.com.br/blog/nt-2026-013-imposto-seletivo-ganha-nota-tecnica-propria-na-nf-e-e-na-nfc-e/"
     },
     {
@@ -131,10 +137,22 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
     },
     {
+      "data": "2027-02-28",
+      "titulo": "Fim do período de teste, do Programa de Conformidade e de PIS/Cofins",
+      "detalhe": "Último dia de PIS/Cofins (inclusive importação), IPI no regime atual e IOF-Seguros. É também o prazo para habilitar comerciais exportadoras que queiram a suspensão de CBS/IBS",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
       "data": "2027-03-01",
-      "titulo": "BP-e, NF-e ABI, NFS-e de plataformas e transporte coletivo, DF-e do Simples",
-      "detalhe": "BP-e TM e aéreo, NF-e de alienação de imóveis, NFS-e de plataformas digitais/software/processamento de dados e de transporte coletivo municipal; DF-e do Simples na venda de mercadorias (antes 1º/1/2027)",
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf"
+      "titulo": "Cashback da CBS para famílias do CadÚnico",
+      "detalhe": "Direito vale para compras e serviços a partir de março de 2027, segundo o comunicado conjunto de 23/12 (antes, 1º/01). Inclui o desconto nas contas de energia, água, esgoto, gás canalizado e telecom",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
+      "data": "2027-03-01",
+      "titulo": "BP-e, NF-e ABI, NFS-e de locações, condomínios, bens imateriais e plataformas, DF-e do Simples",
+      "detalhe": "BP-e semiurbano, metropolitano e aéreo; NF-e de alienação de imóveis; NFS-e de locações, condomínios e bens imateriais (antes 1º/01), de plataformas digitais, software e transporte coletivo municipal; documentos do Simples fora do regime regular",
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
     },
     {
       "data": "2027-03-01",
@@ -151,14 +169,14 @@
     {
       "data": "2027-03-01",
       "titulo": "Início da cobrança de CBS, IBS (novas alíquotas) e Imposto Seletivo — acordo homologado no STF",
-      "detalhe": "Toffoli homologou em 21/12 o acordo de Fazenda, AGU e CGIBS com as confederações (ADIs 8.053 e 8.071): PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Decisão vale de imediato; referendo pendente no plenário presencial, sem data, após destaque de Dino em 21/12. Data definida como improrrogável",
-      "url": "https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-stf-convoca-sessao-extraordinaria-para-analisar-acordo-que-adia-cobranca-de-novos-tributos/"
+      "detalhe": "Toffoli homologou em 21/12 o acordo de Fazenda, AGU e CGIBS com as confederações (ADIs 8.053 e 8.071): PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027. Receita, CGIBS e PGFN confirmaram a data em 23/12 como improrrogável; referendo pendente no plenário presencial, sem data",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
       "data": "2027-03-01",
       "titulo": "CNPJ técnico — obrigatoriedade para pessoas físicas contribuintes de IBS/CBS",
-      "detalhe": "Antes 1º/01/2027; nova data conforme a leitura do governo sobre o acordo homologado no STF, relatada pelo Portal da Reforma Tributária. Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
-      "url": "https://www.reformatributaria.com/iva/cnpj-tecnico-adiamento-1-marco-2027/"
+      "detalhe": "Receita manterá os sistemas abertos para regularização até 28/02/2027 e orienta a não deixar para a última hora (comunicado conjunto de 23/12). Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
       "data": "2027-03-15",
@@ -197,6 +215,12 @@
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6"
     },
     {
+      "data": "2027-04-16",
+      "titulo": "Apuração assistida — módulo definitivo de ajuste simplificado",
+      "detalhe": "Disponível para a primeira competência com cobrança, março de 2027; o protótipo de treinamento sai no início de janeiro",
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
       "data": "2027-04-26",
       "titulo": "NF-e: NT 2025.002 v1.60 — 3ª etapa (regras complementares)",
       "detalhe": "Data de perda obrigatória em notas de débito de perda de estoque, validação das alíquotas estadual e municipal do IBS em compras governamentais e rejeição do grupo antigo de pagamento antecipado; homologação em 29/03/2027",
@@ -228,6 +252,96 @@
     }
   ],
   "itens": [
+    {
+      "id": "cgibs-2026-12-23-comunicado-conjunto-adiamento",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T18:56:21-03:00",
+      "titulo": "Comitê Gestor do IBS e Receita Federal emitem comunicado conjunto sobre adiamento da Reforma Tributária",
+      "resumo": "Notas emitidas a partir de 1º/01/2027 devem destacar as alíquotas reais (CBS 10,4% e IBS 0,1%), em caráter de teste e sem recolhimento até 28/02. O Programa de Conformidade será prorrogado até lá, sem punição por erros de quem cumprir os requisitos. O Simples “puro” não muda nada.",
+      "fonte": "Comitê Gestor do IBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
+      "id": "receita-2026-12-23-cronograma-documentos-fiscais",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T18:56:21-03:00",
+      "titulo": "Cronograma dos documentos fiscais eletrônicos",
+      "resumo": "Página atualizada em 23/12 passa de 1º/01 para 1º/03/2027 a NFS-e de locações, condomínios e bens imateriais. Continuam em 1º/01 a NFS-e dos demais serviços, NFGas, NFAg, Duimp e NF-e de importação e de combustíveis. Simples fora do regime regular: 1º/03.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma"
+    },
+    {
+      "id": "fazenda-2026-12-23-pgfn-cumprimento-decisao-stf",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T18:56:21-03:00",
+      "titulo": "PGFN reafirma segurança jurídica e pleno cumprimento da decisão do STF sobre o cronograma da Reforma Tributária do Consumo",
+      "resumo": "Para a PGFN, o destaque de Dino não suspende a homologação de Toffoli, que vale para todos desde 21/12. PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS seguem até 28/02/2027, e a nova data de 1º/03 não reabre prazos de anterioridade.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Procuradoria-Geral da Fazenda Nacional",
+      "tipo": "oficial",
+      "temas": [
+        "Judiciário",
+        "Legislação",
+        "CBS"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-a-imprensa/2026/dezembro/pgfn-reafirma-seguranca-juridica-e-pleno-cumprimento-da-decisao-do-stf-sobre-o-cronograma-da-reforma-tributaria-do-consumo"
+    },
+    {
+      "id": "gazeta-do-povo-2026-12-23-oab-adi-2028",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T18:56:21-03:00",
+      "titulo": "Gazeta do Povo: OAB aciona o STF para levar a nova etapa da reforma a 2028 e, como alternativa, pede noventena",
+      "resumo": "ADI protocolada em 21/12, mesmo dia da homologação do acordo, ainda não tinha relator oficial. A entidade alega que mudar as regras no meio do ano obriga as empresas a fechar 2027 com dois regimes; o pedido subsidiário é a espera de 90 dias.",
+      "fonte": "Gazeta do Povo",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.gazetadopovo.com.br/economia/oab-pede-adiamento-da-reforma-tributaria-para-2028-apos-acordo-homologado-por-toffoli/"
+    },
+    {
+      "id": "gazeta-do-povo-2026-12-23-prd-adi-fiscalizacao-ibs",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T18:56:21-03:00",
+      "titulo": "Gazeta do Povo: PRD contesta no STF a regra que limita quais servidores podem fiscalizar o IBS",
+      "resumo": "ADI de 18/12 questiona a definição legal de autoridade fiscal, que exige servidor de carreira com poder de lançar e de fiscalizar. Segundo o partido, 289 servidores de Mato Grosso ficariam impedidos, e autos poderiam ser anulados.",
+      "fonte": "Gazeta do Povo",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS"
+      ],
+      "url": "https://www.gazetadopovo.com.br/economia/prd-pede-ao-stf-que-estados-e-municipios-tenham-liberdade-para-definir-quem-fiscaliza-o-ibs/"
+    },
+    {
+      "id": "jota-2026-12-23-lucro-presumido-depreciacao",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T18:56:21-03:00",
+      "titulo": "JOTA: artigo critica a falta de crédito de CBS sobre depreciação para empresas do lucro presumido na transição",
+      "resumo": "O texto sustenta que a regra de transição da LC 214/2025 deixa o lucro presumido sem crédito de depreciação e repete uma distorção que o STF já julgou.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/lucro-presumido-credito-de-cbs-na-transicao-tributaria-e-a-omissao-da-lc-214-25"
+    },
     {
       "id": "investnews-2026-12-23-adiamento-perguntas-empresas",
       "data": "2026-12-23",
@@ -7583,95 +7697,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/nfse-libera-novas-funcoes-para-testes-de-adequacao-a-reforma-tributaria/"
-    },
-    {
-      "id": "reformatributaria-2026-11-25-mandado-de-seguranca-cbs",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T01:53:57-03:00",
-      "titulo": "Artigo: Eurico Santi vê pouca utilidade no mandado de segurança individual contra glosa de créditos de CBS",
-      "resumo": "Para o professor da FGV, como o ônus da CBS e do IBS recai sobre o consumidor final, restrições a créditos em operações B2B não geram prejuízo econômico às empresas, e a defesa da não cumulatividade deve migrar para ações coletivas e concentradas.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/quem-e-como-sera-o-mandado-de-seguranca-em-face-da-cbs/"
-    },
-    {
-      "id": "reformatributaria-2026-11-25-split-payment-esse-desconhecido",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T01:53:57-03:00",
-      "titulo": "Artigo: split payment é só uma das cinco formas de quitar IBS e CBS e não elimina o risco de caixa",
-      "resumo": "O advogado Matheus Bueno lembra que o split não é condição única para o crédito do comprador e aponta o descasamento entre créditos e débitos, com ressarcimento demorado e vendas parceladas sem diferimento, como o principal risco para empresas de giro rápido.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/split-payment-esse-desconhecido/"
-    },
-    {
-      "id": "conjur-2026-11-25-contratos-intragrupo-ibs-cbs",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T00:54:06-03:00",
-      "titulo": "Artigo: com IBS e CBS, contratos entre empresas do mesmo grupo terão de refletir a operação real",
-      "resumo": "Advogadas defendem que contratos intragrupo, como rateio de despesas e licenças de tecnologia, sejam revistos para descrever a operação efetiva, porque a natureza da prestação, e não o nome do contrato, definirá a incidência e o crédito de IBS e CBS a partir de 2027.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-nov-25/reforma-tributaria-e-contratos-intragrupo-aderencia-contratual-a-realidade-operacional/"
-    },
-    {
-      "id": "migalhas-2026-11-25-produtor-rural-nao-contribuinte",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-25T19:00:00-03:00",
-      "titulo": "Artigo: produtor rural que fica fora do IBS e da CBS pode perder preço na negociação com compradores do regime regular",
-      "resumo": "Advogada lembra que o produtor com receita anual abaixo de R$ 3,6 milhões (corrigida pelo IPCA) não é contribuinte, mas pode optar pelo regime regular; como o comprador valoriza o crédito, a escolha deve considerar a margem final, não só o tributo evitado.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469268/reforma-tributaria-no-campo-nao-ser-contribuinte-pode-custar-mais"
-    },
-    {
-      "id": "setcesp-2026-11-25-camara-aprova-pacote-fiscal-transporte",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-25T17:54:11-03:00",
-      "titulo": "Câmara aprova pacote fiscal e mantém conquistas do transporte",
-      "resumo": "Para o SETCESP, a LC do ajuste fiscal preservou a desoneração da folha (CPRB) do transporte rodoviário de cargas e de passageiros e a compensação de créditos de PIS/Cofins com débitos da CBS; o Reidi passa a ter teto de benefícios.",
-      "fonte": "SETCESP",
-      "orgao": "SETCESP",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://setcesp.org.br/noticias/camara-aprova-pacote-fiscal-e-mantem-conquistas-do-transporte/"
-    },
-    {
-      "id": "contabeis-2026-11-25-nfe-recusa-parcial-sp",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-25T16:53:58-03:00",
-      "titulo": "Sefaz-SP fixa rito para recusa parcial de mercadoria com NF-e de débito a partir de 2027",
-      "resumo": "Em respostas às consultas 33.730 e 34.248/2026, a Sefaz-SP definiu que, na recusa parcial, o destinatário contribuinte do ICMS emite NF-e de Nota de Débito (finalidade 6) só dos itens recusados; a regra, do Ajuste SINIEF 49/2025, é obrigatória em 1º/1/2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81133/nf-e-na-recusa-parcial-tera-novo-procedimento-em-sp/"
     }
   ]
 }
