@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T12:54:42-03:00",
+  "atualizado_em": "2026-12-23T13:54:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -229,6 +229,36 @@
   ],
   "itens": [
     {
+      "id": "jota-2026-12-23-acordo-cbs-inseguranca-juridica-uniao",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T13:54:35-03:00",
+      "titulo": "JOTA: coluna vê o acordo da CBS como melhor que o caos, mas atribui à União a insegurança jurídica do adiamento",
+      "resumo": "Para o texto de opinião, manter a cobrança em janeiro seria pior, mas a homologação de Toffoli é decisão individual e precária. A segurança da transição, defende a coluna, só viria com emenda constitucional.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Legislação"
+      ],
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/o-acordo-da-cbs-evitou-o-caos-mas-a-inseguranca-juridica-tem-dono-a-uniao"
+    },
+    {
+      "id": "migalhas-2026-12-23-adiamento-incerteza-socio-serur",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T13:54:35-03:00",
+      "titulo": "Migalhas: sócio do Serur diz que o adiamento expõe falta de consenso no STF e recomenda manter o cronograma original",
+      "resumo": "Ricardo Alegransi avalia que o destaque de Dino aumentou a incerteza e que o Judiciário não deveria atuar como legislador positivo. A orientação às empresas é seguir o planejamento já traçado, contando com a transição assistida e sem multas sinalizada pela Receita.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471166/adiamento-da-reforma-tributaria-gera-incerteza-avalia-socio-do-serur"
+    },
+    {
       "id": "portal-rt-2026-12-23-simples-iss-limite-3",
       "data": "2026-12-23",
       "adicionado_em": "2026-12-23T12:54:42-03:00",
@@ -360,6 +390,21 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "importemelhor-2026-12-22-adiamento-cbs-ibs-importadores",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T13:54:35-03:00",
+      "titulo": "Importe Melhor: importador segue pagando PIS/Cofins-Importação até fevereiro e deve rever contratos que passem de março",
+      "resumo": "O portal recomenda revisar cláusulas de preço em contratos que avancem além de março de 2027, confirmar como os créditos de PIS/Cofins-Importação serão aproveitados na CBS e mapear NCMs sujeitas ao Imposto Seletivo. Antecipar estoque exige atenção ao limite do Radar.",
+      "fonte": "Importe Melhor",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://importemelhor.com.br/adiamento-cbs-ibs-2027/"
     },
     {
       "id": "cgsn-2026-12-22-resolucao-199",
@@ -7625,49 +7670,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/opiniao/filmes-publicitarios-sao-elegiveis-a-aliquota-reduzida-de-ibs-cbs/"
-    },
-    {
-      "id": "contabeis-2026-11-24-mei-simples-mudancas-2027",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-25T21:54:21-03:00",
-      "titulo": "MEI passa a R$ 110 mil em 2027 e nanoempreendedor fica dispensado de IBS e CBS: o que muda para os pequenos",
-      "resumo": "Guia reúne as mudanças de 2027: limite do MEI sobe de R$ 81 mil para R$ 110 mil (R$ 140 mil em 2028), nanoempreendedor com receita até R$ 55 mil fica fora de IBS e CBS e o Simples deixa o regime de caixa; quem não optou até 30/10 segue com IBS/CBS no DAS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81109/mei-e-simples-veja-as-mudancas-previstas-para-2027/"
-    },
-    {
-      "id": "ndmais-2026-11-24-camara-cft-audiencia-aliquota-cbs",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-25T08:54:50-03:00",
-      "titulo": "Na Câmara, TCU defende os 11,3% da CBS e CNI, CNA e CNC apontam distorções no cálculo",
-      "resumo": "Em audiência na Comissão de Finanças e Tributação, a CNI disse que usar a média de 2024 e 2025 levaria a CBS a cerca de 10%; a CNA estimou 0,38 ponto a mais pela inclusão de produtores rurais acima de R$ 3,6 milhões; a CNC alertou para serviços no Lucro Presumido.",
-      "fonte": "ND+",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://ndmais.com.br/politica/reforma-tributaria-camara-debate-aliquota-da-cbs/"
-    },
-    {
-      "id": "reformatributaria-2026-11-24-lc-239-lucro-presumido",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T21:55:02-03:00",
-      "titulo": "LC 239 sobe em 20% a presunção do Lucro Presumido acima de R$ 5 milhões e corta 20% de benefícios fiscais",
-      "resumo": "Sancionada em 24/11, a lei eleva a presunção de serviços de 32% para 38,4% até 2027, limita créditos financeiros a 80% e deixa o Executivo travar compensações, exceto o uso de créditos de PIS/Cofins contra a CBS.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/camara-aprova-projeto-de-lula-que-aumenta-custo-do-lucro-presumido-texto-vai-a-sancao/"
     }
   ]
 }
