@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T01:54:56-03:00",
+  "atualizado_em": "2026-12-23T02:54:57-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -236,6 +236,22 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "fbha-2026-12-22-hoteis-bares-restaurantes-marco",
+      "data": "2026-12-22",
+      "titulo": "Reforma tributária: decisão em vigor adia para março a cobrança dos novos tributos",
+      "resumo": "Federação de hotéis, bares e restaurantes informa que, com a redução de 40%, a CBS do setor será de 6,24% em 2027, a partir de março. Bebidas alcoólicas e revenda ficam fora do redutor, e empresas clientes não tomam crédito sobre esses serviços.",
+      "fonte": "FBHA",
+      "orgao": "Federação Brasileira de Hospedagem e Alimentação",
+      "tipo": "entidade",
+      "temas": [
+        "Setores",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://fbha.portaldocomercio.org.br/juridico/reforma-tributaria-decisao-em-vigor-adia-para-marco-a-cobranca-dos-novos-tributos/",
+      "adicionado_em": "2026-12-23T02:54:57-03:00"
     },
     {
       "id": "cgibs-2026-12-22-instala-comissao-etica",
@@ -906,6 +922,21 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.reformatributaria.com/opiniao/emenda-132-constituicao-data-marcada-adiamento/"
+    },
+    {
+      "id": "cartacapital-2026-12-21-compras-restaurantes-credito",
+      "data": "2026-12-21",
+      "titulo": "CartaCapital: crédito de CBS pode fazer o fornecedor mais caro sair mais barato para restaurantes",
+      "resumo": "Em exemplo da foodtech Foozi, insumo de R$ 1.000 com R$ 120 de crédito custa R$ 880 líquidos, menos que um de R$ 950 com R$ 30 de crédito. Restaurantes no Simples tradicional não aproveitam créditos nas compras.",
+      "fonte": "CartaCapital",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "Simples Nacional"
+      ],
+      "url": "https://cartacapital.com.br/do-micro-ao-macro/restaurantes-compras-reforma-tributaria-cbs-2027",
+      "adicionado_em": "2026-12-23T02:54:57-03:00"
     },
     {
       "id": "setcemg-2026-12-21-caminhoes-fora-imposto-seletivo",
@@ -7628,35 +7659,6 @@
         "Créditos"
       ],
       "url": "https://www.camara.leg.br/noticias/1322146-camara-aprova-texto-base-do-projeto-de-ajuste-fiscal-acompanhe"
-    },
-    {
-      "id": "cnnbrasil-2026-11-23-camara-aprova-texto-base-ajuste-fiscal",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T22:53:41-03:00",
-      "titulo": "Câmara aprova o texto-base do ajuste fiscal sem mexer na versão do Senado; corte de benefícios fiscais chega a 20%",
-      "resumo": "Por 353 votos a 128, a Câmara aprovou o PLP do ajuste fiscal, que amplia o corte de benefícios tributários para 20% e limita créditos presumidos a 80% do valor original. Governo estima ganho de R$ 45,1 bi a R$ 50,1 bi em 2027; destaques ainda serão votados.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-ajuste-fiscal/"
-    },
-    {
-      "id": "reformatributaria-2026-11-23-cgibs-comite-harmonizacao",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T19:54:29-03:00",
-      "titulo": "Comitê Gestor indica seus quatro nomes e completa o Comitê de Harmonização do IBS e da CBS",
-      "resumo": "A Portaria CGIBS nº 13/2026 designa dois representantes dos estados e dois dos municípios no colegiado previsto na LC 214/2025, que já tinha os quatro titulares da Receita desde outubro. O órgão uniformiza interpretações e obrigações acessórias comuns ao IBS e à CBS, com resoluções vinculantes.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/comite-gestor-do-ibs-indica-membros-que-farao-harmonizacao-tributaria-com-a-cbs/"
     }
   ]
 }
