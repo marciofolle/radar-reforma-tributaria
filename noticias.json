@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T13:54:35-03:00",
+  "atualizado_em": "2026-12-23T14:54:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -1830,6 +1830,22 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
+    },
+    {
+      "id": "sindag-2026-12-21-stf-decide-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-23T14:54:26-03:00",
+      "titulo": "STF decide adiamento da reforma tributária",
+      "resumo": "Sindicato da aviação agrícola orienta operadores a usar os dois meses extras para testar notas, rever contratos e conferir o enquadramento. Lembra que a pulverização aérea terá redução de 60% nas alíquotas-padrão de CBS e IBS, prevista na LC 214/2025.",
+      "fonte": "Sindag",
+      "orgao": "Sindicato Nacional das Empresas de Aviação Agrícola",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://sindag.org.br/stf-decide-adiamento-da-reforma-tributaria/"
     },
     {
       "id": "exame-2026-12-20-desconto-pix-split-payment",
@@ -7656,20 +7672,6 @@
         "Alíquotas"
       ],
       "url": "https://www.migalhas.com.br/quentes/469195/misabel-critica-indefinicoes-na-reforma-tributaria--inseguranca"
-    },
-    {
-      "id": "reformatributaria-2026-11-24-filmes-publicitarios-aliquota-reduzida",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-26T01:53:57-03:00",
-      "titulo": "Artigo: filmes publicitários nacionais podem ter redução de 60% no IBS e na CBS, defende tributarista",
-      "resumo": "Paulo Andrade (Madrona) sustenta que obras publicitárias se enquadram como produção audiovisual do Anexo X da LC 214/2025 e, cumpridos os requisitos de obra brasileira da MP 2.228-1, teriam alíquota reduzida em 60%, tese ainda não pacificada.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/filmes-publicitarios-sao-elegiveis-a-aliquota-reduzida-de-ibs-cbs/"
     }
   ]
 }
