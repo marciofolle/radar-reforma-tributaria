@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T00:55:02-03:00",
+  "atualizado_em": "2026-12-23T01:54:56-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -236,6 +236,35 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "cgibs-2026-12-22-instala-comissao-etica",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T01:54:56-03:00",
+      "titulo": "Comitê Gestor do IBS publica portaria e instala Comissão de Ética formada por Conselheiros e Servidores",
+      "resumo": "Instalada em 22/12 por videoconferência, a comissão elegeu Carlos Frederico Pinto e Netto (Contagem-MG) presidente e Miguel Abrão Dib Neto (Rondônia) vice. Tem até dez dias úteis para o plano de trabalho, 45 dias para propor o regulamento e 90 para o Código de Ética.",
+      "fonte": "Comitê Gestor do IBS",
+      "orgao": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "IBS"
+      ],
+      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-publica-portaria-e-instala-comissao-de-etica-formada-por-conselheiros"
+    },
+    {
+      "id": "conjur-2026-12-22-tcu-reequilibrio-contratos-cbs",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T01:54:56-03:00",
+      "titulo": "ConJur: pelo TCU, reequilíbrio de contrato público com a CBS segue a carga efetiva, e troca voluntária de regime não dá direito a revisão",
+      "resumo": "Artigo detalha o Acórdão 3.290/2026, sobre serviços terceirizados: com o redutor de 39,7%, a CBS nas vendas ao governo fica perto de 6,33%. O pedido deve ser decidido em 90 dias, prorrogáveis uma vez; concessões, PPPs e BDI de obras ficaram fora.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://conjur.com.br/2026-dez-22/orientacoes-do-tcu-diante-da-substituicao-do-pis-cofins-pela-cbs/"
     },
     {
       "id": "cruzeiro-do-sul-2026-12-22-precos-lucro-presumido",
@@ -7628,34 +7657,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/iva/comite-gestor-do-ibs-indica-membros-que-farao-harmonizacao-tributaria-com-a-cbs/"
-    },
-    {
-      "id": "contabeis-2026-11-23-credito-cbs-devolucao-2027",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T19:54:29-03:00",
-      "titulo": "Mercadoria vendida em 2026 e devolvida em 2027 gera crédito de CBS no valor do PIS/Cofins pago",
-      "resumo": "Pelo art. 379 da LC 214/2025, repetido no art. 603 do Decreto 12.955/2026, a devolução a partir de 1º/1/2027 de venda feita até 31/12/2026 dá crédito de CBS igual ao PIS/Cofins da operação original, usável só contra a própria CBS, sem ressarcimento.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81066/devolucao-em-2027-garante-credito-de-cbs-sobre-venda-de-2026/"
-    },
-    {
-      "id": "dgabc-2026-11-23-galipolo-bc-reforma-aliquota",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T13:55:02-03:00",
-      "titulo": "Galípolo diz que o BC só vai medir o efeito da reforma nos preços depois que a alíquota da CBS for definida",
-      "resumo": "O presidente do Banco Central afirmou que a reforma tributária só entrará nas projeções do BC quando a alíquota da CBS estiver aprovada de forma definitiva, porque o impacto depende de quanto do tributo será repassado aos preços e em que momento do ciclo.",
-      "fonte": "Diário do Grande ABC",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.dgabc.com.br/Noticia/4370245/galipolo-reforma-tributaria-so-entrara-na-avaliacao-do-bc-quando-houver-aliquota"
     }
   ]
 }
