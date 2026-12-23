@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-22T21:54:56-03:00",
+  "atualizado_em": "2026-12-22T22:55:19-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -222,6 +222,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "diariodotransporte-2026-12-22-cinco-atos-reflexos-transportes",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T22:55:19-03:00",
+      "titulo": "Diário do Transporte: como os cinco atos da Receita e do Comitê Gestor afetam importação de ônibus, garagens, seguros de frota e táxis",
+      "resumo": "Taxas de fiscalização, como as de metrologia, entram na base de CBS e IBS de chassis e peças importados. Cada obra de garagem ou terminal vira centro de custo próprio, e a alíquota zero para taxistas exige autorização, válida por 270 dias.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/22/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-detalham-regras-sobre-importacoes-obras-seguros-e-veiculos-com-reflexos-nos-transportes-e-na-industria/"
+    },
+    {
+      "id": "portas-2026-12-22-adiamento-mercado-imobiliario",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T22:55:19-03:00",
+      "titulo": "Portas: aluguel de fevereiro pago em março por contribuinte já entra na CBS; notas do setor imobiliário não foram adiadas",
+      "resumo": "Pela regra geral, vale a data do pagamento do aluguel. Notas de locação e condomínio seguem exigindo IBS e CBS a partir de 1º/01. Com as referências de 2027, a carga somada fica em 5,30% nas vendas e 3,18% nas locações.",
+      "fonte": "Portas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://portas.com.br/noticias/reforma-tributaria-adiamento-mercado-imobiliario/"
+    },
     {
       "id": "ndmais-2026-12-22-chapeco-iss-sem-ibs-cbs",
       "data": "2026-12-22",
@@ -1437,6 +1467,20 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
+    },
+    {
+      "id": "contabeis-2026-12-20-simples-recursos-culturais",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-22T22:55:19-03:00",
+      "titulo": "Contábeis: verba de projeto cultural não conta como receita bruta no Simples, define a Receita",
+      "resumo": "A Solução de Consulta Cosit 231/2026 exclui do faturamento os recursos de Termos de Execução Cultural e os patrocínios da Lei Rouanet vinculados ao projeto. Bilheteria, serviços prestados e remuneração do proponente continuam tributados.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Setores"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/"
     },
     {
       "id": "conjur-2026-12-20-onde-ajuizar-ibs-cbs",
@@ -7611,51 +7655,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/opiniao/deputados-rejeitar-proposta-governo-trava-caixa-empresas/"
-    },
-    {
-      "id": "camara-2026-11-23-comissao-debate-aliquota-base-cbs",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T09:58:00-03:00",
-      "titulo": "Comissão debate alíquota-base da Contribuição sobre Bens e Serviços",
-      "resumo": "A Comissão de Finanças e Tributação da Câmara faz audiência pública na terça (24/11), às 14h, sobre a alíquota de 11,3% da CBS. O pedido do deputado Hildo Rocha (MDB-MA) quer checar estudos técnicos, projeções de arrecadação e neutralidade, além de efeitos setoriais e nos preços.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1320994-comissao-debate-aliquota-base-da-contribuicao-sobre-bens-e-servicos"
-    },
-    {
-      "id": "agenciabrasil-2026-11-23-portaria-rfb-763-piloto-cbs",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T09:58:00-03:00",
-      "titulo": "Portaria RFB 763 abre o piloto da CBS a qualquer empresa com CNPJ, sem indicação de entidades",
-      "resumo": "Publicada nesta segunda (23), a Portaria RFB nº 763/2026 dispensa indicação ou pedido prévio para o piloto da CBS; basta cumprir requisitos operacionais e de segurança e outorgar procuração digital. A Receita pode limitar acesso por volume, e a gestão passa à Cotec em janeiro de 2027.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-amplia-participacao-em-piloto-da-cbs-para-todas-empresas"
-    },
-    {
-      "id": "camara-2026-11-23-camara-deve-votar-ajuste-fiscal",
-      "data": "2026-11-23",
-      "adicionado_em": "2026-11-23T08:54:17-03:00",
-      "titulo": "Câmara deve votar ajuste fiscal; proposta do governo pretende economizar R$ 70 bilhões",
-      "resumo": "A Câmara inicia nesta segunda (23) a discussão do PLP 299/26, já aprovado pelo Senado, que corta incentivos tributários e limita a compensação de créditos contra o Fisco; o relator Mauro Benevides Filho não fará mudanças e o texto segue à sanção se aprovado.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1321186-camara-deve-votar-ajuste-fiscal-proposta-do-governo-pretende-economizar-r-70-bilhoes"
     }
   ]
 }
