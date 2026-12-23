@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T11:55:19-03:00",
+  "atualizado_em": "2026-12-23T12:54:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -228,6 +228,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "portal-rt-2026-12-23-simples-iss-limite-3",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T12:54:42-03:00",
+      "titulo": "Portal da Reforma Tributária: fatia máxima do ISS no Anexo V do Simples cai de 5% para 3% até 2032, e tabelas de novembro são revogadas",
+      "resumo": "O teto fica em 5% em 2027 e 2028 e recua meio ponto por ano a partir de 2029; em 2033 o ISS sai da partilha e o IBS assume a parcela. A Resolução CGSN 199 também troca a tabela do comércio de 2029 e o Anexo V da Resolução 196.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/simples-nacional-limite-iss-resolucao-199/"
+    },
+    {
+      "id": "migalhas-2026-12-23-adiamento-pode-prejudicar",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T12:54:42-03:00",
+      "titulo": "Migalhas: para advogado do Martinelli, adiamento pode prejudicar quem já formou preços para janeiro, e manter PIS/Cofins abre nova frente de disputa",
+      "resumo": "Luiz Eduardo Costa Lucas avalia que o efeito varia com o regime e o setor de cada empresa. Cobrar PIS e Cofins em janeiro e fevereiro com base em acordo judicial pode ser questionado por legalidade e anterioridade; ele recomenda rever sistemas, contratos, preços e projeções.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471147/adiamento-da-reforma-tributaria-pode-prejudicar-empresas-diz-advogado"
+    },
     {
       "id": "contabeis-2026-12-23-cgsn-199-ajuste-apuracao",
       "data": "2026-12-23",
@@ -7639,33 +7668,6 @@
         "Créditos"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-congresso-nacional/camara-aprova-projeto-de-lula-que-aumenta-custo-do-lucro-presumido-texto-vai-a-sancao/"
-    },
-    {
-      "id": "reformatributaria-2026-11-24-split-payment-pix-santander",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T21:55:02-03:00",
-      "titulo": "Santander vê no prazo do Pix o maior desafio do split payment: consulta e retenção terão de caber em 10 segundos",
-      "resumo": "Executivo do banco diz que a instituição só consultará a plataforma pública, separará IBS e CBS e repassará o líquido; a primeira etapa abrange boleto, Pix, TED e TEF, sem cartões.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment"
-      ],
-      "url": "https://www.reformatributaria.com/tecnologia/desafio-do-split-payment-sera-processar-pix-no-prazo-correto-diz-diretor-de-pagamentos-do-santander/"
-    },
-    {
-      "id": "contabeis-2026-11-24-reforma-pode-pressionar-inflacao-2027",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T19:54:11-03:00",
-      "titulo": "Troca do PIS/Cofins pela CBS pode pressionar a inflação no início de 2027, com efeito desigual entre setores",
-      "resumo": "Estimativas citadas vão de 0,15 a mais de 1 ponto percentual a mais no IPCA, conforme o repasse; serviços do lucro presumido, que hoje pagam 3,65% de PIS/Cofins, são os mais expostos à CBS de 11,3%, enquanto alimentos e aluguéis podem ficar mais baratos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81117/reforma-tributaria-pode-pressionar-inflacao-em-2027/"
     }
   ]
 }
