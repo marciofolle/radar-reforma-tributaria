@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T09:54:00-03:00",
+  "atualizado_em": "2026-12-23T10:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -222,6 +222,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "portal-rt-2026-12-23-adiamento-preparacao-empresas",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T10:55:00-03:00",
+      "titulo": "Portal da Reforma Tributária: 96 pontos da reforma ainda esperam regulamentação, e adiar a cobrança não adiou as obrigações acessórias",
+      "resumo": "Levantamento do Demarest conta 96 matérias sem regulamentação e 21 reguladas só em parte. ROIT, Demarest e Deloitte recomendam manter o cronograma interno de janeiro: a emissão de documentos fiscais não foi prorrogada automaticamente, e o crédito depende de o fornecedor quitar os tributos.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/iva/adiamento-reforma-tributaria-preparacao-empresas/"
+    },
+    {
+      "id": "migalhas-2026-12-23-zangerolami-pis-cofins-exigiria-ec",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T10:55:00-03:00",
+      "titulo": "Migalhas: tributarista defende que o plenário do STF rejeite o acordo e vê risco de novas suspensões da Constituição",
+      "resumo": "Para Eduardo Zangerolami, do Barcellos Tucunduva, cobrar PIS e Cofins em janeiro e fevereiro de 2027 exigiria emenda ao art. 126 do ADCT. Ele apoia mais prazo às empresas, mas teme que o precedente permita suspender normas constitucionais por períodos maiores.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471148/manter-pis-e-cofins-em-2027-exigiria-ec-avalia-tributarista"
+    },
     {
       "id": "conjur-2026-12-23-caminhos-descaminhos-reforma-custos",
       "data": "2026-12-23",
@@ -1028,6 +1057,21 @@
       "url": "https://www.reformatributaria.com/opiniao/emenda-132-constituicao-data-marcada-adiamento/"
     },
     {
+      "id": "exame-2026-12-21-quem-paga-mais-quem-paga-menos",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-23T10:55:00-03:00",
+      "titulo": "Exame: serviços e construção tendem a pagar mais com a reforma; cesta básica, indústria e famílias de baixa renda, menos",
+      "resumo": "A carga total deve ficar estável, mas muda de mãos. Serviços sem redução pagam a alíquota cheia e não geram crédito sobre salários; um estudo citado prevê até 20% a mais no custo da construção. Escolas, com desconto de 60%, teriam CBS de 4,2%.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://exame.com/economia/reforma-tributaria-afinal-quem-vai-pagar-mais-e-quem-vai-pagar-menos-imposto/"
+    },
+    {
       "id": "portal-reforma-2026-12-21-credito-presumido-produtor-rural",
       "data": "2026-12-21",
       "adicionado_em": "2026-12-23T05:55:05-03:00",
@@ -1675,6 +1719,35 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
+    },
+    {
+      "id": "exame-2026-12-20-desconto-pix-split-payment",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-23T10:55:00-03:00",
+      "titulo": "Exame: split payment pode reduzir o desconto no Pix, mas não deve acabar com ele",
+      "resumo": "Com CBS e IBS separados no pagamento, o lojista perde o caixa que usava até o vencimento do tributo, o que pesa mais em supermercados, atacado, postos e farmácias. A primeira fase, opcional e só entre empresas, começa no segundo semestre de 2027, sem cartões.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "Setores"
+      ],
+      "url": "https://exame.com/invest/minhas-financas/desconto-no-pix-vai-acabar-entenda-o-efeito-do-split-payment-da-reforma-tributaria/"
+    },
+    {
+      "id": "exame-2026-12-20-pix-pessoas-fisicas-split-payment",
+      "data": "2026-12-20",
+      "adicionado_em": "2026-12-23T10:55:00-03:00",
+      "titulo": "Exame: Pix entre pessoas físicas não será tributado com o split payment",
+      "resumo": "A Receita nega novo imposto sobre o Pix: o mecanismo só muda a forma de recolher CBS e IBS já embutidos no preço. Transferências entre familiares ou divisão de contas não são vendas; quem exerce atividade econômica habitual, porém, pode virar contribuinte.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://exame.com/invest/minhas-financas/pix-entre-pessoas-fisicas-vai-ser-taxado-com-o-split-payment-veja-quando-ha-imposto/"
     },
     {
       "id": "contabeis-2026-12-20-simples-recursos-culturais",
@@ -7587,79 +7660,6 @@
         "Legislação"
       ],
       "url": "https://exame.com/economia/simples-nacional-veja-o-que-muda-com-as-novas-regras-da-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-11-24-descontos-cbs-nota",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T16:05:00-03:00",
-      "titulo": "Só o desconto incondicional registrado na nota reduz a base da CBS; abatimento condicionado continua tributado",
-      "resumo": "Com base no art. 12 da LC 214/2025 e no art. 13 do Decreto 12.955/2026, o abatimento só sai da base da CBS se constar no documento fiscal e não depender de evento posterior; exemplo: R$ 3 mil com desconto de R$ 300 tributa R$ 2,7 mil.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81099/descontos-na-cbs-o-que-informar-na-nota-fiscal/"
-    },
-    {
-      "id": "contabeis-2026-11-24-cbs-bens-capital",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T16:05:00-03:00",
-      "titulo": "Crédito de CBS sobre máquinas e equipamentos não segue o ritmo da depreciação contábil",
-      "resumo": "Pelo art. 108 da LC 214/2025 e o art. 195 do Decreto 12.955/2026, o crédito da CBS na compra de bens de capital não é fracionado pela vida útil: uma máquina de R$ 120 mil depreciada em dez anos não gera crédito em 120 parcelas, se cumpridos os requisitos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81091/cbs-credito-de-bens-de-capital-difere-da-depreciacao/"
-    },
-    {
-      "id": "contabeis-2026-11-24-simples-cancelar-regime-hibrido-ate-20-12",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T14:59:00-03:00",
-      "titulo": "Optante do Simples que aderiu ao regime híbrido tem até 20/12 para desistir e voltar a pagar IBS e CBS no DAS",
-      "resumo": "Pela Resolução CGSN 194/2026, a desistência é feita no Portal do Simples, vale de janeiro a junho de 2027 e não tira a empresa do regime; quem não cancelar fica no híbrido. Nova troca só em março de 2027, com efeito a partir de julho.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81104/empresas-do-simples-podem-cancelar-regime-hibrido-ate-dezembro/"
-    },
-    {
-      "id": "contabeis-2026-11-24-cgsn-196-defis-caixa",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T10:54:03-03:00",
-      "titulo": "Resolução CGSN 196 detalha transição do Simples: valores a receber em 2026 vão para dezembro e Defis sai até 31/03/2027",
-      "resumo": "Segundo o Contábeis, a Resolução CGSN 196/2026 manda incluir na base de dezembro de 2026 os valores ainda a receber em 31/12, sem nova tributação ao serem recebidos em 2027; documentos fiscais terão de indicar o regime da empresa, e a Defis 2026 vai até 31/03/2027 pelo PGDAS-D 2018.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81103/simples-nacional-cgsn-atualiza-regras-para-adaptacao-a-reforma"
-    },
-    {
-      "id": "camara-2026-11-24-comissao-mei-limite-faturamento",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T09:55:24-03:00",
-      "titulo": "Adiada votação de parecer sobre ampliação do limite de faturamento para o MEI",
-      "resumo": "A comissão especial do PLP 108/21, já aprovado pelo Senado, adiou para quarta-feira (25/11), às 14h30, a votação do parecer do relator Jorge Goetten. O texto eleva o teto do MEI de R$ 81 mil para R$ 130 mil anuais e permite até dois empregados.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1321031-adiada-votacao-de-parecer-sobre-ampliacao-do-limite-de-faturamento-para-o-mei"
     }
   ]
 }
