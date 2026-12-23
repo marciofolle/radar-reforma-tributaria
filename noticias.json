@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T07:54:00-03:00",
+  "atualizado_em": "2026-12-23T08:54:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -222,6 +222,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "diariodotransporte-2026-12-23-antt-grupo-reforma",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T08:54:00-03:00",
+      "titulo": "Diário do Transporte: ANTT nomeia o grupo que vai medir o efeito da reforma em cargas, ônibus, rodovias e ferrovias",
+      "resumo": "A Portaria DG 305, publicada no DOU de 23/12, define os integrantes do grupo de trabalho criado em outubro, com prazo inicial de 180 dias, prorrogável. Os estudos vão embasar critérios de revisão de contratos de concessão, com possível reflexo em tarifas e pedágios.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/23/antt-define-equipes-para-avaliar-impactos-da-reforma-tributaria-nos-onibus-interestaduais-rodovias-e-ferrovias-e-analisar-reequilibrio-de-contratos/"
+    },
     {
       "id": "infomoney-2026-12-23-caixa-empresas-2027",
       "data": "2026-12-23",
@@ -7646,22 +7661,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
-    },
-    {
-      "id": "camara-2026-11-24-ajuste-fiscal-aprovado-sem-alteracoes-sancao",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T00:54:03-03:00",
-      "titulo": "Câmara aprova ajuste fiscal sem alterações; projeto segue para sanção presidencial",
-      "resumo": "A Câmara concluiu a votação do PLP 299/26 sem mudar o texto do Senado. O governo poderá limitar por decreto a compensação de créditos, mas créditos de PIS/Cofins poderão ser usados para pagar a CBS; o corte de benefícios fiscais sobe para 20%.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1322152-camara-aprova-ajuste-fiscal-sem-alteracoes-projeto-segue-para-sancao-presidencial"
     }
   ]
 }
