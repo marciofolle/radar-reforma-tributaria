@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T19:55:13-03:00",
+  "atualizado_em": "2026-12-23T20:54:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -252,6 +252,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "ntc-2026-12-23-orientacoes-adiamento-transportadoras",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T20:54:27-03:00",
+      "titulo": "NTC&Logística destaca orientações da Receita Federal e do Comitê Gestor do IBS sobre o adiamento da Reforma Tributária",
+      "resumo": "A entidade orienta transportadoras a usar janeiro e fevereiro para parametrizar sistemas, testar CBS de 10,4% e IBS de 0,1% nos documentos fiscais e refazer simulações de frete, caixa e créditos. O cronograma de emissão segue valendo, sem recolhimento até 28/02.",
+      "fonte": "NTC&Logística",
+      "orgao": "Associação Nacional do Transporte de Cargas e Logística",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://www.portalntc.org.br/ntclogistica-destaca-orientacoes-da-receita-federal-e-do-comite-gestor-do-ibs-sobre-o-adiamento-da-reforma-tributaria/"
+    },
+    {
+      "id": "portalrt-2026-12-23-beta-cbs-reabre-modulo-ajuste",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T20:54:27-03:00",
+      "titulo": "Portal da Reforma Tributária: Beta da CBS volta em 4 de janeiro, e módulo definitivo de ajuste da apuração abre em 16 de abril",
+      "resumo": "O ambiente com notas reais, que já processou mais de 40 bilhões de documentos, fecha de novo em meados de fevereiro. Um protótipo do módulo de ajuste sai no início de janeiro para treino; o definitivo servirá à apuração de março. O Piloto pausa na virada do ano.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/tecnologia/ambiente-de-testes-cbs-beta-reabre-4-janeiro-2027/"
+    },
     {
       "id": "reformatributaria-2026-12-23-cronograma-documentos-fiscais-mantido",
       "data": "2026-12-23",
@@ -7666,36 +7696,6 @@
         "IBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81140/carros-para-pcd-e-autistas-ficam-fora-de-corte-fiscal"
-    },
-    {
-      "id": "metropoles-2026-11-25-frentes-comissao-fiscalizar-reforma",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T12:05:00-03:00",
-      "titulo": "Frentes do Empreendedorismo e do Comércio vão pedir a Hugo Motta comissão para fiscalizar a implantação da reforma",
-      "resumo": "Reunidas em 24/11, FPE e FCS querem uma comissão temporária na Câmara, nos moldes do Reino Unido, para acompanhar a transição; a alíquota da CBS é a principal preocupação, e as frentes levam o tema a Durigan nesta quinta (26/11).",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://metropoles.com/colunas/igor-gadelha/deputados-pedirao-a-motta-comissao-para-fiscalizar-reforma-tributaria"
-    },
-    {
-      "id": "fenacon-2026-11-25-parlamentares-fazenda-impasses-reforma",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T04:55:19-03:00",
-      "titulo": "Parlamentares vão à Fazenda na quinta-feira destravar impasses da reforma tributária",
-      "resumo": "Frentes do empreendedorismo e de comércio e serviços se reúnem com Dario Durigan nesta quinta (26/11) levando 16 pontos pendentes, como a base de cálculo da CBS; há proposta de adiar a vigência por 90 a 120 dias e tributaristas defendem CBS de no máximo 10%.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/parlamentares-vao-a-fazenda-na-quinta-feira-destravar-impasses-da-reforma-tributaria/"
     }
   ]
 }
