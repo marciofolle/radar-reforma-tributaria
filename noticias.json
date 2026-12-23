@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T15:55:28-03:00",
+  "atualizado_em": "2026-12-23T16:54:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -228,6 +228,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "investnews-2026-12-23-adiamento-perguntas-empresas",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T16:54:35-03:00",
+      "titulo": "InvestNews: acordo no STF não explica como preencher notas em janeiro e fevereiro; primeira apuração será a de março",
+      "resumo": "Tributaristas sugerem emitir os documentos como em 2026 até sair orientação oficial. No Simples, tudo segue no DAS nos dois primeiros meses, e o híbrido também passa a valer em março, quando abre nova janela de adesão para o segundo semestre.",
+      "fonte": "InvestNews",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Simples Nacional"
+      ],
+      "url": "https://investnews.com.br/negocios/ibs-e-cbs-adiamento"
+    },
     {
       "id": "infomoney-2026-12-23-anuncios-digitais-mais-caros",
       "data": "2026-12-23",
@@ -7657,21 +7672,6 @@
         "Setores"
       ],
       "url": "https://www.reformatributaria.com/impostoseletivo/clp-mudancas-imposto-seletivo-saude-publica/"
-    },
-    {
-      "id": "fenacon-2026-11-25-novas-regras-simples-nacional-transicao",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-25T01:54:53-03:00",
-      "titulo": "Publicadas as novas regras para o Simples Nacional e a transição da Reforma Tributária",
-      "resumo": "A Fenacon detalha a Resolução CGSN 196/2026: a receita passa a ser reconhecida na emissão do documento fiscal em 2027, valores de 2026 ainda não recebidos entram na apuração de dezembro, a Defis 2026 vai até 31/03/2027 e vendas a órgãos públicos devem ser segregadas.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/publicadas-as-novas-regras-para-o-simples-nacional-e-a-transicao-da-reforma-tributaria/"
     }
   ]
 }
