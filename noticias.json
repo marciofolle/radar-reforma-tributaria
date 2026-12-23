@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T10:55:00-03:00",
+  "atualizado_em": "2026-12-23T11:55:19-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -191,6 +191,12 @@
       "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
     },
     {
+      "data": "2027-04-05",
+      "titulo": "Simples Nacional — autenticação do usuário pelo gov.br passa a ser exigida (Res. CGSN 199/2026)",
+      "detalhe": "Novo art. 144-J da Resolução CGSN 140/2018: a autenticação na plataforma gov.br prevista no art. 2º, VI, só será exigida a partir desta data",
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6"
+    },
+    {
       "data": "2027-04-26",
       "titulo": "NF-e: NT 2025.002 v1.60 — 3ª etapa (regras complementares)",
       "detalhe": "Data de perda obrigatória em notas de débito de perda de estoque, validação das alíquotas estadual e municipal do IBS em compras governamentais e rejeição do grupo antigo de pagamento antecipado; homologação em 29/03/2027",
@@ -222,6 +228,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-23-cgsn-199-ajuste-apuracao",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T11:55:19-03:00",
+      "titulo": "Contábeis: empresa do Simples terá de ajustar a apuração assistida de IBS e CBS quando a nota faltar ou trouxer dado errado",
+      "resumo": "A obrigação está no novo art. 144-I da Resolução CGSN 140 e vale a partir de 1º/01/2027. Recolhimento usado para abater IBS e CBS deve ser informado no PGDAS-D do período da operação, e a dívida confessada é o valor antes do abatimento.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81985/simples-nacional-resolucao-cgsn-no-199-define-quando-ajustar-a-apuracao-de-ibs-e-cbs/"
+    },
     {
       "id": "portal-rt-2026-12-23-adiamento-preparacao-empresas",
       "data": "2026-12-23",
@@ -310,6 +331,22 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "cgsn-2026-12-22-resolucao-199",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-23T11:55:19-03:00",
+      "titulo": "Resolução CGSN nº 199, de 18 de dezembro de 2026 — altera as Resoluções CGSN nº 140/2018 e nº 196/2026, sobre o Simples Nacional",
+      "resumo": "Quem sair do Simei em 2027 e seguir no Simples, ou tiver opção pendente efetivada com efeito retroativo, usa a primeira faixa dos anexos e fator r de 0,28 até informar receitas e folha. Substitui a tabela do Anexo I a partir de 2029 e o Anexo V.",
+      "fonte": "DOU",
+      "orgao": "Comitê Gestor do Simples Nacional",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "Legislação",
+        "Alíquotas"
+      ],
+      "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6"
     },
     {
       "id": "fazenda-2026-12-22-perdao-dividas-mei",
@@ -7629,37 +7666,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/81117/reforma-tributaria-pode-pressionar-inflacao-em-2027/"
-    },
-    {
-      "id": "senado-2026-11-24-lei-ajuste-fiscal-publicada",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T18:53:49-03:00",
-      "titulo": "Lei do ajuste fiscal é publicada e já está valendo",
-      "resumo": "Sancionada sem vetos e publicada em edição extra do DOU, a LC 239/2026 (PLP 299) permite usar créditos de PIS/Cofins remanescentes para pagar a CBS, restringe a compensação de créditos, sobretudo judiciais, e corta benefícios fiscais em 10 pontos percentuais.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/24/lei-do-ajuste-fiscal-e-publicada-e-ja-esta-valendo"
-    },
-    {
-      "id": "exame-2026-11-24-simples-cgsn-196",
-      "data": "2026-11-24",
-      "adicionado_em": "2026-11-24T16:05:00-03:00",
-      "titulo": "Resolução CGSN 196 obriga empresas do Simples a separar receitas de contratos públicos e limita crédito do comprador ao valor devido",
-      "resumo": "A norma adapta o Simples à CBS e ao IBS: receitas de contratos com órgãos públicos devem ser identificadas, o crédito do comprador fica limitado ao que o fornecedor do Simples efetivamente deve e a Defis de 2026 vai até 31/03/2027.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://exame.com/economia/simples-nacional-veja-o-que-muda-com-as-novas-regras-da-reforma-tributaria/"
     }
   ]
 }
