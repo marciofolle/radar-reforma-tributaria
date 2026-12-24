@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T00:57:24-03:00",
+  "atualizado_em": "2026-12-24T01:55:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -240,6 +240,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "jota-2026-12-23-mais-prazo-mais-pontas-soltas",
+      "data": "2026-12-23",
+      "titulo": "JOTA: coluna da ABDF conta ao menos sete dúvidas novas no dia seguinte ao adiamento da reforma para março",
+      "resumo": "Tributaristas do centro feminino da ABDF dizem que o prazo extra abriu questões em pouco mais de 24 horas: a mais frequente é como emitir o documento fiscal das operações sem CBS. Retenção na fonte também preocupa, e quem cumpriu o calendário original ficaria com o ônus.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.jota.info/opiniao-e-analise/colunas/coluna-da-abdf/dialogos-da-reforma-tributaria-mais-prazo-mais-pontas-soltas",
+      "adicionado_em": "2026-12-24T01:55:05-03:00"
+    },
     {
       "id": "nfse-2026-12-23-emissor-web-novos-fatos-geradores",
       "data": "2026-12-23",
@@ -791,6 +806,21 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "fenacon-2026-12-22-simples-nacional-2027-motta",
+      "data": "2026-12-22",
+      "titulo": "Discussão sobre mudanças no Simples Nacional ficará para 2027, afirma presidente da Câmara",
+      "resumo": "Hugo Motta disse que as propostas de atualização do Simples, como o PLP 108/2021 relatado por Jorge Goetten, voltam à pauta em 2027, com base no trabalho da comissão especial e sob a condição de não gerar impacto fiscal.",
+      "fonte": "Fenacon",
+      "orgao": "Fenacon",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://fenacon.org.br/noticias/discussao-sobre-mudancas-no-simples-nacional-ficara-para-2027-afirma-presidente-da-camara/",
+      "adicionado_em": "2026-12-24T01:55:05-03:00"
     },
     {
       "id": "mobilidadesampa-2026-12-22-pedagios-cbs-sp",
@@ -7659,37 +7689,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.contabeis.com.br/artigos/81200/cbs-em-2027-como-varejistas-podem-preparar-a-gestao"
-    },
-    {
-      "id": "setcesp-2026-11-26-cnt-vai-ao-stf-por-mais-prazo",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-27T02:54:46-03:00",
-      "titulo": "CNT vai ao STF por mais prazo na Reforma Tributária",
-      "resumo": "A CNT, com CNA e CNC, protocolou em 25/11 ação no STF com pedido de liminar para suspender a cobrança efetiva da CBS e das alíquotas do IBS a partir de janeiro de 2027 e prorrogar por 12 meses o regime de testes, mantendo PIS e Cofins.",
-      "fonte": "SETCESP",
-      "orgao": "SETCESP / CNT",
-      "tipo": "entidade",
-      "temas": [
-        "Judiciário",
-        "Transporte",
-        "CBS"
-      ],
-      "url": "http://setcesp.org.br/entidade/cnt-vai-ao-stf-por-mais-prazo-na-reforma-tributaria/"
-    },
-    {
-      "id": "cnn-2026-11-26-deputados-fazenda-cbs-abaixo-11",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-27T01:54:17-03:00",
-      "titulo": "Na Fazenda, deputados pedem CBS abaixo de 11% e cálculo só com a arrecadação de 2024",
-      "resumo": "Frentes do Empreendedorismo e do Comércio levaram à equipe da Fazenda a proposta de excluir 2023 da base do cálculo do TCU, rever ganhos de formalização e dar em 2027 um ano de adaptação sem multas por erro de boa-fé; sugestões irão a Eduardo Braga na próxima semana.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/deputados-defendem-aliquota-da-cbs-abaixo-de-11-em-reuniao-na-fazenda/"
     }
   ]
 }
