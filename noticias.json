@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T13:55:10-03:00",
+  "atualizado_em": "2026-12-24T14:54:40-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,20 @@
   ],
   "itens": [
     {
+      "id": "diariodotransporte-2026-12-24-adiamento-marco-empresas-transportes",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T14:54:40-03:00",
+      "titulo": "Diário do Transporte: BP-e semiurbano e NFS-e do transporte municipal com IBS e CBS ficam para 1º de março",
+      "resumo": "Guia para empresas de transporte sobre o Ato Conjunto 27: BP-e semiurbano e metropolitano, NFS-e de transporte municipal e de locação de veículos começam em 1º/03/2027. BP-e não urbano e CT-e OS já estão no cronograma desde agosto de 2026.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/24/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-detalham-adiamento-para-marco-de-2027-veja-o-que-muda-para-empresas-de-transportes/"
+    },
+    {
       "id": "svrs-2026-12-24-nt-2026-012-preco-gondola",
       "data": "2026-12-24",
       "adicionado_em": "2026-12-24T13:55:10-03:00",
@@ -539,6 +553,21 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "jota-2026-12-23-goias-ibs-cbs-base-icms-acieg",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T14:54:40-03:00",
+      "titulo": "JOTA: em Goiás, liminar negada à Acieg mantém IBS e CBS no cálculo do ICMS",
+      "resumo": "Um juiz indeferiu, em decisão liminar, o pedido da Acieg para retirar os dois novos tributos da base do ICMS durante a transição da reforma. O tema segue dividido nos tribunais, com decisões em sentido contrário em São Paulo.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias"
     },
     {
       "id": "diario-do-transporte-2026-12-23-metro-sp-reidi-linha-2-verde",
@@ -7736,34 +7765,6 @@
         "CBS"
       ],
       "url": "https://www.migalhas.com.br/quentes/469575/juiz-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
-    },
-    {
-      "id": "contabeis-2026-12-01-cgibs-comissao-de-etica",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T12:05:00-03:00",
-      "titulo": "CGIBS cria Comissão de Ética e dá 45 dias para regulamento e 90 dias para o código de conduta",
-      "resumo": "A Resolução CGIBS nº 21, de 30/11, institui a Comissão de Ética do Comitê Gestor do IBS. Instalada em até dez dias úteis, ela terá 45 dias para propor seu regulamento e 90 dias para o Código de Ética; o primeiro mandato vai até 31/03/2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81345/cgibs-cria-comissao-de-etica-e-define-prazos-para-novas-normas/"
-    },
-    {
-      "id": "portal-reforma-2026-12-01-quality-tax-cbs-surpresa",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T12:05:00-03:00",
-      "titulo": "Tributarista diz que CBS de 11,3% pegou empresas que planejavam com cerca de 9%",
-      "resumo": "No podcast Tax Capital, Fernando Moura (Quality Tax) afirma que orientava clientes a projetar CBS perto de 9% e que os 11,3% do TCU obrigam a refazer preços; lembra que, sem decisão do Senado até 15/12, vale o cálculo do tribunal.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/tax-capital/cbs-de-113-foi-uma-surpresa-desagradavel-diz-socio-da-quality-tax/"
     }
   ]
 }
