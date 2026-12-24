@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T17:54:33-03:00",
+  "atualizado_em": "2026-12-24T18:55:44-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,19 @@
     }
   ],
   "itens": [
+    {
+      "id": "jornal-contabil-2026-12-24-cashback-primeiro-pagamento",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T18:55:44-03:00",
+      "titulo": "Jornal Contábil: cashback só alcança compras a partir de março, e a data do primeiro pagamento ficou em aberto",
+      "resumo": "Antes do adiamento, a Receita previa pagar até 25 de abril a devolução do primeiro trimestre; o comunicado de 23/12 não diz se o prazo continua. Com o salário mínimo de 2027, a renda máxima é de R$ 871,50 por pessoa, e o desconto nas contas de serviços vai até R$ 37 por documento.",
+      "fonte": "Jornal Contábil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS"
+      ],
+      "url": "https://jornalcontabil.com.br/noticia/cashback-da-reforma-tributaria-quem-recebe-2027/"
+    },
     {
       "id": "portalrt-2026-12-24-canal-manifestacao-tecnica-cfc",
       "data": "2026-12-24",
@@ -687,6 +700,21 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "blog-aftm-2026-12-23-zona-franca-manaus",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T18:55:44-03:00",
+      "titulo": "Blog do AFTM: na Zona Franca de Manaus, crédito presumido de CBS para a indústria incentivada será de 6% ou 2%",
+      "resumo": "Guia reúne os benefícios da LC 214/2025: importação com IBS e CBS suspensos, alíquota zero na entrada de bem industrializado nacional e crédito presumido de 50% do IBS na revenda de importados. Sem comprovar o ingresso da mercadoria, o remetente recolhe o tributo com acréscimos.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "IBS"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-9-dias-a-zona-franca-de-manaus-na-reforma/"
     },
     {
       "id": "bra1-2026-12-23-regime-tributario-adiamento",
@@ -1604,6 +1632,21 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
+    },
+    {
+      "id": "conjur-2026-12-22-cnpj-tecnico-pmes",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T18:55:44-03:00",
+      "titulo": "ConJur: CNPJ técnico de autônomos pode mexer em custos e margens das pequenas e médias que os contratam",
+      "resumo": "Para o tributarista Bruno Medeiros Durão, o menor preço de um prestador pode não ser o menor custo, porque créditos e regime do contratante entram na conta. Ele cita restaurantes, clínicas e agências e lembra que o cadastro não afasta vínculo de emprego. O artigo ainda menciona janeiro; a exigência passou a março.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://conjur.com.br/2026-dez-22/cnpj-tecnico-pode-alterar-custos-e-competitividade-das-pequenas-e-medias-empresas-em-2027/"
     },
     {
       "id": "febrafite-2026-12-22-isonomia-fiscos",
@@ -7719,51 +7762,6 @@
         "IBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027"
-    },
-    {
-      "id": "contabeis-2026-12-02-papel-contador-pnct-2027",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T11:53:47-03:00",
-      "titulo": "Contador indicado pela empresa ganha papel formal no programa de conformidade de 2027, sem assumir a responsabilidade tributária",
-      "resumo": "Pelo Ato Conjunto nº 9/2026, o profissional com registro no CRC indicado pelo contribuinte, com anuência, responde pela assistência técnica à conformidade, sem ampliar suas responsabilidades legais; o CFC poderá emitir manifestações técnicas sobre dúvidas de interpretação do IBS e da CBS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81389/receita-federal-e-cgibs-estabelecem-papel-do-contador-na-reforma-tributaria-em-2027"
-    },
-    {
-      "id": "contabeis-2026-12-02-plataformas-saneamento-telecom-cobram-regras",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T10:53:49-03:00",
-      "titulo": "Plataformas, saneamento e telecom dizem que faltam leiautes e regras de cashback a um mês da CBS",
-      "resumo": "Amobitec afirma que não há documento fiscal definido para plataformas digitais e pede seis meses no formato atual; a Abcon diz que só 10 de mais de mil prestadoras de água e esgoto acessaram o sistema de cashback; a Conexis propõe transição até junho de 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Setores",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81386/reforma-tributaria-empresas-cobram-regras-para-documentos-fiscais-e-cashback"
-    },
-    {
-      "id": "receita-federal-2026-12-02-programa-conformidade-boa-fe-2027",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T08:54:40-03:00",
-      "titulo": "Programa de conformidade reconhece boa-fé do contribuinte na transição da reforma tributária",
-      "resumo": "Ato conjunto Receita/CGIBS regula o PNCT de 2027: quem adotar interpretação tecnicamente fundamentada diante de dúvida relevante sem orientação oficial não será penalizado nas obrigações acessórias. Adesão automática, avisos de cruzamento de dados não abrem fiscalização e regras valem até 31/12/2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
     }
   ]
 }
