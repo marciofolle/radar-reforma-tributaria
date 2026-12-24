@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T01:55:05-03:00",
+  "atualizado_em": "2026-12-24T02:54:52-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -806,6 +806,21 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "guairanews-2026-12-23-produtor-rural-adiamento-obrigacoes",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T02:54:52-03:00",
+      "titulo": "Guaíra News: advogado lembra que o adiamento não dispensa o produtor rural de se preparar para CBS e IBS",
+      "resumo": "Pessoa física com receita bruta anual a partir de R$ 3,6 milhões entra, em regra, como contribuinte. Quem fatura menos também pode sentir efeito no preço, porque vende a cooperativas, cerealistas e indústrias. Operações do primeiro bimestre não terão cobrança retroativa.",
+      "fonte": "Guaíra News",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.guairanews.com/2026/12/23/reforma-tributaria-agro-adiamento-obrigacoes-produtor-rural/"
     },
     {
       "id": "fenacon-2026-12-22-simples-nacional-2027-motta",
@@ -7674,21 +7689,6 @@
         "Legislação"
       ],
       "url": "https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1"
-    },
-    {
-      "id": "contabeis-2026-11-26-cbs-2027-varejistas-gestao",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-27T04:54:48-03:00",
-      "titulo": "Artigo: varejo deve recalcular margem por produto e revisar cadastro fiscal antes da CBS de 2027",
-      "resumo": "Maurício Galhardo (F360) recomenda usar a alíquota-teste de 0,9% para achar erros de classificação, rever royalties e repasses em franquias e projetar o caixa com o split payment; lembra que o optante do Simples tem até 20/12 para decidir pelo regime regular.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Split payment",
-        "Simples Nacional"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81200/cbs-em-2027-como-varejistas-podem-preparar-a-gestao"
     }
   ]
 }
