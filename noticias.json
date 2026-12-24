@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T22:54:20-03:00",
+  "atualizado_em": "2026-12-23T23:53:59-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -252,6 +252,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "tribunaonline-2026-12-23-congresso-deveria-validar-adiamento",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T23:53:59-03:00",
+      "titulo": "Tribuna Online: colunista defende que o adiamento da CBS e do IBS passe pelo Congresso, por alterar data prevista na Constituição",
+      "resumo": "Para o economista Eduardo Loureiro, do fisco de Aracruz (ES), há razões práticas para o adiamento, mas falta base constitucional. Ele cita dado da Receita: 43% dos contribuintes fora do Simples ainda não destacavam a CBS em todos os documentos fiscais.",
+      "fonte": "Tribuna Online",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://tribunaonline.com.br/coluna/opiniaoeconomica/reforma-tributaria-acordo-adiamento/"
+    },
     {
       "id": "reformatributaria-2026-12-23-perguntas-respostas-adiamento-creditos",
       "data": "2026-12-23",
@@ -7682,20 +7697,6 @@
         "Transporte"
       ],
       "url": "https://www.contabeis.com.br/noticias/81184/entidades-pedem-adiamento-da-cobranca-da-reforma-tributaria-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-11-26-estudos-contestam-cbs-tcu",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T09:55:32-03:00",
-      "titulo": "Três estudos levados às frentes parlamentares apontam CBS entre 9,1% e 9,84%, abaixo dos 11,3% do TCU",
-      "resumo": "Apresentados em 24/11 à Frente do Empreendedorismo e à de Comércio e Serviços, os cálculos de Loria Advogados/Fábio Goto (9,1%), FGV EESP (cenário central de 9,7%) e Eduardo Fleury (9,84%) embasam a pressão sobre o Senado, que fixa a alíquota até 15/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81180/aliquota-da-cbs-estudos-contestam-11-3-do-tcu-para-2027/"
     }
   ]
 }
