@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T20:54:27-03:00",
+  "atualizado_em": "2026-12-23T21:54:39-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -252,6 +252,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "timesbrasil-2026-12-23-receita-detalha-regras-adiamento",
+      "data": "2026-12-23",
+      "titulo": "Times Brasil: quem já está pronto para o novo sistema em janeiro também terá de esperar março para recolher CBS e IBS",
+      "resumo": "Reportagem resume o comunicado conjunto da Receita e do Comitê Gestor: notas levam CBS de 10,4% e IBS de 0,1% desde 1º de janeiro, sem cobrança até 28 de fevereiro, e erros não geram punição a quem cumprir o Programa de Conformidade. São esperados ajustes em documentos técnicos nos próximos dias.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-receita-detalha-regras-para-empresas-apos-adiamento-da-cobranca-de-novos-impostos/",
+      "adicionado_em": "2026-12-23T21:54:39-03:00"
+    },
+    {
+      "id": "fenacon-2026-12-23-guia-unica-credito-tributario",
+      "data": "2026-12-23",
+      "titulo": "Da guia única ao crédito tributário: a encruzilhada dos pequenos negócios na reforma tributária",
+      "resumo": "Texto do Diário do Comércio reproduzido pela Fenacon: 76% das empresas ativas estão no Simples e cerca de 1 milhão optou pelo modelo híbrido. Transportadoras de carga, indústrias e prestadores de serviços a empresas são os mais expostos à perda de clientes por gerarem crédito menor.",
+      "fonte": "Fenacon",
+      "orgao": "Fenacon",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "Créditos",
+        "Transporte"
+      ],
+      "url": "https://fenacon.org.br/reforma-tributaria/da-guia-unica-ao-credito-tributario-a-encruzilhada-dos-pequenos-negocios-na-reforma-tributaria/",
+      "adicionado_em": "2026-12-23T21:54:39-03:00"
+    },
     {
       "id": "ntc-2026-12-23-orientacoes-adiamento-transportadoras",
       "data": "2026-12-23",
@@ -7666,36 +7697,6 @@
         "Setores"
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/cnc-alerta-para-impactos-da-aliquota-de-113-da-cbs-no-setor-de-servicos/"
-    },
-    {
-      "id": "fenacon-2026-11-26-susep-orientacoes-reforma-tributaria",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T04:55:19-03:00",
-      "titulo": "Susep apresenta orientações ao mercado sobre impactos da Reforma Tributária",
-      "resumo": "Relatório final do grupo de trabalho da Susep orienta seguradoras a registrar IBS e CBS como passivo tributário, fora de receitas e despesas, e prevê que atrasos ou erros ligados às novas exigências nas competências de janeiro a março de 2027 não gerem multas nem sanções.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "Setores",
-        "Obrigações acessórias"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/susep-apresenta-orientacoes-ao-mercado-sobre-impactos-da-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-11-25-lc-239-preserva-beneficio-veiculos-pcd-tea",
-      "data": "2026-11-25",
-      "adicionado_em": "2026-11-26T18:53:57-03:00",
-      "titulo": "LC 239 deixa compra de veículos por pessoas com deficiência e com TEA fora do corte de 20% nos benefícios federais",
-      "resumo": "A lei do ajuste fiscal, que ampliou de 10% para 20% a redução linear de benefícios federais, excetua os incentivos à compra de carros por PcD e autistas. A alíquota zero de IBS e CBS prevista na LC 214 é regra distinta; a isenção de IPI segue até 31/12/2026.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81140/carros-para-pcd-e-autistas-ficam-fora-de-corte-fiscal"
     }
   ]
 }
