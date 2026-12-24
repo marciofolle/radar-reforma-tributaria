@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T11:57:43-03:00",
+  "atualizado_em": "2026-12-24T12:54:48-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -75,6 +75,12 @@
       "titulo": "NF3e, NFCom, NFAg e NFGas: código 9000101 de ajuste de valor negativo em produção",
       "detalhe": "Informe Técnico 2027.001 v1.00; homologação até 28/12/2026",
       "url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?sistema=NF3E&tipoArquivo=16&nomeArquivo=IT%20DFe%202027.001%20v.1.00%20-%20cClass%20de%20Ajuste%20Tecnico.pdf"
+    },
+    {
+      "data": "2027-01-01",
+      "titulo": "DF-e: tabelas da CBS de 2027 em produção — alíquota de 10,4% e redutor de 39,7% nas compras governamentais",
+      "detalhe": "Informes Técnicos 2026.002 v2.00 e 2026.005 v1.00, de 24/12; os combustíveis do regime específico não têm a redução de 0,1 ponto",
+      "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.002%20v.2.00%20-%20Tabela%20de%20Aliquotas%20da%20CBS.pdf"
     },
     {
       "data": "2027-01-04",
@@ -276,6 +282,69 @@
     }
   ],
   "itens": [
+    {
+      "id": "svrs-2026-12-24-it-2026-002-v2-00-aliquotas-cbs",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T12:54:48-03:00",
+      "titulo": "Informe Técnico 2026.002 v2.00 — Tabela de Alíquotas da CBS",
+      "resumo": "Fixa em 10,4% a alíquota da CBS a informar nos documentos fiscais em 2027: os 10,5% da Resolução 61/2026 do Senado menos 0,1 ponto do art. 347 da LC 214. Combustíveis do regime específico ficam fora da redução. Produção em 01/01/2027.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Documentos fiscais"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.002%20v.2.00%20-%20Tabela%20de%20Aliquotas%20da%20CBS.pdf"
+    },
+    {
+      "id": "svrs-2026-12-24-it-2026-005-v1-00-redutor-compras-governamentais",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T12:54:48-03:00",
+      "titulo": "Informe Técnico 2026.005 v1.00 — Tabela de Redutor de Compras Governamentais para CBS",
+      "resumo": "Publica a tabela com o redutor de 39,7% que os documentos fiscais de vendas ao poder público devem aplicar à CBS em 2027, ressalvadas as exceções do art. 472 da LC 214/2025. Produção em 01/01/2027.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Documentos fiscais"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202026.005%20v.1.00%20-%20Tabela%20de%20Redutor%20de%20Compras%20Governamentais%20para%20CBS.pdf"
+    },
+    {
+      "id": "receita-federal-2026-12-24-pnct-2027-manifestacoes-tecnicas",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T12:54:48-03:00",
+      "titulo": "Receita Federal abre canal para receber manifestações técnicas de conformidade no âmbito do PNCT 2027",
+      "resumo": "Entidades de categorias econômicas que indicam representantes aos órgãos de julgamento do IBS e da CBS, além do CFC, já podem enviar dúvidas de interpretação por processo digital, com formulário próprio. As respostas poderão embasar normas e orientações.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027"
+    },
+    {
+      "id": "portal-reforma-2026-12-24-cclasstrib-182-codigos",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T12:54:48-03:00",
+      "titulo": "Portal da Reforma Tributária: tabela cClassTrib sobe de 173 para 182 códigos e muda o que cada nota aceita",
+      "resumo": "Além dos nove códigos novos, 20 foram ajustados. O 200015 passa a servir só a motoristas profissionais, e insumos agropecuários com diferimento trocam o 515001 pelo 510002 na Duimp. Sistemas devem carregar a versão 1.80 até 4 de janeiro.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/tabela-cclasstrib-ibs-cbs-9-codigos/"
+    },
     {
       "id": "jota-2026-12-24-oab-reforma-2028",
       "data": "2026-12-24",
@@ -7675,65 +7744,6 @@
         "Setores"
       ],
       "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/"
-    },
-    {
-      "id": "contabeis-2026-12-01-camara-ouve-receita-cbs-seletivo",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T09:58:00-03:00",
-      "titulo": "Câmara ouve o secretário da Receita na quarta (2/12) sobre a CBS de 11,3% e o Imposto Seletivo",
-      "resumo": "A Comissão de Finanças e Tributação recebe Robinson Barreirinhas às 10h de 2/12, a pedido de Luiz Carlos Hauly, para tratar da alíquota de 11,3468% calculada pelo TCU, dos efeitos da MP 1.399/2026 do Seletivo sobre a CBS, créditos e custos de adaptação das pequenas empresas.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Imposto Seletivo",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81337/cbs-e-imposto-seletivo-camara-ouve-receita-nesta-quarta"
-    },
-    {
-      "id": "cgibs-2026-11-30-ato-tecnico-conjunto-13",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-12-02T13:58:00-03:00",
-      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 13, de 30 de novembro de 2026 — aprova documentação técnica dos documentos fiscais eletrônicos",
-      "resumo": "Aprova as NTs 2026.004 v1.02 (valor líquido) e 2026.005 v1.01 (Simples) do CT-e, CT-e OS, BP-e e NFCom, as NTs 2026.005, 006 e 008 da NF-e/NFC-e, a NT 009 v1.02 da NFS-e e a versão 1.4.0 da DeRE; a produção das NTs fica para 14/12/2026.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Transporte",
-        "Obrigações acessórias"
-      ],
-      "url": "https://cgibs.gov.br/upload/arquivos/202612/01174325-ato-tecnico-conjunto-13-2026-dfes-nfse-dere.pdf"
-    },
-    {
-      "id": "contabeis-2026-11-30-split-payment-serpro-testes-20-empresas",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-12-01T06:54:35-03:00",
-      "titulo": "Split payment: Serpro testa com 20 empresas, mas cronograma ainda depende de ato conjunto da Receita e do CGIBS",
-      "resumo": "Segundo o Serpro, 20 empresas participam dos testes de integração do split payment, iniciados em 15/10 em ambiente controlado e sem penalidades. A implantação gradual ainda depende de ato conjunto RFB/CGIBS (art. 35 da LC 214/2025); o Ato Técnico Conjunto 5 só aprovou manuais e APIs.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81281/split-payment-serpro-relata-testes-com-20-empresas/"
-    },
-    {
-      "id": "contabeis-2026-11-30-agenda-tributaria-dezembro-dere",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-12-01T04:55:05-03:00",
-      "titulo": "Agenda tributária de dezembro inclui a DeRE, declaração da reforma, com entrega em 15/12",
-      "resumo": "A agenda da Receita Federal para dezembro de 2026 traz a Declaração de Regimes Específicos (DeRE), ligada à reforma do consumo, com vencimento em 15/12 relativo ao período de apuração de novembro.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
     }
   ]
 }
