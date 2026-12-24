@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T21:54:39-03:00",
+  "atualizado_em": "2026-12-23T22:54:20-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -252,6 +252,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-23-perguntas-respostas-adiamento-creditos",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-23T22:54:20-03:00",
+      "titulo": "Portal da Reforma Tributária: créditos de PIS/Cofins de janeiro e fevereiro poderão ser usados na CBS a partir de março",
+      "resumo": "Perguntas e respostas da Receita e do Comitê Gestor também tratam de importação, com PIS/Cofins exigidos até 28 de fevereiro, e recomendam o recolhimento pelo adquirente (RAD) desde março a quem for tomar crédito das compras. Exportadoras têm até 28/02 para se habilitar à suspensão.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/iva/perguntas-e-respostas-adiamento-reforma-tributaria-receita/"
+    },
     {
       "id": "timesbrasil-2026-12-23-receita-detalha-regras-adiamento",
       "data": "2026-12-23",
@@ -7681,22 +7696,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/81180/aliquota-da-cbs-estudos-contestam-11-3-do-tcu-para-2027/"
-    },
-    {
-      "id": "fenacon-2026-11-26-cnc-alerta-aliquota-cbs-servicos",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T08:56:16-03:00",
-      "titulo": "CNC alerta para impactos da alíquota de 11,3% da CBS no setor de serviços",
-      "resumo": "Na audiência da CFT da Câmara em 24/11, a CNC apontou risco de alta de carga para empresas hoje no PIS/Cofins cumulativo; o deputado Luiz Carlos Hauly vê espaço para 11%. Braga deve apresentar parecer no Senado até 8/12, e a CFT ouvirá Barreirinhas.",
-      "fonte": "Fenacon",
-      "orgao": "CNC",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/cnc-alerta-para-impactos-da-aliquota-de-113-da-cbs-no-setor-de-servicos/"
     }
   ]
 }
