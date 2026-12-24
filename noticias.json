@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T15:56:07-03:00",
+  "atualizado_em": "2026-12-24T16:55:07-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,95 @@
     }
   ],
   "itens": [
+    {
+      "id": "contabeis-2026-12-24-cacb-teto-simples",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T16:55:07-03:00",
+      "titulo": "Contábeis: CACB critica adiamento para 2027 da votação dos novos limites do Simples Nacional",
+      "resumo": "A entidade esperava tetos maiores já em janeiro. O parecer do PLP 108/2021, de 17/12, propõe chegar em 2029 a R$ 560 mil para microempresa e R$ 7 milhões para pequeno porte, com IPCA a partir de 2030; não há data de votação.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81997/simples-nacional-discussao-do-plp-108-21-sobre-os-tetos-fica-para-2027-diz-motta/"
+    },
+    {
+      "id": "portal-rt-2026-12-24-nfag-nfgas-preco-final",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T16:55:07-03:00",
+      "titulo": "Portal da Reforma Tributária: contas de água e de gás mostrarão preço final com IBS e CBS a partir de março",
+      "resumo": "Os campos entram em teste em 08/02/2027 e em produção em 1º/03. A soma dos itens precisa bater com o total, ou a conta será rejeitada; até 28 de fevereiro, IBS e CBS não podem entrar no valor a pagar.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfag-nfgas-conta-agua-gas-preco-final-ibs-cbs/"
+    },
+    {
+      "id": "portal-rt-2026-12-24-nfe-sem-ie-icms",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T16:55:07-03:00",
+      "titulo": "Portal da Reforma Tributária: prestador de serviço sem inscrição estadual poderá informar ICMS na NF-e de importação a partir de 18 de janeiro",
+      "resumo": "A liberação alcança também devoluções com imposto devido ao estado de destino. A NFC-e continua vedada a quem não tem inscrição estadual, restrição que só deve cair em 2033, quando o IBS substituir ICMS e ISS.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-sem-inscricao-estadual-icms-importacao/"
+    },
+    {
+      "id": "portal-rt-2026-12-24-preco-gondola",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T16:55:07-03:00",
+      "titulo": "Portal da Reforma Tributária: varejo terá de informar o preço da etiqueta na nota a partir de 5 de abril, sob pena de rejeição",
+      "resumo": "O valor final de cada item somará CBS, IBS e Imposto Seletivo ao valor bruto, com tolerância de R$ 0,01 frente ao preço anunciado. IPI e ICMS-ST ficam fora da conta. Os testes começam em 25/01/2027.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-preco-de-gondola-ibs-cbs/"
+    },
+    {
+      "id": "portal-rt-2026-12-24-tabela-cbs-104",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T16:55:07-03:00",
+      "titulo": "Portal da Reforma Tributária: tabela dos documentos fiscais passa a trazer CBS de 10,4%; combustíveis ficam sem o desconto de 0,1 ponto",
+      "resumo": "O informe técnico anterior, de maio, só listava os 0,9% de 2026. A nova alíquota deve ser configurada para 1º/01/2027, mas em janeiro e fevereiro o destaque é teste e não pode ser cobrado do cliente.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/tabela-aliquota-cbs-2027-nota-fiscal/"
+    },
+    {
+      "id": "portal-rt-2026-12-24-redutor-compras-gov",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T16:55:07-03:00",
+      "titulo": "Portal da Reforma Tributária: nas vendas ao governo, CBS destacada na nota cairá de 10,4% para 6,27% em 2027",
+      "resumo": "Em venda de R$ 100 mil, o tributo passa de R$ 10.400 para R$ 6.271, calcula o portal. O redutor de 39,7% vale só para 2027 e não alcança combustíveis nem compras tributadas pelo Simples ou MEI; na NF-e, há grupo próprio para o dado.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/tabela-redutor-compras-governamentais-cbs-2027/"
+    },
     {
       "id": "migalhas-2026-12-24-adi-8060-rito-abreviado",
       "data": "2026-12-24",
@@ -7673,96 +7762,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-forma-equipes-para-planejar-contratacao-credenciamento-e-selecao-de-projetos-do-ibs/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-01-noventena-cbs-ibs",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-02T08:54:40-03:00",
-      "titulo": "Integrante técnico do Comitê Gestor defende, em caráter pessoal, noventena para a cobrança da CBS e do IBS",
-      "resumo": "Em almoço da Frente Parlamentar Ambiente de Negócios, o auditor Antônio Alcoforado disse que a anterioridade de 90 dias é garantia individual e deveria valer para a CBS; o pedido também está na ADI das confederações e caberá ao STF decidir.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Judiciário"
-      ],
-      "url": "https://www.reformatributaria.com/iva/membro-do-comite-gestor-defende-noventena-para-cobranca-de-cbs-ibs/"
-    },
-    {
-      "id": "receita-federal-2026-12-01-pfae-prpf-cnpj",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T19:53:50-03:00",
-      "titulo": "RFB disponibiliza funcionalidades para Pessoas Físicas com Atividade Econômica (PFAE) e expansão do atendimento ao Produtor Rural (PRPF)",
-      "resumo": "Receita libera a primeira versão da inscrição no CNPJ de pessoas físicas contribuintes da CBS e do IBS (natureza jurídica 413-8), sem equipará-las a empresa, e estende a todos os estados a inscrição do produtor rural pessoa física; a baixa de PFAE fica para março de 2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/rfb-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
-    },
-    {
-      "id": "receita-2026-12-01-consulta-publica-zfm-ipi-2027",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T18:54:22-03:00",
-      "titulo": "Receita Federal abre consulta pública sobre produtos da Zona Franca de Manaus e alíquotas do IPI a partir de 2027",
-      "resumo": "Receita divulga listas preliminares de produtos com industrialização incentivada na ZFM que continuarão sujeitos ao IPI a partir de 1º/1/2027, quando as demais alíquotas vão a zero (art. 126 do ADCT e art. 454 da LC 214). Contribuições até 9/12, com NCM e fundamentação técnica.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-consulta-publica-sobre-produtos-da-zona-franca-de-manaus-e-aliquotas-do-ipi-a-partir-de-2027"
-    },
-    {
-      "id": "contabeis-2026-12-01-nfe-nao-contribuinte-icms",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T17:53:55-03:00",
-      "titulo": "NF-e passa a ser exigida desde 1º/12 de quem recolhe IBS e CBS mas não tem inscrição estadual",
-      "resumo": "Pelo Ato Conjunto RFB/CGIBS 4/2026, mantido pelo Ato 7/2026, sujeitos passivos de IBS e CBS sem IE habilitada emitem NF-e modelo 55; a NT 2026.007 (emissão sem IE, autorização na SVRS) não entrou no adiamento para 14/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81360/nf-e-para-nao-contribuinte-do-icms-comeca-hoje-1o"
-    },
-    {
-      "id": "conjur-2026-12-01-ibs-cbs-base-icms-judiciario-fazenda-congresso",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T16:53:26-03:00",
-      "titulo": "Artigo: inclusão do IBS e da CBS na base do ICMS opõe decisões judiciais, fiscos estaduais e o PLP 16/2025",
-      "resumo": "Advogado lembra que a LC 227/2026 pôs só o Imposto Seletivo na base do ICMS; SP, MG, PR e PE defendem incluir IBS e CBS, o TJ-SP suspendeu dez decisões citando perda de R$ 10,2 bi em 2027, e o PLP 16/2025 afastaria a inclusão.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-01/ibs-e-cbs-na-base-do-icms-o-judiciario-decide-a-fazenda-reage-e-o-congresso-debate/"
-    },
-    {
-      "id": "contabeis-2026-12-01-nf-e-abi-homologacao-producao-14-12",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T14:53:49-03:00",
-      "titulo": "NF-e ABI de venda de imóveis entra em homologação e vai à produção em 14/12 com tipo de nota para a transição",
-      "resumo": "A NT 2026.001 da NF-e ABI cria o tipo 'Transição' para vendas de imóveis anteriores a 2027 sob os arts. 485 e 486 da LC 214/2025, além de eventos de pagamento de parcela, apropriação de crédito e cancelamento; homologação desde 30/11 e produção em 14/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81351/nf-e-abi-nova-versao-chega-a-producao-em-dezembro/"
     }
   ]
 }
