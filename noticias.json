@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T04:55:27-03:00",
+  "atualizado_em": "2026-12-24T05:54:40-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -1754,6 +1754,21 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.reformatributaria.com/opiniao/emenda-132-constituicao-data-marcada-adiamento/"
+    },
+    {
+      "id": "arede-2026-12-22-fiep-adiamento-avanco-parcial",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T05:54:40-03:00",
+      "titulo": "A Rede: Fiep vê avanço parcial no adiamento da CBS para março e quer 2027 inteiro para testes",
+      "resumo": "Para a federação das indústrias do Paraná, dois meses aliviam, mas não bastam: o layout das notas ainda não estava totalmente pronto. A Fiep, amicus curiae na ADI 8.053, orienta manter os testes de documentos e revisar cronogramas com fornecedores de software.",
+      "fonte": "A Rede",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Setores"
+      ],
+      "url": "https://arede.info/cotidiano/700998/fiep-avalia-adiamento-da-reforma-tributaria-como-avanco-parcial"
     },
     {
       "id": "exame-2026-12-21-quem-paga-mais-quem-paga-menos",
@@ -7682,20 +7697,6 @@
         "IBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81225/cbs-em-2027-cna-cnc-e-cnt-pedem-adiamento-ao-stf/"
-    },
-    {
-      "id": "contabeis-2026-11-27-cgsn-198-mei-teto-110-mil",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T09:55:56-03:00",
-      "titulo": "Resolução CGSN 198 oficializa teto de R$ 110 mil e até dois empregados para o MEI a partir de 2027",
-      "resumo": "Publicada em edição extra do DOU de 25/11, a Resolução CGSN 198 aplica a LC 238/2026: o limite do MEI sobe de R$ 81 mil para R$ 110 mil (R$ 9.166,67 por mês para quem abre a empresa), com até dois empregados; quem excedeu até 20% do teto de 2026 segue no Simei.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81223/mei-cgsn-oficializa-teto-de-r-110-mil-e-novas-regras-para-janeiro-de-2027/"
     }
   ]
 }
