@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T02:54:52-03:00",
+  "atualizado_em": "2026-12-24T03:55:13-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -821,6 +821,19 @@
         "IBS"
       ],
       "url": "https://www.guairanews.com/2026/12/23/reforma-tributaria-agro-adiamento-obrigacoes-produtor-rural/"
+    },
+    {
+      "id": "migalhas-2026-12-23-aelo-loteamentos-transicao",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T03:55:13-03:00",
+      "titulo": "Migalhas: loteadoras veem obstáculos para seguir as regras da Receita em janeiro e pedem transição própria",
+      "resumo": "Caio Portugal, presidente da AELO, diz que a reforma ainda não está totalmente definida. A entidade quer que a passagem ao novo sistema leve em conta as particularidades do setor imobiliário e o longo ciclo de desenvolvimento dos loteamentos.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
     },
     {
       "id": "fenacon-2026-12-22-simples-nacional-2027-motta",
@@ -7673,22 +7686,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/81187/mei-cancelada-reuniao-para-votar-parecer-sobre-novo-teto/"
-    },
-    {
-      "id": "agenciagov-2026-11-26-regras-2027",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-27T07:54:01-03:00",
-      "titulo": "Reforma Tributária: entenda regras que passam a valer a partir de 2027",
-      "resumo": "Guia da Secom lista o que começa em 1º de janeiro: fim de PIS e Cofins, IPI zerado para a maioria dos produtos, cashback integral da CBS em contas de luz, gás, água e celular para famílias do CadÚnico e 1,1 milhão de empresas no Simples Híbrido, com desistência até 20/12.",
-      "fonte": "Agência Gov",
-      "orgao": "Secom/Presidência da República",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1"
     }
   ]
 }
