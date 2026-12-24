@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T05:54:40-03:00",
+  "atualizado_em": "2026-12-24T06:54:46-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -919,6 +919,20 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
+    },
+    {
+      "id": "taxgroup-2026-12-22-sondagem-tabelas-2027",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T06:54:46-03:00",
+      "titulo": "Tax Group: só 14% dos clientes consultados tinham tabela de preços de 2027 pronta antes do adiamento",
+      "resumo": "Sondagem da consultoria com 461 clientes do Lucro Real e do Presumido, no início de dezembro: 51% ainda calculavam o efeito da reforma nos preços, 35% nem haviam começado e 38% temiam não repassar o tributo sem perder competitividade.",
+      "fonte": "Tax Group",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.taxgroup.com.br/solutions/adiamento-da-reforma-tributaria-o-que-muda-em-2027/"
     },
     {
       "id": "fenacon-2026-12-22-simples-nacional-2027-motta",
@@ -7682,21 +7696,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/81227/cbs-poderia-ser-de-7-sem-beneficios-fiscais-estima-ifi/"
-    },
-    {
-      "id": "contabeis-2026-11-27-adi-8053-toffoli",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T10:53:55-03:00",
-      "titulo": "ADI 8.053 das confederações contra o início da CBS e do IBS em 2027 é distribuída a Dias Toffoli",
-      "resumo": "A ação de CNA, CNC e CNT foi distribuída em 26/11 e está conclusa ao relator, sem decisão. O pedido alternativo é tratar 2027 como período de conformidade, sem multas por obrigações acessórias. A OAB aprovou atuar no STF pelo adiamento.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81225/cbs-em-2027-cna-cnc-e-cnt-pedem-adiamento-ao-stf/"
     }
   ]
 }
