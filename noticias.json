@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T18:55:44-03:00",
+  "atualizado_em": "2026-12-24T19:55:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "brasil-do-trecho-2026-12-24-transportadora-destaque-janeiro",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T19:55:35-03:00",
+      "titulo": "Brasil do Trecho: transportadora não recolhe CBS e IBS até fevereiro, mas deve destacar 10,4% e 0,1% nos documentos desde 1º de janeiro",
+      "resumo": "Voltada a empresas de carga, a matéria lembra que o sistema de emissão precisa estar atualizado já na virada do ano. Erros no destaque não geram responsabilização para quem cumprir o programa de conformidade, e as do Simples fora do regime regular estão dispensadas até 28/02.",
+      "fonte": "Brasil do Trecho",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://brasildotrecho.com.br/2026/12/reforma-tributaria-cobranca-fica-para-marco-mas-documentos-fiscais-mudam-em-janeiro/"
+    },
     {
       "id": "jornal-contabil-2026-12-24-cashback-primeiro-pagamento",
       "data": "2026-12-24",
@@ -1632,6 +1647,20 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
+    },
+    {
+      "id": "jornal-contabil-2026-12-22-retencao-pis-cofins-in-2356",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T19:55:35-03:00",
+      "titulo": "Jornal Contábil: nova norma de retenção na fonte trata só de IRRF e CSLL e deixa dúvida sobre PIS e Cofins em janeiro e fevereiro",
+      "resumo": "A IN RFB 2.356/2026, em vigor a partir de 1º/01/2027, foi escrita para o calendário original da CBS: prevê CSLL de 1% e IRRF de 1% ou 1,5%. Com PIS e Cofins mantidos até 28/02, a Receita ainda não havia esclarecido como reter essas contribuições.",
+      "fonte": "Jornal Contábil",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://jornalcontabil.com.br/noticia/empresas-podem-errar-nos-impostos-retidos-se-ignorarem-novas-regras/"
     },
     {
       "id": "conjur-2026-12-22-cnpj-tecnico-pmes",
@@ -7731,37 +7760,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/empresas-de-transporte-temem-travamento-no-1o-trimestre-com-a-transicao-da-reforma-tributaria/"
-    },
-    {
-      "id": "agencia-camara-2026-12-02-diferimento-ibs-cbs-agropecuarios",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T11:53:47-03:00",
-      "titulo": "Comissão debate diferimento de IBS e CBS em operações com produtos agropecuários",
-      "resumo": "A Comissão de Agricultura da Câmara faz audiência nesta quinta (3/12) sobre o PLP 300/26, que permite diferir o IBS e a CBS na venda de produtos agropecuários, pesqueiros e florestais in natura, preservando o crédito do fornecedor, para reduzir a necessidade de capital de giro a partir de 2027.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1324879-comissao-debate-diferimento-de-ibs-e-cbs-em-operacoes-com-produtos-agropecuarios"
-    },
-    {
-      "id": "contabeis-2026-12-02-boa-fe-multas-2027",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T11:53:47-03:00",
-      "titulo": "Ato Conjunto 9 livra de multa em 2027 quem seguir interpretação fundamentada do IBS e da CBS sem norma oficial",
-      "resumo": "O Ato Conjunto RFB/CGIBS nº 9, de 1º/12, regula o programa de conformidade de 2027: adesão automática, dispensa de penalidades por obrigações acessórias a quem agir de boa-fé com interpretação tecnicamente fundamentada e comunicações de monitoramento que não abrem, por si só, fiscalização.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Legislação",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81384/ibs-e-cbs-empresas-de-boa-fe-terao-protecao-contra-multas-em-2027"
     }
   ]
 }
