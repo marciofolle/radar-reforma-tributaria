@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T23:53:59-03:00",
+  "atualizado_em": "2026-12-24T00:57:24-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,18 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-20",
-      "titulo": "Simples Nacional — fim da janela de cancelamento",
-      "detalhe": "Cancelamento irretratável da opção pelo regime regular do IBS/CBS (Res. CGSN 194/2026)",
-      "url": "https://online.crcsp.org.br/portal/noticias/noticia.asp?c=11355"
-    },
-    {
-      "data": "2026-12-20",
-      "titulo": "PGDAS-D — revisão das receitas anteriores à opção (novos optantes do Simples em 2027)",
-      "detalhe": "Conferir RBT12 e folha de dez/2025 a nov/2026 pré-preenchidos; dezembro de 2026 até 20/01/2027. Sem revisão, os valores pré-preenchidos são considerados válidos",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
-    },
     {
       "data": "2026-12-22",
       "titulo": "STF — referendo do adiamento para 1º/03/2027: sessão virtual interrompida, julgamento presencial sem data",
@@ -252,6 +240,140 @@
     }
   ],
   "itens": [
+    {
+      "id": "nfse-2026-12-23-emissor-web-novos-fatos-geradores",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "Implantação do Emissor Nacional Web para os Novos Fatos Geradores da Reforma Tributária do Consumo",
+      "resumo": "Emissor Web da NFS-e Nacional passou a aceitar, em 23/12, os códigos 99.02 (bens imateriais fora da lista do ISS), 99.03 (locação e cessão de imóveis), 99.04 (locação de bens móveis) e 99.05 (condomínios). As NTs 005, 007 e 009 disciplinam essas operações.",
+      "fonte": "NFS-e Nacional",
+      "orgao": "Comitê Gestor da NFS-e (SE/CGNFS-e)",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.gov.br/nfse/pt-br/noticias/implantacao-do-emissor-nacional-web-para-os-novos-fatos-geradores-da-reforma-tributaria-do-consumo"
+    },
+    {
+      "id": "oglobo-2026-12-23-notas-aliquotas-janeiro",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "O Globo: notas fiscais trarão CBS de 10,4% e IBS de 0,1% já em janeiro, sem cobrança até março",
+      "resumo": "Empresas incluídas no cronograma informam as alíquotas reais a partir de 1º/01, em caráter de teste. Erros não serão punidos até 28/02 para quem cumprir os requisitos, e o split payment ainda não estará totalmente disponível nos bancos.",
+      "fonte": "O Globo",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "Split payment"
+      ],
+      "url": "https://oglobo.globo.com/economia/noticia/2026/12/23/em-comunicado-receita-e-comite-gestor-do-ibs-detalham-transicao-para-novos-impostos-da-reforma-tributaria-apos-adiamento.ghtml"
+    },
+    {
+      "id": "folha-2026-12-23-receita-cgibs-confirmam-marco",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "Folha: Simples fora do regime regular não precisa destacar CBS e IBS até 28 de fevereiro",
+      "resumo": "Ao confirmarem a cobrança só em 1º/03, Receita e Comitê Gestor mantiveram o cronograma de notas para as demais empresas. O Imposto Seletivo só será destacado a partir de março, e as escriturações de PIS, Cofins e IPI seguem normais até fevereiro.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Documentos fiscais",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml"
+    },
+    {
+      "id": "oglobo-2026-12-23-heleno-torres-adiamento",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "O Globo: Heleno Torres diz que o plenário do STF ainda pode rejeitar o acordo e que o prazo deveria ser de 90 dias",
+      "resumo": "Para o professor da USP, o acordo contornou decisão anterior da Corte e o caminho adequado seria uma PEC. Ele vê risco de alta de preços no início da reforma e sugere elevar temporariamente a meta de inflação.",
+      "fonte": "O Globo",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS"
+      ],
+      "url": "https://oglobo.globo.com/economia/fabio-graner/noticia/2026/12/23/heleno-torres-ve-inseguranca-juridica-em-adiamento-da-reforma-tributaria-parece-gambiarra.ghtml"
+    },
+    {
+      "id": "valor-2026-12-23-resolucao-199-simples",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "Valor: Resolução CGSN 199 esclarece recolhimento pelo adquirente e ajuste assistido para empresas do Simples",
+      "resumo": "A norma do Comitê Gestor do Simples Nacional traz regras de adaptação das micro e pequenas empresas à reforma, com destaque para o Recolhimento por Adquirente e o Ajuste Assistido.",
+      "fonte": "Valor Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/23/resoluo-traz-regras-de-adaptao-das-empresas-no-simples-reforma-tributria.ghtml"
+    },
+    {
+      "id": "folha-2026-12-23-creditos-ipi-importadores",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "Folha: importador que vender em 2027 produto trazido em 2026 pode perder o crédito de IPI, alertam advogados",
+      "resumo": "Tributaristas do Demarest apontam que a reforma tratou da transição dos créditos de PIS e Cofins, mas as LCs 214 e 227 não regulamentaram os de IPI. Sem débito na revenda, o imposto tende a virar custo; eles citam a via judicial.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Legislação"
+      ],
+      "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/creditos-de-ipi-na-transicao-da-reforma-tributaria-um-problema-sem-solucao.shtml"
+    },
+    {
+      "id": "hnt-2026-12-23-casas-bahia-icms-mt",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "HNT: TJ de Mato Grosso nega liminar às Casas Bahia e mantém IBS e CBS na base do ICMS",
+      "resumo": "O desembargador Márcio Vidal, no plantão, entendeu que faltou prova de dano financeiro concreto e considerou plausível a posição do Estado. A decisão é provisória, e o recurso ainda terá tramitação regular.",
+      "fonte": "HNT (HiperNotícias)",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.hnt.com.br/justica/casas-bahia-perde-liminar-em-mt-sobre-cobranca-de-icms-com-ibs-e-cbs/593691"
+    },
+    {
+      "id": "ocafezinho-2026-12-23-seletivo-refrigerante-zero",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "O Cafezinho: juiz federal afasta o Imposto Seletivo sobre o refrigerante zero açúcar da Guaraná Mineiro",
+      "resumo": "A 6ª Vara Federal Cível de Goiás entendeu que a MP só alcança bebidas adoçadas com açúcar. A decisão vale apenas para a fabricante de Uberlândia (MG); Receita e Ministério Público Federal ainda vão se manifestar.",
+      "fonte": "O Cafezinho",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Judiciário",
+        "Setores"
+      ],
+      "url": "https://www.ocafezinho.com/2026-12-23/juiz-suspende-imposto-do-pecado-sobre-refrigerante-zero-de-fabricante-mineira/"
+    },
+    {
+      "id": "sentidohorario-2026-12-23-plp-365-agua-mineral",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "Sentido Horário: PLP 365/2026 propõe zerar IBS e CBS sobre água mineral, incluindo-a na cesta básica",
+      "resumo": "Apresentado pelo deputado Kim Kataguiri (Missão-SP), o projeto acrescenta a água mineral, com ou sem gás, ao Anexo I da LC 214/2025. Por ser lei complementar, a aprovação exige maioria absoluta.",
+      "fonte": "Sentido Horário",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://sentidohorario.com.br/kataguiri-propoe-zerar-ibs-e-cbs-sobre-agua-mineral-e-inclui-la-na-cesta-basica/"
+    },
     {
       "id": "tribunaonline-2026-12-23-congresso-deveria-validar-adiamento",
       "data": "2026-12-23",
@@ -669,6 +791,36 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
+    },
+    {
+      "id": "mobilidadesampa-2026-12-22-pedagios-cbs-sp",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "Mobilidade Sampa: FETCESP quer que créditos da CBS entrem na conta antes de qualquer alta de pedágio em SP",
+      "resumo": "A ABCR estimou alta de cerca de 5% com CBS de 8,8%, mas não há reajuste definido, e a alíquota de 2027 ficou em 10,5%. A Artesp encerrou em 19/11 a consulta pública sobre o reequilíbrio das concessões.",
+      "fonte": "Mobilidade Sampa",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://mobilidadesampa.com.br/2026/12/aumento-pedagios-reforma-tributaria-sp/"
+    },
+    {
+      "id": "sb24horas-2026-12-22-fetcesp-cargas-2027",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T00:57:24-03:00",
+      "titulo": "SB24Horas: FETCESP vê transportadoras paulistas entrando em 2027 com CBS de 10,5%, folha mais cara e frete defasado",
+      "resumo": "Levantamento da NTC&Logística aponta defasagem média de 10,5% entre frete e custo. Em 12 meses até novembro, os custos subiram 5,38% na carga lotação e 8,41% na fracionada, sem contar impostos e pedágios.",
+      "fonte": "SB24Horas",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://sb24horas.com.br/transporte-de-cargas-paulista-encerra-2026-sob-pressao-de-custos-e-entra-em-2027-com-mudancas-tributarias-e-trabalhistas/"
     },
     {
       "id": "brasildotrecho-2026-12-22-frete-adiamento-marco",
@@ -7538,165 +7690,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.cnnbrasil.com.br/politica/deputados-defendem-aliquota-da-cbs-abaixo-de-11-em-reuniao-na-fazenda/"
-    },
-    {
-      "id": "contabeis-2026-11-26-cbs-12-3-sem-reducao-sonegacao",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T23:54:07-03:00",
-      "titulo": "Sem contar com queda da sonegação, CBS chegaria a cerca de 12,3%, mostram números do Comitê Gestor ao Senado",
-      "resumo": "Apresentação do CGIBS ao Senado em 18/11 indica que a expectativa de recuperar em média R$ 41,7 bilhões por ano em perdas tributárias tirou cerca de 1 ponto da CBS; sem ela, a alíquota iria a 12,3%, ante 11,3% do TCU. O split payment pleno poderia cortar até 3 pontos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Split payment"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81175/cbs-pode-ter-aliquota-de-12-3-sem-reduzir-sonegacao"
-    },
-    {
-      "id": "exame-2026-11-26-trabuco-fazenda-reforma-consumo",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T21:54:16-03:00",
-      "titulo": "Trabuco, escolhido por Lula para a Fazenda em 2027, defende reforma tributária centrada no consumo",
-      "resumo": "Presidente do conselho do Bradesco, Luiz Carlos Trabuco assume a Fazenda em janeiro, mês de estreia da CBS. Em declarações ainda no setor privado, apoiou a tributação focada no consumo e disse que o modelo atual penaliza a indústria.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://exame.com/brasil/ajuste-fiscal-crescimento-e-programas-sociais-o-que-pensa-trabuco-sobre-a-economia/"
-    },
-    {
-      "id": "portaldareforma-2026-11-26-stj-institui-observatorio",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T19:54:28-03:00",
-      "titulo": "STJ formaliza observatório da reforma tributária para monitorar normas e disputas sobre IBS, CBS e IS",
-      "resumo": "A Instrução Normativa STJ/GP 59/2026, assinada por Luis Felipe Salomão em 25/11, cria órgão consultivo da Presidência com dois eixos (efeitos setoriais e contencioso). Ele vai acompanhar a produção normativa, divergências de interpretação entre tribunais e entes e o volume de processos na transição.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/justica/stj-cria-observatorio-para-acompanhar-disputas-judiciais-da-reforma-tributaria/"
-    },
-    {
-      "id": "metropoles-2026-11-26-ifi-cbs-7-sem-excecoes",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T17:55:04-03:00",
-      "titulo": "IFI calcula que exceções da reforma tiram 36,9% da base e somam 4,3 pontos à alíquota da CBS",
-      "resumo": "Segundo nota técnica da Instituição Fiscal Independente, regimes favorecidos retiram cerca de R$ 2,1 trilhões de uma base de R$ 5,7 trilhões; sem eles, a CBS de 11,3% validada pelo TCU cairia para 7%. O Senado tem até 15/12 para deliberar.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.metropoles.com/brasil/reforma-tributaria-aliquota-de-novo-imposto-seria-de-7-diz-ifi"
-    },
-    {
-      "id": "reformatributaria-2026-11-26-artigo-cbs-margem-pequeno-empresario",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T17:55:04-03:00",
-      "titulo": "Artigo: com a CBS de 11,3%, pequeno empresário precisa recalcular margem por produto e canal antes de janeiro",
-      "resumo": "Colunista do Portal argumenta que a alíquota é a parte fácil: comissões de marketplace, frete e taxas de cartão raramente entram no preço revisado. Recomenda refazer a margem dos 20 a 30 principais produtos por canal de venda antes da troca do PIS/Cofins pela CBS.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/cbs-de-113-onde-esta-a-margem-do-pequeno-empresario/"
-    },
-    {
-      "id": "reformatributaria-2026-11-26-braga-votar-cbs-9-dezembro-hiato",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T16:05:00-03:00",
-      "titulo": "Eduardo Braga quer votar a alíquota da CBS até 9/12 e propõe medir o hiato de conformidade a cada trimestre",
-      "resumo": "Relator na CAE, Braga prevê votar até 9 de dezembro a resolução da CBS de 2027 e quer incluir nela a medição trimestral do hiato de conformidade, informada ao Senado; o TCU usou hiato de 15,9% no cálculo dos 11,3%. Prazo vai a 15/12, prorrogável a 22/12.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/"
-    },
-    {
-      "id": "senado-2026-11-26-ifi-estudo-aliquota-cbs-braga",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T14:53:47-03:00",
-      "titulo": "IFI entrega estudo sobre alíquota da CBS para Eduardo Braga",
-      "resumo": "Nota técnica da IFI entregue ao relator parte do cálculo do TCU (11,35%) sem propor alternativa: sem exceções a CBS seria de 7%, com o efeito da Tese do Século cairia para 10,78% e sem o redutor das compras públicas ficaria em 10,84%. Senado tem até 15/12 para fixar a alíquota.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/26/ifi-entrega-estudo-sobre-aliquota-da-cbs-para-eduardo-braga"
-    },
-    {
-      "id": "contabeis-2026-11-26-split-payment-contratos-creditos",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T14:53:47-03:00",
-      "titulo": "Empresas incluem cláusula de split payment em contratos para não perder crédito de IBS e CBS",
-      "resumo": "Contratos com fornecedores passam a prever adesão ao split payment e regras para o recolhimento pelo adquirente (art. 36 da LC 214/2025); escritórios relatam alta de 50% na procura. Estimativa privada aponta impacto de até R$ 180 bilhões por ano no capital de giro.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81196/split-payment-empresas-revisam-contratos-para-garantir-creditos"
-    },
-    {
-      "id": "contabeis-2026-11-26-exportacao-servicos-ibs-cbs",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T13:10:00-03:00",
-      "titulo": "Cliente no exterior não basta: serviço só é exportação no IBS e na CBS se for consumido fora do país",
-      "resumo": "Pelos arts. 79 e 80 da LC 214/2025, alterados pela LC 227/2026, adquirente e destinatário precisam estar no exterior; filial brasileira como destinatária descaracteriza a exportação. Se o consumo for parcial no Brasil, só a parcela consumida fora é desonerada, com manutenção dos créditos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81190/cliente-estrangeiro-nao-garante-exportacao-para-ibs-e-cbs/"
-    },
-    {
-      "id": "gazetadopovo-2026-11-26-confederacoes-stf-anterioridade-cbs-ibs",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T12:05:00-03:00",
-      "titulo": "Confederações pedem ao STF que a cobrança de CBS e IBS só comece 90 dias após a regulamentação e a alíquota",
-      "resumo": "Na petição assinada em 24/11 e ainda sem número nem relator, CNA, CNC e CNT pedem que a noventena conte só após os atos pendentes e a fixação da CBS; com o prazo do Senado em 15/12, as empresas teriam 17 dias de antecedência.",
-      "fonte": "Gazeta do Povo",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "Transporte"
-      ],
-      "url": "https://www.gazetadopovo.com.br/economia/entidades-do-setor-produtivo-pedem-ao-stf-adiamento-da-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-11-26-confederacoes-stf-adiar-cobranca",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-26T09:55:32-03:00",
-      "titulo": "CNA, CNC e CNT vão ao STF para adiar em 12 meses a cobrança efetiva da CBS e do IBS",
-      "resumo": "As três confederações pediram ao Supremo, em 25/11, que 2027 siga como ano de testes, com PIS/Cofins mantidos, alegando regras de crédito indefinidas e desrespeito à antecedência de 90 dias. Estudo da CNC estima R$ 42,7 bilhões mensais de capital de giro retidos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "Transporte"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81184/entidades-pedem-adiamento-da-cobranca-da-reforma-tributaria-em-2027/"
     }
   ]
 }
