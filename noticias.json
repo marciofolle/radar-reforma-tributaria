@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T19:55:35-03:00",
+  "atualizado_em": "2026-12-24T20:55:37-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "timesbrasil-2026-12-24-agro-creditos-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T20:55:37-03:00",
+      "titulo": "Times Brasil: produtor rural pode não aproveitar todos os créditos fiscais em 2027, diz pesquisador do FGV Agro",
+      "resumo": "Felippe Serigati prevê mais dificuldade no primeiro semestre ou ao longo do primeiro ano. Agroindústrias compram de cooperativas, empresas e produtores pessoas físicas, cada um com regime tributário próprio, o que complica a adaptação e limita a redução de custos.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://timesbrasil.com.br/empresas-e-negocios/agro/agro-pode-deixar-de-aproveitar-creditos-tributarios-em-2027-durante-adaptacao-a-reforma/"
+    },
+    {
+      "id": "cnnbrasil-2026-12-24-appy-motivos-adiamento",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T20:55:37-03:00",
+      "titulo": "CNN Brasil: Appy atribui adiamento a eleições, fim da escala 6x1 e sistemas atrasados, e rejeita nova prorrogação",
+      "resumo": "O ex-secretário estima que os dois meses extras resolvam cerca de 80% dos problemas esperados para 1º de janeiro. Sem eles, diz, algumas empresas poderiam ficar dias sem faturar. Ele prevê contingenciamento no orçamento se a perda de receita não for compensada.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eleicoes-e-fim-da-escala-6x1-pesaram-para-adiar-reforma-tributaria-avalia-appy/"
+    },
     {
       "id": "brasil-do-trecho-2026-12-24-transportadora-destaque-janeiro",
       "data": "2026-12-24",
@@ -1649,6 +1677,21 @@
       "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
     },
     {
+      "id": "timesbrasil-2026-12-22-ceia-cesta-basica",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T20:55:37-03:00",
+      "titulo": "Times Brasil: arroz, batata e cebola terão CBS e IBS zerados em 2027, mas bacalhau ficou fora da lista",
+      "resumo": "A isenção da cesta básica prevista na LC 214/2025 tende a ter efeito limitado nos preços, porque esses alimentos já são vendidos sem PIS e Cofins. Os novos tributos começam a ser cobrados em 1º de março.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/ceia-de-natal-fica-mais-cara-veja-o-que-muda-com-a-reforma-tributaria-em-2027/"
+    },
+    {
       "id": "jornal-contabil-2026-12-22-retencao-pis-cofins-in-2356",
       "data": "2026-12-22",
       "adicionado_em": "2026-12-24T19:55:35-03:00",
@@ -2556,6 +2599,20 @@
         "Setores"
       ],
       "url": "https://arede.info/cotidiano/700998/fiep-avalia-adiamento-da-reforma-tributaria-como-avanco-parcial"
+    },
+    {
+      "id": "timesbrasil-2026-12-21-abrasel-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-24T20:55:37-03:00",
+      "titulo": "Times Brasil: Abrasel vê alívio para bares e restaurantes e diz que controle de créditos ainda não está pronto",
+      "resumo": "Para a associação, sem as ferramentas de apuração de créditos as empresas teriam dificuldade para calcular custos e definir preços. A recomendação é usar janeiro e fevereiro para atualizar sistemas e alinhar procedimentos com o contador.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/abrasel-ve-adiamento-da-reforma-tributaria-como-alivio-para-bares-e-restaurantes/"
     },
     {
       "id": "exame-2026-12-21-quem-paga-mais-quem-paga-menos",
@@ -7701,65 +7758,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81383/dere-receita-federal-e-cgibs-aprovam-nova-documentacao-tecnica/"
-    },
-    {
-      "id": "contabeis-2026-12-02-tcu-metodologia-cbs-2028",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T13:58:00-03:00",
-      "titulo": "TCU pauta para esta quarta a metodologia de cálculo da alíquota de referência da CBS de 2028",
-      "resumo": "O plenário analisa às 14h30 de 2/12, sob relatoria de Vital do Rêgo (TC 016.092/2026-0), o método da alíquota de 2028 e do redutor das compras governamentais, com base nos arts. 354 e 370 da LC 214/2025. O percentual de 2028 continua a cargo do Senado.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81379/tcu-pauta-metodologia-de-calculo-da-cbs-para-2028/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-02-nt-2026-004-v1-02-valor-liquido",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T12:53:38-03:00",
-      "titulo": "Versão 1.02 da NT do valor líquido proíbe CT-e globalizado e cria evento para estornar crédito presumido de frete de autônomo",
-      "resumo": "A NT 2026.004 v1.02 alcança CT-e, BP-e, NF3e, NFCom, NFGas e NFAg: no CT-e, veta de vez o globalizado (rejeição 1085), torna incremental o evento 211110 de crédito presumido e cria o 211111 para estorná-lo em fretes de TAC/MEI. A NF3e com ajustes passa a sair de produção em 4/1/2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Transporte",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/iva/ibs-e-cbs-fisco-atualiza-nota-tecnica-do-valor-liquido/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-02-nt-2026-005-v1-01-simples-rejeicao",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T12:53:38-03:00",
-      "titulo": "NT do Simples Nacional para CT-e, BP-e e NFCom troca o código de rejeição da validação de alíquota da CBS",
-      "resumo": "A NT 2026.005 v1.01 corrige a regra que valida a alíquota da CBS de optantes do Simples no CT-e, no BP-e e na NFCom: o código de rejeição passa de 316 para 326. O ajuste serve à apuração assistida do Simples Nacional.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/cbs-fisco-publica-nota-tecnica-para-corrigir-codigo-de-rejeicao-da-validacao-de-aliquota-no-simples-nacional/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-02-transporte-travamento-1-trimestre",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T12:53:38-03:00",
-      "titulo": "Transportadoras e embarcadores temem que erros de IBS/CBS travem a emissão de CT-e e MDF-e em janeiro",
-      "resumo": "Empresas de frete apontam pendências a um mês da CBS: regulamento v2 não publicado, percentual do crédito presumido do autônomo à espera da Fazenda, dúvida sobre quem gera o CIOT na subcontratação (MDF-e rejeitado desde 23/11) e risco de pico de cargas em janeiro e fevereiro.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/empresas-de-transporte-temem-travamento-no-1o-trimestre-com-a-transicao-da-reforma-tributaria/"
     }
   ]
 }
