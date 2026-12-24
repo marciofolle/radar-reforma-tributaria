@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T06:54:46-03:00",
+  "atualizado_em": "2026-12-24T07:56:16-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -67,7 +67,7 @@
     {
       "data": "2027-01-01",
       "titulo": "Notas fiscais passam a destacar as alíquotas reais: CBS 10,4% e IBS 0,1%",
-      "detalhe": "Com eventuais redutores aplicados, em caráter de teste e sem recolhimento até 28/02/2027. Não se aplica ao Simples Nacional fora do regime regular",
+      "detalhe": "Com eventuais redutores aplicados, em caráter de teste e sem recolhimento até 28/02/2027. Não se aplica ao Simples Nacional fora do regime regular. Pelas notas técnicas de 23/12, NF-e, NFC-e, CT-e e BP-e ainda aceitam as alíquotas de 2026 (0,9% e 0,1%) até essa data",
       "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
@@ -75,6 +75,12 @@
       "titulo": "Ambiente BETA da CBS reabre para visualização e testes",
       "detalhe": "Fechado desde 14/12/2026; volta a fechar em meados de fevereiro para virar sistema definitivo em 1º/03. O PILOTO segue aberto, com pausa na virada do ano",
       "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
+      "data": "2027-01-04",
+      "titulo": "DF-e: nove novos códigos cClassTrib de IBS/CBS (Informe Técnico 2025.002 v1.80)",
+      "detalhe": "Implantação em homologação e produção até 04/01/2027; inclui contranota de compra de produtor rural e venda de automóveis a PcD e autistas",
+      "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202025.002%20v.1.80%20-%20Tabelas%20de%20Classifica%C3%A7%C3%A3o%20do%20IBS%20e%20da%20CBS.pdf"
     },
     {
       "data": "2027-01-07",
@@ -93,6 +99,12 @@
       "titulo": "NF-e/NFC-e: NT 2026.011 — 1ª etapa de eventos de IBS/CBS em produção",
       "detalhe": "Quatro eventos (211122, 211134, 412150, 412154); ambiente de testes a partir de 11/01/2027",
       "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+    },
+    {
+      "data": "2027-01-18",
+      "titulo": "NFCom e NF3e: NT 2027.001 — ajustes nos totais da nota em produção",
+      "detalhe": "Data-limite; homologação até 11/01/2027. Os campos de valor final com IBS e CBS ficam para 1º/03/2027",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
     },
     {
       "data": "2027-01-20",
@@ -165,6 +177,18 @@
       "titulo": "CNPJ técnico — obrigatoriedade para pessoas físicas contribuintes de IBS/CBS",
       "detalhe": "Receita manterá os sistemas abertos para regularização até 28/02/2027 e orienta a não deixar para a última hora (comunicado conjunto de 23/12). Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
       "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+    },
+    {
+      "data": "2027-03-01",
+      "titulo": "CT-e e BP-e: NT 2027.001 — campos do preço final com IBS e CBS em produção",
+      "detalhe": "Ambiente de testes a partir de 08/02/2027. No CT-e, o complementar passa a referenciar um só conhecimento",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "data": "2027-03-01",
+      "titulo": "CT-e, BP-e e NFCom: NT 2026.005 v1.02 — validações do Simples Nacional em produção",
+      "detalhe": "Regras de IBS e CBS para emitentes do Simples, com nova data publicada em 23/12; campos já implantados",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.02.pdf"
     },
     {
       "data": "2027-03-15",
@@ -246,6 +270,117 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-24-cte-preco-final-frete",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Portal da Reforma Tributária: CT-e ganhará campos com o preço final do frete, já somados IBS e CBS, a partir de março",
+      "resumo": "A NT 2027.001 separa frete líquido, bruto e final. Os campos são opcionais no leiaute, entram em teste em 8/2 e em produção em 1º/3. Até 28/2, CBS e IBS informados no conhecimento não podem ser cobrados do tomador.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "svrs-2026-12-23-cte-nt-2027-001-preco-final",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Nota Técnica CT-e 2027.001 v1.00 — Preço Final",
+      "resumo": "Cria o vTPrestFinal, valor do frete com IBS e CBS (teste em 8/2, produção em 1º/3/2027), e limita o CT-e complementar a um único conhecimento referenciado. Até 28/2, a produção aceita CBS de 0,9% ou 10,4%, só para teste, sem somar ao total do documento.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "id": "svrs-2026-12-23-cte-nt-2026-005-v1-02-simples",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Nota Técnica CT-e 2026.005 v1.02 — Simples Nacional",
+      "resumo": "Passa para 1º/03/2027 a entrada em produção das regras de validação de IBS e CBS para emitentes do Simples. Os campos já estão implantados. BP-e e NFCom receberam versão 1.02 com a mesma data; o evento de tributação do Simples segue sem prazo.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Transporte",
+        "Simples Nacional",
+        "Documentos fiscais"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.02.pdf"
+    },
+    {
+      "id": "svrs-2026-12-23-bpe-nt-2027-001-preco-final",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Nota Técnica BP-e 2027.001 v1.00 — Preço Final",
+      "resumo": "O bilhete de passagem passa a mostrar valor líquido, bruto e final com IBS e CBS (campo vBPFinal), com teste em 8/2 e produção em 1º/03/2027. A nota também altera a regra do prazo de emissão. Até 28/2, os tributos destacados não podem ser cobrados do passageiro.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "IBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/BPE/DownloadArquivoEstatico/?sistema=BPE&tipoArquivo=3&nomeArquivo=BPe_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "id": "svrs-2026-12-23-nfe-nt-2025-002-v1-62",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Nota Técnica 2025.002-RTC v1.62 — adequações da NF-e e da NFC-e à prorrogação da reforma",
+      "resumo": "Com efeito imediato, altera seis regras de validação: até 28/02/2027 a produção aceita as alíquotas de 2026 (CBS 0,9%) e as de 2027 (CBS 10,4%), só para testes. Os valores não devem compor o total a pagar nem ser repassados ao comprador.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2025.002_v1.62_RTC_NF-e_IBS_CBS_IS_261223_1900.pdf"
+    },
+    {
+      "id": "svrs-2026-12-23-nfcom-nt-2027-001-preco-final",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Nota Técnica NFCom 2027.001 v1.00 — Preço Final",
+      "resumo": "Cria os valores finais com IBS e CBS na nota de comunicação e as regras do cashback do pré-pago, com produção em 1º/03/2027; os ajustes nos totais entram até 18/1. Notas de energia, água e gás receberam NT de mesmo número para demonstrar o valor final.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "id": "svrs-2026-12-23-it-2025-002-v1-80-cclasstrib",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T07:56:16-03:00",
+      "titulo": "Informe Técnico 2025.002 v1.80 — Tabelas de Classificação do IBS e da CBS",
+      "resumo": "Cria nove códigos cClassTrib, a implantar até 04/01/2027: três para carros vendidos a pessoas com deficiência ou autismo, contranota de compra de produtor rural, insumos agropecuários na Duimp, permanência temporária, extração mineral e bem incorporado ao imobilizado.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202025.002%20v.1.80%20-%20Tabelas%20de%20Classifica%C3%A7%C3%A3o%20do%20IBS%20e%20da%20CBS.pdf"
+    },
     {
       "id": "cgibs-2026-12-23-ato-conjunto-24",
       "data": "2026-12-23",
@@ -7593,109 +7728,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/"
-    },
-    {
-      "id": "contabeis-2026-11-27-braga-recalculo-cbs-votacao-14-12",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-28T06:58:00-03:00",
-      "titulo": "Consultores do Senado e técnicos do TCU refazem testes da CBS de 11,3%; votação deve sair até 14/12",
-      "resumo": "Relator Eduardo Braga avalia recalcular a alíquota antes do relatório na CAE (até 9/12), com foco na estimativa de sonegação de PIS/Cofins; quer revisão trimestral a partir de 2027, mas admite que a anualidade pode limitar ajustes no mesmo exercício.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81234/aliquota-da-cbs-relator-preve-recalculo-e-relatorio-ate-9-de-dezembro/"
-    },
-    {
-      "id": "migalhas-2026-11-27-stj-observatorio-reforma",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-28T05:55:00-03:00",
-      "titulo": "Observatório do STJ sobre IBS, CBS e IS terá Regina Helena Costa na presidência e primeira reunião em 17/12",
-      "resumo": "Criado por instrução normativa, o colegiado vai mapear divergências na transição, conflitos entre entes e com o Comitê Gestor e temas aptos a precedentes qualificados, sem orientar casos concretos. Nota técnica associada propõe o modelo de litigante único para evitar processos paralelos.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/469421/stj-cria-observatorio-para-monitorar-efeitos-da-reforma-tributaria"
-    },
-    {
-      "id": "contabeis-2026-11-27-safs-associacoes-clubes",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-28T05:55:00-03:00",
-      "titulo": "SAF ou associação: clubes comparam redução de 60% no IBS e na CBS com a alíquota única de 6% do regime da SAF",
-      "resumo": "Associações desportivas terão redução de 60% nas alíquotas de IBS e CBS em certas operações e poderão tomar créditos; a SAF chega a 6% em 2033 (4% federal, 1% CBS, 1% IBS), pelo regime de caixa e com crédito restrito à compra de direitos de atletas.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81179/safs-e-associacoes-diferencas-na-tributacao-dos-clubes/"
-    },
-    {
-      "id": "migalhas-2026-11-27-cerealistas-cooperativas-diferimento",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T19:54:09-03:00",
-      "titulo": "Artigo: cerealista paga IBS e CBS na compra do grão e fica com o crédito preso, ao contrário da cooperativa",
-      "resumo": "A advogada Bruna Brites (Andrade Maia) aponta tratamento desigual: a cooperativa recebe o grão do produtor sem IBS e CBS, enquanto a cerealista paga o tributo na compra e só o recupera na revenda. Ela defende o PLP 300/26, que permitiria ao fornecedor optar pelo diferimento.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Créditos",
-        "IBS"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469392/duas-portas-para-o-mesmo-grao"
-    },
-    {
-      "id": "contabeis-2026-11-27-eventos-corporativos-reembolsos",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T19:54:09-03:00",
-      "titulo": "Artigo: em eventos corporativos, reembolso só fica fora da base do IBS e da CBS com nota em nome do cliente",
-      "resumo": "O texto mostra que a forma de contratar fornecedores de eventos, em nome próprio ou por conta e ordem do cliente, muda a tributação no IBS e na CBS; reembolsos só saem da base de cálculo se a documentação fiscal estiver em nome do terceiro.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81217/reforma-tributaria-impactos-para-eventos-corporativos"
-    },
-    {
-      "id": "receita-2026-11-27-condominios-documento-fiscal",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T13:54:30-03:00",
-      "titulo": "Receita Federal e CGIBS esclarecem emissão de documento fiscal por condomínios",
-      "resumo": "Cotas condominiais não são atividade econômica e não geram IBS nem CBS. Só emitirá NFS-e nacional, em processo simplificado, o condomínio que optar pelo regime regular ou cujas cotas fiquem abaixo de 80% da receita, como no aluguel de antenas e lojas (art. 26, §2º, da LC 214/2025).",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal / CGIBS",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Setores",
-        "IBS"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-cgibs-esclarecem-emissao-de-documento-fiscal-por-condominios"
-    },
-    {
-      "id": "contabeis-2026-11-27-ifi-cbs-7-sem-beneficios",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T11:55:52-03:00",
-      "titulo": "Sem os benefícios fiscais, a CBS de 2027 caberia em 7%, calcula a IFI",
-      "resumo": "Pelo estudo da IFI, as exceções aprovadas pelo Congresso somam 4,3 pontos à alíquota da CBS e retiram cerca de 37% da base; só os alimentos pesam 1,9 ponto, sendo 1,4 da cesta básica. A Receita estimava 8,5% de alíquota efetiva, ante os 11,3% do TCU.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81227/cbs-poderia-ser-de-7-sem-beneficios-fiscais-estima-ifi/"
     }
   ]
 }
