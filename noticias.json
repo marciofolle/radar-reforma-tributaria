@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T10:54:55-03:00",
+  "atualizado_em": "2026-12-24T11:57:43-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -406,6 +406,20 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "diario-do-transporte-2026-12-23-metro-sp-reidi-linha-2-verde",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T11:57:43-03:00",
+      "titulo": "Diário do Transporte: Metrô de SP entra no Reidi para a Linha 2-Verde; na reforma, regime passa a suspender CBS e IBS",
+      "resumo": "Ato Declaratório Executivo 1.876, de 22/12, habilitou o Metrô ao Reidi na expansão Vila Prudente–Penha, obra de R$ 15,2 bilhões. O art. 106 da LC 214/2025 prevê suspensão de CBS e IBS em aquisições para infraestrutura, conversível em alíquota zero após o uso na obra.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Setores"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/23/receita-federal-habilita-metro-de-sao-paulo-para-beneficios-tributarios-nas-obras-de-expansao-da-linha-2-verde-entre-vila-prudente-e-penha/"
     },
     {
       "id": "oglobo-2026-12-23-novo-adiamento-empresarios",
@@ -7720,20 +7734,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://contabeis.com.br/noticias/81276/receita-federal-libera-agenda-tributaria-de-dezembro-de-2026"
-    },
-    {
-      "id": "contabeis-2026-11-30-estoque-abertura-cbs-credito-presumido",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-12-01T03:54:05-03:00",
-      "titulo": "Estoque de abertura: crédito presumido de 9,25% sobre mercadorias em 31/12 abate só a CBS, em 12 parcelas",
-      "resumo": "Com base no art. 381 da LC 214/2025 e nos arts. 605 a 613 do Decreto 12.955/2026, o inventário de 31/12/2026 gera crédito presumido de 9,25% sobre o estoque elegível (ou o PIS/Cofins-Importação pago), apropriado até 30/06/2027 e usado em 12 parcelas só contra a CBS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
     }
   ]
 }
