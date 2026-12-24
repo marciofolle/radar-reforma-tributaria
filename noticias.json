@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T07:56:16-03:00",
+  "atualizado_em": "2026-12-24T08:56:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -71,6 +71,12 @@
       "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
+      "data": "2027-01-01",
+      "titulo": "NF3e, NFCom, NFAg e NFGas: código 9000101 de ajuste de valor negativo em produção",
+      "detalhe": "Informe Técnico 2027.001 v1.00; homologação até 28/12/2026",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?sistema=NF3E&tipoArquivo=16&nomeArquivo=IT%20DFe%202027.001%20v.1.00%20-%20cClass%20de%20Ajuste%20Tecnico.pdf"
+    },
+    {
       "data": "2027-01-04",
       "titulo": "Ambiente BETA da CBS reabre para visualização e testes",
       "detalhe": "Fechado desde 14/12/2026; volta a fechar em meados de fevereiro para virar sistema definitivo em 1º/03. O PILOTO segue aberto, com pausa na virada do ano",
@@ -97,12 +103,12 @@
     {
       "data": "2027-01-18",
       "titulo": "NF-e/NFC-e: NT 2026.011 — 1ª etapa de eventos de IBS/CBS em produção",
-      "detalhe": "Quatro eventos (211122, 211134, 412150, 412154); ambiente de testes a partir de 11/01/2027",
-      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
+      "detalhe": "Quatro eventos (211122, 211134, 412150, 412154); ambiente de testes a partir de 11/01/2027. A v1.01 (23/12) limita o crédito de CBS em devoluções a vendas anteriores a março de 2027",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.011_v1.01_Eventos_RTC_261223_1230.pdf"
     },
     {
       "data": "2027-01-18",
-      "titulo": "NFCom e NF3e: NT 2027.001 — ajustes nos totais da nota em produção",
+      "titulo": "NFCom, NF3e, NFAg e NFGas: NT 2027.001 — ajustes nos totais da nota em produção",
       "detalhe": "Data-limite; homologação até 11/01/2027. Os campos de valor final com IBS e CBS ficam para 1º/03/2027",
       "url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
     },
@@ -180,7 +186,7 @@
     },
     {
       "data": "2027-03-01",
-      "titulo": "CT-e e BP-e: NT 2027.001 — campos do preço final com IBS e CBS em produção",
+      "titulo": "CT-e, BP-e, NFCom, NF3e, NFAg e NFGas: NT 2027.001 — campos do preço final com IBS e CBS em produção",
       "detalhe": "Ambiente de testes a partir de 08/02/2027. No CT-e, o complementar passa a referenciar um só conhecimento",
       "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
     },
@@ -271,6 +277,78 @@
   ],
   "itens": [
     {
+      "id": "reformatributaria-2026-12-24-nfe-nfce-aliquotas-2026-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Portal da Reforma Tributária: até 28 de fevereiro, NF-e e NFC-e serão aceitas com alíquotas de 2026 ou de 2027",
+      "resumo": "A NT 2025.002 v1.62 admite CBS de 0,9% ou 10,4% sem rejeição, embora Receita e Comitê Gestor orientem usar as de 2027 desde 1º/1. Em março, nota de combustível com CBS percentual passa a ser rejeitada; vale o valor por unidade.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Alíquotas",
+        "CBS"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-aliquotas-ibs-cbs-2026-2027-fevereiro/"
+    },
+    {
+      "id": "reformatributaria-2026-12-24-bpe-preco-final",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Portal da Reforma Tributária: bilhete de passagem eletrônico mostrará preço final com IBS e CBS a partir de março",
+      "resumo": "A mudança alcança ônibus, avião e transporte metropolitano, com testes em 8/2 e produção em 1º/3. Até 28/2, os tributos não podem ser cobrados do passageiro. No metropolitano, a rejeição por atraso na transmissão passa de 5 minutos para 120 horas.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/bpe-bilhete-passagem-preco-final-ibs-cbs/"
+    },
+    {
+      "id": "reformatributaria-2026-12-24-nf3e-preco-final",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Portal da Reforma Tributária: conta de luz exibirá valor final com IBS e CBS a partir de março",
+      "resumo": "A NF3e terá valores líquido, bruto e final. O ajuste nos totais vem antes, até 18/1, e muda o tratamento de créditos do consumidor que superam a fatura. Até 28/2, os tributos aparecem só como teste.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nf3e-conta-de-luz-preco-final-ibs-cbs/"
+    },
+    {
+      "id": "reformatributaria-2026-12-24-simples-nfcom-cte-bpe",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Portal da Reforma Tributária: Simples ganha até março para cumprir sete regras de IBS e CBS em CT-e, BP-e e NFCom",
+      "resumo": "A NT 2026.005 v1.02 mudou apenas a data de produção. A partir de 1º/3, será rejeitado o documento de empresa do Simples fora do regime regular sem o grupo próprio de IBS e CBS; acima do sublimite, só a CBS é informada. MEI não preenche.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Simples Nacional",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/simples-nacional-ibs-cbs-nfcom-cte-bpe-marco/"
+    },
+    {
+      "id": "reformatributaria-2026-12-24-nfcom-preco-final",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Portal da Reforma Tributária: nota de telefone e internet terá preço final com IBS e CBS a partir de março",
+      "resumo": "Além dos três níveis de preço, a NFCom ganha indicador de cashback para o pré-pago, restrito a notas de ajuste de cliente com CPF, e campo para o município do terminal na telefonia fixa e na banda larga por cabo ou fibra.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/documentos-fiscais/nfcom-preco-final-ibs-cbs-telefone-internet/"
+    },
+    {
       "id": "reformatributaria-2026-12-24-cte-preco-final-frete",
       "data": "2026-12-24",
       "adicionado_em": "2026-12-24T07:56:16-03:00",
@@ -284,6 +362,82 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "dfe-2026-12-23-nt-2026-011-v101",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Nota Técnica 2026.011 v1.01 — Eventos RTC",
+      "resumo": "Com vigência imediata, ajusta o evento 211122, usado para pedir crédito de CBS em devoluções: a nota de venda original agora precisa ser anterior a março de 2027, e não mais a janeiro. As entradas em produção seguem em 18/1 e 5/4.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.011_v1.01_Eventos_RTC_261223_1230.pdf"
+    },
+    {
+      "id": "dfe-2026-12-23-nf3e-nt-2027-001",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Nota Técnica NF3e 2027.001 v1.00 — Preço Final",
+      "resumo": "Cria na nota de energia os campos de valor final com IBS e CBS (teste em 8/2, produção em 1º/3) e ajusta a totalização até 18/1. Até 28/2 o sistema aceita CBS de 0,9% ou 10,4% e IBS estadual de 0,1% ou 0,05%.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?sistema=NF3E&tipoArquivo=3&nomeArquivo=NF3e_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "id": "dfe-2026-12-23-nfag-nt-2027-001",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Nota Técnica NFAg 2027.001 v1.00 — Preço Final",
+      "resumo": "Na nota de água e saneamento, o valor final somará IBS e CBS a partir de 1º/3, considerando o fator de poluição quando informado. Autorizadores que não adaptarem as regras de totais até 1º/1 poderão desativar algumas validações temporariamente.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFAG/DownloadArquivoEstatico/?sistema=NFAG&tipoArquivo=3&nomeArquivo=NFAg_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "id": "dfe-2026-12-23-nfgas-nt-2027-001",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Nota Técnica NFGas 2027.001 v1.00 — Preço Final",
+      "resumo": "A nota do gás canalizado recebe campos de valor final com IBS e CBS, em teste a partir de 8/2 e em produção em 1º/3. Os ajustes na totalização da fatura entram até 18/1, e alíquotas de 2026 ou 2027 são aceitas até 28/2.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFGAS/DownloadArquivoEstatico/?sistema=NFGAS&tipoArquivo=3&nomeArquivo=NFGas_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
+    },
+    {
+      "id": "dfe-2026-12-23-it-2027-001-cclass-ajuste",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T08:56:00-03:00",
+      "titulo": "Informe Técnico 2027.001 v1.00 — Novos cClass de Ajuste Técnico",
+      "resumo": "Cria o código 9000101 para zerar totais negativos em contas de energia, telecom, água e gás, sem gerar cobrança nem alterar a base dos tributos. Entra em homologação até 28/12 e em produção em 1º/1/2027.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NF3E/DownloadArquivoEstatico/?sistema=NF3E&tipoArquivo=16&nomeArquivo=IT%20DFe%202027.001%20v.1.00%20-%20cClass%20de%20Ajuste%20Tecnico.pdf"
     },
     {
       "id": "svrs-2026-12-23-cte-nt-2027-001-preco-final",
@@ -7578,156 +7732,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/artigos/81262/cbs-em-2027-impactos-na-escolha-do-regime-tributario/"
-    },
-    {
-      "id": "transportemoderno-2026-11-30-cbs-113-fretes-fetcesp",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-11-30T19:53:49-03:00",
-      "titulo": "Fetcesp alerta que CBS de 11,3% deve pesar no frete e no investimento das transportadoras em 2027",
-      "resumo": "Federação paulista das empresas de carga diz que o setor não tem como absorver novos custos com a alíquota de referência calculada pelo TCU. Combustível, pneus e manutenção geram crédito, mas a folha não, e a entidade recomenda simular contratos, caixa e capital de giro.",
-      "fonte": "Transporte Moderno",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://transportemoderno.com.br/2026/11/30/cbs-de-113-pode-pressionar-fretes-e-investimentos-em-2027/"
-    },
-    {
-      "id": "fazenda-2026-11-30-programa-conformidade-boa-fe-transicao",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-11-30T18:54:20-03:00",
-      "titulo": "Receita prepara programa para afastar punições a empresas de boa-fé na transição da Reforma Tributária",
-      "resumo": "Programa de conformidade deve sair nas próximas semanas, já discutido com estados, municípios e o Comitê Gestor. Simples que vende mercadorias só usa o novo documento em março; erros na CBS poderão ser corrigidos na apuração assistida, e o decreto da reforma está na Casa Civil.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Simples Nacional"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prepara-programa-para-afastar-punicoes-a-empresas-de-boa-fe-na-transicao-da-reforma-tributaria-1"
-    },
-    {
-      "id": "contabeis-2026-11-30-carf-casquinha-bebida-lactea-cbs-ibs",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-11-30T17:53:29-03:00",
-      "titulo": "Carf trata casquinha e milk-shake como bebida láctea no PIS/Cofins, mas tese não garante alíquota zero de CBS e IBS",
-      "resumo": "Decisão do Carf afastou cobrança de cerca de R$ 324 milhões de PIS e Cofins da Arcos Dourados com base em laudos e composição dos produtos. Para 2027, a classificação na CBS e no IBS dependerá da NCM e das listas da LC 214/2025.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Judiciário"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81316/classificacao-tributaria-de-alimentos-muda-com-cbs-e-ibs-entenda-o-caso-da-casquinha"
-    },
-    {
-      "id": "contabeis-2026-11-30-pendencias-adiamento-afrac",
-      "data": "2026-11-30",
-      "adicionado_em": "2026-11-30T11:53:12-03:00",
-      "titulo": "Afrac lista 40 entregas pendentes para a CBS e governo corre risco de perder até R$ 50 bi se o STF adiar a cobrança",
-      "resumo": "Levantamento da Afrac aponta ao menos 40 pendências técnicas (regulamento atualizado, documentos fiscais, testes de sistemas) a um mês da CBS. CNC estima R$ 42,7 bi/mês presos no capital de giro; ADI 8.053 segue sem liminar com Dias Toffoli e a Receita mantém janeiro.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81272/reforma-tributaria-pendencias-geram-pedido-de-adiamento"
-    },
-    {
-      "id": "ndmais-2026-11-29-airbnb-ibs-cbs",
-      "data": "2026-11-29",
-      "adicionado_em": "2026-11-30T03:56:52-03:00",
-      "titulo": "Aluguel por temporada no Airbnb entra no IBS e na CBS em 2027 para quem tem mais de três imóveis e R$ 240 mil de receita",
-      "resumo": "Pela LC 214/2025, a pessoa física só vira contribuinte se cumprir os dois critérios ao mesmo tempo; locações residenciais de até 90 dias são equiparadas à hotelaria e têm redução de 40% nas alíquotas. O limite de receita é corrigido pelo IPCA.",
-      "fonte": "ND Mais",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://ndmais.com.br/economia/reforma-tributaria-preve-dois-novos-impostos-para-donos-de-imoveis-no-airbnb-em-2027-veja-quem-sera-obrigado-a-pagar/"
-    },
-    {
-      "id": "migalhas-2026-11-28-confederacoes-stf-adiamento",
-      "data": "2026-11-28",
-      "adicionado_em": "2026-12-01T04:55:05-03:00",
-      "titulo": "CNA, CNC e CNT levam ao STF pedido para empurrar a cobrança da CBS e do IBS prevista para 2027",
-      "resumo": "As três confederações sustentam no Supremo que faltam atos regulamentares essenciais e que a alíquota de referência da CBS só será fixada em dezembro, o que deixaria pouco tempo para ajustar preços, contratos e sistemas antes de 1º de janeiro de 2027.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/469453/confederacoes-pedem-ao-stf-adiamento-de-etapa-da-reforma-tributaria"
-    },
-    {
-      "id": "reformatributaria-2026-11-28-cbs-base-icms-caixa",
-      "data": "2026-11-28",
-      "adicionado_em": "2026-11-29T14:56:03-03:00",
-      "titulo": "Artigo: tese contra a CBS na base do ICMS tem chance, mas o art. 166 do CTN pode impedir a devolução do dinheiro",
-      "resumo": "Para o advogado Matheus Bueno, vencer a ação não garante caixa, porque o vendedor terá de provar que não repassou o ICMS ao comprador ou obter a autorização dele. Com CBS perto de 11% e ICMS efetivo de 21%, a inclusão somaria cerca de 2% a cada operação.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/cbs-na-base-do-icms-ganhar-a-acao-nao-e-ganhar-o-caixa/"
-    },
-    {
-      "id": "reformatributaria-2026-11-27-apuracao-assistida-cbs-conciliacao",
-      "data": "2026-11-27",
-      "titulo": "Apuração assistida da CBS não dispensa conciliação: empresas terão de integrar ERP aos dados do Fisco",
-      "resumo": "Em evento em Manaus, consultor alertou que o contribuinte ainda precisa confirmar entregas e registrar fatos que o Fisco não enxerga, como diferimentos e imobilizações; erro de NCM pode gerar divergência, comprometer créditos e afetar benefícios da Zona Franca.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/apuracao-assistida-da-cbs-exige-controle-das-empresas-e-nao-substitui-trabalho-fiscal-diz-ceo/",
-      "adicionado_em": "2026-11-30T22:54:47-03:00"
-    },
-    {
-      "id": "stf-2026-11-27-adi-8053-adiamento-reforma",
-      "data": "2026-11-27",
-      "titulo": "Confederações pedem ao STF adiamento de nova etapa da Reforma Tributária",
-      "resumo": "CNA, CNC e CNT ajuizaram a ADI 8053, relatada por Dias Toffoli, para adiar a etapa prevista para 1º/1/2027, contar a noventena só após a publicação dos atos regulamentares e manter o regime de 2026. Alegam CBS integral sem todos os atos publicados e alíquota de referência só até 15/12.",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "Transporte"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/",
-      "adicionado_em": "2026-11-29T17:27:22-03:00",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial"
-    },
-    {
-      "id": "reformatributaria-2026-11-27-condominios-nota-simplificada",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-29T14:56:03-03:00",
-      "titulo": "Condomínios só emitirão nota com IBS e CBS em casos específicos e terão modelo simplificado baseado na NFS-e",
-      "resumo": "Cotas condominiais para despesas comuns não pagam IBS nem CBS. A nota só será exigida de condomínios no regime regular ou com mais de 20% da receita vinda de aluguel de lojas, antenas ou publicidade, em modelo simplificado derivado da NFS-e nacional.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/iva/condominios-terao-modelo-simplificado-para-emissao-de-notas-fiscais-com-ibs-cbs/"
     }
   ]
 }
