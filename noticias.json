@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T03:55:13-03:00",
+  "atualizado_em": "2026-12-24T04:55:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -127,7 +127,7 @@
     {
       "data": "2027-02-28",
       "titulo": "Fim do período de teste, do Programa de Conformidade e de PIS/Cofins",
-      "detalhe": "Último dia de PIS/Cofins (inclusive importação), IPI no regime atual e IOF-Seguros. É também o prazo para habilitar comerciais exportadoras que queiram a suspensão de CBS/IBS",
+      "detalhe": "Último dia de PIS/Cofins (inclusive importação), IPI no regime atual e IOF-Seguros. É também o prazo para habilitar comerciais exportadoras que queiram a suspensão de CBS/IBS; as certificadas no OEA já estão habilitadas até 31/03 pelo Ato Conjunto 24",
       "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
@@ -191,6 +191,12 @@
       "url": "https://www.contabeis.com.br/noticias/81103/simples-nacional-cgsn-atualiza-regras-para-adaptacao-a-reforma"
     },
     {
+      "data": "2027-03-31",
+      "titulo": "Comerciais exportadoras — fim da habilitação automática para suspender CBS e IBS",
+      "detalhe": "Ato Conjunto RFB/CGIBS 24/2026: as empresas certificadas no Programa OEA estão habilitadas de 1º/01 a 31/03/2027, com verificação posterior dos requisitos. A partir de 1º/04, a suspensão depende de habilitação publicada em ato conjunto",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf"
+    },
+    {
       "data": "2027-04-05",
       "titulo": "NF-e/NFC-e: NT 2026.011 — 2ª etapa de eventos de IBS/CBS em produção",
       "detalhe": "Dez eventos novos; ambiente de testes a partir de 08/03/2027",
@@ -240,6 +246,85 @@
     }
   ],
   "itens": [
+    {
+      "id": "cgibs-2026-12-23-ato-conjunto-24",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T04:55:27-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 24, de 22 de dezembro de 2026 — habilitação para suspender CBS e IBS em vendas com fim específico de exportação",
+      "resumo": "Comerciais exportadoras certificadas no Programa OEA ficam habilitadas automaticamente de 1º/01 a 31/03/2027, sujeitas a verificação posterior. A partir de 1º/04, só com pedido deferido. A regra alcança também a compra de produto agropecuário in natura para industrializar e exportar.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf"
+    },
+    {
+      "id": "cgibs-2026-12-23-ato-conjunto-25",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T04:55:27-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 25, de 22 de dezembro de 2026 — percentuais sobre o valor de referência para apurar o valor de mercado de imóveis",
+      "resumo": "Vale para locação, cessão, arrendamento e direitos reais gratuitos ou abaixo do mercado, quando não houver outro critério. A base mensal fica entre 0,35% e 0,80% do valor de referência em imóvel residencial, 0,45% e 1% no não residencial e 0,30% e 0,65% no rural.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf"
+    },
+    {
+      "id": "cgibs-2026-12-23-ato-conjunto-26",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T04:55:27-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 26, de 22 de dezembro de 2026 — suspensão de CBS e IBS na compra de nafta e outros insumos por centrais petroquímicas",
+      "resumo": "A suspensão, inclusive na importação, exige habilitação prévia de cada estabelecimento autorizado pela ANP e balanço de massa mensal. O insumo deve ser usado em até seis meses; desvio de finalidade obriga a recolher os tributos com juros e multa.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf"
+    },
+    {
+      "id": "cgibs-2026-12-23-ato-conjunto-27",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T04:55:27-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 27, de 22 de dezembro de 2026 — altera as datas de início da obrigatoriedade dos documentos fiscais eletrônicos",
+      "resumo": "Passa para 1º/03/2027 a emissão obrigatória em locações de bens móveis e imóveis, cobranças de condomínios edilícios e fornecimentos de bens imateriais fora do ISS e do ICMS. A mesma data vale para optantes do Simples que não escolheram o regime regular.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS e Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Simples Nacional"
+      ],
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+    },
+    {
+      "id": "campovivo-2026-12-23-cafe-creditos",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T04:55:27-03:00",
+      "titulo": "Campo Vivo: exportadores de café e agroindústrias perdem créditos presumidos de PIS/Cofins quando a CBS entrar",
+      "resumo": "O adiamento dá à cadeia do café dois meses a mais no regime atual. Advogado do agronegócio lembra que os saldos já escriturados poderão compensar a CBS ou ser ressarcidos e recomenda revisar agora os créditos dos últimos cinco anos.",
+      "fonte": "Campo Vivo",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://campovivo.com.br/colunas/2026/12/23/stf-adia-reforma-tributaria-para-marco-e-da-ao-cafe-dois-meses-a-mais-no-regime-atual/"
+    },
     {
       "id": "jota-2026-12-23-mais-prazo-mais-pontas-soltas",
       "data": "2026-12-23",
@@ -7611,81 +7696,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/81223/mei-cgsn-oficializa-teto-de-r-110-mil-e-novas-regras-para-janeiro-de-2027/"
-    },
-    {
-      "id": "conjur-2026-11-27-safra-contratos-2026-entregas-2027-cbs-produtor-rural",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T08:54:45-03:00",
-      "titulo": "Artigo: safra contratada em 2026 e entregue em 2027 paga CBS na entrega e deixa resíduo de PIS/Cofins para o produtor pessoa física",
-      "resumo": "Para Fábio Calcini e Vinícius da Cruz, a CBS incide na entrega, então contratos de 2026 cumpridos em 2027 já pagam o novo tributo; o PIS/Cofins embutido nos custos de 2026 vira resíduo que o produtor rural pessoa física não recupera, e os autores defendem um crédito via lei ou Judiciário.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Setores"
-      ],
-      "url": "https://conjur.com.br/2026-nov-27/safra-que-atravessa-reforma/"
-    },
-    {
-      "id": "francesnews-2026-11-27-conta-agua-alagoas-cbs-ibs",
-      "data": "2026-11-27",
-      "adicionado_em": "2026-11-27T07:54:01-03:00",
-      "titulo": "Arsal homologa tarifas de água do Sertão alagoano com CBS e IBS no lugar de PIS e Cofins a partir de janeiro",
-      "resumo": "Novas tabelas da Conasa Águas do Sertão, válidas para 30 municípios desde 1º/1/2027, trocam PIS/Cofins por CBS e IBS. Na faixa residencial até 10 m³ a tarifa principal fica em R$ 7,76/m³, contra R$ 7,36 na tabela desonerada; o valor final da conta não foi informado.",
-      "fonte": "Francês News",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://francesnews.com.br/post/2026/11/27/47525-conta-de-agua-no-agreste-e-no-sertao-muda-de-composicao-em-janeiro-com-a-reforma-tributaria"
-    },
-    {
-      "id": "migalhas-2026-11-26-locacao-holding-pf",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-30T03:56:52-03:00",
-      "titulo": "Artigo: aluguel paga CBS perto de 3,4% em 2027, mas carga sobe com o IBS e pesa mais na pessoa física que na holding",
-      "resumo": "Os advogados Gabriel Dias Curioni e Leonardo Quintino estimam que, após a transição, o locador pessoa física enquadrado como contribuinte pode chegar a carga de 35,9%, contra cerca de 19,3% numa holding antes da distribuição de lucros, o que torna decisiva a titularidade dos imóveis.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469330/locacao-de-imoveis-no-regime-do-ibs-e-da-cbs-e-revisao-das-estruturas"
-    },
-    {
-      "id": "stj-2026-11-26-observatorio-reforma-tributaria",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-29T17:54:25-03:00",
-      "titulo": "STJ instala Observatório da Reforma Tributária sobre o Consumo",
-      "resumo": "Criado pela Instrução Normativa STJ/GP 59/2026, o observatório é um comitê consultivo da Presidência do STJ para acompanhar IBS, CBS e Imposto Seletivo em duas frentes: efeitos econômicos nos setores e aumento do contencioso, com identificação precoce de disputas e relatórios técnicos.",
-      "fonte": "STJ",
-      "orgao": "Superior Tribunal de Justiça",
-      "tipo": "oficial",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/26112026-STJ-instala-Observatorio-da-Reforma-Tributaria-sobre-o-Consumo.aspx"
-    },
-    {
-      "id": "contabeis-2026-11-26-mei-cancelada-reuniao-teto",
-      "data": "2026-11-26",
-      "adicionado_em": "2026-11-27T08:54:45-03:00",
-      "titulo": "Comissão da Câmara cancela de novo a votação do PLP que elevaria o teto do MEI a R$ 130 mil, sem nova data",
-      "resumo": "A reunião que votaria o parecer de Jorge Goetten ao PLP 108/2021 (teto de R$ 130 mil e até dois empregados) foi cancelada sem nova data; segue valendo a LC 238/2026, com limite de R$ 110 mil em 2027 e R$ 140 mil a partir de 2028.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81187/mei-cancelada-reuniao-para-votar-parecer-sobre-novo-teto/"
     }
   ]
 }
