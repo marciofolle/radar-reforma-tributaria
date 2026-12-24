@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T12:54:48-03:00",
+  "atualizado_em": "2026-12-24T13:55:10-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -119,6 +119,12 @@
       "url": "https://dfe-portal.svrs.rs.gov.br/NFCOM/DownloadArquivoEstatico/?sistema=NFCOM&tipoArquivo=3&nomeArquivo=NFCom_Nota_Tecnica_2027_Pre%C3%A7o%20Final_001_v1.00.pdf"
     },
     {
+      "data": "2027-01-18",
+      "titulo": "NF-e: NT 2026.007 v1.12 — validações para emitente sem inscrição estadual em produção",
+      "detalhe": "Ambiente de testes até 11/01/2027; novas exceções para importação e devolução feitas por contribuinte exclusivo do IBS/CBS",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT2026.007_v1.12%20-%20Emiss%C3%A3o%20NF-e%20sem%20IE%20e%20RV%20LCC.pdf"
+    },
+    {
       "data": "2027-01-20",
       "titulo": "PGDAS-D — receitas anteriores de dezembro/2026 (novos optantes do Simples)",
       "detalhe": "Último prazo para conferir receita bruta e folha de dezembro de 2026 no módulo Receitas Anteriores à Opção; dados entram no cálculo da alíquota efetiva",
@@ -209,6 +215,12 @@
       "url": "https://notagateway.com.br/blog/nt-2026-013-imposto-seletivo-ganha-nota-tecnica-propria-na-nf-e-e-na-nfc-e/"
     },
     {
+      "data": "2027-03-15",
+      "titulo": "NF-e/NFC-e: NT 2026.012 — campos do valor final do produto (preço de gôndola) em produção",
+      "detalhe": "Testes a partir de 25/01/2027; nesta etapa valem as regras de consistência dos valores informados",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.012_Preco_de_Gondola_vFinal.pdf"
+    },
+    {
       "data": "2027-03-20",
       "titulo": "Dirbi — declaração de janeiro/2027 com a CBS e os 38 novos benefícios",
       "detalhe": "IN RFB 2.353/2026 amplia a lista de 173 para 211 benefícios e inclui a CBS; os novos itens são obrigatórios a partir do período de janeiro de 2027",
@@ -243,6 +255,12 @@
       "titulo": "Simples Nacional — autenticação do usuário pelo gov.br passa a ser exigida (Res. CGSN 199/2026)",
       "detalhe": "Novo art. 144-J da Resolução CGSN 140/2018: a autenticação na plataforma gov.br prevista no art. 2º, VI, só será exigida a partir desta data",
       "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=602&pagina=6"
+    },
+    {
+      "data": "2027-04-05",
+      "titulo": "NF-e/NFC-e: NT 2026.012 — preenchimento do preço de gôndola passa a ser obrigatório",
+      "detalhe": "Valores finais do produto, do desconto e das despesas acessórias; testes dessas regras a partir de 15/03/2027",
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.012_Preco_de_Gondola_vFinal.pdf"
     },
     {
       "data": "2027-04-16",
@@ -282,6 +300,52 @@
     }
   ],
   "itens": [
+    {
+      "id": "svrs-2026-12-24-nt-2026-012-preco-gondola",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T13:55:10-03:00",
+      "titulo": "Nota Técnica 2026.012 v1.00 — Valor Final do Produto (Preço de Gôndola)",
+      "resumo": "NF-e e NFC-e ganham campos para o preço final de cada item, com IBS, CBS e Imposto Seletivo somados, e valores líquidos e finais de desconto, frete e seguro. Produção em 15/03/2027; preenchimento obrigatório a partir de 05/04/2027.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT_2026.012_Preco_de_Gondola_vFinal.pdf"
+    },
+    {
+      "id": "svrs-2026-12-24-nt-2026-007-v1-12-sem-ie",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T13:55:10-03:00",
+      "titulo": "Nota Técnica 2026.007 v1.12 — Emissão por Contribuinte exclusivo do IBS/CBS",
+      "resumo": "Ajusta as validações da NF-e de quem não tem inscrição estadual: passa a aceitar ICMS em notas de importação e ICMS para a UF de destino em devoluções. Testes até 11/01/2027 e produção em 18/01/2027.",
+      "fonte": "Portal DF-e (SVRS)",
+      "orgao": "Portal de Documentos Fiscais Eletrônicos — Sefaz Virtual RS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://dfe-portal.svrs.rs.gov.br/NFE/DownloadArquivoEstatico/?sistema=NFE&tipoArquivo=3&nomeArquivo=NT2026.007_v1.12%20-%20Emiss%C3%A3o%20NF-e%20sem%20IE%20e%20RV%20LCC.pdf"
+    },
+    {
+      "id": "contabeis-2026-12-24-beta-cbs-testar-pagamentos",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T13:55:10-03:00",
+      "titulo": "Contábeis: no Beta da CBS, empresas poderão simular o pagamento próprio e o recolhimento pelo comprador antes de março",
+      "resumo": "O ambiente processa documentos reais e reabre em 4 de janeiro, com novo fechamento em meados de fevereiro. Há duas simulações: PCONT, para débito próprio, e RAD, para quem compra. O Piloto segue disponível para documentos simulados.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81998/receita-reabre-ambiente-beta-da-cbs-em-4-de-janeiro-de-2027-para-testes-com-documentos-reais/"
+    },
     {
       "id": "svrs-2026-12-24-it-2026-002-v2-00-aliquotas-cbs",
       "data": "2026-12-24",
@@ -7700,50 +7764,6 @@
         "Alíquotas"
       ],
       "url": "https://www.reformatributaria.com/tax-capital/cbs-de-113-foi-uma-surpresa-desagradavel-diz-socio-da-quality-tax/"
-    },
-    {
-      "id": "contabeis-2026-12-01-stf-stj-competencia-ibs-cbs",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T10:58:00-03:00",
-      "titulo": "STF e STJ estudam quem julgará disputas de IBS e CBS; contribuições ao observatório do STJ vão até 11/12",
-      "resumo": "Observatório do STJ propõe dividir as ações pelo valor da causa e um ente representando os demais; o CESTF, do STF, sugere competência compartilhada à escolha do contribuinte. AGU e PGFN têm ressalvas; relatório do STF sai no início de dezembro e o STJ se reúne em 17/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81338/ibs-e-cbs-stf-e-stj-avaliam-novas-regras-para-disputas-tributarias-na-justica/"
-    },
-    {
-      "id": "contabeis-2026-12-01-bcb-cosif-cbs-ibs",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T10:58:00-03:00",
-      "titulo": "Banco Central abre contas de CBS e IBS no Cosif a partir da data-base de janeiro de 2027",
-      "resumo": "A Instrução Normativa BCB 790/2026, publicada no DOU de 27/11, cria contas para CBS e IBS diferidos, créditos a compensar e valores recebidos para recolhimento, e altera sete instruções de 2023. Vale a partir de 1º/1/2027 para instituições financeiras.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81346/banco-central-cria-contas-para-cbs-e-ibs-no-cosif-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-01-dere-eventos-transacionais-piloto",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-01T10:58:00-03:00",
-      "titulo": "DeRE: empresas do piloto já podem transmitir eventos transacionais em produção restrita desde 30/11",
-      "resumo": "Receita e CGIBS liberaram os eventos D-2201 a D-4201 (serviços financeiros, seguros, planos de saúde, arranjos de pagamento) para teste, com novo pacote XSD. As validações ainda são parciais; o D-2251 fica de fora e a obrigatoriedade dos eventos transacionais começa em 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81340/empresas-ja-podem-testar-novos-eventos-transacionais-da-dere/"
     }
   ]
 }
