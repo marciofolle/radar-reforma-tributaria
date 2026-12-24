@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T16:55:07-03:00",
+  "atualizado_em": "2026-12-24T17:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "portalrt-2026-12-24-canal-manifestacao-tecnica-cfc",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T17:54:33-03:00",
+      "titulo": "Portal da Reforma Tributária: só o CFC e entidades de categorias econômicas poderão levar dúvidas de CBS e IBS ao novo canal da Receita",
+      "resumo": "Empresa isolada só apresenta a manifestação técnica se for questionada pelo Fisco. O pedido exige caso concreto e interpretação fundamentada, vai até 31/12/2027 e não tem prazo de resposta. Ajuda a afastar penalidade em obrigação acessória, mas a proteção não é automática.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/canal-duvidas-cbs-ibs-receita-cfc/"
+    },
+    {
+      "id": "portalrt-2026-12-24-rio-iss-base-ibs-cbs",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T17:54:33-03:00",
+      "titulo": "Portal da Reforma Tributária: no Rio, serviço de R$ 1.000 com R$ 100 de IBS e CBS passaria a pagar R$ 55 de ISS, e não R$ 50",
+      "resumo": "Resolução SMF 3.443/2026 inclui os dois tributos na base do ISS mesmo sem destaque na nota. Vale para fatos geradores desde 1º/01/2027, com efeito prático a partir de março, quando começa a cobrança. Simples Nacional e ISS fixo ficam fora.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/iva/rio-de-janeiro-ibs-cbs-base-calculo-iss/"
+    },
     {
       "id": "contabeis-2026-12-24-cacb-teto-simples",
       "data": "2026-12-24",
@@ -7734,34 +7764,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-01-cbs-combustiveis-marco-2027",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-02T08:54:40-03:00",
-      "titulo": "Fazenda eleva a partir de março de 2027 os valores por litro da CBS sobre combustíveis",
-      "resumo": "Nova tabela do Ministério da Fazenda passa a valer em 1º/3/2027: a gasolina vai de R$ 0,7925 para R$ 0,8404 por litro e o diesel de R$ 0,3515 para R$ 0,3771. Só o biodiesel fica inalterado; etanol, GLP, QAV e óleo combustível também sobem.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/governo-aumenta-cobranca-da-cbs-sobre-combustiveis-a-partir-de-marco-de-2027/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-01-cgibs-portarias-contratacao",
-      "data": "2026-12-01",
-      "adicionado_em": "2026-12-02T08:54:40-03:00",
-      "titulo": "Comitê Gestor do IBS monta equipes para contratar sistema financeiro, credenciar bancos e avaliar projetos",
-      "resumo": "Três portarias do CGIBS de 30/11 criam equipe para contratar o SIGEF, comissão para credenciar instituições que receberão o Darc do IBS (inclusive via Pix) e comissões para julgar chamamentos sobre repositório de DF-e, Andic e ressarcimento.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-forma-equipes-para-planejar-contratacao-credenciamento-e-selecao-de-projetos-do-ibs/"
     }
   ]
 }
