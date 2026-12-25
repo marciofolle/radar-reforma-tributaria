@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T07:54:42-03:00",
+  "atualizado_em": "2026-12-25T08:54:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -329,6 +329,51 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "inventti-2026-12-24-bpe-janeiro-fevereiro-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T08:54:33-03:00",
+      "titulo": "Inventti: passageiro não paga IBS e CBS destacados no bilhete eletrônico até 28 de fevereiro",
+      "resumo": "No BP-e, inclusive aéreo e metropolitano, o valor pago continua sendo o do bilhete menos o desconto, sem os novos tributos. A recomendação é já destacar 10,4% de CBS e 0,1% de IBS; em 1º de março, só as alíquotas de 2027 serão aceitas.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-bp-e-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00-e-nt-2026-005-v1-02/"
+    },
+    {
+      "id": "inventti-2026-12-24-nfcom-janeiro-fevereiro-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T08:54:33-03:00",
+      "titulo": "Inventti: fatura de telefone e internet não pode repassar IBS e CBS ao assinante em janeiro e fevereiro",
+      "resumo": "Até 28 de fevereiro, o total da NFCom segue sem os novos tributos, mesmo destacados. O novo cálculo de deduções e devoluções entra em produção até 18 de janeiro; a soma de IBS e CBS ao total do documento começa em 1º de março.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nfcom-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00-e-nt-2026-005-v1-02/"
+    },
+    {
+      "id": "inventti-2026-12-24-nfgas-janeiro-fevereiro-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T08:54:33-03:00",
+      "titulo": "Inventti: na conta de gás, IBS e CBS aparecem só para teste até fevereiro, e o ICMS-ST entra no valor da nota",
+      "resumo": "Além de manter os novos tributos fora do total até 28 de fevereiro, a NT 2027.001 desativa uma validação do ICMS-ST e passa a incluí-lo na composição do valor da NFGas. Cria ainda item de ajuste, limitado a um por fatura, para zerar totais negativos.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nfgas-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00/"
     },
     {
       "id": "meio-news-2026-12-24-sefaz-pi-adiamento-documentos-fiscais",
@@ -7720,50 +7765,6 @@
         "Transporte"
       ],
       "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
-    },
-    {
-      "id": "reformatributaria-2026-12-02-ibs-cbs-base-icms-redacao-ec132",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-03T07:54:31-03:00",
-      "titulo": "Advogado vê falha da EC 132 ao não excluir IBS e CBS da base do ICMS e do ISS e sugere ações a partir de janeiro",
-      "resumo": "Em webinar, o tributarista Paulo Andrade (Madrona) disse que a LC 227 incluiu só o Imposto Seletivo na base do ICMS e que seis fiscos estaduais já exigem IBS e CBS nela; recomenda ações preventivas com depósito judicial desde janeiro de 2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/iva/redacao-da-reforma-tributaria-foi-infeliz-ao-omitir-exclusao-de-ibs-e-cbs-da-base-do-icms-e-iss-afirma-especialista/"
-    },
-    {
-      "id": "agenciabrasil-2026-12-02-cbs-notas-adesao-v360",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-03T04:54:34-03:00",
-      "titulo": "Destaque da CBS cresce nas NF-e, mas 62% dos fornecedores ainda não aderiram",
-      "resumo": "Levantamento da V360 com 125,7 mil fornecedores mostra que as NF-e com CBS destacada passaram de 35,7% para 45,14% entre maio e novembro, mas só 37,89% dos fornecedores emitiram ao menos uma nota com o tributo; nas NFS-e, o destaque é de 22,58%.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cbs-aparece-em-mais-notas-mas-adesao-de-empresas-avanca-pouco"
-    },
-    {
-      "id": "diariodotransporte-2026-12-02-decreto-13194-transportes",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T22:54:00-03:00",
-      "titulo": "Decreto 13.194 muda regras da CBS para ônibus, autopeças, financiamentos e transporte de empregados",
-      "resumo": "Novo decreto troca incentivos regionais de IPI por crédito presumido de CBS entre 2027 e 2032 (11,6% em 2027 e 2028, caindo até 2,32% em 2032), exige produção de itens eletrificados até 2028 e libera crédito sobre despesas financeiras pagas.",
-      "fonte": "Diário do Transporte",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://diariodotransporte.com.br/2026/12/02/em-primeira-mao-governo-federal-altera-regras-da-reforma-tributaria-que-envolvem-eletrificacao-de-veiculos-industria-de-onibus-autopecas-financiamentos-e-operacao-dos-transportes/"
     }
   ]
 }
