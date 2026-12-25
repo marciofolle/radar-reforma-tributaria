@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T21:54:25-03:00",
+  "atualizado_em": "2026-12-24T22:55:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "hnt-2026-12-24-idv-varejo-estabilizar-regras",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-24T22:55:02-03:00",
+      "titulo": "HNT: presidente do IDV pede congelamento das regras técnicas e tolerância a erros de boa-fé até a cobrança de março",
+      "resumo": "Em artigo, Jorge Gonçalves Filho diz que o varejo apoia a reforma, mas viu normas demais em dezembro. Cobra apuração assistida funcionando em escala e critérios claros para validar créditos; as redes associadas vão usar janeiro e fevereiro para testar emissão e cálculo.",
+      "fonte": "HNT (HiperNotícias)",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.hnt.com.br/artigos/o-varejo-apoia-a-reforma-agora-e-hora-de-estabilizar-as-regras/593688"
+    },
     {
       "id": "jota-2026-12-24-cardapio-preco-final",
       "data": "2026-12-24",
@@ -2629,6 +2644,21 @@
         "Setores"
       ],
       "url": "https://arede.info/cotidiano/700998/fiep-avalia-adiamento-da-reforma-tributaria-como-avanco-parcial"
+    },
+    {
+      "id": "blogdojaime-2026-12-21-gaspar-iss-sem-cbs-ibs",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-24T22:55:02-03:00",
+      "titulo": "Blog do Jaime: Gaspar (SC) decreta que CBS e IBS ficam fora da base de cálculo do ISS a partir de 2027",
+      "resumo": "O Decreto 12.945, assinado em 18/12, vale para fatos geradores a partir de 1º de janeiro de 2027 e mantém alíquotas e prazos do ISS. O prestador deve destacar os dois tributos em separado na NFS-e, no padrão nacional.",
+      "fonte": "Blog do Jaime",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://blogdojaime.com.br/decreto-protege-prestadores-de-servicos-de-cobranca-sobre-novos-tributos/"
     },
     {
       "id": "timesbrasil-2026-12-21-abrasel-adiamento",
@@ -7730,37 +7760,6 @@
         "Judiciário"
       ],
       "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/"
-    },
-    {
-      "id": "contabeis-2026-12-02-holdings-redutor-ibs-cbs",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T15:05:00-03:00",
-      "titulo": "Holdings imobiliárias: redutor de IBS e CBS acompanha cada imóvel a partir de 2027 e se perde na venda a quem não é do regime regular",
-      "resumo": "O redutor de ajuste, corrigido pelo IPCA, só se mantém se o comprador também estiver no regime regular; pode incorporar ITBI, laudêmio e contrapartidas urbanísticas, mas não reduz a base de aluguéis, e a devolução de capital a sócio não contribuinte pode ser tributada.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81380/holdings-imobiliarias-cuidados-com-o-redutor-de-ibs-e-cbs/"
-    },
-    {
-      "id": "planalto-2026-12-02-decreto-13194-altera-regulamento-cbs",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T13:58:00-03:00",
-      "titulo": "Decreto nº 13.194, de 2 de dezembro de 2026 — Altera o Decreto nº 12.955, de 29 de abril de 2026, que regulamenta a Contribuição Social sobre Bens e Serviços - CBS",
-      "resumo": "Publicado em edição extra do DOU, o decreto revisa dezenas de artigos do regulamento da CBS: define brinde, diz que o destaque na doação não gera crédito ao donatário, fixa a ordem de extinção de débitos e impede quem recebeu ressarcimento de sair do regime regular para o Simples. As regras de suspensão na ZFM e nas ALCs valem a partir de 1º/1/2027.",
-      "fonte": "Planalto",
-      "orgao": "Presidência da República",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Legislação",
-        "Créditos"
-      ],
-      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
     }
   ]
 }
