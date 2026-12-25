@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T08:54:33-03:00",
+  "atualizado_em": "2026-12-25T09:55:09-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -329,6 +329,35 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "rumobrasil-2026-12-24-locacao-ou-transporte-ato-27",
+      "data": "2026-12-24",
+      "titulo": "Rumo Brasil: transportadora que aluga veículo deve separar locação de frete antes da nota obrigatória de março",
+      "resumo": "Consultoria do setor lembra que o transporte de carga segue no CT-e e a locação pura irá para a NFS-e (código 99.04, bens móveis), obrigatória em 1º/03/2027 pelo Ato Conjunto 27. Haver ou não motorista não define, sozinho, o enquadramento.",
+      "fonte": "Rumo Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.rumobr.com/ato-conjunto-27-2026-entenda-as-novas-regras-para-emissao-de-nota-fiscal-de-locacao/",
+      "adicionado_em": "2026-12-25T09:55:09-03:00"
+    },
+    {
+      "id": "inventti-2026-12-24-nfag-janeiro-fevereiro",
+      "data": "2026-12-24",
+      "titulo": "Inventti: conta de água não pode cobrar IBS e CBS do usuário em janeiro e fevereiro, embora mostre os valores",
+      "resumo": "Até 28/02/2027 a NFAg aceita alíquotas de 2026 ou de 2027, só para teste, e o total segue igual ao valor da nota. As novas regras de totalização entram em produção até 18/01; a soma de IBS e CBS vale desde 1º/03.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nfag-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00/",
+      "adicionado_em": "2026-12-25T09:55:09-03:00"
     },
     {
       "id": "inventti-2026-12-24-bpe-janeiro-fevereiro-2027",
@@ -937,6 +966,21 @@
         "CBS"
       ],
       "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+    },
+    {
+      "id": "inventti-2026-12-23-nfse-digi",
+      "data": "2026-12-23",
+      "titulo": "Inventti: sem cronograma para a NFS-e Digi, plataformas terão de usar a nota de serviço comum em março",
+      "resumo": "O modelo da NT 011 é facultativo, exige credenciamento e ainda não tem data nem ambiente de testes. Já a emissão de NFS-e com IBS e CBS por plataformas e serviços como streaming é obrigatória a partir de 1º/03/2027.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Setores"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nfs-e-digi-o-novo-documento-para-plataformas-e-servicos-digitais-nt-011/",
+      "adicionado_em": "2026-12-25T09:55:09-03:00"
     },
     {
       "id": "blog-aftm-2026-12-23-zona-franca-manaus",
@@ -7720,51 +7764,6 @@
         "Alíquotas"
       ],
       "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
-    },
-    {
-      "id": "cgibs-2026-12-02-resolucao-23-altera-regulamento-ibs",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-04T06:53:44-03:00",
-      "titulo": "Resolução CGIBS nº 23, de 02 de dezembro de 2026 — Altera a Resolução CGIBS nº 6, de 30 de abril de 2026, que regulamenta o Imposto sobre Bens e Serviços (IBS) e dá outras providências",
-      "resumo": "Versão do Comitê Gestor para o IBS das mudanças feitas na CBS pelo Decreto 13.194: nova definição de brinde, destaque do IBS em doações sem gerar crédito ao donatário, base de cálculo de pagamentos antecipados por parcela, ajustes em documentos fiscais, DeRE, imóveis e cooperativas.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "Legislação",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
-    },
-    {
-      "id": "portal-reforma-2026-12-02-pnct-ato-conjunto-9-boa-fe",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-03T17:54:11-03:00",
-      "titulo": "Ato Conjunto 9 detalha a proteção contra multas no programa de conformidade de IBS e CBS em 2027",
-      "resumo": "Inscrição no PNCT é automática e vale até 31/12/2027; a divergência interpretativa não gera penalidade por obrigação acessória se cinco condições cumulativas forem atendidas, como dúvida relevante sem orientação oficial e interpretação tecnicamente fundamentada.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-detalham-programa-de-conformidade-para-ibs-e-cbs-em-2027-entenda-a-boa-fe/"
-    },
-    {
-      "id": "contabeis-2026-12-02-o-que-falta-definir-2027",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-03T11:54:40-03:00",
-      "titulo": "A um mês de 2027, ainda faltam alíquota da CBS, créditos presumidos de TAC e produtor rural e regras de compensação",
-      "resumo": "Levantamento lista pendências: alíquota da CBS (TCU estima 11,3%, Senado decide até 15/12), PEC 22/2026 do IPI, split payment adiado para 2028, crédito presumido na contratação de transportador autônomo, compensação de PIS/Cofins com CBS e competência judicial.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Transporte"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81401/reforma-tributaria-veja-o-que-ainda-falta-definir-para-2027/"
     }
   ]
 }
