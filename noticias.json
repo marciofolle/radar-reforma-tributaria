@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T12:55:53-03:00",
+  "atualizado_em": "2026-12-25T13:55:54-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,50 @@
   ],
   "itens": [
     {
+      "id": "forbes-2026-12-25-sobe-e-demora-a-cair",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Forbes: altas de preço com a CBS devem aparecer logo em março, e quedas, demorar ou virar margem",
+      "resumo": "A coluna cita estudo em que preços reagem cerca de duas vezes mais à alta do imposto do que à queda. Telefonia, streaming e manutenção estão entre os candidatos a subir, pois o lucro presumido troca 3,65% de PIS/Cofins por CBS de 10,4%.",
+      "fonte": "Forbes Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://forbes.com.br/forbes-money/2026/12/reforma-tributaria-adiada-o-que-sobe-e-o-que-demora-a-cair/"
+    },
+    {
+      "id": "voce-rh-2026-12-25-impactos-gestao-de-pessoas",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Você RH: salário não paga IBS e CBS, mas planos de saúde, vales e terceirização pedem revisão de contratos",
+      "resumo": "Advogada recomenda que o RH peça a composição dos preços antes de aceitar reajustes atribuídos à reforma e verifique se cada contratação de benefício ou serviço gera crédito tributário.",
+      "fonte": "Você RH",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Créditos"
+      ],
+      "url": "https://vocerh.abril.com.br/politicasepraticas/5-impactos-da-reforma-tributaria-na-gestao-de-pessoas/"
+    },
+    {
+      "id": "ohoje-2026-12-25-supermercados-goias",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "O Hoje: dirigente dos supermercados goianos cobra calendário da CBS compatível com o atraso do split payment",
+      "resumo": "O superintendente da Agos cita auditoria do TCU que apontou cerca de oito meses de atraso no primeiro módulo da plataforma pública. Para ele, o adiamento alivia, mas não resolve o peso das mudanças sobre os pequenos lojistas.",
+      "fonte": "O Hoje",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "Setores"
+      ],
+      "url": "https://ohoje.com/2026/12/25/reforma-tributaria-e-os-desafios-de-quem-esta-na-ponta/"
+    },
+    {
       "id": "jota-2026-12-25-destaque-dino-limite-acordo",
       "data": "2026-12-25",
       "adicionado_em": "2026-12-25T12:55:53-03:00",
@@ -389,6 +433,94 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "sebrae-2026-12-24-mei-clientes-pessoa-fisica",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Quase 8 em cada 10 MEIs devem sentir menos os efeitos da Reforma Tributária",
+      "resumo": "Pesquisa do Sebrae com 1.947 entrevistas mostra que 76% dos MEIs vendem sobretudo a pessoas físicas, que não aproveitam créditos de IBS e CBS. Nas micro e pequenas empresas, metade da receita vem de vendas a outras empresas.",
+      "fonte": "Agência Sebrae",
+      "orgao": "Sebrae",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "Créditos"
+      ],
+      "url": "https://agenciasebrae.com.br/dados/quase-8-em-cada-10-meis-devem-sentir-menos-os-efeitos-da-reforma-tributaria/"
+    },
+    {
+      "id": "sebrae-2026-12-24-contribuicao-mei-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Contribuição previdenciária do MEI será de R$ 87,15 em 2027",
+      "resumo": "Com o salário mínimo de R$ 1.743, o INSS do MEI caminhoneiro passa a R$ 209,16. O novo valor entra na guia de janeiro, que vence em fevereiro; as parcelas fixas de CBS e IBS do MEI só começam em 1º de março.",
+      "fonte": "Agência Sebrae",
+      "orgao": "Sebrae",
+      "tipo": "entidade",
+      "temas": [
+        "Simples Nacional",
+        "Transporte"
+      ],
+      "url": "https://agenciasebrae.com.br/economia-e-politica/contribuicao-previdenciaria-do-mei-sera-de-r-8715-em-2027/"
+    },
+    {
+      "id": "acritica-2026-12-24-bodoquena-inventario-estoques",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "A Crítica: Bodoquena (MS) pede que fornecedores inventariem estoques de 31/12 para buscar crédito presumido da CBS",
+      "resumo": "O comunicado segue orientação do TCE-MS e pede a guarda dos documentos fiscais. Pedidos de reequilíbrio terão de comprovar o efeito da mudança tributária nos custos, sem garantia prévia de revisão do contrato.",
+      "fonte": "A Crítica",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://acritica.net/noticias/bodoquena-orienta-empresas-contratadas-a-realizar-inventario-de-estoques-antes-de-2027/"
+    },
+    {
+      "id": "congressoemfoco-2026-12-24-rotina-escritorio-contabil",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Congresso em Foco: em novembro, 72 mil empresas tinham indícios de campos de IBS e CBS ausentes ou incompletos",
+      "resumo": "O artigo cita dados da Receita: em outubro, 86% dos documentos das empresas obrigadas já destacavam a CBS, e cerca de 600 milhões não. Recomenda aos escritórios contábeis diagnosticar a carteira de clientes e revisar cadastros.",
+      "fonte": "Congresso em Foco",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.congressoemfoco.com.br/artigo/132772/reforma-tributaria-e-a-rotina-do-escritorio-contabil"
+    },
+    {
+      "id": "congressoemfoco-2026-12-24-ajuste-fiscal-uniao",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Congresso em Foco: artigo estima que a CBS renderá de R$ 50 bilhões a R$ 60 bilhões a mais à União em 2027",
+      "resumo": "Os autores sustentam que a reforma atende mais à necessidade fiscal da União do que à simplificação e lembram que a dívida bruta chegou a 83,7% do PIB em outubro.",
+      "fonte": "Congresso em Foco",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas"
+      ],
+      "url": "https://www.congressoemfoco.com.br/artigo/132767/reforma-tributaria-e-ajuste-fiscal-para-quem-vai-o-presente-de-natal"
+    },
+    {
+      "id": "diariopcd-2026-12-24-carro-pcd-simulacao",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T13:55:54-03:00",
+      "titulo": "Diário PcD: simulação indica carro PcD de R$ 90 mil mais barato em 2027 e o de R$ 180 mil, mais caro",
+      "resumo": "A alíquota zero de CBS e IBS alcança só os primeiros R$ 100 mil do veículo. Pela projeção de um tributarista, o preço cai R$ 1.765 no primeiro caso e sobe R$ 2.835 no segundo.",
+      "fonte": "Diário PcD",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Imposto Seletivo",
+        "Setores"
+      ],
+      "url": "https://diariopcd.com.br/carro-pcd-em-2027-reforma-tributaria-exige-atencao-aos-impostos-documentos-e-limites-para-isencao/"
     },
     {
       "id": "congressoemfoco-2026-12-24-reequilibrio-contratos-saude",
@@ -7632,138 +7764,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1325744-comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte"
-    },
-    {
-      "id": "correiodamanha-2026-12-03-pec-creditos-ibs-cultura-esporte",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-07T13:54:35-03:00",
-      "titulo": "PEC que libera créditos de IBS para patrocínio cultural e esportivo passa na CCJ da Câmara",
-      "resumo": "Texto admitido pela CCJ permite que estados e municípios mantenham incentivos a cultura e esporte após a troca do ICMS e do ISS pelo IBS, dando crédito do novo imposto a patrocinadores; a perda de arrecadação seria descontada na repartição do ente concedente.",
-      "fonte": "Correio da Manhã",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.correiodamanha.com.br/economia/2026/12/340666-ccj-admite-pec-sobre-creditos-para-cultura-e-esporte.html"
-    },
-    {
-      "id": "reformatributaria-2026-12-03-nt-2026-008-v1-02-valor-liquido-nfe",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-05T22:54:36-03:00",
-      "titulo": "NT 2026.008 v1.02 da NF-e adia para 14/12 os campos de valor líquido e o grupo de ICMS antecipado",
-      "resumo": "Publicada em 2/12, a versão 1.02 da nota técnica da NF-e e NFC-e leva de 16/11 para 14/12 os campos vUnComLiq, vProdLiq e vProdLiqTot, que mostram o preço sem os tributos da reforma; a obrigatoriedade do ICMS antecipado segue em 1º/03/2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/valor-liquido-fisco-atualiza-nota-tecnica-para-identificar-preco-sem-tributos-na-nfe/"
-    },
-    {
-      "id": "reformatributaria-2026-12-03-ipi-em-2027-como-proceder",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-05T14:53:29-03:00",
-      "titulo": "IPI não some em janeiro de 2027: campo segue na nota e exceções dependem da PEC 22/2026",
-      "resumo": "Artigo orienta empresas a manter o campo do IPI, que vai a zero para a maioria dos produtos em 2027, mapear exceções da Zona Franca e itens sujeitos ao Imposto Seletivo (ainda dependentes da PEC 22/2026), preparar regras alternativas nos sistemas e avaliar saldos credores.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "Imposto Seletivo",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/ipi-em-2027-como-as-empresas-devem-proceder/"
-    },
-    {
-      "id": "metropoles-2026-12-03-tabaco-imposto-seletivo-emendas",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-04T23:55:00-03:00",
-      "titulo": "Indústria do tabaco pressiona Congresso contra alta de 55,6% no Imposto Seletivo sobre cigarros",
-      "resumo": "Fentitabaco, Amprotabaco e Abifumo percorrem gabinetes para barrar o aumento da alíquota específica do Imposto Seletivo sobre cigarros previsto na MP 1.399/2026; das 179 emendas apresentadas à MP, cerca de 20 pedem redução do tributo sobre o tabaco.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Setores"
-      ],
-      "url": "https://www.metropoles.com/colunas/gustavo-zucchi/setor-do-tabaco-faz-peregrinacao-no-congresso-para-segurar-imposto-seletivo"
-    },
-    {
-      "id": "reformatributaria-2026-12-03-reforma-em-ajuste-industria-prorrogacao",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-04T01:54:22-03:00",
-      "titulo": "Movimento Reforma Tributária em Ajuste reúne a indústria e cobra adiamento diante de lacunas no IPI e nos créditos presumidos",
-      "resumo": "Em reunião com a indústria, o movimento ligado à Frente Parlamentar do Ambiente de Negócios listou pendências a menos de 30 dias de 2027 — lista de produtos que mantêm IPI e regras do crédito presumido de transportadores autônomos e produtores rurais — e defendeu prorrogar a reforma e respeitar a noventena.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/iva/reforma-tributaria-em-ajuste-reune-setor-industrial-e-pede-prorrogacao-da-reforma/"
-    },
-    {
-      "id": "sbtnews-2026-12-03-cni-pede-adiamento-junho-2027",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T23:54:18-03:00",
-      "titulo": "CNI pede a Lula e a Durigan que a nova fase da reforma tributária comece só em junho de 2027",
-      "resumo": "A confederação da indústria propôs adiar o início de janeiro para junho de 2027, com seis meses de fiscalização apenas orientativa e sem multas, alegando despreparo de pequenas e médias empresas; o secretário da Receita, Robinson Barreirinhas, descartou o adiamento.",
-      "fonte": "SBT News",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://sbtnews.sbt.com.br/noticia/economia/cni-pede-adiamento-da-reforma-tributaria-para-junho-de-2027"
-    },
-    {
-      "id": "infomoney-2026-12-03-toffoli-pede-manifestacao-adiamento",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T22:53:27-03:00",
-      "titulo": "Toffoli abre prazo para governo e Congresso se manifestarem sobre o pedido de adiar a reforma tributária",
-      "resumo": "Na ação de CNA, CNC e CNT, o relator no STF deu cinco dias corridos, em prazo comum, para governo e Congresso prestarem informações sobre o adiamento da cobrança; em seguida, AGU e PGR terão três dias para se manifestar.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.infomoney.com.br/politica/toffoli-pede-manifestacao-de-governo-e-congresso-sobre-adiamento-da-tributaria/"
-    },
-    {
-      "id": "portal-reforma-tributaria-2026-12-03-toffoli-5-dias-adi-adiamento",
-      "data": "2026-12-03",
-      "titulo": "Toffoli dá cinco dias para Congresso, Fazenda, Receita e Comitê Gestor explicarem o pedido de adiar a CBS",
-      "resumo": "Em despacho de 2/12 na ação de CNA, CNC e CNT contra o início da cobrança em 1º/1/2027, o relator fixou 5 dias corridos para informações do Congresso, da Fazenda, da Receita e do CGIBS; depois, AGU e PGR terão 3 dias cada.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.reformatributaria.com/justica/toffoli-da-5-dias-para-governo-e-comite-se-manifestarem-sobre-adiamento-da-reforma-tributaria/",
-      "adicionado_em": "2026-12-03T18:54:38-03:00"
-    },
-    {
-      "id": "contabeis-2026-12-03-cnpj-2027-pessoa-fisica-ibs-cbs",
-      "data": "2026-12-03",
-      "titulo": "Quem precisa de CNPJ a partir de 2027 para recolher IBS e CBS e quem fica dispensado",
-      "resumo": "Pelo art. 105 do Decreto 12.955/2026, pessoas físicas contribuintes de IBS e CBS terão de se inscrever no CNPJ em 2027. Nanoempreendedores ficam dispensados até 2028, assim como produtores rurais e transportadores autônomos de carga que não optarem pelo regime regular.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "Transporte",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
-      "adicionado_em": "2026-12-03T18:54:38-03:00"
     }
   ]
 }
