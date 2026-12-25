@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T22:55:02-03:00",
+  "atualizado_em": "2026-12-24T23:55:08-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -1720,6 +1720,22 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
+    },
+    {
+      "id": "fetransul-2026-12-23-vander-costa-bom-combate",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T23:55:08-03:00",
+      "titulo": "Vander Costa: Lutando o bom combate",
+      "resumo": "Em entrevista do Sistema Transporte, o presidente da CNT diz apoiar a reforma, mas critica a CBS de 10,5%, acima dos 9,2% projetados antes, e o prazo curto para adaptar sistemas, motivos da ação no STF. Não contesta o IBS nem o Seletivo sobre veículos pesados.",
+      "fonte": "Fetransul",
+      "orgao": "Federação das Empresas de Logística e Transporte de Cargas no RS",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.fetransul.com.br/2026/12/23/vander-costa-lutando-o-bom-combate/"
     },
     {
       "id": "timesbrasil-2026-12-22-ceia-cesta-basica",
@@ -7745,21 +7761,6 @@
         "Documentos fiscais"
       ],
       "url": "https://portalimpactto.com.br/noticia/19716/adesao-de-empresas-a-nova-contribuicao-da-reforma-tributaria-avanca-pouco-aponta-levantamento"
-    },
-    {
-      "id": "contabeis-2026-12-02-pendencias-adiamento-reforma",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T15:05:00-03:00",
-      "titulo": "Com 48,8% dos fornecedores ainda errando o destaque da CBS, especialistas defendem adiar a etapa de 2027",
-      "resumo": "Dados da Receita mostram que 48,8% de 1,5 milhão de fornecedores obrigados ainda não destacam corretamente a CBS; Bernard Appy defende estender os testes por ao menos três meses, enquanto a ADI 8.053 segue sem decisão no STF e a data de janeiro está mantida.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais",
-        "Judiciário"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81394/reforma-tributaria-pendencias-levam-especialistas-a-defender-adiamento/"
     }
   ]
 }
