@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T16:55:23-03:00",
+  "atualizado_em": "2026-12-25T17:55:25-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "seudinheiro-2026-12-25-erros-notas-sem-multa",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T17:55:25-03:00",
+      "titulo": "Seu Dinheiro: erro em nota com CBS e IBS não gera multa até fevereiro para quem cumprir o Programa de Conformidade",
+      "resumo": "As notas saem com CBS de 10,4% e IBS de 0,1% a partir de janeiro, sem recolhimento até 28 de fevereiro. A reportagem reúne as respostas da Receita às empresas, como a manutenção do cronograma dos documentos e o uso posterior de créditos de PIS/Cofins.",
+      "fonte": "Seu Dinheiro",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://seudinheiro.com/2026/seu-negocio/apos-adiamento-da-reforma-tributaria-para-marco-receita-federal-esclarece-duvidas-para-as-empresas-giov"
+    },
     {
       "id": "transvias-2026-12-25-frete-cbs-marco",
       "data": "2026-12-25",
@@ -7757,19 +7772,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81470/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d-confira-o-prazo/"
-    },
-    {
-      "id": "reformatributaria-2026-12-04-nfse-nt-009-chave-unica",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T11:58:00-03:00",
-      "titulo": "Nova versão da nota técnica da NFS-e muda a chave de acesso para evitar notas duplicadas",
-      "resumo": "A NT 009 v1.02 do Comitê Gestor da NFS-e inclui a série da DPS na chave de 53 posições e reduz o código aleatório a 4 caracteres alfanuméricos; também cria o grupo de emissão por representante e reordena descontos de condomínios.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/reforma-tributaria-fisco-atualiza-nota-tecnica-da-nfse-e-muda-formacao-da-chave-unica-para-evitar-duplicidades/"
     }
   ]
 }
