@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T11:55:26-03:00",
+  "atualizado_em": "2026-12-25T12:55:53-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,36 @@
   ],
   "itens": [
     {
+      "id": "jota-2026-12-25-destaque-dino-limite-acordo",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T12:55:53-03:00",
+      "titulo": "JOTA: plenário do STF terá de decidir se um acordo pode adiar o fim de PIS e Cofins previsto em emenda constitucional",
+      "resumo": "O artigo lembra que a EC 143, promulgada em 11/12, manteve a extinção em 2027 e que o próprio STF não viu indício de inconstitucionalidade. Se a homologação cair, o tribunal precisará definir a regra para fatos geradores já ocorridos no bimestre.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-destaque-de-dino-e-a-pergunta-que-o-acordo-da-reforma-evitou"
+    },
+    {
+      "id": "ohoje-2026-12-25-adiamento-goias",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T12:55:53-03:00",
+      "titulo": "O Hoje: em Goiás, adiamento não mexe no ICMS nem em incentivos como Produzir e ProGoiás, mas pede revisão de contratos",
+      "resumo": "A troca do ICMS pelo IBS segue entre 2029 e 2033, e os benefícios estaduais valem até 2032. Empresas que já reajustaram preços para janeiro precisarão rever tabelas e cláusulas, sobretudo no fornecimento contínuo a órgãos públicos.",
+      "fonte": "O Hoje",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://ohoje.com/2026/12/25/o-que-o-adiamento-da-reforma-tributaria-muda-para-goias/"
+    },
+    {
       "id": "contabeis-2026-12-25-danfe-campos-ibs-cbs-is",
       "data": "2026-12-25",
       "adicionado_em": "2026-12-25T11:55:26-03:00",
@@ -359,6 +389,35 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "congressoemfoco-2026-12-24-reequilibrio-contratos-saude",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T12:55:53-03:00",
+      "titulo": "Congresso em Foco: planos de saúde e hospitais com contrato público terão de provar o efeito da CBS para rever preços",
+      "resumo": "O pedido deve ser feito durante a vigência e antes de prorrogar o contrato, com decisão em 90 dias, prorrogáveis uma vez. Para operadoras, a conta inclui a redução de 60% das alíquotas e as deduções de custos assistenciais.",
+      "fonte": "Congresso em Foco",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://www.congressoemfoco.com.br/artigo/132768/reforma-tributaria-e-o-reequilibrio-dos-contratos-publicos-de-saude"
+    },
+    {
+      "id": "atlaspublico-2026-12-24-arsae-mg-tabelas-agua",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T12:55:53-03:00",
+      "titulo": "Atlas Público: em Minas, contas de água seguem com PIS e Cofins embutidos até a véspera da entrada da CBS",
+      "resumo": "A Resolução 245 da Arsae-MG, publicada em 24/12, aplica em janeiro e fevereiro as tabelas que incluem as contribuições; as versões sem elas valem quando a CBS começar, em 1º/03. A agência afirma que não se trata de reajuste.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/estados/mg/noticias/arsae-mg-fixa-tabelas-de-agua-e-esgoto-com-pis-pasep-e-114975"
     },
     {
       "id": "aftm-2026-12-24-programa-conformidade-2027",
@@ -1011,6 +1070,21 @@
         "CBS"
       ],
       "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+    },
+    {
+      "id": "congressoemfoco-2026-12-23-contratos-publicos-reducao",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-25T12:55:53-03:00",
+      "titulo": "Congresso em Foco: com a CBS, contrato público de limpeza pode subir 1,68% ou cair 3,59%, conforme o regime da empresa",
+      "resumo": "A simulação é do TCU, feita antes da alíquota definitiva: sobe para quem pagava 3,65% de PIS/Cofins sem créditos e cai para quem estava no regime não cumulativo. O autor alerta que reduções dependem de iniciativa da administração.",
+      "fonte": "Congresso em Foco",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://www.congressoemfoco.com.br/artigo/132757/reforma-tributaria-nos-contratos-publicos-so-o-aumento-tem-dono"
     },
     {
       "id": "inventti-2026-12-23-nfse-digi",
@@ -7690,80 +7764,6 @@
       ],
       "url": "https://www.contabeis.com.br/noticias/81437/cnpj-em-2027-quem-deve-se-cadastrar-e-quais-sao-as-dispensas/",
       "adicionado_em": "2026-12-03T18:54:38-03:00"
-    },
-    {
-      "id": "portal-reforma-tributaria-2026-12-03-cgibs-sigef-gestao-financeira",
-      "data": "2026-12-03",
-      "titulo": "Comitê Gestor do IBS usará o sistema catarinense Sigef para gerir orçamento e recursos do imposto",
-      "resumo": "A Portaria CGIBS 14/2026 institui o Sigef, cedido por Santa Catarina e customizado pela Sefaz-SP, para a gestão financeira e o registro contábil dos recursos do IBS sob custódia do Comitê Gestor.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS"
-      ],
-      "url": "https://www.reformatributaria.com/comite-gestor-do-ibs-reforma-tributaria/comite-gestor-do-ibs-adota-sistema-integrado-para-gestao-orcamentaria-e-financeira/",
-      "adicionado_em": "2026-12-03T18:54:38-03:00"
-    },
-    {
-      "id": "fenacon-2026-12-03-governo-publica-alteracoes-regulamentos",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T17:54:11-03:00",
-      "titulo": "Governo publica alterações nos regulamentos do IBS e da CBS",
-      "resumo": "Fenacon resume o Decreto 13.194 e a Resolução CGIBS 23: substituição de notas com erro sujeita ao aceite do adquirente, DeRE em três categorias de eventos, ajustes para cooperativas (opção até 15/12), imóveis, ZFM e memória de cálculo para crédito presumido do estoque.",
-      "fonte": "Fenacon",
-      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
-      "tipo": "entidade",
-      "temas": [
-        "Legislação",
-        "Documentos fiscais",
-        "Créditos"
-      ],
-      "url": "https://fenacon.org.br/noticias/governo-publica-alteracoes-nos-regulamentos-do-ibs-e-da-cbs/"
-    },
-    {
-      "id": "cnt-2026-12-03-cbs-9-3-9-5",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T16:54:10-03:00",
-      "titulo": "CNT defende percentual entre 9,3% e 9,5% para evitar sobrecarga tributária do setor",
-      "resumo": "Estudo do Sistema Transporte entregue à equipe do relator Eduardo Braga estima que a CBS de 11,3% elevaria de 27% a 36% o tributo federal líquido do transporte rodoviário de cargas (de R$ 3,93 para R$ 5,00 a cada R$ 100 de frete em frota própria); crédito do diesel cairia cerca de 52%.",
-      "fonte": "CNT (via SETCESP)",
-      "orgao": "Confederação Nacional do Transporte",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Alíquotas",
-        "CBS"
-      ],
-      "url": "http://setcesp.org.br/entidade/cnt-defende-percentual-entre-93-e-95-para-evitar-sobrecarga-tributaria-do-setor/"
-    },
-    {
-      "id": "contabeis-2026-12-03-simples-nfse-emissor-nacional",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T16:54:10-03:00",
-      "titulo": "Guia para optantes do Simples: o que conferir na NFS-e do Emissor Nacional antes de 2027",
-      "resumo": "Matéria orienta prestadores do Simples sobre data de competência, código de tributação nacional e retenções na NFS-e nacional e lembra que a escolha entre recolher IBS e CBS no DAS ou no regime regular muda o que sai no documento e o crédito do cliente.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81420/simples-nacional-cuidados-na-emissao-da-nfs-e-no-emissor-nacional/"
-    },
-    {
-      "id": "infomoney-2026-12-03-governo-muda-regras-notas-creditos-2027",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T12:53:02-03:00",
-      "titulo": "Decreto 13.194 e Resolução CGIBS 23 permitem substituir notas com erro sem perda de crédito e fixam prazo para pagamentos antecipados",
-      "resumo": "Os novos atos da Fazenda e do Comitê Gestor deixam substituir documentos fiscais emitidos com erro preservando o crédito do comprador, exigem nota em até cinco dias nos pagamentos antecipados e pedem memória de cálculo individual ao setor automotivo para crédito presumido sobre estoques.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/"
     }
   ]
 }
