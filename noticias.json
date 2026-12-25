@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T03:54:30-03:00",
+  "atualizado_em": "2026-12-25T04:54:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "meio-news-2026-12-24-sefaz-pi-adiamento-documentos-fiscais",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T04:54:27-03:00",
+      "titulo": "Meio News: Sefaz do Piauí avisa que o adiamento para março não suspende a adequação das notas fiscais",
+      "resumo": "Desde 1º de janeiro, os sistemas devem informar CBS de 10,4% e IBS de 0,1%, metade do estado e metade do município, sem cobrança até 28 de fevereiro. A Sefaz-PI recomenda usar o prazo extra para testes e ajustes.",
+      "fonte": "Meio News",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://meionews.com/piaui/sefaz-pi-orienta-sobre-adiamento-do-inicio-da-cobranca-dos-novos-tributos-da-reforma-tributaria-584712"
+    },
+    {
+      "id": "inventti-2026-12-24-nf3e-janeiro-fevereiro-valor-final",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T04:54:27-03:00",
+      "titulo": "Inventti: na conta de luz, IBS e CBS destacados em janeiro e fevereiro não entram no total a pagar",
+      "resumo": "Até 28 de fevereiro, a NF3e será aceita com alíquotas de 2026 ou de 2027, e o total do documento não soma os novos tributos. A soma passa a valer em 1º de março; os campos de valor final entram em teste em 8 de fevereiro.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Setores"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nf3e-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00/"
+    },
     {
       "id": "hnt-2026-12-24-idv-varejo-estabilizar-regras",
       "data": "2026-12-24",
@@ -7733,34 +7762,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar"
-    },
-    {
-      "id": "metropoles-2026-12-02-comissao-mista-mp-imposto-seletivo",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T15:58:00-03:00",
-      "titulo": "Comissão mista da MP do Imposto Seletivo é instalada e relator quer votar o texto na próxima semana",
-      "resumo": "O Congresso instalou nesta quarta (2/12) a comissão mista da MP 1.399/2026, que fixa as alíquotas do Imposto Seletivo para 2027. A senadora Eliziane Gama (PT-MA) preside o colegiado e o deputado Reginaldo Lopes (PT-MG), relator, pretende votar o parecer na semana que vem.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.metropoles.com/brasil/congresso-instala-comissao-que-analisa-a-mp-do-imposto-seletivo"
-    },
-    {
-      "id": "portalimpactto-2026-12-02-v360-adesao-cbs-notas",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T15:58:00-03:00",
-      "titulo": "Levantamento da V360 mostra que só 37,89% dos fornecedores já destacaram a CBS em nota fiscal",
-      "resumo": "Em base de 9,89 milhões de notas e 125,7 mil fornecedores, a V360 aponta que 37,89% emitiram ao menos uma nota com CBS em novembro, alta de 2,09 pontos desde maio; nas NFS-e do mês, só 22,58% traziam o tributo destacado.",
-      "fonte": "Portal Impactto",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://portalimpactto.com.br/noticia/19716/adesao-de-empresas-a-nova-contribuicao-da-reforma-tributaria-avanca-pouco-aponta-levantamento"
     }
   ]
 }
