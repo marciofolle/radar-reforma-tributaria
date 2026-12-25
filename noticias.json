@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T10:56:03-03:00",
+  "atualizado_em": "2026-12-25T11:55:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,36 @@
   ],
   "itens": [
     {
+      "id": "contabeis-2026-12-25-danfe-campos-ibs-cbs-is",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T11:55:26-03:00",
+      "titulo": "Contábeis: DANFE da NF-e ganha quadro com totais de IBS, CBS e Seletivo, mas campos só saem impressos quando se aplicam à operação",
+      "resumo": "O novo modelo, em produção desde 1º de dezembro pela NT 2026.010, traz também cClassTrib, base, alíquota e valor dos tributos por item. O sistema não deve preencher espaços sem informação no XML, e a regra não alcança automaticamente a NFC-e.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81309/novo-danfe-da-reforma-tributaria-veja-campos-de-ibs-e-cbs/"
+    },
+    {
+      "id": "aftm-2026-12-25-iss-2029-2032",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T11:55:26-03:00",
+      "titulo": "Blog do AFTM: ISS perde um décimo da alíquota original por ano a partir de 2029, com base na alíquota municipal vigente no fim de 2028",
+      "resumo": "Um ISS de 5% passaria a 4,5% em 2029 e a 3% em 2032, antes da extinção em 2033. Benefícios fiscais encolhem na mesma proporção, e mudanças feitas pelo município depois de 31/12/2028 não alteram a base da redução.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-7-dias-o-iss-de-2029-a-2032/"
+    },
+    {
       "id": "conjur-2026-12-25-plp-342-diferimento-in-natura",
       "data": "2026-12-25",
       "adicionado_em": "2026-12-25T07:54:42-03:00",
@@ -329,6 +359,21 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "aftm-2026-12-24-programa-conformidade-2027",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T11:55:26-03:00",
+      "titulo": "Blog do AFTM: programa de conformidade de 2027 inclui contribuintes de IBS e CBS sem pedido e protege interpretação razoável",
+      "resumo": "Pelo Ato Conjunto 9/2026, quem adota leitura fundamentada em tema ainda sem orientação não é punido por obrigação acessória, se cumprir cinco requisitos. A garantia não alcança o tributo devido, e os incentivos previstos em lei seguem sem regulamentação.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-8-dias-o-programa-de-conformidade-de-2027/"
     },
     {
       "id": "rumobrasil-2026-12-24-locacao-ou-transporte-ato-27",
@@ -7719,51 +7764,6 @@
         "Legislação"
       ],
       "url": "https://www.infomoney.com.br/minhas-financas/reforma-tributaria-governo-muda-regras-de-notas-fiscais-e-creditos-para-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-03-simples-restricao-ressarcimento",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T11:54:40-03:00",
-      "titulo": "Ressarcimento de IBS ou de CBS impede o optante do Simples de voltar a recolher os dois tributos pelo DAS",
-      "resumo": "Segundo o Decreto 13.194 e a Resolução CGIBS 23, receber ressarcimento de qualquer um dos tributos no ano corrente ou no anterior bloqueia o retorno ao DAS; acumular saldo ou só pedir não basta. Cancelamento da opção pelo regime regular do 1º semestre de 2027 vai até 20/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81417/simples-regulamento-esclarece-restricao-a-saida-do-regime-regular/"
-    },
-    {
-      "id": "receita-federal-2026-12-03-prazo-cooperativas-regime-especifico",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T10:53:20-03:00",
-      "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam até 15 de dezembro prazo para opção de cooperativas pelo regime específico do IBS e da CBS",
-      "resumo": "Por decisão judicial, cooperativas têm até 15 de dezembro de 2026 para optar pelo regime específico do IBS e da CBS em 2027, embora o sistema da CBS ainda mostre 30/11. Até agora foram 5.173 opções e 4.802 listas de associados enviadas pelo Portal de Serviços.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-ate-15-de-dezembro-prazo-para-opcao-de-cooperativas-pelo-regime-especifico-do-ibs-e-da-cbs"
-    },
-    {
-      "id": "correio-braziliense-2026-12-03-entrevista-maneira-bolso-2027",
-      "data": "2026-12-03",
-      "adicionado_em": "2026-12-03T06:53:45-03:00",
-      "titulo": "Tributarista explica o que muda no bolso do consumidor com a CBS a partir de janeiro de 2027",
-      "resumo": "Em entrevista, o professor Eduardo Maneira (UFRJ) diz que a comparação dos 11,3% da CBS com os 9,25% de PIS/Cofins engana, prevê serviços mais caros, cashback integral da CBS em contas de luz e água para o CadÚnico e disputa sobre a noventena.",
-      "fonte": "Correio Braziliense",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7547227-reforma-tributaria-o-que-muda-no-bolso-do-brasileiro-a-partir-de-2027.html"
     }
   ]
 }
