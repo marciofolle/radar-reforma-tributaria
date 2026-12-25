@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T06:57:03-03:00",
+  "atualizado_em": "2026-12-25T07:54:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-25-plp-342-diferimento-in-natura",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T07:54:42-03:00",
+      "titulo": "ConJur: tributarista defende que a Câmara aprove o adiamento opcional de IBS e CBS na venda de produtos in natura",
+      "resumo": "Para Fábio Calcini, o PLP 342/2026 só muda o momento do recolhimento. No exemplo hipotético de mil bois vendidos por R$ 6 milhões, o crédito acumulado pelo frigorífico cairia de R$ 672 mil para R$ 150 mil, com a mesma arrecadação final.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://conjur.com.br/2026-dez-25/plp-342-2026-o-diferimento-do-ibs-e-da-cbs-nos-produtos-in-natura-como-exigencia-de-neutralidade/"
+    },
+    {
+      "id": "conjur-2026-12-25-retrospectiva-tributaria-carnaval",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T07:54:42-03:00",
+      "titulo": "ConJur: retrospectiva tributária de 2026 vê pontos da reforma ainda pendentes e não espera novo adiamento após março",
+      "resumo": "Advogados do Diamantino apontam que o crédito presumido, esperado até setembro, só foi regulamentado em dezembro. Também falta clareza sobre como comprovar o destino da produção no diferimento de insumos vendidos a produtor rural não contribuinte.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
     {
       "id": "meio-news-2026-12-24-sefaz-pi-adiamento-documentos-fiscais",
       "data": "2026-12-24",
@@ -7734,35 +7764,6 @@
         "Créditos"
       ],
       "url": "https://diariodotransporte.com.br/2026/12/02/em-primeira-mao-governo-federal-altera-regras-da-reforma-tributaria-que-envolvem-eletrificacao-de-veiculos-industria-de-onibus-autopecas-financiamentos-e-operacao-dos-transportes/"
-    },
-    {
-      "id": "brasil247-2026-12-02-tcu-metodologia-cbs-2028",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T21:54:00-03:00",
-      "titulo": "TCU homologa a metodologia que vai calcular a alíquota de referência da CBS de 2028",
-      "resumo": "Plenário aprovou na quarta (2/12) o método de cálculo da alíquota de referência da CBS para 2028 e o redutor das compras governamentais, baseado na arrecadação projetada de PIS/Cofins; o relator Vital do Rêgo avisou o Senado que ajustes futuros podem ser feitos com a Receita.",
-      "fonte": "Brasil 247",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.brasil247.com/economia/tcu-aprova-formula-da-aliquota-de-referencia-da-cbs-para-2028/"
-    },
-    {
-      "id": "transportemoderno-2026-12-02-transportador-preparo-2027",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T20:53:00-03:00",
-      "titulo": "Guia para transportadoras: precificar o frete com CBS de 11,3%, rever contratos e preparar caixa para o split payment",
-      "resumo": "Transporte Moderno reúne recomendações a transportadoras para 2027: usar 11,3% como cenário-base do frete, incluir cláusula de reequilíbrio em até 30 dias, mapear créditos limitados com agregados e TAC e projetar o caixa do 1º semestre diante da retenção do split payment.",
-      "fonte": "Transporte Moderno",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Split payment"
-      ],
-      "url": "https://transportemoderno.com.br/2026/12/02/reforma-tributaria-o-que-o-transportador-precisa-fazer-para-se-preparar-para-2027/"
     }
   ]
 }
