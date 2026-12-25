@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T05:54:16-03:00",
+  "atualizado_em": "2026-12-25T06:57:03-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -817,6 +817,51 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "inventti-2026-12-24-cte-janeiro-fevereiro",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Inventti: transportadora não pode cobrar IBS e CBS no frete em janeiro e fevereiro, embora os destaque no CT-e",
+      "resumo": "Até 28 de fevereiro, o total do CT-e não soma os novos tributos, que também ficam fora de cotações e faturas. O autorizador aceita alíquotas de 2026 ou 2027, mas a recomendação é usar 10,4% e 0,1%. A soma começa em 1º de março.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-ct-e-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00-e-nt-2026-005-v1-02/"
+    },
+    {
+      "id": "inventti-2026-12-24-nfe-nfce-janeiro-fevereiro",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Inventti: IBS e CBS destacados na NF-e não entram em boleto, duplicata nem maquininha até 28 de fevereiro",
+      "resumo": "Nesse período o cliente paga o valor da nota sem os novos tributos. A partir de 1º de março, o total a pagar passa a incluí-los. Os campos vItem e vNFTot seguem facultativos e só se tornam obrigatórios em 26 de abril de 2027.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-como-emitir-nf-e-e-nfc-e-em-janeiro-e-fevereiro-de-2027-comunicado-conjunto-rfb-cgibs-e-as-nts-2025-002-v1-62-e-2026-011-v1-01/"
+    },
+    {
+      "id": "valor-2026-12-24-96-topicos-pendentes",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Valor: mesmo com os atos publicados nesta semana, 96 temas da reforma seguem sem nenhuma regulamentação",
+      "resumo": "O levantamento é do escritório Demarest, que conta ainda 21 temas regulados só em parte. As normas mais recentes da Receita e do Comitê Gestor tratam de importação, construção civil, mercado imobiliário e seguros.",
+      "fonte": "Valor Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
     },
     {
       "id": "blog-aftm-2026-12-23-zona-franca-manaus",
@@ -2689,6 +2734,21 @@
         "Setores"
       ],
       "url": "https://arede.info/cotidiano/700998/fiep-avalia-adiamento-da-reforma-tributaria-como-avanco-parcial"
+    },
+    {
+      "id": "correio-braziliense-2026-12-22-seletivo-refrigerante-zero",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Correio Braziliense: decisão que livra refrigerante zero do Imposto Seletivo pode abrir caminho para outras marcas",
+      "resumo": "O mandado de segurança concedido em Goiás só beneficia o Guaraná Mineiro. Para o advogado da empresa, usar códigos NCM para definir o que é tributado cria disputas de interpretação; especialistas preveem mais ações sobre o imposto.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Judiciário",
+        "Setores"
+      ],
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558598-juiz-suspende-cobranca-de-imposto-do-pecado-sobre-refri-zero-entenda.html"
     },
     {
       "id": "blogdojaime-2026-12-21-gaspar-iss-sem-cbs-ibs",
@@ -7703,65 +7763,6 @@
         "Split payment"
       ],
       "url": "https://transportemoderno.com.br/2026/12/02/reforma-tributaria-o-que-o-transportador-precisa-fazer-para-se-preparar-para-2027/"
-    },
-    {
-      "id": "infomoney-2026-12-02-comissao-mp-imposto-seletivo",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T19:58:00-03:00",
-      "titulo": "Comissão mista da MP do Imposto Seletivo começa a trabalhar sob pressão do recesso",
-      "resumo": "Instalado em 2/12, o colegiado presidido por Eliziane Gama tem Reginaldo Lopes como relator, que quer votar o texto na semana seguinte. A MP vale até 12/2/2027 e fixa 66,7% mais R$ 3,50 por maço para cigarros, 4,2% para cerveja e 6,3% para carros.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.infomoney.com.br/mercados/congresso-instala-comissao-para-analisar-medida-sobre-aliquotas-do-imposto-seletivo/"
-    },
-    {
-      "id": "receita-2026-12-02-mf-cgibs-aperfeicoam-regulamento-cbs-ibs",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T18:58:00-03:00",
-      "titulo": "MF e CGIBS aperfeiçoam regulamento da CBS e do IBS para ampliar segurança jurídica e facilitar implementação da reforma tributária",
-      "resumo": "Decreto 13.194 e Resolução CGIBS nº 23, ambos de 2/12, ajustam os regulamentos: brindes e doações, correção e dispensa de documentos fiscais, eventos da DeRE, imóveis (torna em permutas, redutor de ajuste), ZFM, regime automotivo e memória de cálculo do estoque de abertura; opção das cooperativas vai até 15/12.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"
-    },
-    {
-      "id": "agencia-senado-2026-12-02-comissao-imposto-seletivo",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T17:53:39-03:00",
-      "titulo": "Congresso instala comissão para analisar o Imposto Seletivo de 2027",
-      "resumo": "Comissão mista da MP 1.399/2026, presidida pela senadora Eliziane Gama e relatada pelo deputado Reginaldo Lopes, foi instalada; o texto precisa ser votado por Câmara e Senado até 31/12 para que as alíquotas do IS valham em 2027.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/congresso-instala-comissao-para-analisar-o-imposto-seletivo-de-2027"
-    },
-    {
-      "id": "contabeis-2026-12-02-clinicas-reducao-60",
-      "data": "2026-12-02",
-      "adicionado_em": "2026-12-02T17:53:39-03:00",
-      "titulo": "Clínicas têm redução de 60% em IBS e CBS só para serviços de saúde listados na lei e não tomam crédito sobre a folha",
-      "resumo": "Guia para clínicas lembra que a redução de 60% vale apenas para os serviços previstos na LC 214, que materiais, equipamentos e aluguéis tributados geram crédito e que o split payment de 2027 será opcional e restrito a operações B2B.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81397/reforma-tributaria-o-que-clinicas-devem-revisar"
     }
   ]
 }
