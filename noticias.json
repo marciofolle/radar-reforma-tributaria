@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T17:55:25-03:00",
+  "atualizado_em": "2026-12-25T18:54:23-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -484,6 +484,21 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "timesbrasil-2026-12-25-simples-regime-de-caixa",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T18:54:23-03:00",
+      "titulo": "Times Brasil: apesar do adiamento, Simples perde o regime de caixa em 1º de janeiro e passa a apurar pelo faturamento",
+      "resumo": "Quem usou o regime de caixa em 2026 deve levar à apuração de dezembro as vendas ainda não recebidas, lembra Sérgio All, que recomenda reservar dinheiro para o tributo. As opções do Simples para 2027 valem como feitas até 20 de dezembro.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/sergio-all-adiamento-da-reforma-tributaria-nao-elimina-obrigacoes-fiscais-das-empresas-em-janeiro"
     },
     {
       "id": "sebrae-2026-12-24-mei-clientes-pessoa-fisica",
@@ -7758,20 +7773,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81469/dere-15-codigos-exigem-revisao-do-plano-de-contas/"
-    },
-    {
-      "id": "contabeis-2026-12-04-pgdas-d-receitas-anteriores",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T11:58:00-03:00",
-      "titulo": "Novos optantes do Simples em 2027 têm até 20/12 para revisar no PGDAS-D as receitas anteriores à opção",
-      "resumo": "Módulo da Receita traz RBT12 e folha de 12 meses pré-preenchidos com dados da EFD-Contribuições e do eSocial; sem revisão até 20/12 (e até 20/1 para dezembro), os valores valem e definem a alíquota efetiva informada aos emissores de notas.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81470/receita-disponibiliza-modulo-de-receitas-anteriores-do-pgdas-d-confira-o-prazo/"
     }
   ]
 }
