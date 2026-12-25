@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T19:55:44-03:00",
+  "atualizado_em": "2026-12-25T20:55:41-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "jornalcontabil-2026-12-25-cancelamento-apos-pagamento",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T20:55:41-03:00",
+      "titulo": "Jornal Contábil: compra cancelada após o pagamento exige corrigir IBS e CBS nas duas empresas, não só devolver o dinheiro",
+      "resumo": "Se o comprador está no regime regular, ele estorna o crédito e o fornecedor, o débito. Quando o split payment já tiver recolhido o tributo, a LC 227/2026 permite que o regulamento preveja a transferência do valor ao fornecedor em até três dias úteis.",
+      "fonte": "Jornal Contábil",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Split payment",
+        "Documentos fiscais"
+      ],
+      "url": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/"
+    },
     {
       "id": "seudinheiro-2026-12-25-erros-notas-sem-multa",
       "data": "2026-12-25",
@@ -1268,6 +1283,51 @@
         "CBS"
       ],
       "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+    },
+    {
+      "id": "rumobrasil-2026-12-23-seletivo-caminhoes-codigo",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-25T20:55:41-03:00",
+      "titulo": "Rumo Brasil: transportadora deve conferir o código do Imposto Seletivo na nota ao comprar caminhão ou picape",
+      "resumo": "Caminhões têm código próprio de não incidência nas tabelas do Informe Técnico 2026.004, mas só a posição 8704 da NCM não define o enquadramento. Picapes e utilitários partem de 3,9%, e o Seletivo pago na compra não gera crédito.",
+      "fonte": "Rumo Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Imposto Seletivo",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.rumobr.com/imposto-seletivo-caminhoes-terao-codigo-de-nao-incidencia-mas-transportadoras-devem-conferir-classificacao-na-compra-de-veiculos/"
+    },
+    {
+      "id": "portas-2026-12-23-cib-municipios",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-25T20:55:41-03:00",
+      "titulo": "Portas: Cadastro Imobiliário Brasileiro chega aos demais municípios em janeiro e identificará imóveis em operações com IBS e CBS",
+      "resumo": "Capitais e DF já adotam o CIB desde 2026; órgãos estaduais e outras cidades entram em janeiro de 2027. O código é gratuito e gerado com dados da prefeitura, sem pedido do dono do imóvel urbano, e não cria imposto novo.",
+      "fonte": "Portas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Obrigações acessórias",
+        "IBS"
+      ],
+      "url": "https://portas.com.br/reforma-tributaria/o-que-e-cib/"
+    },
+    {
+      "id": "investnews-2026-12-23-aluguel-nota-fiscal",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-25T20:55:41-03:00",
+      "titulo": "InvestNews: como contar imóveis e aluguéis de 2026 para saber se o locador pessoa física terá de emitir nota",
+      "resumo": "Entra na regra quem alugou quatro ou mais imóveis e recebeu mais de R$ 260,5 mil no ano, pela referência da Receita até outubro. A conta é por imóvel, não por contrato, e usa o aluguel bruto, antes da comissão da imobiliária.",
+      "fonte": "InvestNews",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://investnews.com.br/economia/aluguel-imoveis-nota-fiscal-2027/"
     },
     {
       "id": "congressoemfoco-2026-12-23-contratos-publicos-reducao",
@@ -7715,64 +7775,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/iva/ibs-cbs-nao-entram-na-base-de-calculo-do-ipi-diz-fazenda/"
-    },
-    {
-      "id": "senado-2026-12-04-calculo-aliquota-cbs-pauta-cae",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T16:53:48-03:00",
-      "titulo": "Cálculo da alíquota da CBS e empréstimos externos estão na pauta da CAE",
-      "resumo": "A CAE analisa na terça (8/12), às 10h, como primeiro item, o aviso com o acórdão do TCU que fixou a alíquota de referência da CBS em 11,3% para 2027 e o redutor de 44,16% para compras públicas. O relator é Eduardo Braga; o Senado tem até 15/12 para votar a resolução.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/calculo-da-aliquota-da-cbs-e-emprestimos-externos-estao-na-pauta-da-cae"
-    },
-    {
-      "id": "contabeis-2026-12-04-cooperativas-prazo-15-dezembro",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T13:53:46-03:00",
-      "titulo": "Cooperativas ganham até 15/12 para optar pelo regime específico de IBS e CBS e enviar a lista de associados",
-      "resumo": "Após decisão judicial, Receita e CGIBS estenderam a 15 de dezembro a opção das cooperativas pelo regime específico em 2027; a adesão exige também a relação de associados com data de admissão. O sistema da CBS ainda mostra 30/11, data que não vale mais.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81472/cooperativas-tem-novo-prazo-para-optar-pelo-regime-de-ibs-e-cbs/"
-    },
-    {
-      "id": "contabeis-2026-12-04-dere-eventos-mensais-producao-beta",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T11:58:00-03:00",
-      "titulo": "DeRE abre a produção beta para os eventos mensais nesta sexta (4/12); primeira entrega, de novembro, vence em 15/12",
-      "resumo": "Instituições financeiras, operadoras de planos de saúde e concursos de prognósticos já podem enviar D-1101, D-1106, D-1198, D-1199 e D-2101 com o pacote de XSD de 4/12. Os eventos transacionais passam a ser exigidos em 1º/1/2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81468/dere-recebera-eventos-mensais-em-producao-beta-nesta-sexta-4/"
-    },
-    {
-      "id": "contabeis-2026-12-04-dere-codigos-plano-de-contas",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T11:58:00-03:00",
-      "titulo": "Versão 1.4.0 da DeRE reaproveita 15 códigos de tributação e exige revisão do plano de contas antes de 15/12",
-      "resumo": "A nova Tabela 11 inclui 41 códigos e altera 75; 15 números passaram a ter outro conteúdo. Quem já enviou o PGCC (D-1011) com código antigo deve transmitir novo evento antes de entregar os mensais de novembro.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81469/dere-15-codigos-exigem-revisao-do-plano-de-contas/"
     }
   ]
 }
