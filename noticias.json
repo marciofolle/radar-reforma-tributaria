@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T02:55:05-03:00",
+  "atualizado_em": "2026-12-26T03:54:28-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,35 @@
   ],
   "itens": [
     {
+      "id": "jota-2026-12-26-problema-regulatorio-licitacoes",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T03:54:28-03:00",
+      "titulo": "JOTA: licitação aberta em 2026 pode ter vencedor trocado se uma empresa usar tributos de 2027 na proposta e a outra não",
+      "resumo": "Artigo discute o Acórdão 3.290/2026 do TCU. Em exemplo hipotético, a vencedora por R$ 2,98 milhões passaria a R$ 3,02 milhões com os tributos de 2027 e perderia a disputa. O autor sustenta que tributo já fixado antes da proposta não justifica, sozinho, a revisão.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://www.jota.info/tributos/a-reforma-tributaria-tambem-e-um-problema-regulatorio"
+    },
+    {
+      "id": "diario-da-regiao-2026-12-26-assescrip-adiamento-insuficiente",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T03:54:28-03:00",
+      "titulo": "Diário da Região: contadores de Rio Preto consideram insuficientes os dois meses extras para CBS, IBS e Seletivo",
+      "resumo": "Presidente da Assescrip, Manuel Torres, avalia que adiar a cobrança para março não resolve as dificuldades técnicas e operacionais; empresas ainda têm problemas para medir o efeito dos novos tributos nos custos. A prefeitura iniciou revisão dos procedimentos fiscais dos prestadores de serviço.",
+      "fonte": "Diário da Região",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.diariodaregiao.com.br/m/prorrogacao-insuficiente.1796265041435"
+    },
+    {
       "id": "tribuna-popular-2026-12-26-produtor-rural-cnpj-livro-caixa",
       "data": "2026-12-26",
       "adicionado_em": "2026-12-26T01:54:36-03:00",
@@ -538,6 +567,20 @@
         "CBS"
       ],
       "url": "https://timesbrasil.com.br/brasil/sergio-all-adiamento-da-reforma-tributaria-nao-elimina-obrigacoes-fiscais-das-empresas-em-janeiro"
+    },
+    {
+      "id": "contabeis-2026-12-24-capital-de-giro",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-26T03:54:28-03:00",
+      "titulo": "Contábeis: efeito da reforma no capital de giro varia conforme prazos, estoques e créditos de cada empresa",
+      "resumo": "Artigo de Juarez Arnaldo Fernandes explica que o split payment retira do caixa valores de IBS e CBS na liquidação e que, em regra, o crédito depende da extinção do débito na compra (art. 47 da LC 214/2025). Empresas do mesmo setor podem ter resultados diferentes.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "Créditos"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81566/reforma-tributaria-pode-afetar-o-capital-de-giro/"
     },
     {
       "id": "sebrae-2026-12-24-mei-clientes-pessoa-fisica",
@@ -7725,51 +7768,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/"
-    },
-    {
-      "id": "contabeis-2026-12-04-tecnologia-exportacao-servicos-2027",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T19:58:00-03:00",
-      "titulo": "Empresas de tecnologia terão importação de software, SaaS e nuvem tributada por IBS e CBS a partir de 2027",
-      "resumo": "Exportação de serviços digitais segue desonerada de IBS e CBS se a empresa comprovar os requisitos legais com contratos e faturamento organizados; já a importação de serviços e intangíveis, como nuvem, SaaS e cibersegurança, passa a ser tributada, o que exige recalcular contratos recorrentes.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81466/reforma-tributaria-muda-operacoes-de-tecnologia-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-04-produtor-rural-cnpj-inscricao",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T19:58:00-03:00",
-      "titulo": "Produtor rural pessoa física já pode pedir CNPJ pelo gov.br; inscrição é obrigatória acima de R$ 3,6 milhões de receita",
-      "resumo": "A inscrição, gratuita e só para fins fiscais, vale a partir de 1º/1/2027 para quem fatura R$ 3,6 milhões ou mais no ano (art. 164 da LC 214/2025) ou opta pelo regime regular do IBS e da CBS; os demais ficam dispensados até 31/12/2028.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Obrigações acessórias",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81501/go-produtor-rural-pessoa-fisica-ja-pode-solicitar-inscricao-no-cnpj/"
-    },
-    {
-      "id": "receita-2026-12-04-nota-tecnica-amplia-flexibilidade",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T18:54:07-03:00",
-      "titulo": "Nota Técnica amplia flexibilidade para implementação da Reforma Tributária",
-      "resumo": "Nova versão da NT 2025.002 da NF-e cria exceções para devoluções, notas de crédito e débito e documentos ligados a operações anteriores à CBS e ao IBS, aceita pequenas diferenças de cálculo e adia as validações de maior impacto para etapas posteriores.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-tecnica-amplia-flexibilidade-para-implementacao-da-reforma-tributaria"
     }
   ]
 }
