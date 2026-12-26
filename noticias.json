@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T10:55:08-03:00",
+  "atualizado_em": "2026-12-26T11:54:14-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "atarde-2026-12-26-contratos-precos-adiamento",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T11:54:14-03:00",
+      "titulo": "A Tarde: contratos longos fechados antes da reforma precisam definir quem paga a alta de carga e fica com os créditos",
+      "resumo": "Colunista recomenda usar o prazo até março para revisar contratos de médio e longo prazo e refazer a formação de preços conforme o comprador seja empresa ou consumidor final. Para ele, só trocar alíquotas na planilha é um erro.",
+      "fonte": "A Tarde",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Créditos"
+      ],
+      "url": "https://atarde.com.br/colunistas/direitoetributos/a-reforma-tributaria-foi-adiada-e-o-que-voce-fara-com-esse-tempo-1413895"
+    },
     {
       "id": "correio-braziliense-2026-12-26-integracao-fisco",
       "data": "2026-12-26",
@@ -7759,20 +7774,6 @@
         "Créditos"
       ],
       "url": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/"
-    },
-    {
-      "id": "reformatributaria-2026-12-04-adi-8053-noventena-cbs",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-06T22:54:48-03:00",
-      "titulo": "Eurico de Santi rebate a ADI 8.053: noventena já foi rejeitada no Senado e pedido de adiamento da CBS chega tarde",
-      "resumo": "Em coluna, o professor da FGV aponta 23 falácias nos 31 argumentos da ação de CNA, CNC e CNT e sustenta que a trava de carga tributária substitui a noventena; lacunas como percentuais de crédito pedem atos administrativos, não adiamento.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/adi-8053-noventena-cbs/"
     }
   ]
 }
