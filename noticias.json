@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T15:54:34-03:00",
+  "atualizado_em": "2026-12-26T16:54:12-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "dol-2026-12-26-carga-servicos-lucro-presumido",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T16:54:12-03:00",
+      "titulo": "DOL: carga média de PIS/Cofins dos serviços pode ir de 3,65% para 6,10% com a CBS, calcula a CNS",
+      "resumo": "A confederação diz que mais de 95% das prestadoras estão no Lucro Presumido. Para esse regime, a KPMG projeta carga de pouco mais de 8% hoje para cerca de 28% ao fim da transição, em 2033. A folha de pagamento não gera crédito.",
+      "fonte": "DOL",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://dol.com.br/noticias/brasil/971957/entenda-como-a-reforma-tributaria-impactara-o-consumo-e-as-empresas-em-2027"
+    },
+    {
+      "id": "atribuna-2026-12-26-imoveis-obras-em-andamento",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T16:54:12-03:00",
+      "titulo": "A Tribuna: em obras em andamento, só gasto comprovado até 31 de dezembro poderá reduzir o novo imposto na venda do imóvel",
+      "resumo": "O tributarista Rodrigo Marsaioli alerta que, sem nota fiscal, o direito ao abatimento pode se perder. Com o adiamento, a cobrança e a nota eletrônica de venda de imóveis passam a começar juntas em março; incorporadora no regime especial segue com 4%.",
+      "fonte": "A Tribuna",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.atribuna.com.br/galeria/comportamento/adiamento-da-reforma-tributaria-da-folego-ao-mercado-imobiliario-entenda-1.541468"
+    },
     {
       "id": "cartacapital-2026-12-26-creditos-pis-cofins-adiamento",
       "data": "2026-12-26",
@@ -7747,34 +7777,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/opiniao/a-virada-de-2027-e-a-nova-operacao-fiscal-do-ibs-e-da-cbs/"
-    },
-    {
-      "id": "portal-reforma-tributaria-2026-12-05-cbs-eleva-irpj-csll-lucro-real",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-05T23:54:08-03:00",
-      "titulo": "Troca de PIS/Cofins pela CBS reduz despesa dedutível e eleva IRPJ e CSLL no Lucro Real em 2027, aponta artigo",
-      "resumo": "Simulação com venda de R$ 1 milhão mostra crédito de CBS de R$ 118,9 mil, queda de R$ 113,5 mil na despesa dedutível e R$ 38,6 mil a mais de IRPJ e CSLL; cada R$ 100 recuperados custam cerca de R$ 34 em imposto de renda.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/o-efeito-colateral-da-reforma-como-a-substituicao-de-pis-cofins-por-cbs-em-2027-eleva-o-irpj-e-a-csll-no-lucro-real/"
-    },
-    {
-      "id": "contabeis-2026-12-05-137-mil-empresas-sem-adaptacao-ibs-cbs",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-05T19:53:21-03:00",
-      "titulo": "Levantamento da Qive aponta 137 mil empresas do regime regular sem adaptação completa das notas a IBS e CBS",
-      "resumo": "Análise de 226 milhões de documentos fiscais de 337,3 mil CNPJs no 1º semestre de 2026 mostra que 40,71% não preenchiam ou preenchiam só em parte os campos de IBS e CBS (28,47% sem adesão e 12,24% parcial), e que o ritmo mensal de adesão caiu de 4,79 para 2,26 pontos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/"
     }
   ]
 }
