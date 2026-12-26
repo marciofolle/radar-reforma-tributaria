@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T23:54:43-03:00",
+  "atualizado_em": "2026-12-26T00:55:03-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,12 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-22",
-      "titulo": "STF — referendo do adiamento para 1º/03/2027: sessão virtual interrompida, julgamento presencial sem data",
-      "detalhe": "A sessão virtual iria até as 18h de 22/12, mas Flávio Dino pediu destaque na noite de 21/12, com 3 a 0 pela confirmação (Toffoli, Fux e Mendonça). A votação recomeça no plenário físico, em data a definir por Fachin; o plenário físico só retoma as sessões em 1º/02/2027, segundo a ConJur; a homologação de Toffoli continua valendo até lá",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico"
-    },
     {
       "data": "2026-12-24",
       "titulo": "NFS-e Nacional: release 4 (Simples Nacional) em produção restrita e produção",
@@ -306,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-25-retencoes-pis-cofins-adiamento",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-26T00:55:03-03:00",
+      "titulo": "Migalhas: para advogadas, fim da retenção de PIS e Cofins na fonte também deve ficar para março, embora o STF não diga isso",
+      "resumo": "A LC 214/2025 deixaria só a CSLL na retenção a partir de 1º/01/2027. Como o acordo mantém PIS e Cofins até 28/02, o artigo recomenda rever sistemas já reprogramados. Lembra que Toffoli não homologou a cláusula que admitia ressalvas ao acordo.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471143/stf-adia-para-marco-de-2027-nova-etapa-de-cobranca-do-ibs-e-da-cbs"
+    },
     {
       "id": "jornalcontabil-2026-12-25-cancelamento-apos-pagamento",
       "data": "2026-12-25",
@@ -1283,6 +1292,21 @@
         "CBS"
       ],
       "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+    },
+    {
+      "id": "transvias-2026-12-23-credito-presumido-frete-autonomo",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-26T00:55:03-03:00",
+      "titulo": "Transvias: crédito de 4,48% no frete de autônomo só pode ser usado após confirmado o pagamento e abate apenas CBS e IBS",
+      "resumo": "Vale para empresa do regime regular que contrata autônomo não contribuinte ou MEI, pelo percentual da data da contratação (4,48% de CBS e 0,054% de IBS). A portaria prevê início em 1º/01, mas a cobrança ficou para março; o portal sugere confirmar a data com a contabilidade.",
+      "fonte": "Transvias",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://noticias.transvias.com.br/2026/12/23/noticias-da-semana-credito-cbs-autonomo-natal/"
     },
     {
       "id": "rumobrasil-2026-12-23-seletivo-caminhoes-codigo",
@@ -7746,35 +7770,6 @@
         "Setores"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/ambiente-de-producao-beta-da-dere-passa-a-receber-os-eventos-mensais-nesta-sexta-feira-04-12"
-    },
-    {
-      "id": "reformatributaria-2026-12-04-nt-2025002-v160-produtor-rural-bens-usados",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T18:54:07-03:00",
-      "titulo": "Versão 1.60 da NT da NF-e cria contranota do produtor rural e identificação de bens usados, em três etapas a partir de 14/12",
-      "resumo": "A NT 2025.002 v1.60 substitui a 1.53, cria o grupo gContranotaPR para notas de entrada de produtor rural, exige IMEI, Renavam ou número de série em operações com bens específicos, prevê redução de base na revenda de bens de capital usados e tem etapas em 14/12, 22/3 e 26/4/2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/nfe-tem-nova-nota-tecnica-com-regras-para-produtor-rural-e-bens-usados-acesse/"
-    },
-    {
-      "id": "reformatributaria-2026-12-04-pgfn-ibs-cbs-fora-base-ipi",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T18:54:07-03:00",
-      "titulo": "Parecer da PGFN aprovado por Durigan conclui que IBS e CBS não entram na base de cálculo do IPI",
-      "resumo": "O Parecer SEI 3207/2026, aprovado pelo ministro em 17/11, afasta o Tema 1.304 do STJ (PIS/Cofins na base do IPI) por IBS e CBS não serem calculados por dentro, e ressalva que não vale como posição sobre a base de ICMS e ISS.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/ibs-cbs-nao-entram-na-base-de-calculo-do-ipi-diz-fazenda/"
     }
   ]
 }
