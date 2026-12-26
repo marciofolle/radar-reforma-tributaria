@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T07:54:11-03:00",
+  "atualizado_em": "2026-12-26T08:57:11-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -45,6 +45,12 @@
       "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
       "detalhe": "O conteúdo da MP foi incorporado ao PL 6.155/2026, sancionado sem vetos como Lei 15.588/2026 (DOU de 16/12), que também isenta do IS os veículos de PcD até R$ 200 mil; a MP tende a perder objeto",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
+    },
+    {
+      "data": "2026-12-31",
+      "titulo": "Imóveis — data-base do redutor de ajuste do IBS e da CBS (Ato Conjunto RFB/CGIBS 11/2026)",
+      "detalhe": "O valor de mercado que pode reduzir a base de cálculo em vendas futuras é o do imóvel em 31/12/2026, estimado por laudo, valores venais ou transações comparáveis",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
     },
     {
       "data": "2027-01-01",
@@ -301,6 +307,35 @@
   ],
   "itens": [
     {
+      "id": "correio-braziliense-2026-12-26-integracao-fisco",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T08:57:11-03:00",
+      "titulo": "Correio Braziliense: caminhoneiro autônomo, MEI e pequeno produtor rural ficam fora do CNPJ técnico; demais autônomos devem usar o prazo extra",
+      "resumo": "A reportagem recomenda usar janeiro e fevereiro para testar notas, apuração, créditos e a integração com o Fisco. Advogados, contadores e dentistas autônomos precisam do cadastro, gratuito e feito com conta Gov.br prata ou ouro.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "Transporte"
+      ],
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7559675-adiamento-deve-ser-aproveitado-para-integracao-com-os-sistemas-do-fisco.html"
+    },
+    {
+      "id": "blog-aftm-2026-12-26-reparticao-ibs",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T08:57:11-03:00",
+      "titulo": "Blog do AFTM: de 2029 a 2032, 80% do IBS será retido e dividido pela receita média de cada estado e município",
+      "resumo": "A receita média considera a arrecadação de 2019 a 2026, incluindo ISS e cota-parte do ICMS no caso dos municípios. A retenção sobe a 90% em 2033 e cai aos poucos até 2077. Os coeficientes devem ser publicados até 31/8/2027.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-6-dias-a-reparticao-do-ibs-e-a-receita-media-dos-municipios/"
+    },
+    {
       "id": "jota-2026-12-26-problema-regulatorio-licitacoes",
       "data": "2026-12-26",
       "adicionado_em": "2026-12-26T03:54:28-03:00",
@@ -343,6 +378,20 @@
         "Obrigações acessórias"
       ],
       "url": "https://tribunapopular.com.br/reforma-adiada-para-marco-o-que-muda-para-o-produtor-e-por-que-o-livro-caixa-precisa-estar-em-dia"
+    },
+    {
+      "id": "claudio-dantas-2026-12-25-plp-364-split-payment",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-26T08:57:11-03:00",
+      "titulo": "Claudio Dantas: projeto na Câmara proíbe o split payment nas compras feitas por consumidores",
+      "resumo": "Protocolado em 21/12 pelo deputado Kim Kataguiri (Missão-SP), o PLP 364/2026 altera a LC 214/2025 sem mexer em alíquotas. O efeito não seria imediato: a Receita prevê o mecanismo para o 2º semestre de 2027, facultativo e só entre empresas.",
+      "fonte": "Claudio Dantas",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "Legislação"
+      ],
+      "url": "https://claudiodantas.com.br/kim-kataguiri-apresenta-projeto-para-barrar-split-payment-no-varejo/"
     },
     {
       "id": "folha-2026-12-25-ceron-receita-pronta-adiamento",
@@ -597,6 +646,20 @@
         "CBS"
       ],
       "url": "https://timesbrasil.com.br/brasil/sergio-all-adiamento-da-reforma-tributaria-nao-elimina-obrigacoes-fiscais-das-empresas-em-janeiro"
+    },
+    {
+      "id": "acidade-on-2026-12-24-licitacao-ribeirao-preto",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-26T08:57:11-03:00",
+      "titulo": "ACidade ON: Câmara de Ribeirão Preto revoga licitação de R$ 10,2 milhões para refazer o orçamento com a CBS e a nova jornada",
+      "resumo": "A engenharia da Casa estima impacto de cerca de 10% no custo da obra com a troca de PIS e Cofins pela CBS e as novas regras de jornada. O edital será refeito com as tabelas de referência de 2027.",
+      "fonte": "ACidade ON",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://www.acidadeon.com/ribeiraopreto/politica/camara-revoga-licitacao-de-r-102-milhoes-para-reforma-da-sede/"
     },
     {
       "id": "contabeis-2026-12-24-capital-de-giro",
@@ -1380,6 +1443,22 @@
         "CBS"
       ],
       "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
+    },
+    {
+      "id": "oab-2026-12-23-orienta-advocacia",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-26T08:57:11-03:00",
+      "titulo": "Reforma tributária: OAB orienta advocacia sobre novas obrigações fiscais previstas para 2027",
+      "resumo": "O Conselho Federal sugere que autônomos comparem a sociedade unipessoal com o CNPJ técnico antes de se inscrever e revisem contratos de honorários líquidos, fixos e de êxito. Serviços que cumprirem os requisitos têm redução de 30% em CBS e IBS.",
+      "fonte": "OAB Nacional",
+      "orgao": "Conselho Federal da OAB",
+      "tipo": "entidade",
+      "temas": [
+        "Setores",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://www.oab.org.br/noticia/64998/reforma-tributaria-oab-orienta-advocacia-sobre-novas-obrigacoes-fiscais-previstas-para-2027"
     },
     {
       "id": "transvias-2026-12-23-credito-presumido-frete-autonomo",
@@ -7694,80 +7773,6 @@
         "Alíquotas"
       ],
       "url": "https://cbic.org.br/?p=110048"
-    },
-    {
-      "id": "migalhas-2026-12-04-reforma-tributaria-setor-saude",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-06T05:53:34-03:00",
-      "titulo": "Artigo no Migalhas detalha efeito da CBS sobre clínicas e médicos: redução de 60% leva alíquota a cerca de 4,52% se o Senado mantiver 11,3%",
-      "resumo": "Análise lembra que a redução de 60% do anexo III da LC 214/2025 vale para o serviço de saúde, não para a profissão; com CBS de 11,3%, a alíquota seria de 4,52% antes de créditos, e clínicas no lucro presumido podem ter carga maior. Optantes do Simples têm até 20/12 para revisar a opção.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Setores",
-        "Simples Nacional"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469764/reforma-tributaria-e-o-setor-da-saude--parte-i"
-    },
-    {
-      "id": "capital-aberto-2026-12-04-reforma-chega-aos-tribunais",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-06T03:05:00-03:00",
-      "titulo": "Antes de 2027, reforma já gera disputas no STF, no STJ e no TJSP sobre adiamento e base do ICMS",
-      "resumo": "Além da ADI 8053 no STF e do Observatório do STJ (próxima reunião em 17/12), mais de 60 mandados de segurança em SP contestavam IBS e CBS na base do ICMS até o TJSP suspender as liminares; a Fazenda paulista estima R$ 10,2 bilhões em jogo em 2027.",
-      "fonte": "Capital Aberto",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://capitalaberto.com.br/regulacao/2026/12/reforma-tributaria-chega-aos-tribunais-antes-de-2027"
-    },
-    {
-      "id": "contabeis-2026-12-04-cnpj-tecnico-autonomos",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-05T15:54:52-03:00",
-      "titulo": "Autônomos contribuintes de IBS e CBS terão de emitir NFS-e com CNPJ técnico a partir de 2027",
-      "resumo": "Profissionais liberais pessoas físicas acima do limite do nanoempreendedor (R$ 40,5 mil por ano) devem obter o CNPJ de atividade econômica, gratuito pelo Portal de Serviços com conta gov.br prata ou ouro, e emitir NFS-e a cada serviço; continuam pessoa física no IR.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81493/cnpj-tecnico-veja-regras-para-profissionais-autonomos/"
-    },
-    {
-      "id": "transporte-moderno-2026-12-04-cbs-36-transporte-rodoviario",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-05T07:54:22-03:00",
-      "titulo": "Transporte rodoviário pode pagar até 36% mais tributo federal com CBS de 11,3%, aponta setor",
-      "resumo": "Estudo do Sistema Transporte citado pela revista estima alta de 27% a 36% na carga federal líquida do transporte rodoviário de cargas com a CBS de 11,3%; o crédito sobre o diesel cairia cerca de 52%, de R$ 0,67 para R$ 0,32 por litro. A CNT defende alíquota entre 9,3% e 9,5%.",
-      "fonte": "Transporte Moderno",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Alíquotas",
-        "CBS"
-      ],
-      "url": "https://transportemoderno.com.br/2026/12/04/cbs-pode-elevar-em-ate-36-tributacao-do-transporte-rodoviario/"
-    },
-    {
-      "id": "cnn-2026-12-04-cae-vota-cbs-terca-cnt-36",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-05T05:54:01-03:00",
-      "titulo": "CAE marca para terça (8) a votação da alíquota da CBS; CNT diz que 11,3% elevaria em até 36% os tributos do frete",
-      "resumo": "Sem parecer de Eduardo Braga até agora, a CAE pautou para 8/12 a alíquota de referência da CBS. Estudo da CNT estima alta de 27% a 36% na carga federal do transporte rodoviário de cargas, com crédito do diesel caindo de R$ 0,67 para R$ 0,32 por litro.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "Transporte",
-        "CBS"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/"
     }
   ]
 }
