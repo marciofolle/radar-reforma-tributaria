@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T11:54:14-03:00",
+  "atualizado_em": "2026-12-26T12:55:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -307,6 +307,36 @@
   ],
   "itens": [
     {
+      "id": "cartacapital-2026-12-26-creditos-pis-cofins-adiamento",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T12:55:22-03:00",
+      "titulo": "CartaCapital: dois meses extras devem servir para conferir saldos de PIS/Cofins, que só abatem a CBS se estiverem na EFD-Contribuições",
+      "resumo": "Consultores da Deloitte recomendam checar a origem dos créditos e corrigir divergências antes de decidir entre compensar, pedir ressarcimento ou guardar o saldo. Exportadores merecem atenção especial, por acumularem créditos. Setores do Seletivo podem refazer preços em janeiro e fevereiro.",
+      "fonte": "CartaCapital",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.cartacapital.com.br/do-micro-ao-macro/reforma-tributaria-marco-creditos-pis-cofins/"
+    },
+    {
+      "id": "gazetadoparana-2026-12-26-icms-base-ibs-cbs-parana",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T12:55:22-03:00",
+      "titulo": "Gazeta do Paraná: ICMS sobre produto de R$ 100 iria de R$ 13,64 a R$ 15,07 com CBS e IBS na base, como entende a Fazenda estadual",
+      "resumo": "A Sefa firmou na Consulta 48/2026 que CBS, IBS e Seletivo integram a base do ICMS na transição. O PL estadual 523/2026 propõe excluí-los, com apoio do G7 Paraná e da OAB-PR. O cálculo é ilustrativo e não equivale à alta do preço final.",
+      "fonte": "Gazeta do Paraná",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://gazetadoparana.com.br/publico/adiamento-da-reforma-tributaria-pode-custar-r-113-bilhoes-a-uniao-e-acirra-disputa-sobre-icms-no"
+    },
+    {
       "id": "atarde-2026-12-26-contratos-precos-adiamento",
       "data": "2026-12-26",
       "adicionado_em": "2026-12-26T11:54:14-03:00",
@@ -320,6 +350,21 @@
         "Créditos"
       ],
       "url": "https://atarde.com.br/colunistas/direitoetributos/a-reforma-tributaria-foi-adiada-e-o-que-voce-fara-com-esse-tempo-1413895"
+    },
+    {
+      "id": "conjur-2026-12-26-sobreviventes-reforma",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T09:55:09-03:00",
+      "titulo": "ConJur: tributarista conta 18 atos conjuntos sobre CBS e IBS, dez só em dezembro, e diz que a reforma aumentou a insegurança",
+      "resumo": "Em artigo de opinião, Adão Cassiano soma ainda 17 atos técnicos conjuntos e sete notas técnicas editadas entre 2 e 18 de dezembro. Os regulamentos têm 620 artigos (CBS) e 617 (IBS), já alterados mais de uma vez, e os dois sistemas convivem até 2033.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/"
     },
     {
       "id": "correio-braziliense-2026-12-26-integracao-fisco",
@@ -395,19 +440,32 @@
       "url": "https://tribunapopular.com.br/reforma-adiada-para-marco-o-que-muda-para-o-produtor-e-por-que-o-livro-caixa-precisa-estar-em-dia"
     },
     {
-      "id": "conjur-2026-12-26-sobreviventes-reforma",
-      "data": "2026-12-26",
-      "adicionado_em": "2026-12-26T09:55:09-03:00",
-      "titulo": "ConJur: tributarista conta 18 atos conjuntos sobre CBS e IBS, dez só em dezembro, e diz que a reforma aumentou a insegurança",
-      "resumo": "Em artigo de opinião, Adão Cassiano soma ainda 17 atos técnicos conjuntos e sete notas técnicas editadas entre 2 e 18 de dezembro. Os regulamentos têm 620 artigos (CBS) e 617 (IBS), já alterados mais de uma vez, e os dois sistemas convivem até 2033.",
-      "fonte": "ConJur",
+      "id": "imirante-2026-12-25-mp-569-ibs-municipios-maranhao",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-26T12:55:22-03:00",
+      "titulo": "Imirante: MP do Maranhão divide 25% do IBS estadual entre os municípios, com 80% do rateio pela população",
+      "resumo": "A Medida Provisória 569/2026, enviada à Assembleia, reserva ainda 10% para desempenho em educação, 5% para preservação ambiental e 5% em partes iguais. Antes do repasse saem as parcelas do Fundeb e do Comitê Gestor.",
+      "fonte": "Imirante",
       "tipo": "imprensa",
       "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
+        "IBS",
+        "Legislação"
       ],
-      "url": "https://conjur.com.br/2026-dez-26/sobreviventes-da-nova-reforma-tributaria/"
+      "url": "https://m.imirante.com/noticias/sao-luis/2026/12/25/ipolitica-brandao-propoe-regras-divisao-ibs-ma"
+    },
+    {
+      "id": "blogcaiquesantos-2026-12-25-nfse-vitoria-da-conquista",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-26T12:55:22-03:00",
+      "titulo": "Blog do Caique Santos: Vitória da Conquista (BA) adia para 1º de março a troca do sistema municipal pelo Emissor Nacional de NFS-e",
+      "resumo": "A mudança estava prevista para 1º de janeiro; até 28 de fevereiro, prestadores continuam emitindo pelo portal da prefeitura. Notas com CNPJ técnico só poderão ser emitidas a partir de 1º de março, e o cadastro deve ser regularizado antes.",
+      "fonte": "Blog do Caique Santos",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://blogdocaiquesantos.com.br/nota-fiscal-conquista-prazo-fevereiro-2027/"
     },
     {
       "id": "claudio-dantas-2026-12-25-plp-364-split-payment",
@@ -482,6 +540,21 @@
         "Documentos fiscais"
       ],
       "url": "https://jornalcontabil.com.br/noticia/ibs-e-cbs-o-que-acontece-quando-o-cliente-cancela-uma-compra-depois-do-pagamento/"
+    },
+    {
+      "id": "timesbrasil-2026-12-25-simples-regime-de-caixa",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-25T18:54:23-03:00",
+      "titulo": "Times Brasil: apesar do adiamento, Simples perde o regime de caixa em 1º de janeiro e passa a apurar pelo faturamento",
+      "resumo": "Quem usou o regime de caixa em 2026 deve levar à apuração de dezembro as vendas ainda não recebidas, lembra Sérgio All, que recomenda reservar dinheiro para o tributo. As opções do Simples para 2027 valem como feitas até 20 de dezembro.",
+      "fonte": "Times Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias",
+        "CBS"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/sergio-all-adiamento-da-reforma-tributaria-nao-elimina-obrigacoes-fiscais-das-empresas-em-janeiro"
     },
     {
       "id": "seudinheiro-2026-12-25-erros-notas-sem-multa",
@@ -661,21 +734,6 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
-    },
-    {
-      "id": "timesbrasil-2026-12-25-simples-regime-de-caixa",
-      "data": "2026-12-25",
-      "adicionado_em": "2026-12-25T18:54:23-03:00",
-      "titulo": "Times Brasil: apesar do adiamento, Simples perde o regime de caixa em 1º de janeiro e passa a apurar pelo faturamento",
-      "resumo": "Quem usou o regime de caixa em 2026 deve levar à apuração de dezembro as vendas ainda não recebidas, lembra Sérgio All, que recomenda reservar dinheiro para o tributo. As opções do Simples para 2027 valem como feitas até 20 de dezembro.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias",
-        "CBS"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/sergio-all-adiamento-da-reforma-tributaria-nao-elimina-obrigacoes-fiscais-das-empresas-em-janeiro"
     },
     {
       "id": "acidade-on-2026-12-24-licitacao-ribeirao-preto",
@@ -910,6 +968,51 @@
         "IBS"
       ],
       "url": "https://inventti.com.br/reforma-tributaria-nfgas-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00/"
+    },
+    {
+      "id": "inventti-2026-12-24-cte-janeiro-fevereiro",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Inventti: transportadora não pode cobrar IBS e CBS no frete em janeiro e fevereiro, embora os destaque no CT-e",
+      "resumo": "Até 28 de fevereiro, o total do CT-e não soma os novos tributos, que também ficam fora de cotações e faturas. O autorizador aceita alíquotas de 2026 ou 2027, mas a recomendação é usar 10,4% e 0,1%. A soma começa em 1º de março.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Documentos fiscais",
+        "CBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-ct-e-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00-e-nt-2026-005-v1-02/"
+    },
+    {
+      "id": "inventti-2026-12-24-nfe-nfce-janeiro-fevereiro",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Inventti: IBS e CBS destacados na NF-e não entram em boleto, duplicata nem maquininha até 28 de fevereiro",
+      "resumo": "Nesse período o cliente paga o valor da nota sem os novos tributos. A partir de 1º de março, o total a pagar passa a incluí-los. Os campos vItem e vNFTot seguem facultativos e só se tornam obrigatórios em 26 de abril de 2027.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-como-emitir-nf-e-e-nfc-e-em-janeiro-e-fevereiro-de-2027-comunicado-conjunto-rfb-cgibs-e-as-nts-2025-002-v1-62-e-2026-011-v1-01/"
+    },
+    {
+      "id": "valor-2026-12-24-96-topicos-pendentes",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Valor: mesmo com os atos publicados nesta semana, 96 temas da reforma seguem sem nenhuma regulamentação",
+      "resumo": "O levantamento é do escritório Demarest, que conta ainda 21 temas regulados só em parte. As normas mais recentes da Receita e do Comitê Gestor tratam de importação, construção civil, mercado imobiliário e seguros.",
+      "fonte": "Valor Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
     },
     {
       "id": "meio-news-2026-12-24-sefaz-pi-adiamento-documentos-fiscais",
@@ -1430,51 +1533,6 @@
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
     },
     {
-      "id": "inventti-2026-12-24-cte-janeiro-fevereiro",
-      "data": "2026-12-24",
-      "adicionado_em": "2026-12-25T06:57:03-03:00",
-      "titulo": "Inventti: transportadora não pode cobrar IBS e CBS no frete em janeiro e fevereiro, embora os destaque no CT-e",
-      "resumo": "Até 28 de fevereiro, o total do CT-e não soma os novos tributos, que também ficam fora de cotações e faturas. O autorizador aceita alíquotas de 2026 ou 2027, mas a recomendação é usar 10,4% e 0,1%. A soma começa em 1º de março.",
-      "fonte": "Inventti",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais",
-        "CBS"
-      ],
-      "url": "https://inventti.com.br/reforma-tributaria-ct-e-em-janeiro-e-fevereiro-de-2027-e-o-valor-final-do-servico-nt-2027-001-v1-00-e-nt-2026-005-v1-02/"
-    },
-    {
-      "id": "inventti-2026-12-24-nfe-nfce-janeiro-fevereiro",
-      "data": "2026-12-24",
-      "adicionado_em": "2026-12-25T06:57:03-03:00",
-      "titulo": "Inventti: IBS e CBS destacados na NF-e não entram em boleto, duplicata nem maquininha até 28 de fevereiro",
-      "resumo": "Nesse período o cliente paga o valor da nota sem os novos tributos. A partir de 1º de março, o total a pagar passa a incluí-los. Os campos vItem e vNFTot seguem facultativos e só se tornam obrigatórios em 26 de abril de 2027.",
-      "fonte": "Inventti",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://inventti.com.br/reforma-tributaria-como-emitir-nf-e-e-nfc-e-em-janeiro-e-fevereiro-de-2027-comunicado-conjunto-rfb-cgibs-e-as-nts-2025-002-v1-62-e-2026-011-v1-01/"
-    },
-    {
-      "id": "valor-2026-12-24-96-topicos-pendentes",
-      "data": "2026-12-24",
-      "adicionado_em": "2026-12-25T06:57:03-03:00",
-      "titulo": "Valor: mesmo com os atos publicados nesta semana, 96 temas da reforma seguem sem nenhuma regulamentação",
-      "resumo": "O levantamento é do escritório Demarest, que conta ainda 21 temas regulados só em parte. As normas mais recentes da Receita e do Comitê Gestor tratam de importação, construção civil, mercado imobiliário e seguros.",
-      "fonte": "Valor Econômico",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://valor.globo.com/legislacao/noticia/2026/12/24/reforma-tributaria-tem-96-topicos-pendentes-de-regulamentacao-diz-levantamento.ghtml"
-    },
-    {
       "id": "oab-2026-12-23-orienta-advocacia",
       "data": "2026-12-23",
       "adicionado_em": "2026-12-26T08:57:11-03:00",
@@ -1551,6 +1609,21 @@
       "url": "https://investnews.com.br/economia/aluguel-imoveis-nota-fiscal-2027/"
     },
     {
+      "id": "fernandes-machado-2026-12-23-cbs-contratos-quem-paga",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-25T16:55:23-03:00",
+      "titulo": "Fernandes e Machado: fornecedor não pode repassar a CBS sozinho; sem cláusula ou acordo, contrato privado não sobe em março",
+      "resumo": "Escritório lembra que vale a data do fato gerador, não a da assinatura, e pede conferência das parcelas na virada de fevereiro para março. Em contrato de R$ 100 mil, a redação sobre tributos inclusos muda o total em R$ 10,5 mil.",
+      "fonte": "Fernandes e Machado",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://fernandesemachado.com.br/cbs-ibs-contratos-quem-paga/"
+    },
+    {
       "id": "congressoemfoco-2026-12-23-contratos-publicos-reducao",
       "data": "2026-12-23",
       "adicionado_em": "2026-12-25T12:55:53-03:00",
@@ -1579,6 +1652,22 @@
       ],
       "url": "https://inventti.com.br/reforma-tributaria-nfs-e-digi-o-novo-documento-para-plataformas-e-servicos-digitais-nt-011/",
       "adicionado_em": "2026-12-25T09:55:09-03:00"
+    },
+    {
+      "id": "fetransul-2026-12-23-vander-costa-bom-combate",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T23:55:08-03:00",
+      "titulo": "Vander Costa: Lutando o bom combate",
+      "resumo": "Em entrevista do Sistema Transporte, o presidente da CNT diz apoiar a reforma, mas critica a CBS de 10,5%, acima dos 9,2% projetados antes, e o prazo curto para adaptar sistemas, motivos da ação no STF. Não contesta o IBS nem o Seletivo sobre veículos pesados.",
+      "fonte": "Fetransul",
+      "orgao": "Federação das Empresas de Logística e Transporte de Cargas no RS",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.fetransul.com.br/2026/12/23/vander-costa-lutando-o-bom-combate/"
     },
     {
       "id": "blog-aftm-2026-12-23-zona-franca-manaus",
@@ -1916,6 +2005,34 @@
         "Setores"
       ],
       "url": "https://campovivo.com.br/colunas/2026/12/23/stf-adia-reforma-tributaria-para-marco-e-da-ao-cafe-dois-meses-a-mais-no-regime-atual/"
+    },
+    {
+      "id": "migalhas-2026-12-23-aelo-loteamentos-transicao",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T03:55:13-03:00",
+      "titulo": "Migalhas: loteadoras veem obstáculos para seguir as regras da Receita em janeiro e pedem transição própria",
+      "resumo": "Caio Portugal, presidente da AELO, diz que a reforma ainda não está totalmente definida. A entidade quer que a passagem ao novo sistema leve em conta as particularidades do setor imobiliário e o longo ciclo de desenvolvimento dos loteamentos.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
+    },
+    {
+      "id": "guairanews-2026-12-23-produtor-rural-adiamento-obrigacoes",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-24T02:54:52-03:00",
+      "titulo": "Guaíra News: advogado lembra que o adiamento não dispensa o produtor rural de se preparar para CBS e IBS",
+      "resumo": "Pessoa física com receita bruta anual a partir de R$ 3,6 milhões entra, em regra, como contribuinte. Quem fatura menos também pode sentir efeito no preço, porque vende a cooperativas, cerealistas e indústrias. Operações do primeiro bimestre não terão cobrança retroativa.",
+      "fonte": "Guaíra News",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.guairanews.com/2026/12/23/reforma-tributaria-agro-adiamento-obrigacoes-produtor-rural/"
     },
     {
       "id": "jota-2026-12-23-mais-prazo-mais-pontas-soltas",
@@ -2485,63 +2602,19 @@
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
     },
     {
-      "id": "guairanews-2026-12-23-produtor-rural-adiamento-obrigacoes",
-      "data": "2026-12-23",
-      "adicionado_em": "2026-12-24T02:54:52-03:00",
-      "titulo": "Guaíra News: advogado lembra que o adiamento não dispensa o produtor rural de se preparar para CBS e IBS",
-      "resumo": "Pessoa física com receita bruta anual a partir de R$ 3,6 milhões entra, em regra, como contribuinte. Quem fatura menos também pode sentir efeito no preço, porque vende a cooperativas, cerealistas e indústrias. Operações do primeiro bimestre não terão cobrança retroativa.",
-      "fonte": "Guaíra News",
+      "id": "correio-braziliense-2026-12-22-seletivo-refrigerante-zero",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-25T06:57:03-03:00",
+      "titulo": "Correio Braziliense: decisão que livra refrigerante zero do Imposto Seletivo pode abrir caminho para outras marcas",
+      "resumo": "O mandado de segurança concedido em Goiás só beneficia o Guaraná Mineiro. Para o advogado da empresa, usar códigos NCM para definir o que é tributado cria disputas de interpretação; especialistas preveem mais ações sobre o imposto.",
+      "fonte": "Correio Braziliense",
       "tipo": "imprensa",
       "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.guairanews.com/2026/12/23/reforma-tributaria-agro-adiamento-obrigacoes-produtor-rural/"
-    },
-    {
-      "id": "migalhas-2026-12-23-aelo-loteamentos-transicao",
-      "data": "2026-12-23",
-      "adicionado_em": "2026-12-24T03:55:13-03:00",
-      "titulo": "Migalhas: loteadoras veem obstáculos para seguir as regras da Receita em janeiro e pedem transição própria",
-      "resumo": "Caio Portugal, presidente da AELO, diz que a reforma ainda não está totalmente definida. A entidade quer que a passagem ao novo sistema leve em conta as particularidades do setor imobiliário e o longo ciclo de desenvolvimento dos loteamentos.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
+        "Imposto Seletivo",
+        "Judiciário",
         "Setores"
       ],
-      "url": "https://www.migalhas.com.br/quentes/471171/aelo-aponta-desafios-da-habitacao-em-2027-e-cobra-seguranca-juridica"
-    },
-    {
-      "id": "fetransul-2026-12-23-vander-costa-bom-combate",
-      "data": "2026-12-23",
-      "adicionado_em": "2026-12-24T23:55:08-03:00",
-      "titulo": "Vander Costa: Lutando o bom combate",
-      "resumo": "Em entrevista do Sistema Transporte, o presidente da CNT diz apoiar a reforma, mas critica a CBS de 10,5%, acima dos 9,2% projetados antes, e o prazo curto para adaptar sistemas, motivos da ação no STF. Não contesta o IBS nem o Seletivo sobre veículos pesados.",
-      "fonte": "Fetransul",
-      "orgao": "Federação das Empresas de Logística e Transporte de Cargas no RS",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Judiciário"
-      ],
-      "url": "https://www.fetransul.com.br/2026/12/23/vander-costa-lutando-o-bom-combate/"
-    },
-    {
-      "id": "fernandes-machado-2026-12-23-cbs-contratos-quem-paga",
-      "data": "2026-12-23",
-      "adicionado_em": "2026-12-25T16:55:23-03:00",
-      "titulo": "Fernandes e Machado: fornecedor não pode repassar a CBS sozinho; sem cláusula ou acordo, contrato privado não sobe em março",
-      "resumo": "Escritório lembra que vale a data do fato gerador, não a da assinatura, e pede conferência das parcelas na virada de fevereiro para março. Em contrato de R$ 100 mil, a redação sobre tributos inclusos muda o total em R$ 10,5 mil.",
-      "fonte": "Fernandes e Machado",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Setores"
-      ],
-      "url": "https://fernandesemachado.com.br/cbs-ibs-contratos-quem-paga/"
+      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558598-juiz-suspende-cobranca-de-imposto-do-pecado-sobre-refri-zero-entenda.html"
     },
     {
       "id": "timesbrasil-2026-12-22-ceia-cesta-basica",
@@ -2616,6 +2689,21 @@
         "Setores"
       ],
       "url": "https://www.taxgroup.com.br/solutions/adiamento-da-reforma-tributaria-o-que-muda-em-2027/"
+    },
+    {
+      "id": "arede-2026-12-22-fiep-adiamento-avanco-parcial",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-24T05:54:40-03:00",
+      "titulo": "A Rede: Fiep vê avanço parcial no adiamento da CBS para março e quer 2027 inteiro para testes",
+      "resumo": "Para a federação das indústrias do Paraná, dois meses aliviam, mas não bastam: o layout das notas ainda não estava totalmente pronto. A Fiep, amicus curiae na ADI 8.053, orienta manter os testes de documentos e revisar cronogramas com fornecedores de software.",
+      "fonte": "A Rede",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Judiciário",
+        "Setores"
+      ],
+      "url": "https://arede.info/cotidiano/700998/fiep-avalia-adiamento-da-reforma-tributaria-como-avanco-parcial"
     },
     {
       "id": "fenacon-2026-12-22-simples-nacional-2027-motta",
@@ -2869,6 +2957,21 @@
         "Legislação"
       ],
       "url": "https://ndmais.com.br/politica/decisao-antecipada-evita-pagamento-de-impostos-sob-efeito-cascata-com-a-reforma-tributaria-em-chapeco/"
+    },
+    {
+      "id": "portal-rt-2026-12-22-eurico-santi-emenda-data-marcada",
+      "data": "2026-12-22",
+      "adicionado_em": "2026-12-22T19:54:50-03:00",
+      "titulo": "Portal da Reforma Tributária: para Eurico de Santi, só nova emenda poderia mudar a data da CBS homologada por Toffoli para março",
+      "resumo": "Em artigo, o professor da FGV sustenta que o art. 126 do ADCT fixa 1º/01/2027 para a CBS e o Imposto Seletivo e que nenhum dos cinco precedentes citados na homologação tratou de suspender emenda constitucional. É opinião; a decisão segue em vigor.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/emenda-132-constituicao-data-marcada-adiamento/"
     },
     {
       "id": "opovo-2026-12-22-adiamento-nao-deve-frear-testes",
@@ -3438,51 +3541,6 @@
       "url": "https://fenacon.org.br/noticias/adiamento-da-reforma-tributaria-nao-deve-interromper-preparacao-das-empresas-afirma-diretor-da-fenacon/"
     },
     {
-      "id": "portal-rt-2026-12-22-eurico-santi-emenda-data-marcada",
-      "data": "2026-12-22",
-      "adicionado_em": "2026-12-22T19:54:50-03:00",
-      "titulo": "Portal da Reforma Tributária: para Eurico de Santi, só nova emenda poderia mudar a data da CBS homologada por Toffoli para março",
-      "resumo": "Em artigo, o professor da FGV sustenta que o art. 126 do ADCT fixa 1º/01/2027 para a CBS e o Imposto Seletivo e que nenhum dos cinco precedentes citados na homologação tratou de suspender emenda constitucional. É opinião; a decisão segue em vigor.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/emenda-132-constituicao-data-marcada-adiamento/"
-    },
-    {
-      "id": "arede-2026-12-22-fiep-adiamento-avanco-parcial",
-      "data": "2026-12-22",
-      "adicionado_em": "2026-12-24T05:54:40-03:00",
-      "titulo": "A Rede: Fiep vê avanço parcial no adiamento da CBS para março e quer 2027 inteiro para testes",
-      "resumo": "Para a federação das indústrias do Paraná, dois meses aliviam, mas não bastam: o layout das notas ainda não estava totalmente pronto. A Fiep, amicus curiae na ADI 8.053, orienta manter os testes de documentos e revisar cronogramas com fornecedores de software.",
-      "fonte": "A Rede",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário",
-        "Setores"
-      ],
-      "url": "https://arede.info/cotidiano/700998/fiep-avalia-adiamento-da-reforma-tributaria-como-avanco-parcial"
-    },
-    {
-      "id": "correio-braziliense-2026-12-22-seletivo-refrigerante-zero",
-      "data": "2026-12-22",
-      "adicionado_em": "2026-12-25T06:57:03-03:00",
-      "titulo": "Correio Braziliense: decisão que livra refrigerante zero do Imposto Seletivo pode abrir caminho para outras marcas",
-      "resumo": "O mandado de segurança concedido em Goiás só beneficia o Guaraná Mineiro. Para o advogado da empresa, usar códigos NCM para definir o que é tributado cria disputas de interpretação; especialistas preveem mais ações sobre o imposto.",
-      "fonte": "Correio Braziliense",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Judiciário",
-        "Setores"
-      ],
-      "url": "https://www.correiobraziliense.com.br/economia/2026/12/7558598-juiz-suspende-cobranca-de-imposto-do-pecado-sobre-refri-zero-entenda.html"
-    },
-    {
       "id": "blogdojaime-2026-12-21-gaspar-iss-sem-cbs-ibs",
       "data": "2026-12-21",
       "adicionado_em": "2026-12-24T22:55:02-03:00",
@@ -3510,6 +3568,22 @@
         "Setores"
       ],
       "url": "https://timesbrasil.com.br/brasil/abrasel-ve-adiamento-da-reforma-tributaria-como-alivio-para-bares-e-restaurantes/"
+    },
+    {
+      "id": "sindag-2026-12-21-stf-decide-adiamento",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-23T14:54:26-03:00",
+      "titulo": "STF decide adiamento da reforma tributária",
+      "resumo": "Sindicato da aviação agrícola orienta operadores a usar os dois meses extras para testar notas, rever contratos e conferir o enquadramento. Lembra que a pulverização aérea terá redução de 60% nas alíquotas-padrão de CBS e IBS, prevista na LC 214/2025.",
+      "fonte": "Sindag",
+      "orgao": "Sindicato Nacional das Empresas de Aviação Agrícola",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://sindag.org.br/stf-decide-adiamento-da-reforma-tributaria/"
     },
     {
       "id": "exame-2026-12-21-quem-paga-mais-quem-paga-menos",
@@ -3875,21 +3949,6 @@
       "url": "https://timesbrasil.com.br/brasil/adiamento-de-dois-meses-nao-sera-suficiente-para-adaptacao-a-reforma-tributaria-alerta-diretor-do-ibpt-carlos-alberto-pinto/"
     },
     {
-      "id": "migalhas-2026-12-21-stf-julga-acordo-votos",
-      "data": "2026-12-21",
-      "adicionado_em": "2026-12-21T18:54:44-03:00",
-      "titulo": "Migalhas: começa o referendo do acordo no STF; Fux acompanha Toffoli, mas ressalva sua posição sobre o mérito",
-      "resumo": "A sessão virtual foi aberta às 18h de 21/12, com fim previsto para as 18h de 22/12. Os três primeiros votos (Toffoli, Fux e André Mendonça) confirmam CBS, novas alíquotas do IBS e Imposto Seletivo só em 1º/03/2027. As ADIs 8.053 e 8.071 seguem sem julgamento de mérito.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria"
-    },
-    {
       "id": "metropoles-2026-12-21-stf-2-a-0-adiamento",
       "data": "2026-12-21",
       "adicionado_em": "2026-12-21T20:54:50-03:00",
@@ -3903,6 +3962,21 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-reforma-tributaria-julgamento-virtual"
+    },
+    {
+      "id": "migalhas-2026-12-21-stf-julga-acordo-votos",
+      "data": "2026-12-21",
+      "adicionado_em": "2026-12-21T18:54:44-03:00",
+      "titulo": "Migalhas: começa o referendo do acordo no STF; Fux acompanha Toffoli, mas ressalva sua posição sobre o mérito",
+      "resumo": "A sessão virtual foi aberta às 18h de 21/12, com fim previsto para as 18h de 22/12. Os três primeiros votos (Toffoli, Fux e André Mendonça) confirmam CBS, novas alíquotas do IBS e Imposto Seletivo só em 1º/03/2027. As ADIs 8.053 e 8.071 seguem sem julgamento de mérito.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471038/stf-julga-acordo-que-adia-cobranca-de-tributos-da-reforma-tributaria"
     },
     {
       "id": "diariodotransporte-2026-12-21-adiamento-transportes-aliquotas",
@@ -4174,22 +4248,6 @@
         "Imposto Seletivo"
       ],
       "url": "https://exame.com/brasil/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bilhoes-em-2027/"
-    },
-    {
-      "id": "sindag-2026-12-21-stf-decide-adiamento",
-      "data": "2026-12-21",
-      "adicionado_em": "2026-12-23T14:54:26-03:00",
-      "titulo": "STF decide adiamento da reforma tributária",
-      "resumo": "Sindicato da aviação agrícola orienta operadores a usar os dois meses extras para testar notas, rever contratos e conferir o enquadramento. Lembra que a pulverização aérea terá redução de 60% nas alíquotas-padrão de CBS e IBS, prevista na LC 214/2025.",
-      "fonte": "Sindag",
-      "orgao": "Sindicato Nacional das Empresas de Aviação Agrícola",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Setores"
-      ],
-      "url": "https://sindag.org.br/stf-decide-adiamento-da-reforma-tributaria/"
     },
     {
       "id": "exame-2026-12-20-desconto-pix-split-payment",
@@ -7717,63 +7775,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81372/reforma-tributaria-exige-preparo-alem-da-area-fiscal/"
-    },
-    {
-      "id": "reformatributaria-2026-12-05-entidades-questionam-cbs-113",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-05T15:54:52-03:00",
-      "titulo": "CNI, CNC, CACB e Abrasel contestam CBS de 11,3% e levam ao Senado propostas para baixar a alíquota",
-      "resumo": "A CNI calcula que, com período de referência 2023–2025, novo redutor de compras públicas e tax gap de 40% (o TCU usou 29%), a CBS cairia para cerca de 9,5%. A CNC estima alta de 54% na carga de 780 mil prestadoras de serviços do Lucro Presumido.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.reformatributaria.com/iva/entidades-questionam-cbs-de-113-e-veem-espaco-para-debate-no-senado/"
-    },
-    {
-      "id": "fenacon-2026-12-04-pec-creditos-ibs-cultura-esporte",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-07T13:54:35-03:00",
-      "titulo": "Comissão aprova proposta que permite usar créditos do IBS para incentivar a cultura e o esporte",
-      "resumo": "Fenacon repercute a admissibilidade da PEC 13/26 na CCJ: o Comitê Gestor autorizaria os programas e definiria critérios, e estados e municípios poderiam instituí-los por lei própria; a proposta ainda depende de comissão especial e de dois turnos no Plenário.",
-      "fonte": "Fenacon",
-      "orgao": "Fenacon",
-      "tipo": "entidade",
-      "temas": [
-        "IBS",
-        "Créditos"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/comissao-aprova-proposta-que-permite-usar-creditos-do-ibs-para-incentivar-a-cultura-e-o-esporte/"
-    },
-    {
-      "id": "reformatributaria-2026-12-04-bpe-confirmacao-embarque",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-07T11:54:33-03:00",
-      "titulo": "Bilhete de passagem eletrônico terá evento de confirmação de embarque para fechar IBS e CBS da viagem",
-      "resumo": "A NT 2026.006 do BP-e cria o evento 110130, que registra a viagem realizada e exige recalcular IBS e CBS se as alíquotas mudarem entre a venda e o embarque, e o 110131 para cancelá-lo. Vale para BP-e normal e aéreo; homologação em fevereiro e produção em março de 2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Transporte"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/bpe-nova-nota-tecnica-exige-confirmacao-de-embarque-para-consolidar-imposto-da-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-12-04-cinco-cuidados-empresas-2027",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-06T23:54:03-03:00",
-      "titulo": "Advogado lista cinco providências para as empresas antes da CBS de 2027, de contratos a créditos de PIS/Cofins",
-      "resumo": "Revisar contratos com cláusula de reequilíbrio, refazer preços e margens, organizar créditos, reforçar caixa e adequar sistemas. A matéria lembra que a Receita identificou cerca de 100 mil empresas com R$ 140 bilhões em créditos de PIS/Cofins, com divergências de R$ 44 bilhões.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81486/reforma-tributaria-5-cuidados-para-empresas-em-2027/"
     }
   ]
 }
