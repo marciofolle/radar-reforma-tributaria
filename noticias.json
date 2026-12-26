@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T18:54:06-03:00",
+  "atualizado_em": "2026-12-26T19:54:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "terra-brasil-2026-12-26-fiemg-revisao-aliquotas",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T19:54:22-03:00",
+      "titulo": "Terra Brasil Notícias: presidente da Fiemg teme que arrecadação extra da reforma vire gasto público antes da revisão das alíquotas",
+      "resumo": "Em entrevista ao Poder360 repercutida pelo portal, Flávio Roscoe diz que os prazos de revisão das alíquotas não bastam para segurar a carga de impostos. Também defende adiar a implementação para as empresas adaptarem seus sistemas.",
+      "fonte": "Terra Brasil Notícias",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://terrabrasilnoticias.com/2026/12/flavio-roscoe-diz-que-nunca-viu-industria-tao-preocupada-em-40-anos/"
+    },
     {
       "id": "dol-2026-12-26-carga-servicos-lucro-presumido",
       "data": "2026-12-26",
@@ -7762,21 +7776,6 @@
         "Setores"
       ],
       "url": "https://www.reformatributaria.com/opiniao/ipi-em-2027-lista-zona-franca/"
-    },
-    {
-      "id": "reformatributaria-2026-12-05-virada-2027-operacao-fiscal",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-06T01:53:27-03:00",
-      "titulo": "Na virada para 2027, vale o regime vigente na data do fato gerador, não a da emissão ou do pagamento da nota",
-      "resumo": "Coluna mostra que serviço faturado em dezembro e pago em janeiro sofre só 1% de retenção de CSLL, contra 4,65% em 2026, e lembra que créditos de PIS/Cofins não usados até 31/12 podem compensar CBS ou ser ressarcidos em cinco anos.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/a-virada-de-2027-e-a-nova-operacao-fiscal-do-ibs-e-da-cbs/"
     }
   ]
 }
