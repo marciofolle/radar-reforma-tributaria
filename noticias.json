@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T03:54:28-03:00",
+  "atualizado_em": "2026-12-26T04:54:46-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -343,6 +343,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://tribunapopular.com.br/reforma-adiada-para-marco-o-que-muda-para-o-produtor-e-por-que-o-livro-caixa-precisa-estar-em-dia"
+    },
+    {
+      "id": "contabeis-2026-12-25-cnpj-pessoa-fisica-autonomos",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-26T04:54:46-03:00",
+      "titulo": "Contábeis: quem faz bicos e o nanoempreendedor ficam fora do CNPJ para pessoa física exigido em março",
+      "resumo": "Artigo de sócio da Contabilizei explica que o cadastro gratuito, feito com conta gov.br, não transforma o autônomo em empresa. O nanoempreendedor, com até R$ 55 mil em 2027, não paga IBS e CBS, mas médicos, engenheiros e outras profissões regulamentadas não entram nessa categoria.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.contabeis.com.br/artigos/81618/cnpj-para-autonomos-entenda-a-nova-exigencia/"
     },
     {
       "id": "migalhas-2026-12-25-retencoes-pis-cofins-adiamento",
@@ -7753,21 +7768,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-04-cashback-aposentado",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T22:58:00-03:00",
-      "titulo": "Cashback da CBS: aposentado que mora sozinho com um salário mínimo fica fora do limite de renda",
-      "resumo": "A devolução exige renda familiar de até meio salário mínimo por pessoa e inscrição no CadÚnico; idade não basta. Em 2027 o cashback devolve 100% da CBS em luz, água, gás, telefonia, internet e botijão, e 20% nos demais gastos; a parcela do IBS vem em 2029.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81498/cashback-da-reforma-aposentado-sozinho-pode-ficar-de-fora/"
     }
   ]
 }
