@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T06:54:29-03:00",
+  "atualizado_em": "2026-12-26T07:54:11-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -343,6 +343,21 @@
         "Obrigações acessórias"
       ],
       "url": "https://tribunapopular.com.br/reforma-adiada-para-marco-o-que-muda-para-o-produtor-e-por-que-o-livro-caixa-precisa-estar-em-dia"
+    },
+    {
+      "id": "folha-2026-12-25-ceron-receita-pronta-adiamento",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-26T07:54:11-03:00",
+      "titulo": "Folha: Ceron diz que a Receita estava pronta para janeiro e que o adiamento foi um gesto às empresas, sem chance de nova prorrogação",
+      "resumo": "Em entrevista, o secretário-executivo da Fazenda afirma que os 60 dias extras também servirão para orientar pequenos empresários. A perda estimada é de até R$ 11 bilhões no primeiro bimestre, mas ele espera efeito menor. O acordo, segundo ele, não admite outro adiamento.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-estava-pronta-e-adiamento-da-reforma-tributaria-foi-gesto-a-setores-diz-ceron.shtml"
     },
     {
       "id": "contabeis-2026-12-25-cnpj-pessoa-fisica-autonomos",
@@ -7753,21 +7768,6 @@
         "CBS"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/comissao-do-senado-marca-para-terca-feira-8-votacao-de-aliquota-de-referencia-da-cbs/"
-    },
-    {
-      "id": "contabeis-2026-12-04-pec-ipi-prazo-perda",
-      "data": "2026-12-04",
-      "adicionado_em": "2026-12-04T22:58:00-03:00",
-      "titulo": "Sem despacho na Câmara, PEC que mantém o IPI em janeiro corre contra o prazo e pode custar R$ 4,2 bilhões",
-      "resumo": "A PEC 22/2026, enviada em 5/11, ainda não foi despachada e precisa de dois turnos nas duas Casas até o fim do ano. A IFI estima perda de R$ 4,2 bi no intervalo entre o fim do IPI e o início do Imposto Seletivo, e R$ 46,8 bi se a MP 1.399 caducar.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81477/pec-do-ipi-governo-corre-contra-o-prazo-para-evitar-perda-bilionaria-em-2027/"
     }
   ]
 }
