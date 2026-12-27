@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T07:55:02-03:00",
+  "atualizado_em": "2026-12-27T08:54:17-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "blog-aftm-2026-12-27-fundos-reforma",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-27T08:54:17-03:00",
+      "titulo": "Blog do AFTM: nenhum fundo da reforma compensa benefícios de ISS; repasses da União vão a estados e a empresas com incentivo de ICMS",
+      "resumo": "O fundo que compensa benefícios onerosos de ICMS atende de 2029 a 2032, com aportes de R$ 8 bilhões a R$ 32 bilhões por ano desde 2025. O de desenvolvimento regional começa em 2029 com R$ 8 bilhões e chega a R$ 60 bilhões anuais em 2043.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-5-dias-os-fundos-da-reforma-tributaria/"
+    },
     {
       "id": "opovo-2026-12-27-preco-do-adiamento",
       "data": "2026-12-27",
@@ -7763,20 +7777,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
-    },
-    {
-      "id": "conjur-2026-12-06-revenda-veiculos-usados-credito-presumido",
-      "data": "2026-12-06",
-      "adicionado_em": "2026-12-08T11:53:57-03:00",
-      "titulo": "Revenda de carros usados: crédito presumido do art. 171 da LC 214 substitui a tributação pela margem",
-      "resumo": "Artigo na ConJur explica que, com o fim do PIS/Cofins sobre a margem (Lei 9.716/1998), revendedoras do regime regular passam a usar crédito presumido de IBS/CBS na compra de usados de pessoa física ou MEI; de 2027 a 2032, a CBS segue a alíquota da data de aquisição.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Setores"
-      ],
-      "url": "https://conjur.com.br/2026-dez-06/revenda-de-veiculos-usados-na-reforma-tributaria"
     }
   ]
 }
