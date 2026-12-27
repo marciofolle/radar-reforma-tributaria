@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T00:55:40-03:00",
+  "atualizado_em": "2026-12-27T01:55:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -837,6 +837,20 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "infomoney-2026-12-25-lula-cesta-basica",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-27T01:55:33-03:00",
+      "titulo": "InfoMoney: Lula promete alimentos mais baratos em 2027 com cesta básica sem CBS e IBS, mas queda de preço não é automática",
+      "resumo": "No pronunciamento de Natal, o presidente citou o fim do imposto sobre a cesta básica. A reportagem pondera que a cobrança dos novos tributos só começa em 1º de março e que os preços também dependem de custos, câmbio e clima.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://infomoney.com.br/politica/lula-promessas-2027-cesta-basica-tarifa-zero"
     },
     {
       "id": "atribuna-2026-12-24-tarifas-portuarias-exportacao",
@@ -7763,19 +7777,6 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.cnnbrasil.com.br/politica/congresso-prioriza-pauta-economica-e-reducao-da-maioridade-antes-de-recesso/"
-    },
-    {
-      "id": "contabeis-2026-12-06-escritorios-dificuldade-contratar-reforma",
-      "data": "2026-12-06",
-      "adicionado_em": "2026-12-06T22:54:48-03:00",
-      "titulo": "Sondagem da Omie com o Sescon-SP: 87% dos escritórios contábeis paulistas têm dificuldade para contratar equipe para a reforma",
-      "resumo": "Das 271 respostas válidas, 52% relatam dificuldade alta e 35% leve; falta de qualificação técnica é a principal barreira (74%). 76% já sentem a reforma na rotina, e a saída preferida é treinamento interno (49%) e automação ou IA (30%).",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/"
     }
   ]
 }
