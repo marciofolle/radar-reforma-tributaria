@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T16:53:57-03:00",
+  "atualizado_em": "2026-12-27T17:53:49-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-27-oportunidade-historica-juizes",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-27T17:53:49-03:00",
+      "titulo": "ConJur: desembargador do TRF-1 diz que caberá aos juízes evitar que litígios recriem a complexidade no IBS e na CBS",
+      "resumo": "Flávio Jardim discute a proposta do litigante único, em que um só ente público representaria os demais no processo, e defende meios extrajudiciais de cobrança. Ele lembra que o estoque de execuções fiscais caiu de 29,3 milhões, em 2012, para 14,4 milhões.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-27/reforma-tributaria-e-uma-oportunidade-historica-aos-juizes-brasileiros"
+    },
     {
       "id": "blog-aftm-2026-12-27-fundos-reforma",
       "data": "2026-12-27",
@@ -7763,20 +7778,6 @@
       ],
       "url": "https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
       "adicionado_em": "2026-12-07T19:05:00-03:00"
-    },
-    {
-      "id": "migalhas-2026-12-07-doacao-de-bens-ibs-cbs",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T17:05:00-03:00",
-      "titulo": "Após ajuste de 2 de dezembro, doação tributada de IBS e CBS não gera crédito ao donatário e custo fica com o doador",
-      "resumo": "Artigo no Migalhas analisa as mudanças do Decreto 13.194/2026 e da Resolução CGIBS 23/2026: entrega gratuita só vira brinde com finalidade promocional ou comercial, e o IBS e a CBS destacados na nota de doação não dão crédito a quem recebe, pesando como despesa do doador.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/469986/a-doacao-de-bens-no-ibs-e-na-cbs-depois-das-alteracoes-de-dezembro"
     }
   ]
 }
