@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:54:12-03:00",
+  "atualizado_em": "2026-12-27T11:54:55-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -895,6 +895,20 @@
         "Legislação"
       ],
       "url": "https://www.migalhas.com.br/quentes/471203/oab-pede-em-acao-no-stf-adiamento-da-reforma-tributaria-para-2028"
+    },
+    {
+      "id": "esimples-auditoria-2026-12-24-prazo-regime-regular-nao-reaberto",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-27T11:54:55-03:00",
+      "titulo": "eSimples Auditoria: adiamento para março não reabriu o prazo para o Simples desistir do regime regular de CBS e IBS",
+      "resumo": "O cancelamento da opção válida de janeiro a junho de 2027 terminou em 20/12. Quem ficou no regime regular destaca 10,4% de CBS e 0,1% de IBS a partir de janeiro; a extensão do Programa de Conformidade de 2026 até 28/02 ainda depende de ato.",
+      "fonte": "eSimples Auditoria",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.esimplesauditoria.com/ato-conjunto-27-simples-nacional"
     },
     {
       "id": "atribuna-2026-12-24-tarifas-portuarias-exportacao",
@@ -7763,20 +7777,6 @@
         "IBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81515/danfe-preco-com-ibs-e-cbs-podera-diferir-do-xml/"
-    },
-    {
-      "id": "contabeis-2026-12-07-nfse-releases-producao",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T11:54:33-03:00",
-      "titulo": "NFS-e Nacional coloca em produção nesta segunda os releases 1 a 3 do leiaute da reforma, com novos endpoints",
-      "resumo": "Leiaute 1.02 da NT 009 passa a ter endpoints próprios na Sefin Nacional e no ADN, enquanto os da versão 1.01 seguem ativos na transição; entram o campo verCalcIBSCBS, ajuste de base no comércio exterior e nova chave da nota. O release 4, do Simples, vem em 24/12.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
     }
   ]
 }
