@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T09:54:34-03:00",
+  "atualizado_em": "2026-12-27T10:54:12-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -880,6 +880,21 @@
         "Alíquotas"
       ],
       "url": "https://infomoney.com.br/politica/lula-promessas-2027-cesta-basica-tarifa-zero"
+    },
+    {
+      "id": "migalhas-2026-12-25-oab-adi-8078",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-27T10:54:12-03:00",
+      "titulo": "Migalhas: se o STF negar 2028, OAB quer cobrança da CBS só a partir de 12 de março, pela noventena",
+      "resumo": "Na ADI 8.078, a Ordem pede início em 1º/01/2028 e, como alternativa, 90 dias contados da fixação da alíquota de 10,5% pelo Senado. Alega que mudar em março imporia dois regimes no mesmo ano a contratos continuados.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471203/oab-pede-em-acao-no-stf-adiamento-da-reforma-tributaria-para-2028"
     },
     {
       "id": "atribuna-2026-12-24-tarifas-portuarias-exportacao",
@@ -7762,21 +7777,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
-    },
-    {
-      "id": "contabeis-2026-12-07-nfe-v160-tres-etapas",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T09:58:00-03:00",
-      "titulo": "NT 1.60 da NF-e escalona mudanças da reforma em três etapas: 14 de dezembro, 22 de março e 26 de abril",
-      "resumo": "Primeira etapa entra em produção em 14/12 com novo leiaute e campos opcionais (contranota do produtor rural, identificação de bens, redução de base); novas validações vêm em 22/03/2027 e regras complementares, como checagem de alíquotas do IBS em compras públicas, em 26/04/2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81507/nf-e-versao-1-60-divide-mudancas-da-reforma-tributaria-entre-dezembro-marco-e-abril/"
     }
   ]
 }
