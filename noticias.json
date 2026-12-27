@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T19:54:18-03:00",
+  "atualizado_em": "2026-12-27T20:54:16-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -364,6 +364,21 @@
         "IBS"
       ],
       "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/"
+    },
+    {
+      "id": "conjur-2026-12-27-janelas-quebradas-direito-tributario",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-27T20:54:16-03:00",
+      "titulo": "ConJur: conselheira do Carf vê na disputa de última hora sobre adiar a CBS um sinal de que a noventena perdeu força",
+      "resumo": "Para a autora, a reforma falhará se repetir a base instável do sistema atual, com contencioso de R$ 5,69 trilhões (74,8% do PIB), segundo o Insper. Ela também critica a alta da presunção de lucro prevista na LC 239/2026.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação",
+        "Judiciário"
+      ],
+      "url": "https://conjur.com.br/2026-dez-27/as-janelas-quebradas-do-direito-tributario-brasileiro/"
     },
     {
       "id": "congressoemfoco-2026-12-26-plp-363-educacao-fisica",
@@ -7762,21 +7777,6 @@
         "IBS"
       ],
       "url": "https://www.reformatributaria.com/governo/receita-e-comite-gestor-devem-publicar-muitos-atos-conjuntos-sobre-a-reforma-a-partir-desta-semana",
-      "adicionado_em": "2026-12-07T19:05:00-03:00"
-    },
-    {
-      "id": "contabeis-2026-12-07-plp-330-cooperativas-credito",
-      "data": "2026-12-07",
-      "titulo": "PLP 330/2026 quer garantir alíquota zero de IBS e CBS a cooperativas de crédito também com associados fora do regime regular",
-      "resumo": "Projeto dos deputados Arnaldo Jardim e Sérgio Souza altera o art. 271 da LC 214/2025, por entender que o regulamento da CBS restringiu o benefício. Sem efeito imediato: até a aprovação, cooperativas devem segregar receitas por tipo de associado.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Legislação",
-        "IBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81522/plp-esclarece-aliquota-zero-de-ibs-e-cbs-para-cooperativas-de-credito/",
       "adicionado_em": "2026-12-07T19:05:00-03:00"
     }
   ]
