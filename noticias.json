@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-26T22:55:01-03:00",
+  "atualizado_em": "2026-12-26T23:56:02-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,50 @@
     }
   ],
   "itens": [
+    {
+      "id": "congressoemfoco-2026-12-26-plp-363-educacao-fisica",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T23:56:02-03:00",
+      "titulo": "Congresso em Foco: PLP 363/2026 quer elevar de 30% para 60% a redução de IBS e CBS sobre avaliação e orientação de exercícios",
+      "resumo": "Projeto do deputado Felipe Carreras (PSB-PE) inclui avaliação, prescrição e orientação de exercícios na lista de serviços de saúde da reforma, com registro no Cref. Hoje só a educação desportiva tem desconto de 60%. O texto ainda precisa passar pelo Congresso.",
+      "fonte": "Congresso em Foco",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Alíquotas",
+        "Legislação"
+      ],
+      "url": "https://www.congressoemfoco.com.br/noticia/132778/carreras-propoe-dobrar-reducao-fiscal-para-servicos-de-educacao-fisica"
+    },
+    {
+      "id": "tribunaonline-2026-12-26-venda-imovel-holding",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T23:56:02-03:00",
+      "titulo": "Tribuna Online: simulação para 2033 mostra venda de imóvel com R$ 135 mil a menos de imposto por holding do que por pessoa física contribuinte",
+      "resumo": "A conta de um tributarista supõe imóvel comprado por R$ 600 mil em 2026 e vendido por R$ 2,2 milhões: R$ 213 mil de tributos na pessoa física sujeita a IBS e CBS, contra R$ 78 mil na holding. Quem vende eventualmente segue pagando só Imposto de Renda.",
+      "fonte": "Tribuna Online",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://tribunaonline.com.br/economia/economia-na-venda-de-imovel-reforma/"
+    },
+    {
+      "id": "osul-2026-12-26-porto-alegre-codigo-tributario-ibs",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-26T23:56:02-03:00",
+      "titulo": "O Sul: Câmara de Porto Alegre aprova projeto que inclui o IBS no Código Tributário Municipal e revisa ISS, ITBI e multas",
+      "resumo": "O PLC 027/2026 adapta a legislação local à reforma e fixa multa geral de 75% por infração, que chega a 100% em fraude e a 150% na reincidência dolosa. A multa de mora fica em 10% até o fim de 2028.",
+      "fonte": "O Sul",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.osul.com.br/legislacao-tributaria-de-porto-alegre-tera-novas-regras-para-contribuintes/"
+    },
     {
       "id": "lupa1-2026-12-26-produtor-rural-dispensado-cnpj-2028",
       "data": "2026-12-26",
@@ -793,6 +837,21 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
+    },
+    {
+      "id": "atribuna-2026-12-24-tarifas-portuarias-exportacao",
+      "data": "2026-12-24",
+      "adicionado_em": "2026-12-26T23:56:02-03:00",
+      "titulo": "A Tribuna: artigo aponta que a lei desonera o transporte de cargas para exportação, mas não cita as tarifas de infraestrutura portuária",
+      "resumo": "O art. 80 da LC 214/2025 trata como exportação serviços como transporte, armazenagem e manuseio, sem mencionar acesso aquaviário, acostagem e infraestrutura operacional. O autor defende incluir essas tarifas na lei e critérios uniformes entre Antaq, Receita e Comitê Gestor.",
+      "fonte": "A Tribuna",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.atribuna.com.br/opiniao/fabio-silveira/reforma-tributaria-e-tarifas-portuarias-1.541276"
     },
     {
       "id": "acidade-on-2026-12-24-licitacao-ribeirao-preto",
@@ -7717,66 +7776,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81371/contabilidades-enfrentam-dificuldades-na-contratacao-para-reforma-tributaria/"
-    },
-    {
-      "id": "reformatributaria-2026-12-06-balanco-ano-de-testes",
-      "data": "2026-12-06",
-      "adicionado_em": "2026-12-06T21:54:39-03:00",
-      "titulo": "Balanço do ano de testes: 86% das notas trouxeram a CBS, mas cerca de 420 mil estabelecimentos não a destacaram em nenhuma",
-      "resumo": "Artigo de advogados da Andrade Maia faz o balanço de 2026, com dados da Receita sobre o destaque da CBS, e lista as três decisões pendentes antes de janeiro: a alíquota da CBS no Senado (prazo 15/12), a PEC de adiamento e a cautelar na ADI 8.053 no STF.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais",
-        "Judiciário"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/balanco-ano-de-testes-reforma-tributaria-cbs-2027/"
-    },
-    {
-      "id": "ndmais-2026-12-05-credito-condicionado-pesquisa",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-08T12:54:02-03:00",
-      "titulo": "Crédito condicionado ao pagamento pelo fornecedor é a regra que mais preocupa grandes empresas, aponta pesquisa",
-      "resumo": "Levantamento da Thomson Reuters com 52 profissionais de grandes empresas pôs a exigência de quitação do IBS e da CBS para o aproveitamento de créditos no topo das preocupações (20,9% da pontuação). 86% esperam estar em conformidade em 2027, mas menos de 12% concluíram a análise de impactos.",
-      "fonte": "ND Mais",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Split payment"
-      ],
-      "url": "https://ndmais.com.br/economia/negocios/credito-ibs-cbs-fornecedor-nota-fiscal-reforma-tributaria-2027/"
-    },
-    {
-      "id": "congressoemfoco-2026-12-05-senado-reta-final-aliquota-cbs",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-08T10:53:49-03:00",
-      "titulo": "Com relatório de Braga ainda pendente, Senado chega à semana decisiva da alíquota da CBS",
-      "resumo": "Congresso em Foco resume as posições antes da reunião da CAE de 8/12: a Fazenda defende os 11,3% do TCU (carga média de 8,5%), a CNI propõe 10% e a OAB pede adiamento; sem resolução até 15/12, vale o índice do TCU.",
-      "fonte": "Congresso em Foco",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://congressoemfoco.com.br/noticia/132212/senado-entra-na-reta-final-da-definicao-da-aliquota-da-cbs"
-    },
-    {
-      "id": "cgibs-2026-12-05-ato-tecnico-conjunto-14",
-      "data": "2026-12-05",
-      "adicionado_em": "2026-12-07T11:54:33-03:00",
-      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 14, de 03 de dezembro de 2026 — Dispõe sobre a aprovação da documentação técnica dos documentos fiscais que especifica",
-      "resumo": "Publicado no site do CGIBS em 5/12, aprova a NT 2025.002 v1.60 e a nova NT 2026.011 (eventos) da NF-e/NFC-e, a NT 2026.010 v1.10 do DANFE, o manual do DANFE NFC-e/QR Code v6.1 e a NT 2026.006 do BP-e, que cria a confirmação do embarque.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Legislação",
-        "Transporte"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/05073640-ato-tecnico-conjunto-atc-14.pdf"
     }
   ]
 }
