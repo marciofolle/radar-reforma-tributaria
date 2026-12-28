@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T08:54:37-03:00",
+  "atualizado_em": "2026-12-28T09:55:34-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "diario-do-transporte-2026-12-28-artesp-revisao-contratos",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T09:55:34-03:00",
+      "titulo": "Diário do Transporte: Artesp abre consulta sobre revisão de contratos de concessão em meio à troca de PIS/Cofins pela CBS",
+      "resumo": "A Consulta Pública 15/2026 recebe contribuições até 27/01/2027 sobre os procedimentos das revisões ordinárias e extraordinárias. Uma consulta anterior da agência paulista já discutia como medir, em 2027 e 2028, o desequilíbrio causado pela CBS nas concessões de transporte.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://diariodotransporte.com.br/2026/12/28/em-meio-a-mudancas-tributarias-trabalhistas-e-questionamentos-sobre-concessoes-de-transportes-artesp-vai-criar-regras-para-revisoes-ordinarias-e-extraordinarias-de-contratos/"
+    },
     {
       "id": "blog-aftm-2026-12-28-contencioso-ibs",
       "data": "2026-12-28",
@@ -7751,21 +7766,6 @@
         "Alíquotas"
       ],
       "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan"
-    },
-    {
-      "id": "conjur-2026-12-08-fazenda-alivia-exigencias-calendario",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-09T00:58:00-03:00",
-      "titulo": "ConJur: Fazenda flexibiliza obrigações para manter a CBS em janeiro de 2027 e estuda mudar o vencimento",
-      "resumo": "Sem adiar a reforma, a Fazenda aceita obrigações acessórias transitórias, afasta multas de boa-fé e leva a março de 2027 a nota obrigatória em transporte de passageiros, saneamento e construção; o vencimento da CBS pode mudar por ato administrativo para reduzir o descasamento de créditos.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria"
     }
   ]
 }
