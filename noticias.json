@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T18:54:22-03:00",
+  "atualizado_em": "2026-12-28T19:55:14-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "jornalopcao-2026-12-28-adiamento-goias",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T19:55:14-03:00",
+      "titulo": "Jornal Opção: tributarista não vê perda relevante de receita para Goiás e municípios nos dois primeiros meses de 2027",
+      "resumo": "Manoel Militão avalia que a cobrança a partir de 1º de março dá fôlego às empresas, mas não dispensa ajustes em faturamento, contabilidade e notas. A reportagem descreve 2027 como ano de conformidade assistida, com orientação antes de penalidades quando não houver má-fé.",
+      "fonte": "Jornal Opção",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.jornalopcao.com.br/ultimas-noticias/reforma-tributaria-adiamento-da-cobranca-da-folego-as-empresas-mas-exige-preparacao-diz-tributarista-908452/"
+    },
     {
       "id": "migalhas-2026-12-28-diferimento-agronegocio",
       "data": "2026-12-28",
@@ -7752,20 +7767,6 @@
         "CBS"
       ],
       "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7551467-nfs-e-muda-em-dezembro-veja-o-novo-modelo-da-reforma-tributaria.html"
-    },
-    {
-      "id": "cnn-brasil-2026-12-09-relator-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T10:58:00-03:00",
-      "titulo": "Braga vai propor CBS de 10,5% em 2027, abaixo dos 11,3% do TCU, em acordo com o governo",
-      "resumo": "Segundo a CNN, o relator Eduardo Braga levará à CAE nesta quarta um parecer com alíquota de referência da CBS de 10,5%, valor acertado em reunião com Durigan, Moretti e Trabuco. O Senado tem até 15/12; sem resolução, vale o cálculo do TCU.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/"
     }
   ]
 }
