@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T03:54:57-03:00",
+  "atualizado_em": "2026-12-28T04:55:21-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "cnn-2026-12-28-calendario-2027",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T04:55:21-03:00",
+      "titulo": "CNN Brasil: calendário de 2027 prevê módulo simplificado de ajuste da CBS em 16 de abril e cashback para compras a partir de março",
+      "resumo": "Janeiro e fevereiro servem de teste: as notas trazem 10,4% de CBS e 0,1% de IBS, sem recolhimento. O ambiente beta reabre em 4 de janeiro e fecha em meados de fevereiro; a cobrança começa em 1º de março.",
+      "fonte": "CNN Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/entenda-ponto-a-ponto-do-novo-calendario-da-reforma-tributaria-para-2027/"
+    },
+    {
+      "id": "infomoney-2026-12-27-ipi-zero-carros",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T04:55:21-03:00",
+      "titulo": "InfoMoney: IPI zero de carros compactos vence em 31 de dezembro, e o Seletivo com alíquota zero para eles só começa em março",
+      "resumo": "O decreto do Carro Sustentável, que beneficia versões de Onix, Polo, Kwid e HB20, vale até o fim de 2026. Como o IPI segue em vigor até fevereiro, compradores ficam sem definição sobre a alíquota nos dois primeiros meses de 2027.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/"
+    },
+    {
+      "id": "jornalcontabil-2026-12-27-brindes-doacoes",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T04:55:21-03:00",
+      "titulo": "Jornal Contábil: brinde paga IBS e CBS mesmo sem cobrança, e doação exige recolher o tributo ou anular o crédito da compra",
+      "resumo": "Pela LC 214/2025, a bonificação escapa da regra se constar da própria nota e não depender de evento posterior. Presentes a empregados e sócios também podem ser tributados pelo valor de mercado quando a empresa tomou crédito.",
+      "fonte": "Jornal Contábil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Créditos"
+      ],
+      "url": "https://jornalcontabil.com.br/noticia/brindes-e-doacoes-entram-na-reforma-tributaria-entenda-quando-havera-cobranca-de-ibs-e-cbs/"
+    },
     {
       "id": "folha-2026-12-27-editorial-adiamento",
       "data": "2026-12-27",
@@ -7726,50 +7771,6 @@
         "Alíquotas"
       ],
       "url": "https://www.infomoney.com.br/politica/cae-do-senado-adia-votacao-de-analise-da-aliquota-referencia-da-cbs/"
-    },
-    {
-      "id": "exame-2026-12-08-relator-adia-relatorio-cbs",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T11:53:57-03:00",
-      "titulo": "Relator ganha 24 horas e CBS vai a voto na quarta; IFI calcula 7% sem as exceções da reforma",
-      "resumo": "Renan Calheiros aceitou o pedido de Braga e a CAE vota a alíquota de referência da CBS na quarta (9/12). A Exame cita a IFI: sem exceções, a CBS seria de 7%; cesta básica e regimes especiais somam 4,3 pontos, 1,9 deles ligados a alimentos.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://exame.com/economia/relator-adia-apresentacao-do-relatorio-sobre-aliquota-da-cbs-para-quarta-feira/"
-    },
-    {
-      "id": "diariodotransporte-2026-12-08-in-rfb-2353-dirbi-reidi-reporto-cbs",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T07:54:06-03:00",
-      "titulo": "IN RFB 2.353 leva Reidi e Reporto para a CBS na Dirbi a partir de janeiro de 2027 e inclui aportes públicos de PPPs",
-      "resumo": "Publicada em edição extra do DOU na noite de 7/12, a IN 2.353 encerra o registro de PIS/Cofins do Reidi na Dirbi em dezembro de 2026 e exige informar a CBS do Reidi e do Reporto (portos) a partir de janeiro de 2027; aportes públicos em PPPs também passam a ser declarados.",
-      "fonte": "Diário do Transporte",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Transporte"
-      ],
-      "url": "https://diariodotransporte.com.br/2026/12/08/reforma-tributaria-receita-federal-amplia-controle-sobre-beneficios-fiscais-de-ppps-e-adapta-incentivos-para-obras-de-transportes-a-cbs-a-partir-de-2027/"
-    },
-    {
-      "id": "reformatributaria-2026-12-07-rad-simples-puro",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-10T11:55:00-03:00",
-      "titulo": "Receita diz que comprador poderá usar o recolhimento pelo adquirente (RAD) também em compras do Simples puro",
-      "resumo": "Em encontro na Fazenda, auditor da Receita afirmou que o RAD, em que o adquirente paga o IBS e a CBS de uma operação e o valor abate o débito do fornecedor, vale para fornecedores do Simples que recolhem tudo no DAS, e não só para os do regime híbrido.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Créditos",
-        "Split payment"
-      ],
-      "url": "https://www.reformatributaria.com/iva/adquirente-pode-usar-rad-em-compras-do-simples-nacional-puro-diz-receita/"
     }
   ]
 }
