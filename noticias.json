@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T14:55:04-03:00",
+  "atualizado_em": "2026-12-28T15:55:10-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-28-seguranca-cibernetica-anexo-xi",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T15:55:10-03:00",
+      "titulo": "Migalhas: estar na lista de serviços do Anexo XI pode não bastar para a redução de 60% de CBS e IBS em segurança cibernética",
+      "resumo": "Artigo de advogado tributarista discute se as classificações genéricas do Anexo XI da LC 214/2025 exigem prova de ligação efetiva com segurança da informação. O benefício do art. 142 também depende de sócio brasileiro com ao menos 20% do capital, salvo vendas ao poder público.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471222/reforma-tributaria-os-limites-do-conceito-de-seguranca-cibernetica"
+    },
     {
       "id": "agencia-brasil-2026-12-28-destaque-cbs-notas-803",
       "data": "2026-12-28",
@@ -7752,21 +7766,6 @@
         "Legislação"
       ],
       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf"
-    },
-    {
-      "id": "contabeis-2026-12-08-simples-376-mil-opcoes-2027",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-10T11:05:00-03:00",
-      "titulo": "Receita aceita 57% dos pedidos de entrada no Simples para 2027; desistência do IBS/CBS por fora vai até 20/12",
-      "resumo": "Dos 657.355 pedidos de opção pelo Simples, 376.551 foram deferidos. O prazo de 20 de dezembro vale para cancelar a opção e para desistir do recolhimento de IBS e CBS pelo regime regular no 1º semestre de 2027; houve 1,09 milhão de pedidos dessa modalidade.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://contabeis.com.br/noticias/81575/receita-defere-376-mil-pedidos-de-opcao-pelo-simples-para-2027"
     }
   ]
 }
