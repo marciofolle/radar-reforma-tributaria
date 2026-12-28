@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T13:54:57-03:00",
+  "atualizado_em": "2026-12-28T14:55:04-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-brasil-2026-12-28-destaque-cbs-notas-803",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T14:55:04-03:00",
+      "titulo": "Agência Brasil: 80,3% das notas já trazem a CBS destacada, mas um em cada cinco estabelecimentos ainda não a informa",
+      "resumo": "Painel da Receita até 27/12, sobre 6,03 bilhões de documentos em 30 dias, mostra avanço ante os 75,2% de 4/12. Entre 1,54 milhão de estabelecimentos emissores, 57,2% destacam a CBS em todas as notas e 20% em nenhuma.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria"
+    },
+    {
+      "id": "exame-2026-12-28-pj-split-payment",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T14:55:04-03:00",
+      "titulo": "Exame: PJ poderá receber pagamento já sem CBS e IBS a partir do 2º semestre de 2027; MEI e vendas ao consumidor ficam fora",
+      "resumo": "O split payment começa facultativo, entre empresas, em boleto, Pix, TED e TEF, sem cartões. Em simulação da NimbusTax para varejista com receita mensal de R$ 2 milhões, demora no uso dos créditos apertaria o caixa em até R$ 390 mil.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://exame.com/invest/minhas-financas/trabalha-como-pj-seu-pagamento-pode-cair-na-conta-ja-com-imposto-descontado-em-2027/"
+    },
     {
       "id": "senado-2026-12-28-retrospectiva-economia",
       "data": "2026-12-28",
@@ -7738,35 +7767,6 @@
         "CBS"
       ],
       "url": "https://contabeis.com.br/noticias/81575/receita-defere-376-mil-pedidos-de-opcao-pelo-simples-para-2027"
-    },
-    {
-      "id": "ministerio-da-fazenda-2026-12-08-prorroga-consulta-zfm-ipi",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-09T13:54:20-03:00",
-      "titulo": "Receita prorroga consulta pública sobre produtos da Zona Franca para definição das alíquotas do IPI",
-      "resumo": "O prazo para contribuições às listas preliminares de produtos que manterão IPI a partir de 1º/1/2027, por causa da industrialização incentivada na ZFM, passou de 9 para 14 de dezembro. As propostas vão por e-mail, com NCM, descrição e fundamentação técnica e legal.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Setores"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-prorroga-consulta-publica-sobre-produtos-da-zona-franca-para-definicao-das-aliquotas-do-ipi"
-    },
-    {
-      "id": "timesbrasil-2026-12-08-trabuco-reuniao-braga-cbs",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-09T01:54:00-03:00",
-      "titulo": "Futuro ministro Trabuco entra na negociação da CBS com Braga na véspera da votação na CAE",
-      "resumo": "Luiz Carlos Trabuco, Durigan, Moretti e Barreirinhas se reuniram na terça (8) com o relator Eduardo Braga e líderes do Senado. Braga, que defende cerca de 10%, admitiu 'inconformidades' com a Fazenda; sem resolução até 15/12, valem os 11,3% do TCU.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/economia-brasileira/trabuco-se-reune-com-equipe-economica-e-relator-no-senado-para-discutir-aliquota-da-cbs/"
     }
   ]
 }
