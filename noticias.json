@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T23:54:13-03:00",
+  "atualizado_em": "2026-12-28T00:55:41-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -28,12 +28,6 @@
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-24",
-      "titulo": "NFS-e Nacional: release 4 (Simples Nacional) em produção restrita e produção",
-      "detalhe": "Mudanças do item 2.4 da NT 009 no emissor nacional, DANFSe, leiautes e regras de negócio para optantes do Simples",
-      "url": "https://www.contabeis.com.br/noticias/81511/nfs-e-ganha-novos-endpoints-e-funcionalidades/"
-    },
     {
       "data": "2026-12-31",
       "titulo": "Simples Nacional — fim do regime de caixa (Res. CGSN 196/2026)",
@@ -306,6 +300,78 @@
     }
   ],
   "itens": [
+    {
+      "id": "folha-2026-12-27-editorial-adiamento",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T00:55:41-03:00",
+      "titulo": "Folha: em editorial, jornal considera inevitável o adiamento para março e culpa o atraso do governo em regulamentar e preparar sistemas",
+      "resumo": "O texto lembra que o regulamento consolidado da CBS só ficou pronto em dezembro e que leiautes de notas e regras setoriais seguiram indefinidos até o fim do ano. No meio de 2026, o TCU já apontava dezenas de atos pendentes.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www1.folha.uol.com.br/opiniao/2026/12/dificuldades-para-dar-inicio-a-reforma-tributaria.shtml"
+    },
+    {
+      "id": "valor-2026-12-27-ceron-boa-fe",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T00:55:41-03:00",
+      "titulo": "Valor: Ceron diz que anunciar antes o adiamento da reforma teria desmobilizado as empresas",
+      "resumo": "De saída da Fazenda, o secretário-executivo descreve a mudança para março como cooperação com o setor produtivo. Para ele, uma decisão antecipada faria as companhias interromperem a adaptação às novas regras.",
+      "fonte": "Valor Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://valor.globo.com/brasil/noticia/2026/12/27/adiar-inicio-da-reforma-tributaria-e-gesto-de-boa-fe-afirma-ceron.ghtml"
+    },
+    {
+      "id": "imparcial-2026-12-27-cartorios-cbs",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T00:55:41-03:00",
+      "titulo": "O Imparcial: ato de cartório de R$ 10 mil ficaria cerca de 10% mais caro com CBS e IBS, em simulação para Presidente Prudente",
+      "resumo": "O total passaria de R$ 10.312,50 para R$ 11.362,50, já com ISS. A Anoreg/BR orienta calcular a CBS sobre todo o valor cobrado do usuário, inclusive repasses ao Estado, embora discorde dessa tributação.",
+      "fonte": "O Imparcial",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://www.imparcial.com.br/noticias/reforma-tributaria-elevara-os-custos-de-cartorios,85421"
+    },
+    {
+      "id": "bnc-amazonas-2026-12-27-zfm-cbs-zero",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T00:55:41-03:00",
+      "titulo": "BNC Amazonas: CBS zero nas vendas à Zona Franca exige cadastro na Suframa, nota correta e prova de ingresso em 120 dias",
+      "resumo": "As três condições são cumulativas e constam do art. 529 do Decreto 12.955/2026. Sem habilitação do comprador, um lote de R$ 100 mil pagaria R$ 10,4 mil de CBS a partir de março. O prazo de ingresso pode chegar a 210 dias.",
+      "fonte": "BNC Amazonas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Documentos fiscais"
+      ],
+      "url": "https://bncamazonas.com.br/poder/comercio-da-zfm-tem-ate-marco-para-regularizar-cbs-zero/"
+    },
+    {
+      "id": "folha-2026-12-27-tribunais-contas-cgibs",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-28T00:55:41-03:00",
+      "titulo": "Folha: tribunais de contas terão colegiado para fiscalizar o Comitê Gestor do IBS, destaca presidente da Atricon",
+      "resumo": "A coluna Painel relata que a emenda promulgada em maio tornou permanentes os 33 tribunais de contas do país. A associação do setor coloca o controle do órgão que administrará o IBS entre os principais pontos da reforma.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS"
+      ],
+      "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml"
+    },
     {
       "id": "agencia-brasil-2026-12-27-cnpj-tecnico-autonomos-marco",
       "data": "2026-12-27",
@@ -7704,80 +7770,6 @@
         "Split payment"
       ],
       "url": "https://www.reformatributaria.com/iva/adquirente-pode-usar-rad-em-compras-do-simples-nacional-puro-diz-receita/"
-    },
-    {
-      "id": "migalhas-2026-12-07-stf-adiamento-reforma-controversia",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-08T03:53:13-03:00",
-      "titulo": "Migalhas resume a disputa no STF sobre adiar a CBS: ADI 8.053 aguarda informações e OAB decide atuar no caso",
-      "resumo": "Com a liminar da ADI 8.053 (CNA, CNC e CNT) ainda pendente com Dias Toffoli, o texto lista as propostas de calendário: OAB e Fiesp querem cobrança em 2028, CNI até junho de 2027; o Conselho Pleno da OAB aprovou atuar no STF e a Fazenda mantém janeiro de 2027.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470006/stf-pode-adiar-a-reforma-tributaria-entenda-a-controversia"
-    },
-    {
-      "id": "contabeis-2026-12-07-nfe-14-novos-eventos-nt-2026-011",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-08T00:05:00-03:00",
-      "titulo": "NT 2026.011 cria 14 eventos de IBS e CBS na NF-e: quatro em produção em 18/1 e dez em 5/4 de 2027",
-      "resumo": "A nota técnica dos eventos da NF-e e da NFC-e, aprovada pelo ATC nº 14, libera quatro eventos em produção em 18 de janeiro de 2027 (testes a partir de 11/1) e outros dez em 5 de abril (testes em 8/3), além de alterar regras de 11 eventos existentes.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81538/nf-e-tera-14-novos-eventos-para-ibs-e-cbs-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-07-prazos-novo-regulamento-ibs-cbs",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T20:55:00-03:00",
-      "titulo": "Novo regulamento fixa vencimento do IBS e da CBS no último dia útil do mês seguinte, pelo calendário da matriz",
-      "resumo": "Com o Decreto 13.194 e a Resolução CGIBS 23, de 2/12, o saldo apurado vence no último dia útil do mês posterior, conforme feriados do município da matriz; pagamento antecipado deve ir a documento fiscal em até cinco dias. Regras de importação valem em 2027 e de áreas incentivadas em 2029.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81517/reforma-tributaria-prazos-importantes-do-ibs-e-cbs-para-empresas/"
-    },
-    {
-      "id": "camara-2026-12-07-cft-debate-implementacao-reforma-consumo",
-      "data": "2026-12-07",
-      "adicionado_em": "2026-12-07T20:00:00-03:00",
-      "titulo": "Comissão debate desafios para implementação da reforma tributária do consumo",
-      "resumo": "A Comissão de Finanças e Tributação da Câmara faz audiência pública na terça (8), às 14h, sobre a adaptação das empresas à CBS em 2027: prazos, regulamentação pendente, alíquotas, limites dos sistemas de apuração e efeitos sobre o Simples Nacional.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo"
-    },
-    {
-      "id": "fazenda-2026-12-07-nfse-novo-modelo-reforma",
-      "data": "2026-12-07",
-      "titulo": "Nota fiscal de serviço nacional passa a ter novo modelo com regras da reforma tributária",
-      "resumo": "Desde 7/12 a NFS-e segue leiaute ajustado ao IBS e à CBS e passa a cobrir locação de bens e condomínios; a parte do Simples funciona plenamente em janeiro. Até o fim de 2026 a nota sem IBS/CBS não é rejeitada, mas já conta como desconformidade.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-passa-a-ter-novo-modelo-com-regras-da-reforma-tributaria",
-      "adicionado_em": "2026-12-07T19:05:00-03:00"
     }
   ]
 }
