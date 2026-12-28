@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T17:54:36-03:00",
+  "atualizado_em": "2026-12-28T18:54:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-28-diferimento-agronegocio",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T18:54:22-03:00",
+      "titulo": "Migalhas: sem diferimento mais amplo, compras agrícolas de R$ 100 milhões por mês custariam R$ 4,5 milhões por ano em capital parado",
+      "resumo": "Em simulação hipotética com alíquota de 10% e crédito recuperado em 90 dias, Jerônimo Goergen calcula R$ 30 milhões imobilizados na cadeia do agro. O artigo defende o PLP 342/2026, aprovado no Senado por 48 a 8 e pendente na Câmara, que amplia o diferimento de IBS e CBS para produtos in natura.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471231/o-diferimento-tributario-e-o-futuro-do-agronegocio-brasileiro"
+    },
     {
       "id": "startups-2026-12-28-maldades-tributarias-lucro-presumido",
       "data": "2026-12-28",
@@ -7751,20 +7766,6 @@
         "Alíquotas"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/relator-da-cbs-propoe-aliquota-em-105-abaixo-do-que-propos-tcu/"
-    },
-    {
-      "id": "metropoles-2026-12-09-relator-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T10:58:00-03:00",
-      "titulo": "Relator anuncia que vai pedir alíquota de 10,5% para a CBS no parecer à CAE",
-      "resumo": "Eduardo Braga afirmou que seu relatório na Comissão de Assuntos Econômicos fixará a alíquota de referência da nova contribuição federal em 10,5%, 0,8 ponto abaixo da projeção de 11,3%. A votação na CAE havia sido adiada de terça para quarta.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.metropoles.com/brasil/reforma-tributaria-relator-diz-que-aliquota-de-novo-imposto-sera-de-105"
     }
   ]
 }
