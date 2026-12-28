@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T20:54:16-03:00",
+  "atualizado_em": "2026-12-27T21:54:28-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "agencia-brasil-2026-12-27-cnpj-tecnico-autonomos-marco",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-27T21:54:28-03:00",
+      "titulo": "Agência Brasil: autônomo que faturar acima de R$ 55 mil por ano terá até março para obter o CNPJ técnico; caminhoneiro fica para 2029",
+      "resumo": "O cadastro PFAE, aberto desde 30 de novembro, exige conta gov.br prata ou ouro e segue disponível para regularização até 28/02/2027. Nanoempreendedores e transportadores autônomos de carga só entram em 1º/01/2029; quem já é MEI mantém o CNPJ atual.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Transporte",
+        "IBS"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
+    },
     {
       "id": "conjur-2026-12-27-oportunidade-historica-juizes",
       "data": "2026-12-27",
@@ -7762,21 +7777,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.reformatributaria.com/iva/receita-deve-publicar-ato-que-libera-declarar-credito-de-cbs-com-ajuste-bimestral",
-      "adicionado_em": "2026-12-07T19:05:00-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-12-07-atos-conjuntos-semana",
-      "data": "2026-12-07",
-      "titulo": "Receita anuncia leva de atos conjuntos com o Comitê Gestor a partir desta semana",
-      "resumo": "Segundo a subsecretária Adriana Gomes Rêgo, vários atos conjuntos RFB/CGIBS, já aprovados pelo Conselho Superior, saem nesta semana, incluindo crédito presumido do produtor rural e regras do setor imobiliário. O regulamento da CBS remete 112 vezes a esse tipo de ato.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.reformatributaria.com/governo/receita-e-comite-gestor-devem-publicar-muitos-atos-conjuntos-sobre-a-reforma-a-partir-desta-semana",
       "adicionado_em": "2026-12-07T19:05:00-03:00"
     }
   ]
