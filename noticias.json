@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T06:55:06-03:00",
+  "atualizado_em": "2026-12-28T07:55:43-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,64 @@
   ],
   "itens": [
     {
+      "id": "jota-2026-12-28-pgfn-decisoes-divergentes-exportacao",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T07:55:43-03:00",
+      "titulo": "JOTA: tradings tiveram decisão favorável no IBS e contrária na CBS, e procurador da PGFN quer a União nos debates do IBS",
+      "resumo": "Caio Chady cita duas ações coletivas do CECIEx sobre os requisitos do art. 82 da LC 214 para suspender tributos em vendas a exportadoras: o TRF1 negou o pedido da CBS, e a Justiça do DF acolheu o do IBS.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.jota.info/tributos/exportacoes-chefe-de-divisao-da-pgfn-alerta-para-decisoes-divergentes-sobre-ibs-cbs"
+    },
+    {
+      "id": "valor-2026-12-28-decisoes-ibs-cbs-base-icms",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T07:55:43-03:00",
+      "titulo": "Valor: contribuintes ganham 28,8% dos julgamentos sobre incluir IBS e CBS no cálculo do ICMS",
+      "resumo": "O percentual vem de um levantamento de Pedro Colarossi Jacob, sócio do RTBF Advogados, que reuniu 246 decisões de 11 tribunais estaduais.",
+      "fonte": "Valor Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/28/empresas-vencem-em-288-das-decisoes-sobre-ibs-e-cbs-no-icms.ghtml"
+    },
+    {
+      "id": "g1-2026-12-28-imposto-do-pecado-inicio-produtos",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T07:55:43-03:00",
+      "titulo": "g1: guia explica o início do Imposto Seletivo e os produtos que ele vai atingir",
+      "resumo": "Pelo calendário confirmado por Receita e CGIBS, o tributo começa em 1º de março de 2027. A MP 1.399/2026, que o regulamenta, abrange itens como cigarros, bebidas alcoólicas e açucaradas, veículos e apostas.",
+      "fonte": "g1",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo"
+      ],
+      "url": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml"
+    },
+    {
+      "id": "migalhas-2026-12-28-terceiro-setor-economia-solidaria",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T07:55:43-03:00",
+      "titulo": "Migalhas: registrar entidade de economia solidária em junta comercial pode pôr em risco o tratamento sem fins lucrativos, diz artigo",
+      "resumo": "Carlos Vinicio Lacerda Nacif lembra que a imunidade a IBS e CBS prevista na LC 214 exige os requisitos do art. 14 do CTN. Para ele, sair do registro civil enfraquece essa prova e pode levar à tributação plena.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/coluna/migalhas-notariais-e-registrais/471131/reforma-tributaria-terceiro-setor-e-economia-solidaria-riscos"
+    },
+    {
       "id": "cnn-2026-12-28-calendario-2027",
       "data": "2026-12-28",
       "adicionado_em": "2026-12-28T04:55:21-03:00",
@@ -505,6 +563,20 @@
         "Judiciário"
       ],
       "url": "https://conjur.com.br/2026-dez-27/as-janelas-quebradas-do-direito-tributario-brasileiro/"
+    },
+    {
+      "id": "uol-2026-12-26-industria-servicos-carga",
+      "data": "2026-12-26",
+      "adicionado_em": "2026-12-28T07:55:43-03:00",
+      "titulo": "UOL: troca de PIS e Cofins pela CBS tende a beneficiar a indústria e a pesar mais sobre os serviços",
+      "resumo": "A reportagem trata da próxima etapa da reforma, em 2027, quando a CBS substitui as duas contribuições e entram as novas alíquotas do IBS, com efeitos diferentes entre os setores.",
+      "fonte": "UOL Economia",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/26/reforma-tributaria-pode-favorecer-a-industria-e-elevar-a-carga-dos-servicos.htm"
     },
     {
       "id": "congressoemfoco-2026-12-26-plp-363-educacao-fisica",
@@ -7695,82 +7767,6 @@
         "Judiciário"
       ],
       "url": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-o-papel-dos-envolvidos-na-reforma-tributaria"
-    },
-    {
-      "id": "agencia-camara-2026-12-08-empresarios-defendem-mais-um-ano-de-testes-cbs",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T19:05:00-03:00",
-      "titulo": "Empresários defendem mais um ano de testes para nova Contribuição sobre Bens e Serviços",
-      "resumo": "Em audiência na Comissão de Finanças e Tributação, entidades empresariais pediram que 2027 também seja ano de testes. A AFRAC disse que 38 das 40 normas esperadas não saíram; a Receita (Fernando Mombelli) prometeu não punir quem não foi informado a tempo e anunciou cerca de 90 atos nos próximos dias.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Legislação",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1327346-empresarios-defendem-mais-um-ano-de-testes-para-nova-contribuicao-sobre-bens-e-servicos"
-    },
-    {
-      "id": "migalhas-2026-12-08-decreto-13194-altera-regras-da-cbs",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T19:05:00-03:00",
-      "titulo": "Migalhas destrincha o Decreto 13.194: pagamento antecipado, troca de nota com erro e nova seção da DeRE no regulamento da CBS",
-      "resumo": "A revisão do regulamento da CBS vale desde 2/12, exceto as regras da Zona Franca (arts. 528 a 536), que valem a partir de 1º/1/2027. Muda a ordem de quitação de débitos, permite substituir documento com erro preservando o crédito do adquirente e exige memória item a item no crédito presumido de estoque.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação",
-        "Créditos"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470086/decreto-altera-regras-da-cbs-a-menos-de-um-mes-do-inicio-da-cobranca"
-    },
-    {
-      "id": "fazenda-2026-12-08-receita-influenciadores-reforma",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T13:53:35-03:00",
-      "titulo": "Receita Federal reúne influenciadores digitais para esclarecer a Reforma Tributária",
-      "resumo": "Barreirinhas apresentou números da transição: cashback estimado em R$ 10 bilhões em 2027, R$ 40 bilhões esperados com o crédito condicionado ao pagamento e alívio mínimo de R$ 60 bilhões para a indústria com o fim do IPI. Em 30 dias, 87,6% dos documentos do regime regular destacaram a CBS.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-reune-influenciadores-digitais-para-esclarecer-a-reforma-tributaria"
-    },
-    {
-      "id": "agencia-senado-2026-12-08-cae-adia-aliquota-cbs-quarta",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T11:53:57-03:00",
-      "titulo": "Reforma tributária: CAE adia análise da alíquota da CBS para quarta",
-      "resumo": "A CAE transferiu para quarta (9/12), às 12h, a apresentação do relatório de Eduardo Braga sobre a alíquota de referência da CBS (11,3% pelo TCU). O relator pediu mais tempo para ajustar fundamentos com a Fazenda; sem votação até 22/12, vale provisoriamente o cálculo do TCU.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta"
-    },
-    {
-      "id": "infomoney-2026-12-08-cae-adia-votacao-cbs",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T11:53:57-03:00",
-      "titulo": "A pedido da Fazenda, CAE remarca para quarta a votação da CBS; Braga quer alíquota perto de 10%",
-      "resumo": "Segundo o relator Eduardo Braga, o ministro da Fazenda pediu reunião extraordinária da CAE na quarta (9/12), às 12h, para fechar ajustes com a Receita. Braga defende reduzir a CBS de 11,3% para cerca de 10% e medir o hiato de conformidade a cada trimestre.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.infomoney.com.br/politica/cae-do-senado-adia-votacao-de-analise-da-aliquota-referencia-da-cbs/"
     }
   ]
 }
