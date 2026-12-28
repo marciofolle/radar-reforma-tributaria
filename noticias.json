@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T07:55:43-03:00",
+  "atualizado_em": "2026-12-28T08:54:37-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "blog-aftm-2026-12-28-contencioso-ibs",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T08:54:37-03:00",
+      "titulo": "Blog do AFTM: autuação de IBS terá 20 dias para impugnação e julgamento virtual no Comitê Gestor",
+      "resumo": "A LC 227/2026 prevê 27 câmaras na primeira instância, 27 recursais com representantes dos contribuintes e uma Câmara Superior. Casos de até 1.000 UPFs podem ter rito sumário, e temas comuns à CBS vão a uma câmara nacional. O ISS segue com os municípios.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-4-dias-o-contencioso-administrativo-do-ibs/"
+    },
     {
       "id": "jota-2026-12-28-pgfn-decisoes-divergentes-exportacao",
       "data": "2026-12-28",
@@ -7752,21 +7766,6 @@
         "Documentos fiscais"
       ],
       "url": "https://conjur.com.br/2026-dez-08/fazenda-alivia-exigencias-para-manter-calendario-da-reforma-tributaria"
-    },
-    {
-      "id": "migalhas-2026-12-08-confaz-cgibs-carf-papeis",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-08T21:05:00-03:00",
-      "titulo": "Migalhas explica quem faz o quê na transição: Confaz, Comitê Gestor do IBS e Carf",
-      "resumo": "Explicativo mostra o Confaz preservando benefícios de ICMS até 2027–2028, o CGIBS com 54 conselheiros e regulamento revisado em 2/12, e o Carf julgando CBS e Imposto Seletivo na 3ª Seção; divergências comuns ficam com câmara nacional de 12 integrantes.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação",
-        "Judiciário"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470108/confaz-cgibs-e-carf-entenda-o-papel-dos-envolvidos-na-reforma-tributaria"
     }
   ]
 }
