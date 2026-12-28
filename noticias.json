@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T09:55:34-03:00",
+  "atualizado_em": "2026-12-28T10:55:24-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "senado-2026-12-28-retrospectiva-economia",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T10:55:24-03:00",
+      "titulo": "Em ano de eleições e tarifaço, Senado vota medidas para a economia",
+      "resumo": "Balanço de 2026 reúne normas ligadas ao Simples e à reforma: a LC 238 eleva o teto do MEI a R$ 110 mil em 2027 e a R$ 140 mil a partir de 2028, com até dois empregados, e a Lei 15.588 deve render R$ 18 bilhões extras em 2027.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "Legislação"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/em-ano-de-eleicoes-e-tarifaco-senado-vota-medidas-para-a-economia"
+    },
     {
       "id": "diario-do-transporte-2026-12-28-artesp-revisao-contratos",
       "data": "2026-12-28",
@@ -7752,20 +7767,6 @@
         "Alíquotas"
       ],
       "url": "https://timesbrasil.com.br/brasil/economia-brasileira/trabuco-se-reune-com-equipe-economica-e-relator-no-senado-para-discutir-aliquota-da-cbs/"
-    },
-    {
-      "id": "brasil247-2026-12-08-durigan-consenso-cbs-relator",
-      "data": "2026-12-08",
-      "adicionado_em": "2026-12-09T01:54:00-03:00",
-      "titulo": "Durigan diz que Fazenda e relator caminham para consenso sobre a alíquota da CBS",
-      "resumo": "Após reunião com Eduardo Braga, o ministro afirmou que a equipe econômica apresentou o trabalho conjunto da Receita com o TCU e que as partes chegam a 'entendimentos comuns', mas a conversa segue antes da votação na CAE nesta quarta (9).",
-      "fonte": "Brasil 247",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.brasil247.com/economia/governo-lula-avanca-em-consenso-sobre-cbs-com-relator-diz-durigan"
     }
   ]
 }
