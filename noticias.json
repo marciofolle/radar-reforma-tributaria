@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T06:54:48-03:00",
+  "atualizado_em": "2026-12-29T07:55:19-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -314,6 +314,21 @@
         "IBS"
       ],
       "url": "https://diariodocomercio.com.br/opiniao/coluna/compliance-e-governanca/reforma-tributaria-governanca-2027/"
+    },
+    {
+      "id": "jota-2026-12-29-adiamento-seguranca-juridica",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T07:55:19-03:00",
+      "titulo": "JOTA: tributarista sustenta que só o Congresso poderia adiar a CBS e que PIS e Cofins perdem base legal em 1º de janeiro",
+      "resumo": "Artigo critica o acordo homologado no STF: como a LC 214/2025 já instituiu a CBS, a Constituição mandaria extinguir PIS e Cofins em 2027. Para o autor, manter as contribuições em janeiro e fevereiro exigiria mudança legislativa, e não ajuste entre as partes.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica"
     },
     {
       "id": "inventti-2026-12-28-nt-2026-007-v112-nfe-sem-ie-rs",
@@ -7756,21 +7771,6 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/"
-    },
-    {
-      "id": "reformatributaria-2026-12-09-regulamento-cbs-lacunas-demarest",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-10T15:55:00-03:00",
-      "titulo": "Advogados veem lacunas no regulamento revisado da CBS em crédito presumido de estoques, imóveis e saldo de IPI",
-      "resumo": "Para o Demarest, o Decreto 13.194, publicado em edição extra do DOU em 2/12, ainda deixa pontos em aberto sobre crédito presumido de estoques, tributação de imóveis e saldo de IPI; a Receita prevê cerca de 30 atos conjuntos com o Comitê Gestor.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/regulamento-cbs-lacunas-credito-imoveis-ipi-demarest/"
     }
   ]
 }
