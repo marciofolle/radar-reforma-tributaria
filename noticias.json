@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T20:55:19-03:00",
+  "atualizado_em": "2026-12-28T21:54:59-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "fazenda-2026-12-28-projecoes-fiscais",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T21:54:59-03:00",
+      "titulo": "Tesouro Nacional divulga 9ª edição do Relatório de Projeções Fiscais",
+      "resumo": "O relatório dedica um boxe aos efeitos da reforma e explica como projeta a receita da CBS e do Imposto Seletivo com carga neutra. A despesa primária cai de 19,7% do PIB em 2026 para 17,0% em 2036, com menos gastos do fundo de compensação de benefícios fiscais a partir de 2033.",
+      "fonte": "Ministério da Fazenda",
+      "orgao": "Ministério da Fazenda",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Imposto Seletivo"
+      ],
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-divulga-9a-edicao-do-relatorio-de-projecoes-fiscais"
+    },
     {
       "id": "jornalopcao-2026-12-28-adiamento-goias",
       "data": "2026-12-28",
@@ -7752,21 +7767,6 @@
         "Alíquotas"
       ],
       "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/"
-    },
-    {
-      "id": "correio-braziliense-2026-12-09-nfse-novo-modelo",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T11:53:57-03:00",
-      "titulo": "Correio Braziliense: NFS-e nacional adota leiaute da reforma desde 7/12, com calculadora de IBS e CBS no emissor",
-      "resumo": "Novo modelo da NFS-e nacional, válido desde 7 de dezembro, traz campos de IBS e CBS e grupos para locação e condomínios; até o fim de 2026 notas sem esses dados não são rejeitadas, e o emissor público ganha a calculadora da Receita, que fará o cálculo do Simples a partir de janeiro de 2027.",
-      "fonte": "Correio Braziliense",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.correiobraziliense.com.br/brasil/2026/12/7551467-nfs-e-muda-em-dezembro-veja-o-novo-modelo-da-reforma-tributaria.html"
     }
   ]
 }
