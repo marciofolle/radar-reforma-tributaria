@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T14:54:10-03:00",
+  "atualizado_em": "2026-12-29T15:54:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "fenacon-2026-12-29-ajustes-normas-adiamento",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T15:54:42-03:00",
+      "titulo": "Fenacon e CFC solicitam ajustes em normas após adiamento da Reforma Tributária",
+      "resumo": "Em dois ofícios à Receita e ao CGIBS, entidades pedem inventário de estoques com data-base em 28/02/2027, notas com alíquotas de 2026 aceitas até essa data, reabertura das opções do Simples e crédito presumido de transportador autônomo a partir de 1º/03.",
+      "fonte": "Fenacon",
+      "orgao": "Fenacon",
+      "tipo": "entidade",
+      "temas": [
+        "Obrigações acessórias",
+        "Simples Nacional",
+        "Transporte"
+      ],
+      "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-solicitam-ajustes-em-normas-apos-adiamento-da-reforma-tributaria/"
+    },
+    {
+      "id": "migalhas-2026-12-29-setor-imobiliario",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T15:54:42-03:00",
+      "titulo": "Migalhas: no setor imobiliário, contrato deve dizer se o preço inclui CBS e IBS, e cada imóvel precisa de registro próprio do redutor",
+      "resumo": "Artigo lembra que venda, incorporação e loteamento têm redução de 50% nas alíquotas, e locação, de 70%. O redutor social é de R$ 100 mil por imóvel residencial novo, R$ 30 mil por lote e R$ 600 por mês no aluguel residencial.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471280/tributacao-do-setor-imobiliario-e-impactos-da-reforma-tributaria"
+    },
     {
       "id": "receita-2026-12-29-exportadoras-habilitacao-suspensao",
       "data": "2026-12-29",
@@ -7736,38 +7766,6 @@
         "Créditos"
       ],
       "url": "https://www.reformatributaria.com/tax-capital/empresas-ja-renegociam-contratos-com-a-entrada-da-cbs/"
-    },
-    {
-      "id": "stf-2026-12-10-adi-8060-profissionais-beleza",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-11T02:05:00-03:00",
-      "titulo": "Profissionais de beleza pedem no STF redução de impostos para serviços de saúde",
-      "resumo": "Na ADI 8060, distribuída ao ministro Dias Toffoli, o Conselho Nacional dos Profissionais de Beleza pede que estética, acupuntura, massoterapia e outras terapias complementares tenham a redução de 60% do IBS e da CBS que a LC 214/2025 deu a serviços de saúde.",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Judiciário",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/profissionais-de-beleza-pedem-no-stf-reducao-de-impostos-para-servicos-de-saude/"
-    },
-    {
-      "id": "camara-2026-12-10-pec-ajuste-fiscal-1o-turno",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-11T01:10:00-03:00",
-      "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
-      "resumo": "Os deputados aprovaram em 1º turno a PEC 26/2026, vinda do Senado, que mantém o IPI sobre produtos do Seletivo até o IS vigorar e preserva o uso de créditos de PIS/Cofins contra a CBS; os destaques ficam para sexta-feira (11/12).",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal"
     }
   ]
 }
