@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T09:55:17-03:00",
+  "atualizado_em": "2026-12-29T10:55:28-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "blogdoaftm-2026-12-29-compras-municipais-redutor-cbs-edital",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T10:55:28-03:00",
+      "titulo": "Blog do AFTM: com o redutor de 39,7%, CBS nas compras da prefeitura cai para cerca de 6,3% e precisa entrar no preço do edital",
+      "resumo": "Pela conta do blog, a alíquota de 10,4% cai a cerca de 6,3% nas vendas a prefeituras, autarquias e fundações. Ficam fora fornecedores do Simples e MEI, combustíveis e compras presenciais com dispensa. Contratos que atravessam março terão PIS/Cofins até fevereiro e CBS depois.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://blogdoaftm.com.br/compras-prefeitura-2027-redutor-cbs-edital/"
+    },
     {
       "id": "senado-2026-12-29-cbs-cidadao-2027",
       "data": "2026-12-29",
@@ -7754,21 +7769,6 @@
         "Transporte"
       ],
       "url": "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
-      "adicionado_em": "2026-12-10T12:55:00-03:00"
-    },
-    {
-      "id": "contabeis-2026-12-10-cbs-decisoes-stf-meta-arrecadacao",
-      "data": "2026-12-10",
-      "titulo": "Base histórica com ICMS no PIS/Cofins pesa na CBS de 2027; IFI estimou 10,78% ao excluir o imposto do cálculo",
-      "resumo": "A Contábeis relaciona nove temas do STF que reduziram a base do PIS/Cofins e mostra que o relator usou só 2024 como ano-base e baixou o hiato de conformidade de 15,9% para 12,5%; as decisões não autorizam aplicar alíquota diferente dos 10,4% efetivos.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Judiciário"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/",
       "adicionado_em": "2026-12-10T12:55:00-03:00"
     }
   ]
