@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T04:54:16-03:00",
+  "atualizado_em": "2026-12-29T05:55:27-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "inventti-2026-12-28-nt-2026-007-v112-nfe-sem-ie-rs",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T05:55:27-03:00",
+      "titulo": "Inventti: empresa gaúcha sem inscrição estadual deverá autorizar a NF-e na Sefaz-RS; nos demais estados, segue na SVRS",
+      "resumo": "A NT 2026.007 v1.12 também tira a UF da consulta de CNPJ de destinatário, retirada e entrega na base da Receita: divergência de estado deixa de rejeitar a nota. Testes até 11/01/2027 e produção em 18/01.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nt-2026-007-v1-12-ajusta-a-nf-e-sem-ie-e-as-validacoes-da-lcc-rfb/"
+    },
+    {
+      "id": "inventti-2026-12-28-nt-2026-012-preco-gondola-simples",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T05:55:27-03:00",
+      "titulo": "Inventti: preço de gôndola na nota não soma IBS e CBS de novo quando a empresa os recolhe pelo Simples",
+      "resumo": "Na NT 2026.012, os tributos do Simples já estão no preço; no regime regular, são somados ao valor final do item, ao desconto e ao frete. O valor do produto (vProd) e as bases de cálculo não mudam. Obrigatoriedade em 05/04/2027.",
+      "fonte": "Inventti",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Simples Nacional"
+      ],
+      "url": "https://inventti.com.br/reforma-tributaria-nt-2026-012-cria-o-valor-final-do-produto-preco-de-gondola-na-nf-e-e-na-nfc-e/"
+    },
     {
       "id": "reformatributaria-2026-12-28-suspensao-exportacao-habilitacao",
       "data": "2026-12-28",
@@ -7742,35 +7771,6 @@
         "CBS"
       ],
       "url": "https://diariodotransporte.com.br/2026/12/09/senado-aprova-cbs-de-105-para-2027-abaixo-dos-113-calculados-pelo-tcu-veja-impactos-nas-passagens-empresas-de-onibus-industria-e-investimentos-em-transportes/"
-    },
-    {
-      "id": "reformatributaria-2026-12-09-credito-presumido-transporte-autonomo",
-      "data": "2026-12-09",
-      "titulo": "Frete contratado de autônomo: articulista compara o crédito presumido de IBS e CBS com o crédito integral",
-      "resumo": "Coluna no Portal da Reforma Tributária explica o crédito presumido do art. 169 da LC 214 na contratação de TAC não contribuinte ou MEI, pela fórmula do art. 253 do Decreto 12.955: com coeficiente ilustrativo de 3%, o crédito seria de 2,91% do frete.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/credito-presumido-ibs-cbs-transporte-autonomo/",
-      "adicionado_em": "2026-12-10T12:55:00-03:00"
-    },
-    {
-      "id": "camara-2026-12-09-ajuste-fiscal-incorpora-mp-imposto-seletivo",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-10T03:10:00-03:00",
-      "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
-      "resumo": "Sem tempo para votar a MP 1.399/2026 antes do recesso, o relator Claudio Cajado (PP-BA) incorporou ao PL 6.155/2026 o texto da medida que fixa as alíquotas do Imposto Seletivo para 2027. O projeto, que também cria a Cide-Digital de 5%, segue para o Senado.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
     }
   ]
 }
