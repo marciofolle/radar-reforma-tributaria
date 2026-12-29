@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T11:54:46-03:00",
+  "atualizado_em": "2026-12-29T12:54:45-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "upiara-2026-12-29-criciuma-iss-sem-ibs-cbs",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T12:54:45-03:00",
+      "titulo": "Portal Upiara: Criciúma (SC) deixa IBS e CBS fora da base de cálculo do ISS no início da transição",
+      "resumo": "A Secretaria da Fazenda alega que a regulamentação nacional não prevê expressamente a inclusão e quer evitar cobrança adicional e insegurança jurídica. A medida é preventiva e pode ser revista se houver nova lei ou decisão de tribunal superior. Chapecó e Gaspar também optaram pela exclusão.",
+      "fonte": "Portal Upiara",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://upiara.com.br/noticias/prefeitura-de-criciuma-exclui-ibs-e-cbs-da-base-de-calculo-do-iss-na-transicao-da-reforma-tributaria/"
+    },
     {
       "id": "nsctotal-2026-12-29-estoque-31-dezembro",
       "data": "2026-12-29",
@@ -7754,20 +7769,6 @@
         "Legislação"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
-    },
-    {
-      "id": "contabeis-2026-12-10-calculadora-nfse-ibs-cbs",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T15:55:00-03:00",
-      "titulo": "Emissor nacional da NFS-e passa a calcular IBS e CBS sozinho; optantes do Simples entram em janeiro",
-      "resumo": "A Calculadora de Tributos da Receita, integrada ao emissor da NFS-e desde 7/12, apura IBS e CBS na emissão. O cálculo para optantes do Simples começa em janeiro de 2027; até 31/12 notas sem os campos não são rejeitadas, mas a omissão já é desconformidade.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Simples Nacional"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/"
     }
   ]
 }
