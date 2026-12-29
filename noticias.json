@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T15:54:42-03:00",
+  "atualizado_em": "2026-12-29T16:55:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-29-encargos-importacao-base",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T16:55:26-03:00",
+      "titulo": "Migalhas: na importação, taxa de licença que cobre várias operações entra inteira na base de CBS e IBS da primeira delas",
+      "resumo": "Artigo sobre o Ato Conjunto RFB/CGIBS 19/2026 explica que taxas de metrologia, do Exército, da Suframa e de classificação agrícola só contam quando incidem de fato na operação. Custos administrativos e logísticos em geral não foram acrescentados à base.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471298/novas-regras-de-ibs-e-cbs-exigem-atencao-aos-custos-e-procedimentos"
+    },
     {
       "id": "fenacon-2026-12-29-ajustes-normas-adiamento",
       "data": "2026-12-29",
@@ -7752,20 +7767,6 @@
         "Judiciário"
       ],
       "url": "https://conjur.com.br/2026-dez-10/com-cbs-definida-senado-mantem-distorcao-bilionaria-da-tese-do-seculo/"
-    },
-    {
-      "id": "reformatributaria-2026-12-10-empresas-renegociam-contratos-cbs",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-11T04:05:00-03:00",
-      "titulo": "Com o crédito da CBS atrelado ao pagamento do fornecedor, empresas já revisam contratos de 2027 em diante",
-      "resumo": "Segundo diretora da ROIT ouvida pelo Portal da Reforma, empresas incluem preço, prazo e multa por falta de recolhimento nos contratos com fornecedores; uma empresa de segurança de SP com receita de R$ 1 bilhão estima renegociação de R$ 80 milhões entre 2027 e 2032.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www.reformatributaria.com/tax-capital/empresas-ja-renegociam-contratos-com-a-entrada-da-cbs/"
     }
   ]
 }
