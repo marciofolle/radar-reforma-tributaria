@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T10:55:28-03:00",
+  "atualizado_em": "2026-12-29T11:54:46-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "nsctotal-2026-12-29-estoque-31-dezembro",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T11:54:46-03:00",
+      "titulo": "NSC Total: adiamento para março não mudou a data do inventário; estoque de 31/12 segue como base do crédito de CBS",
+      "resumo": "Colunista explica que empresa do Lucro Presumido pode ter crédito de 9,25% sobre o estoque elegível, usado em 12 parcelas só contra a CBS. O comunicado oficial de dezembro não trata do tema, e ele sugere repetir a contagem em 28/02 por precaução.",
+      "fonte": "NSC Total",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/reforma-tributaria-foi-adiada-para-marco-mas-empresas-precisam-contar-estoque-ate-31-de-dezembro"
+    },
+    {
+      "id": "ohoje-2026-12-29-destaque-cbs-desafios",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T11:54:46-03:00",
+      "titulo": "O Hoje: CBS em 80,3% das notas não indica empresas prontas, avalia tributarista",
+      "resumo": "O percentual conta documentos, não empresas: 57,2% dos fornecedores destacam a CBS em todas as notas e 20% em nenhuma. O advogado recomenda corrigir primeiro a classificação de produtos e serviços e depois confirmar se fornecedores e sistemas estarão prontos em março.",
+      "fonte": "O Hoje",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://ohoje.com/2026/12/29/reforma-tributaria-80-das-notas-ja-destacam-cbs-mas-ha-desafios/"
+    },
     {
       "id": "blogdoaftm-2026-12-29-compras-municipais-redutor-cbs-edital",
       "data": "2026-12-29",
@@ -7740,36 +7768,6 @@
         "Simples Nacional"
       ],
       "url": "https://www.contabeis.com.br/noticias/81680/calculadora-da-nfs-e-calcula-ibs-e-cbs-automaticamente/"
-    },
-    {
-      "id": "portaldareformatributaria-2026-12-10-pec-26-creditos-pis-cofins-cbs-ipi-is",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T15:05:00-03:00",
-      "titulo": "PEC do ajuste fiscal aprovada no Senado garante uso de créditos de PIS/Cofins contra a CBS e estende o IPI aos produtos do Seletivo",
-      "resumo": "A PEC 26/2026, aprovada por 68 a 7 e 66 a 8 e enviada à Câmara, preserva a compensação de créditos acumulados de PIS/Cofins com débitos da CBS mesmo com o gatilho da dívida acionado e mantém o IPI sobre bens do Imposto Seletivo até as alíquotas do IS vigorarem (previsto para 2/2/2027).",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.reformatributaria.com/iva/senado-preserva-utilizacao-de-creditos-de-pis-e-cofins-para-compensar-debitos-da-cbs"
-    },
-    {
-      "id": "contabeis-2026-12-10-imposto-seletivo-aliquotas-pacote-fiscal",
-      "data": "2026-12-10",
-      "titulo": "Pacote fiscal aprovado na Câmara traz as alíquotas do Imposto Seletivo de 2027: 66,7% mais R$ 3,50 no cigarro e 3,9% em veículos de carga",
-      "resumo": "O texto, que segue ao Senado, incorpora a MP 1.399: IS a partir de 2/2/2027 com 6,3% para automóveis, 4,2% para cerveja, 2,6% para bebidas açucaradas, alíquota zero para minério extraído em 2027 e apuração assistida pela Receita com base nas notas eletrônicas.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas",
-        "Transporte"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
-      "adicionado_em": "2026-12-10T12:55:00-03:00"
     }
   ]
 }
