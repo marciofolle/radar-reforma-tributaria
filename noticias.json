@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T08:55:40-03:00",
+  "atualizado_em": "2026-12-29T09:55:17-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "senado-2026-12-29-cbs-cidadao-2027",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T09:55:17-03:00",
+      "titulo": "Como a CBS vai impactar o cidadão em 2027?",
+      "resumo": "Guia do Senado estima alíquota efetiva média de 7,1%, segundo Eduardo Braga, ante a padrão de 10,4%. Famílias de baixa renda recebem de volta R$ 2 a cada R$ 10 de CBS, com devolução integral em luz, água, internet e botijão. O split payment será facultativo em 2027.",
+      "fonte": "Agência Senado",
+      "orgao": "Senado Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Split payment"
+      ],
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/como-a-cbs-vai-impactar-o-cidadao-em-2027"
+    },
+    {
+      "id": "correiodoestado-2026-12-29-custos-creditos-cbs",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T09:55:17-03:00",
+      "titulo": "Correio do Estado: cerca de 100 mil empresas têm R$ 140 bilhões em créditos de PIS/Cofins, e saldo mal documentado pode não abater a CBS",
+      "resumo": "O levantamento é da Receita, de junho. Tributarista recomenda conferir a escrituração antes de pedir a compensação pelo PER/DCOMP. Em Mato Grosso do Sul, a Fecomércio avalia que os dois meses extras podem não bastar a todos os segmentos.",
+      "fonte": "Correio do Estado",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://correiodoestado.com.br/economia/2026/12/29/empresas-terao-de-rever-custos-para-evitar-perdas-com-a-cbs.html"
+    },
     {
       "id": "folha-2026-12-29-37-pendencias",
       "data": "2026-12-29",
@@ -7740,36 +7770,6 @@
       ],
       "url": "https://www.contabeis.com.br/noticias/81677/cbs-nove-decisoes-do-stf-ajudam-a-entender-debate-sobre-meta-de-arrecadacao/",
       "adicionado_em": "2026-12-10T12:55:00-03:00"
-    },
-    {
-      "id": "reformatributaria-2026-12-10-remessas-internacionais-21-dias",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T11:55:00-03:00",
-      "titulo": "Remessas internacionais ganham até 21 dias para o recolhimento de CBS e IBS, em ato conjunto da Receita e do Comitê Gestor",
-      "resumo": "O Portal da Reforma Tributária detalha o Ato Conjunto nº 10, aprovado pelo Conselho Superior do CGIBS em 1º/12: o prazo conta do pagamento feito aos Correios ou da liberação da remessa expressa, e o benefício para couriers depende da certificação OEA.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/receita-federal-e-comite-gestor-do-ibs-postergam-pagamento-de-cbs-e-ibs-sobre-importacoes-por-remessas-internacionais/"
-    },
-    {
-      "id": "contabeis-2026-12-10-nfe-nt-2025-002-v1-61",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T11:55:00-03:00",
-      "titulo": "Versão 1.61 da NT da NF-e mexe em 11 regras de validação de IBS e CBS, com aplicação imediata",
-      "resumo": "Publicada em 9/12, a NT 2025.002 v1.61 cria a regra UB122-12 (rejeição 1368 quando o crédito presumido não pode ser apropriado via nota), altera oito regras, como as de ZFM e de CBS/IBS monofásicos sobre combustíveis, e exclui duas validações da devolução da CBS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/"
     }
   ]
 }
