@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T05:55:27-03:00",
+  "atualizado_em": "2026-12-29T06:54:48-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "diario-do-comercio-2026-12-29-reforma-governanca-2027",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T06:54:48-03:00",
+      "titulo": "Diário do Comércio: com crédito dependente do pagamento pelo fornecedor, reforma vira teste de governança em 2027",
+      "resumo": "Advogada lembra que, em regra, o comprador só aproveita o crédito de CBS e IBS se o tributo da etapa anterior for quitado. O Programa de Conformidade afasta multas por divergência de interpretação em 2027, desde que ela seja razoável, fundamentada e de boa-fé.",
+      "fonte": "Diário do Comércio",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://diariodocomercio.com.br/opiniao/coluna/compliance-e-governanca/reforma-tributaria-governanca-2027/"
+    },
     {
       "id": "inventti-2026-12-28-nt-2026-007-v112-nfe-sem-ie-rs",
       "data": "2026-12-28",
@@ -7756,21 +7771,6 @@
         "Legislação"
       ],
       "url": "https://www.reformatributaria.com/regulamento-cbs-lacunas-credito-imoveis-ipi-demarest/"
-    },
-    {
-      "id": "diariodotransporte-2026-12-09-cbs-105-impactos-transporte",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-10T14:05:00-03:00",
-      "titulo": "Diário do Transporte calcula efeito da CBS de 10,5% sobre passagens rodoviárias, ônibus novos e fretes",
-      "resumo": "Com a alíquota aprovada pelo Senado, ônibus intermunicipais e interestaduais (redução de 40%) passam de 6,78% para 6,30% de referência; numa passagem de R$ 200, a CBS bruta cai R$ 0,96. Cargas e fretamento seguem a regra geral de 10,5%, com créditos; transporte urbano não tem cobrança direta.",
-      "fonte": "Diário do Transporte",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Alíquotas",
-        "CBS"
-      ],
-      "url": "https://diariodotransporte.com.br/2026/12/09/senado-aprova-cbs-de-105-para-2027-abaixo-dos-113-calculados-pelo-tcu-veja-impactos-nas-passagens-empresas-de-onibus-industria-e-investimentos-em-transportes/"
     }
   ]
 }
