@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T00:55:04-03:00",
+  "atualizado_em": "2026-12-29T01:54:34-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-28-suspensao-exportacao-habilitacao",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T01:54:34-03:00",
+      "titulo": "Portal da Reforma Tributária: exportadora precisará de patrimônio líquido de R$ 1 milhão e certificação OEA para comprar com CBS e IBS suspensos",
+      "resumo": "O pedido corre em processo eletrônico único na Receita e no Comitê Gestor, com dez dias úteis para recorrer da negativa. Quem descumprir requisito perde a habilitação desde a data da irregularidade e recolhe os tributos suspensos com acréscimos.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/suspensao-ibs-cbs-exportacao-habilitacao/"
+    },
+    {
+      "id": "reformatributaria-2026-12-28-notas-fiscais-prazo-marco",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T01:54:34-03:00",
+      "titulo": "Portal da Reforma Tributária: locações, taxas de condomínio e bens imateriais só terão nota eletrônica obrigatória em 1º de março",
+      "resumo": "O Ato Conjunto 27/2026 desloca de janeiro para março a emissão nessas operações, inclusive aluguel de bens móveis e fornecimentos imateriais fora do ISS e do ICMS. Optantes do Simples que não escolheram o regime regular seguem o mesmo prazo.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Simples Nacional"
+      ],
+      "url": "https://www.reformatributaria.com/notas-fiscais-ibs-cbs-prazo-marco-2027/"
+    },
     {
       "id": "portal-reforma-tributaria-2026-12-28-imoveis-valor-mercado-percentuais",
       "data": "2026-12-28",
@@ -7741,35 +7771,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos"
-    },
-    {
-      "id": "agenciabrasil-2026-12-09-senado-aprova-cbs-105-2027",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T23:58:00-03:00",
-      "titulo": "Agência Brasil: Senado fixa CBS de 10,5% em 2027, com carga média de 7,1% e alíquota de 2028 a recalcular",
-      "resumo": "Plenário aprovou em votação simbólica a alíquota de referência de 10,5% (TCU calculou 11,3%), após reduzir o hiato de conformidade de 15,9% para 12,5% e usar só 2024 como base. Taxa vale apenas para 2027; a de 2028 será recalculada com a arrecadação do primeiro ano.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027"
-    },
-    {
-      "id": "migalhas-2026-12-09-pgfn-ibs-cbs-fora-base-ipi",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T20:55:22-03:00",
-      "titulo": "Migalhas detalha parecer da PGFN que tira IBS e CBS da base do IPI e dispensa recursos da Fazenda",
-      "resumo": "O parecer SEI 3.207/26, aprovado por Durigan em 17/11, trata IBS e CBS como tributos 'por fora' e afasta o Tema 1.304 do STJ; procuradores ficam dispensados de contestar e recorrer. O efeito prático se concentra nos produtos da Zona Franca que mantêm IPI a partir de 2027.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470154/pgfn-afasta-inclusao-de-ibs-e-cbs-da-base-de-calculo-do-ipi"
     }
   ]
 }
