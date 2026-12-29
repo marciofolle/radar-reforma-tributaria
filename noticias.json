@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T12:54:45-03:00",
+  "atualizado_em": "2026-12-29T13:55:57-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "infomoney-2026-12-29-sucessao-holding-itcmd-locacao",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T13:55:57-03:00",
+      "titulo": "InfoMoney: na sucessão por holding, aluguel tem redutor de 70% nos novos tributos, e avaliar quotas a mercado pode quintuplicar o ITCMD",
+      "resumo": "Colunista avalia que a carga da holding no lucro presumido pode nem subir em 2027 e pesa mais com o IBS a partir de 2029. Exemplo com ITCMD de 4%: imóvel contabilizado em R$ 2 milhões e avaliado em R$ 10 milhões passa de R$ 80 mil para R$ 400 mil.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.infomoney.com.br/colunistas/alessandro-amadeu-fonseca/quanto-custa-deixar-uma-empresa-para-os-filhos-a-conta-vai-alem-dos-impostos/"
+    },
     {
       "id": "upiara-2026-12-29-criciuma-iss-sem-ibs-cbs",
       "data": "2026-12-29",
@@ -7753,22 +7768,6 @@
         "Legislação"
       ],
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
-    },
-    {
-      "id": "agencia-senado-2026-12-10-pl-6155-imposto-seletivo-volta-camara",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T19:05:00-03:00",
-      "titulo": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
-      "resumo": "O Senado aprovou por 47 a 25 o PL 6.155/2026, que incorporou a MP 1.399 com as alíquotas do Imposto Seletivo de 2027 (veículos, cigarros, bebidas alcoólicas e açucaradas, apostas). Modificado, o texto retorna à Câmara antes do recesso.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara"
     }
   ]
 }
