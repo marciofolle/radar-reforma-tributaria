@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T22:54:47-03:00",
+  "atualizado_em": "2026-12-28T23:55:24-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -300,6 +300,79 @@
     }
   ],
   "itens": [
+    {
+      "id": "investnews-2026-12-28-compra-governamental-simples",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T23:55:24-03:00",
+      "titulo": "InvestNews: micro e pequenas do Simples terão de identificar vendas a órgãos públicos na nota e no PGDAS-D em 2027",
+      "resumo": "A regra alcança vendas por licitação ou compra direta, exceto a estatais. No Simples tradicional, a empresa só informa a operação; o redutor de CBS e IBS vale para quem está no regime híbrido. A Receita ainda não detalhou como lançar essas receitas no sistema.",
+      "fonte": "InvestNews",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://investnews.com.br/negocios/compra-governamental-nota-simples/"
+    },
+    {
+      "id": "portaldoagronegocio-2026-12-28-escrituracao-dezembro-creditos",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T23:55:24-03:00",
+      "titulo": "Portal do Agronegócio: erro na EFD-Contribuições de dezembro pode travar créditos de PIS/Cofins de exportadores de soja e carne",
+      "resumo": "O saldo que poderá abater a CBS sai da escrituração de dezembro de 2026, e divergências exigem retificação antes do pedido à Receita. Só a cadeia da soja acumula cerca de R$ 7 bilhões, segundo a Abiove; exportadores têm poucos débitos de CBS para compensar.",
+      "fonte": "Portal do Agronegócio",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.portaldoagronegocio.com.br/gestao-rural/gestao/noticias/reforma-tributaria-erro-na-escrituracao-de-dezembro-pode-bloquear-bilhoes-em-creditos-fiscais-de-exportadores-de-soja-e-carne"
+    },
+    {
+      "id": "jornaldocomercio-2026-12-28-escolas-privadas-custos",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T23:55:24-03:00",
+      "titulo": "Jornal do Comércio: escolas particulares gaúchas preveem custos maiores com a reforma e reflexo nas mensalidades de 2028",
+      "resumo": "Escolas com fins lucrativos sentem o efeito direto e precisam reavaliar o enquadramento tributário. A carga maior sobre empresas terceirizadas também deve encarecer serviços essenciais, inclusive nas instituições filantrópicas.",
+      "fonte": "Jornal do Comércio (RS)",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.jornaldocomercio.com/economia/2026/12/1275408-escolas-privadas-projetam-alta-de-custos-com-reforma-tributaria.html"
+    },
+    {
+      "id": "hcnoticias-2026-12-28-agua-gravatal-marco",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T23:55:24-03:00",
+      "titulo": "HC Notícias: em Gravatal (SC), agência reguladora adia para 1º de março a CBS separada na conta de água e esgoto",
+      "resumo": "A Deliberação ARIS 079/2026, publicada em 23/12, mantém a tabela atual até 28 de fevereiro. Depois, PIS/Pasep e Cofins saem da tarifa e a CBS passa a ser calculada sobre o valor sem esses tributos, em linha própria da fatura.",
+      "fonte": "HC Notícias",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://hcnoticias.com.br/geral/reforma-tributaria-mudanca-na-conta-de-agua-e-esgoto-de-gravatal-fica-para-1-de-marco-de-2027-202145"
+    },
+    {
+      "id": "correiodoestado-2026-12-28-cigarro-contrabando-seletivo",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-28T23:55:24-03:00",
+      "titulo": "Correio do Estado: Imposto Seletivo pode ampliar o contrabando de cigarro em Mato Grosso do Sul, onde 74% do mercado já é ilegal",
+      "resumo": "O dado é do Idesf, que teme uma diferença maior de preço entre o maço legal e o paraguaio. O imposto soma R$ 3,50 fixos por maço a 66,7% sobre 15% do preço de varejo. A reportagem cita início em 2 de fevereiro, mas o acordo homologado no STF levou a cobrança para 1º de março.",
+      "fonte": "Correio do Estado",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Setores"
+      ],
+      "url": "https://correiodoestado.com.br/cidades/2026/12/28/contrabando-de-cigarro-pode-crescer-em-ms-com-imposto-seletivo.html"
+    },
     {
       "id": "fazenda-2026-12-28-projecoes-fiscais",
       "data": "2026-12-28",
@@ -7696,77 +7769,6 @@
         "Alíquotas"
       ],
       "url": "https://sbtnews.sbt.com.br/noticia/economia/reforma-tributaria-senado-aprova-aliquota-de-10-5-para-o-cbs"
-    },
-    {
-      "id": "brasil247-2026-12-09-adiar-reforma-custa-655-bi",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T17:53:24-03:00",
-      "titulo": "Receita informa ao STF que adiar a reforma por um ano custaria R$ 65,5 bilhões em arrecadação",
-      "resumo": "Em cálculos enviados a Dias Toffoli, relator da ação das confederações que pedem para adiar a etapa de 1º/1/2027, a Receita estima perda de R$ 65,5 bilhões com adiamento de 12 meses e de R$ 24,1 bilhões com 90 dias, além do custo de desfazer sistemas já adaptados.",
-      "fonte": "Brasil 247",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.brasil247.com/economia/adiar-reforma-tributaria-custa-r-655-bilhoes-na-arrecadacao-calcula-receita"
-    },
-    {
-      "id": "exame-2026-12-09-appy-cbs-2027-mais-insegura",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T15:53:32-03:00",
-      "titulo": "Appy vê a CBS de 2027 como a alíquota mais incerta da transição e explica por que o TCU chegou a 11,3%",
-      "resumo": "Bernard Appy atribui o número do TCU à base de arrecadação de 2012–2021, ao espaço reservado ao Imposto Seletivo e à incerteza sobre o hiato de conformidade; diz que erros serão corrigidos no recálculo anual e defende teste mais longo.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://exame.com/economia/aliquota-da-cbs-de-2027-e-a-mais-insegura-de-todas-diz-appy/"
-    },
-    {
-      "id": "agencia-senado-2026-12-09-cae-aprova-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T14:53:02-03:00",
-      "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
-      "resumo": "CAE aprovou alíquota de referência de 10,5% (TCU: 11,3%), com hiato de conformidade de 12,5% e redutor de 39,7% nas compras públicas; alíquota efetiva média estimada em 7,1%. Texto vai ao Plenário com urgência; sem resolução até 22/12, vale o cálculo do TCU.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027"
-    },
-    {
-      "id": "exame-2026-12-09-cae-aprova-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T13:54:20-03:00",
-      "titulo": "CAE aprova por unanimidade CBS de 10,5% para 2027 e manda parecer ao Plenário com urgência",
-      "resumo": "A comissão aprovou em votação simbólica o parecer de Eduardo Braga: técnicos do TCU recalcularam a alíquota em 10,4859%, com hiato de conformidade menor, e o redutor das compras públicas cai para 39,7%. Renan quer votar no Plenário ainda hoje; o prazo é 15/12.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://exame.com/brasil/reforma-tributaria-cae-do-senado-aprova-aliquota-de-105-para-cbs/"
-    },
-    {
-      "id": "cnn-brasil-2026-12-09-comissao-aprova-cbs-10-5",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-09T13:54:20-03:00",
-      "titulo": "Comissão do Senado aprova CBS de 10,5%; texto ainda depende do Plenário",
-      "resumo": "Segundo a CNN, a CAE aprovou nesta quarta a alíquota de referência de 10,5% para a CBS em 2027, 0,8 ponto abaixo do cálculo do TCU, além de um redutor menor para as compras da administração pública. Sem resolução do Senado no prazo, vale o percentual do tribunal.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/comissao-do-senado-aprova-aliquota-de-105-para-cbs-em-2027/"
     }
   ]
 }
