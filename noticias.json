@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T07:55:19-03:00",
+  "atualizado_em": "2026-12-29T08:55:40-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -301,6 +301,81 @@
   ],
   "itens": [
     {
+      "id": "folha-2026-12-29-37-pendencias",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "Folha: entidades de tecnologia contam 37 pendências da reforma ainda sem solução e pedem respostas antes de janeiro",
+      "resumo": "Relatório de Abes, Afrac, Assespro, Brasscom e P&D Brasil diz que só uma das 38 demandas levadas à Receita e ao CGIBS foi resolvida. Pedem a calculadora oficial completa, um cronograma único e 60 dias de testes antes de cada nova obrigação.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Documentos fiscais"
+      ],
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/entidades-apontam-37-pendencias-ainda-em-aberto-na-reforma-tributaria.shtml"
+    },
+    {
+      "id": "nsc-total-2026-12-29-motorista-app-25",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "NSC Total: motorista de app, taxista e entregador podem receber quase R$ 220 mil por ano sem pagar IBS e CBS",
+      "resumo": "Só 25% do valor bruto conta para o limite do nanoempreendedor, que fica abaixo de R$ 55 mil em 2027. Quem é MEI ou titular, sócio ou administrador de empresa não entra na regra. No Imposto de Renda, o transporte de passageiros considera 60% do bruto.",
+      "fonte": "NSC Total",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Transporte"
+      ],
+      "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/so-25-dos-ganhos-de-motorista-de-app-e-de-entregador-contam-para-ficar-fora-de-imposto-novo-em-2027"
+    },
+    {
+      "id": "gzh-2026-12-29-lojistas-porto-alegre",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "GZH: 96% dos lojistas de Porto Alegre esperam pagar mais imposto, mas só 18% revisaram preços",
+      "resumo": "Pesquisa do Sindilojas POA mostra que 95% se dizem preparados para a reforma, embora apenas 8% tenham atualizado o sistema de notas fiscais e 3% avaliado o efeito do split payment no caixa. Para 84%, os preços vão subir.",
+      "fonte": "GZH",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Split payment",
+        "Documentos fiscais"
+      ],
+      "url": "https://gauchazh.clicrbs.com.br/colunistas/giane-guerra/noticia/2026/12/maioria-dos-lojistas-de-porto-alegre-acha-que-pagara-mais-impostos-com-reforma-tributaria-cmy1yqp6i01ai012vdudgzgto.html"
+    },
+    {
+      "id": "valor-2026-12-29-seguro-garantia-credito",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "Valor: artigo discute se empresa pode recuperar como crédito o IBS e a CBS embutidos no seguro garantia",
+      "resumo": "O texto trata do seguro usado para garantir débitos tributários em processos administrativos e judiciais. Os prêmios passarão a carregar os novos tributos, e a leitura literal da seção de seguros da LC 214/2025 sugere que não há direito a crédito.",
+      "fonte": "Valor Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://valor.globo.com/legislacao/coluna/seguro-garantia-e-o-direito-ao-credito-de-ibs-e-cbs.ghtml"
+    },
+    {
+      "id": "blog-do-aftm-2026-12-29-servicos-profissionais-liberais",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "Blog do AFTM: sociedade de profissionais só tem o redutor de 30% se cumprir cinco requisitos, entre eles não ter sócio pessoa jurídica",
+      "resumo": "O artigo detalha a redução de IBS e CBS para 18 profissões fiscalizadas por conselho (art. 127 da LC 214/2025) e lembra que, sem regra específica, o serviço oneroso é tributado no domicílio principal do adquirente, e não no do prestador.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-3-dias-servicos-e-profissionais-liberais-na-reforma/"
+    },
+    {
       "id": "diario-do-comercio-2026-12-29-reforma-governanca-2027",
       "data": "2026-12-29",
       "adicionado_em": "2026-12-29T06:54:48-03:00",
@@ -329,6 +404,49 @@
         "Legislação"
       ],
       "url": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica"
+    },
+    {
+      "id": "estadao-2026-12-28-duquesa-dez-perguntas",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "Estadão: colunista responde a dez dúvidas sobre o adiamento, do CNPJ técnico às notas de MEI e ao aluguel",
+      "resumo": "Maria Carolina Gontijo, a Duquesa de Tax, explica que janeiro e fevereiro seguem como fase de testes, com PIS e Cofins ainda cobrados. Ela apoia o prazo extra, mas critica que a mudança tenha vindo por acordo homologado no STF.",
+      "fonte": "Estadão",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.estadao.com.br/economia/duquesa-de-tax/reforma-tributaria-o-que-muda-com-adiamento/"
+    },
+    {
+      "id": "jornal-do-comercio-2026-12-28-viagens-corporativas",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "Jornal do Comércio: passagem de mesmo preço poderá ter custo diferente para cada empresa, conforme o crédito tributário",
+      "resumo": "Artigo de opinião sobre viagens corporativas afirma que, com a reforma, a comparação de custos terá de considerar os créditos aproveitáveis, a forma da compra e a documentação que comprova a operação.",
+      "fonte": "Jornal do Comércio",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://www.jornaldocomercio.com/opiniao/2026/12/1275549-reforma-tributaria-muda-a-conta-das-viagens-corporativas.html"
+    },
+    {
+      "id": "radio-rio-mar-2026-12-28-receita-amazonas",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-29T08:55:40-03:00",
+      "titulo": "Rádio Rio Mar: futuro secretário da Fazenda do Amazonas não vê perda de receita com o adiamento para março",
+      "resumo": "Thomaz Nogueira argumenta que o IBS de 0,1% tem função estatística e que PIS, Cofins e IPI seguem arrecadados e partilhados com os estados em janeiro e fevereiro, enquanto a CBS não começa.",
+      "fonte": "Rádio Rio Mar",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://radioriomarfm.com.br/adiamento-da-reforma-tributaria-para-marco-nao-impactara-receita-do-am-afirma-futuro-secretario-de-fazenda/"
     },
     {
       "id": "inventti-2026-12-28-nt-2026-007-v112-nfe-sem-ie-rs",
@@ -7652,125 +7770,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81676/nf-e-versao-1-61-altera-11-regras-de-validacao/"
-    },
-    {
-      "id": "contabeis-2026-12-10-credito-pis-cofins-estoque-bebidas",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T11:55:00-03:00",
-      "titulo": "Ajuste fiscal aprovado na Câmara preserva crédito de PIS/Cofins sobre estoque de bebidas frias na virada para a CBS",
-      "resumo": "O art. 39 do PL 6.155/2026 altera a Lei 13.097/2015 para permitir o crédito de PIS/Cofins sobre bebidas frias compradas até 31/12/2026 e revendidas a partir de 2027. A regra depende ainda da aprovação no Senado e da publicação da lei.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81684/camara-aprova-credito-de-pis-cofins-para-estoque-de-bebidas/"
-    },
-    {
-      "id": "camara-2026-12-10-ajuste-fiscal-incorpora-imposto-seletivo",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T11:05:00-03:00",
-      "titulo": "Ajuste fiscal aprovado pela Câmara incorpora regulamentação do Imposto Seletivo",
-      "resumo": "O PL 6.155/26, aprovado em 9/12, absorve a MP 1.399/26: IS a partir de 2/2/2027 sobre bebidas, fumo, veículos, minério, petróleo, gás e loterias (0,5%); caminhões ficam fora, e pequenos produtores de bebidas têm redução de 10% a 40% em 2027. Texto vai ao Senado.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação",
-        "Transporte"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo"
-    },
-    {
-      "id": "migalhas-2026-12-10-reforma-ajuste-fiscal-2027",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-10T09:54:03-03:00",
-      "titulo": "Migalhas reúne o que muda para empresas em 2027: CBS efetiva de 10,4%, IBS de 0,1% e o pacote do ajuste fiscal",
-      "resumo": "Guia separa o que já está em lei (fim de PIS/Cofins, IBS de 0,1%, IPI zerado salvo ZFM), o que está em formalização (CBS de referência de 10,5%, efetiva de 10,4% pelo art. 347 da LC 214) e o PL 6.155/26, com Cide-Digital de 5% e CSLL de bancos a 25%.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470228/reforma-tributaria-e-ajuste-fiscal-o-que-muda-para-empresas-em-2027"
-    },
-    {
-      "id": "cgibs-2026-12-09-ato-conjunto-11-valor-mercado-imovel",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-15T13:55:20-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 11, de 9 de dezembro de 2026 — procedimento para estimar o valor de mercado de imóvel para o redutor de ajuste",
-      "resumo": "O ato disciplina como o contribuinte estima o valor de mercado do imóvel em 31/12/2026 para o redutor de ajuste do IBS e da CBS (art. 375 do Decreto 12.955/2026): por laudo de avaliação, por estimativa simplificada com base em valores venais ou por transações equivalentes.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Setores"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
-    },
-    {
-      "id": "timesbrasil-2026-12-09-cns-adi-stf-noventena-cbs",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-12T17:53:33-03:00",
-      "titulo": "Times Brasil: CNS protocola ADI no STF horas após o Senado fixar a CBS e pede noventena antes da cobrança",
-      "resumo": "A Confederação Nacional de Serviços ajuizou ação com pedido de cautelar contra trechos da EC 132 e da LC 214 para que a CBS só seja exigida 90 dias após a norma que a fixa, e pediu distribuição a Dias Toffoli, relator da ADI 8.053.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/cns-aciona-stf-contra-cobranca-da-cbs-em-janeiro/"
-    },
-    {
-      "id": "conjur-2026-12-09-ibs-cbs-agronegocio-credito",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-12T14:58:00-03:00",
-      "titulo": "ConJur: no agronegócio, o peso do IBS e da CBS dependerá mais da fluidez do crédito que da alíquota",
-      "resumo": "Artigo de procuradora do DF argumenta que, para o agro, a questão central do IVA dual passa a ser a mecânica de créditos: onde o crédito não circula, o tributo vira custo cumulativo e recai sobre quem tem menor poder de repasse, em geral o pequeno produtor.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Créditos"
-      ],
-      "url": "https://conjur.com.br/2026-dez-09/adubado-ou-ressecado-o-ibs-e-a-cbs-no-agronegocio/"
-    },
-    {
-      "id": "times-brasil-2026-12-09-cbs-orcamento-2027-fazenda",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-11T20:53:30-03:00",
-      "titulo": "Fazenda diz que CBS de 10,5% não obriga a refazer o Orçamento de 2027",
-      "resumo": "Segundo o Ministério da Fazenda, a alíquota de referência abaixo dos 11,3% do TCU não exige mudar o PLOA 2027. O acordo com o relator Eduardo Braga reduziu de 15,9% para 12,5% a estimativa de queda da inadimplência e fixou redutor de 39,6% para as compras federais.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/reducao-da-cbs-nao-altera-orcamento-de-2027-diz-fazenda/"
-    },
-    {
-      "id": "fenacon-2026-12-09-regulamento-2-0-cbs-trava-simples",
-      "data": "2026-12-09",
-      "adicionado_em": "2026-12-10T19:05:00-03:00",
-      "titulo": "Governo publica ‘regulamento 2.0’ para CBS e amplia trava para empresas do Simples",
-      "resumo": "Fenacon resume o Decreto 13.194: optante do Simples híbrido que recebeu ressarcimento de CBS ou IBS fica no regime até o fim do ano seguinte, nota de adiantamento em até cinco dias; Sescon-SP pede 90 dias após a publicação da alíquota.",
-      "fonte": "Fenacon",
-      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/governo-publica-regulamento-2-0-para-cbs-e-amplia-trava-para-empresas-do-simples/"
     }
   ]
 }
