@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T13:55:46-03:00",
+  "atualizado_em": "2026-12-30T14:55:21-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-30-adiantamento-clientes-parte-3",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T14:55:21-03:00",
+      "titulo": "Migalhas: máquina paga em dezembro e entregue em março terá CBS de 10,4% na entrega; em janeiro ou fevereiro, ainda valem PIS e Cofins",
+      "resumo": "No exemplo de R$ 100 mil recebidos antes da fabricação, a CBS definitiva supera em R$ 9.500 a calculada no adiantamento, a 0,9%. Já a venda de máquina pronta e disponível ao comprador em dezembro segue as regras de 2026. O autor ressalva que parte da análise é interpretação.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471332/adiantamento-de-clientes-no-ibs-e-na-cbs-parte-3-de-3"
+    },
+    {
+      "id": "migalhas-2026-12-30-ifrs-18-dre-cbs",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T14:55:21-03:00",
+      "titulo": "Migalhas: com CBS e IBS fora do preço, receita bruta no balanço pode cair sem queda nas vendas, e nova norma contábil exige explicar",
+      "resumo": "Em simulação com 11,3% de CBS e IBS, a receita bruta recua 9,25% em 2027 e a líquida não muda. A IFRS 18 (CPC 51) vale desde 1º de janeiro e pede 2026 reapresentado no novo formato. O artigo ainda trata a cobrança da CBS como iniciada em janeiro.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/470333/ifrs-18-e-reforma-tributaria-dois-sistemas-de-tributacao-na-mesma-dre"
+    },
     {
       "id": "migalhas-2026-12-30-split-payment-sem-ato-credito",
       "data": "2026-12-30",
@@ -7748,36 +7778,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/"
-    },
-    {
-      "id": "contabeis-2026-12-14-produtor-rural-nfe-transicao",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T21:54:00-03:00",
-      "titulo": "Contábeis: Ato Conjunto 12 mantém NF-e consolidada do produtor rural até 2027 e dispensas estaduais até 2028",
-      "resumo": "A emissão consolidada de NF-e fica permitida até 31/12/2027 onde a lei estadual já a autorizava em 31/10/2026, com ao menos uma nota por mês; dispensas de emissão pelo produtor ou pelo adquirente seguem até 31/12/2028. Não há dispensa geral para todos os produtores.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Setores"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81777/nota-do-produtor-rural-tera-regras-de-transicao-ate-2027-e-2028/"
-    },
-    {
-      "id": "ntc-2026-12-14-comunicado-cbs-frete",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T20:54:31-03:00",
-      "titulo": "Comunicado NTC&Logística ao mercado",
-      "resumo": "NTC&Logística estima que a troca de PIS/Cofins pela CBS eleva a carga efetiva do transporte em 3,68 p.p. em média (até 9,33 p.p. no Simples) e recomenda manter a base dos fretes e destacar a CBS de 10,5% à parte; crédito do diesel cai para R$ 0,3515/litro em 8/1/2027.",
-      "fonte": "NTC&Logística",
-      "orgao": "Associação Nacional do Transporte de Cargas e Logística",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Créditos"
-      ],
-      "url": "http://setcesp.org.br/entidade/comunicado-ntclogistica-ao-mercado/"
     }
   ]
 }
