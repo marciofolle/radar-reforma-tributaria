@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T12:56:32-03:00",
+  "atualizado_em": "2026-12-30T13:55:46-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,34 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-30-split-payment-sem-ato-credito",
+      "data": "2026-12-30",
+      "titulo": "Migalhas: sem ato que fixe data do split payment, comprador pode tomar crédito da CBS pelo destaque na nota, sustenta advogado",
+      "resumo": "João Lucas Vitorasso apoia a tese na transição do art. 48 da LC 214/2025: o crédito não dependeria de o fornecedor pagar. Como a apuração assistida pode tratá-lo de outra forma, sugere documentar o fundamento, consultar a Receita ou usar o RAD em compras maiores.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Split payment",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/470230/split-payment-sem-o-ato-que-a-lei-pede-o-credito-da-cbs-em-2027",
+      "adicionado_em": "2026-12-30T13:55:46-03:00"
+    },
+    {
+      "id": "migalhas-2026-12-30-simples-regime-caixa-prazo",
+      "data": "2026-12-30",
+      "titulo": "Migalhas: no Simples, prazo de 90 dias ao cliente fará a empresa pagar o DAS cerca de dois meses antes de receber",
+      "resumo": "Com o fim do regime de caixa, a advogada Giani Cezimbra recomenda preços distintos à vista e a prazo, faturar por etapa concluída e pedir entrada que cubra o tributo. Ela aponta que a Resolução CGSN 196/2026 não trata de inadimplência.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/470233/o-fim-do-regime-de-caixa-fez-do-prazo-de-pagamento-um-custo-tributario",
+      "adicionado_em": "2026-12-30T13:55:46-03:00"
+    },
     {
       "id": "mecanicaonline-2026-12-30-gasolina-2027-impostos",
       "data": "2026-12-30",
@@ -7750,35 +7778,6 @@
         "Créditos"
       ],
       "url": "http://setcesp.org.br/entidade/comunicado-ntclogistica-ao-mercado/"
-    },
-    {
-      "id": "migalhas-2026-12-14-in-2355-creditos-pis-cofins-cbs",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T16:58:00-03:00",
-      "titulo": "Migalhas: IN RFB 2.355 define como saldos de PIS/Cofins serão usados para pagar a CBS",
-      "resumo": "A instrução normativa exige pedido de utilização de créditos (PUC) no PER/DCOMP Web, só depois da EFD-Contribuições de dezembro de 2026; os valores deferidos são compensados automaticamente com a CBS, e o pedido pode ser feito em até cinco anos do fim do trimestre de origem do crédito.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470518/receita-regulamenta-uso-de-creditos-de-pis-e-cofins-para-compensar-cbs"
-    },
-    {
-      "id": "administradores-2026-12-14-fim-ambiente-beta-cbs",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T16:58:00-03:00",
-      "titulo": "Administradores: Receita começa a desligar o ambiente Beta da CBS, mas testes seguem no piloto",
-      "resumo": "O Beta, aberto em janeiro de 2026, sai do ar a partir de 14/12 para limpeza das bases antes da operação de janeiro de 2027; as empresas continuam testando na Produção Restrita (piloto) e nas APIs de simulação, pagamento e integração.",
-      "fonte": "Administradores",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://administradores.com.br/noticias/reforma-tributaria-fecha-ambiente-beta-da-cbs-hoje-mas-testes-para-empresas-continuam"
     }
   ]
 }
