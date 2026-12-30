@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T05:54:35-03:00",
+  "atualizado_em": "2026-12-30T06:55:06-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,80 @@
     }
   ],
   "itens": [
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-30-demarest-webinar-contencioso",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T06:55:06-03:00",
+      "titulo": "Portal da Reforma Tributária: Demarest conta mais de 90 temas sem regulamentação e vê novo adiamento, para 2028, como possível",
+      "resumo": "Em webinar de 29/12, advogados do escritório alertaram que o acordo do STF não prorroga sozinho as obrigações acessórias: sem ato expresso, o prazo original vale. Sugerem refazer as simulações em janeiro e prever a hipótese de o Plenário não referendar o adiamento.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/justica/reforma-tributaria-2027-risco-contencioso/"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-30-cnpj-pessoa-fisica-custo",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T06:55:06-03:00",
+      "titulo": "Portal da Reforma Tributária: autônomo com CNPJ técnico segue declarando IR pelo CPF, mas pode pagar mais que uma microempresa do Simples",
+      "resumo": "Em artigo, sócio da Contabilizei diz que a inscrição, aberta desde 30/11 e obrigatória em 1º/03/2027, não cria empresa nem exige contrato social. Ele recomenda comparar o custo de seguir como pessoa física, mesmo com redutores de 30% e 60%.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/cnpj-pessoa-fisica-autonomos-2027/"
+    },
+    {
+      "id": "portal-da-reforma-tributaria-2026-12-30-float-capital-de-giro",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T06:55:06-03:00",
+      "titulo": "Portal da Reforma Tributária: split payment encurta o tempo em que o imposto fica no caixa e eleva a necessidade de capital de giro",
+      "resumo": "Executivo da Peers Consulting avalia, em artigo, que a empresa terá de cobrir a diferença com recursos próprios, crédito bancário ou ganho operacional. Entre as saídas, cita encurtar recebíveis, ajustar estoques e renegociar prazos com fornecedores.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/float-tributario-custo-capital-de-giro/"
+    },
+    {
+      "id": "conjur-2026-12-30-pis-cofins-extincao",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T06:55:06-03:00",
+      "titulo": "ConJur: advogado sustenta que PIS e Cofins acabam em 1º de janeiro e que acordo não pode manter a cobrança por dois meses",
+      "resumo": "O artigo argumenta que o ADCT extingue as contribuições com a instituição da CBS, já feita pela LC 214/2025. Sugere ao contribuinte segregar os pagamentos de janeiro e fevereiro e documentar os cálculos, caso o Plenário do STF não confirme o acordo.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://conjur.com.br/2026-dez-30/o-tributo-que-sobreviveu-a-propria-extincao/"
+    },
+    {
+      "id": "tv-sim-brasil-2026-12-30-redata-pis-cofins",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T06:55:06-03:00",
+      "titulo": "TV Sim Brasil: sem decreto, data centers perdem em 31 de dezembro a suspensão de PIS/Cofins e IPI do Redata para novos pedidos",
+      "resumo": "A reportagem atribui o fim do benefício à reforma tributária; a partir de 2027, restaria só a suspensão do Imposto de Importação. A Brasscom calcula em US$ 10 bilhões os investimentos que podem deixar o país nos próximos três meses.",
+      "fonte": "TV Sim Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/30/decreto-redata-nao-sai-brasil-arrisca-perder-85-bi"
+    },
     {
       "id": "atlas-publico-2026-12-30-arsesp-sabesp-pis-cofins-transitorio",
       "data": "2026-12-30",
@@ -7708,79 +7782,6 @@
         "CBS"
       ],
       "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf"
-    },
-    {
-      "id": "migalhas-2026-12-11-cbs-105-alivio-teto-265",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-12T20:54:00-03:00",
-      "titulo": "Migalhas: tributarista vê CBS de 10,5% como alívio frente ao TCU, mas ainda acima dos 9,25% de PIS/Cofins",
-      "resumo": "Para o advogado Ricardo Alegransi, a alíquota eleva em pelo menos 1,25 ponto a carga federal no lucro real e pode pressionar preços do setor imobiliário; a trava de 26,5% deixaria cerca de 15% para estados e municípios.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470380/advogado-ve-alivio-na-cbs-de-10-5-mas-alerta-para-teto-de-26-5"
-    },
-    {
-      "id": "contabeis-2026-12-11-cnpj-tecnico-autonomos-inss-irrf",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-12T11:55:00-03:00",
-      "titulo": "CNPJ técnico obrigatório em 2027 não muda INSS nem IRRF de autônomos contribuintes de IBS e CBS",
-      "resumo": "Inscrição pelo aplicativo PFAE, aberta desde 30/11, passa a ser obrigatória em 1º/1/2027 para pessoas físicas contribuintes (art. 105, § 4º-A, do Decreto 12.955/2026). INSS de 11% e IRRF pela tabela progressiva continuam; nanoempreendedor fica dispensado até 2028.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Obrigações acessórias",
-        "CBS"
-      ],
-      "url": "https://contabeis.com.br/artigos/81711/cnpj-tecnico-inss-e-irrf-continuam-para-autonomos"
-    },
-    {
-      "id": "migalhas-2026-12-11-imobiliario-ibs-cbs-planejamento",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-12T08:54:11-03:00",
-      "titulo": "Migalhas: alíquota reduzida do IBS e da CBS não garante carga menor a incorporadoras, e tributo deve entrar no estudo do empreendimento",
-      "resumo": "Tributarista e economista argumentam que, no regime regular, o imposto do setor imobiliário depende de preço, deduções, créditos e documentação de custos; por isso preço, margem e TIR precisam ser recalculados, com a análise tributária integrada ao comitê de investimentos desde a compra do terreno.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Créditos"
-      ],
-      "url": "https://www.migalhas.com.br/depeso/470366/o-projeto-que-falta-ao-mercado-imobiliario"
-    },
-    {
-      "id": "agencia-senado-2026-12-11-congresso-promulga-emenda-do-ajuste",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-11T19:58:00-03:00",
-      "titulo": "Congresso promulga emenda do ajuste, que pode render R$ 1 trilhão em 10 anos",
-      "resumo": "Promulgada a Emenda Constitucional 143/2026 (PEC 26/2026). O texto mantém a cobrança do IPI até a entrada em vigor do Imposto Seletivo, prevê corte de 20% em benefícios tributários não constitucionais se a dívida crescer e manda a União instituir Cide sobre serviços digitais de grandes empresas.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
-    },
-    {
-      "id": "receita-2026-12-11-ambiente-beta-cbs-fechado-14-12",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-11T18:54:00-03:00",
-      "titulo": "Reforma Tributária do Consumo: Ambiente Beta da CBS será fechado a partir de 14 de dezembro para preparar entrada em produção",
-      "resumo": "Aberto em 12/01/2026, o Ambiente de Produção Beta da CBS sai do ar em 14/12 para limpeza das bases antes da operação oficial em janeiro de 2027. DeRE e documentos fiscais continuam sendo recebidos, mas sem atualização visível; testes seguem na Produção Restrita (Piloto), com simulador e APIs.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao"
     }
   ]
 }
