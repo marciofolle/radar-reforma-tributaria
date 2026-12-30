@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T08:56:47-03:00",
+  "atualizado_em": "2026-12-30T09:55:25-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -307,6 +307,33 @@
   ],
   "itens": [
     {
+      "id": "blogdoaftm-2026-12-30-auditor-fiscal-municipal-ibs",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T09:55:25-03:00",
+      "titulo": "Blog do AFTM: lei proíbe dividir a fiscalização do IBS por porte ou atividade, e multas ficam com quem fiscaliza",
+      "resumo": "Pela LC 227/2026, estados e municípios podem fiscalizar o mesmo contribuinte em procedimento conjunto, com um ente titular e outro cotitular, sob coordenação do CGIBS. O lançamento soma as alíquotas do município e do estado de destino.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://blogdoaftm.com.br/faltam-2-dias-o-papel-do-auditor-fiscal-municipal-na-nova-era/"
+    },
+    {
+      "id": "g1-2026-12-30-mei-2027-o-que-muda",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T09:55:25-03:00",
+      "titulo": "g1: teto do MEI vai a R$ 110 mil em 2027, e perdão de dívidas depende de manter o INSS em dia de janeiro a junho",
+      "resumo": "O perdão alcança contribuições ao INSS vencidas até 13/10/2026, mas não ICMS e ISS. Quem abrir o MEI durante o ano terá limite proporcional de R$ 9.166,67 por mês; atividades de indústria, comércio e serviços no meio rural poderão ter dois empregados.",
+      "fonte": "g1",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional"
+      ],
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml"
+    },
+    {
       "id": "nsctotal-2026-12-30-media-iss-icms-municipios-sc",
       "data": "2026-12-30",
       "adicionado_em": "2026-12-30T08:56:47-03:00",
@@ -482,6 +509,22 @@
         "Setores"
       ],
       "url": "https://atlaspublico.com.br/estados/sp/noticias/arsesp-mantem-tarifas-desoneradas-da-sabesp-e-fixa-cobranca-116119"
+    },
+    {
+      "id": "setcergs-2026-12-29-custos-contratos-2027",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T09:55:25-03:00",
+      "titulo": "SETCERGS orienta transportadoras a revisar custos e contratos para 2027",
+      "resumo": "O sindicato gaúcho cita levantamento da NTC&Logística: 85,7% das transportadoras esperam carga maior, com impacto médio de 3,68 pontos sobre a receita bruta, cálculo anterior ao adiamento para março. Recomenda rever frete, créditos de CBS e IBS na contratação de autônomos e caixa.",
+      "fonte": "SETCERGS",
+      "orgao": "Sindicato das Empresas de Transporte de Carga e Logística no Estado do Rio Grande do Sul",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.setcergs.com.br/noticias/setcergs-orienta-transportadoras-a-revisar-custos-e-contratos-para-2027/"
     },
     {
       "id": "canalrural-2026-12-29-credito-presumido-frete-autonomo",
@@ -7738,50 +7781,6 @@
         "Créditos"
       ],
       "url": "https://www.reformatributaria.com/pec-26-promulgada-ipi-imposto-seletivo/"
-    },
-    {
-      "id": "conjur-2026-12-13-juizes-competencia-ibs-cbs",
-      "data": "2026-12-13",
-      "adicionado_em": "2026-12-13T17:54:05-03:00",
-      "titulo": "ConJur: juízes de TRFs e do STJ ainda não sabem quem julgará a CBS e o IBS a partir de 2027",
-      "resumo": "Presidentes de tribunais federais divergem sobre onde vai crescer o contencioso; o TRF-3, que proferiu 409 mil decisões tributárias em 2025, teme decisões conflitantes entre Justiça estadual e federal. Reportagem lembra a proposta do STJ de dividir a competência pelo valor da causa, com corte de R$ 2 milhões.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-13/2003305/"
-    },
-    {
-      "id": "monitordomercado-2026-12-12-fetcesp-cbs-10-5-fretes",
-      "data": "2026-12-12",
-      "adicionado_em": "2026-12-14T23:55:00-03:00",
-      "titulo": "Monitor do Mercado: FETCESP vê CBS de 10,5% como avanço, mas teme alta de custos e repasse aos fretes",
-      "resumo": "Presidente da FETCESP cita estudo da CNT segundo o qual só uma CBS entre 9,3% e 9,5% manteria a carga atual do transporte de cargas; a perda de crédito no diesel, de R$ 0,67 para R$ 0,32 por litro, pressiona os fretes de 2027.",
-      "fonte": "Monitor do Mercado",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://monitordomercado.com.br/noticias/440876-mesmo-com-reducao-cbs-preocupa-setor-de-transportes-e-pode-pressionar-fretes"
-    },
-    {
-      "id": "times-brasil-2026-12-12-empresas-temem-falhas-cbs",
-      "data": "2026-12-12",
-      "adicionado_em": "2026-12-14T15:55:00-03:00",
-      "titulo": "Times Brasil: a três semanas da CBS, indústria teme travar vendas e créditos e CNI pede estreia em junho de 2027",
-      "resumo": "Reportagem cruza a pesquisa da CNI (52% acham que os clientes não estão prontos) com o pedido de adiar a CBS para junho e as novas ferramentas da Receita para consultar débitos, créditos e pagamentos, enquanto o calendário oficial segue em 1º de janeiro.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-se-aproxima-com-empresas-temendo-falhas-em-vendas-e-creditos-em-2027/"
     }
   ]
 }
