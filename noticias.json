@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T07:55:06-03:00",
+  "atualizado_em": "2026-12-30T08:56:47-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -307,6 +307,50 @@
   ],
   "itens": [
     {
+      "id": "nsctotal-2026-12-30-media-iss-icms-municipios-sc",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "NSC Total: ISS e ICMS que cidades de SC receberem até 31/12 ainda entram na média que divide o IBS até 2077; benefício de ICMS acaba em 2032",
+      "resumo": "A média de 2019 a 2026 define a fatia de cada prefeitura, que sai até 31/8/2027, com 30 dias para contestar. Para empresas, o colunista sugere rever contratos longos: os benefícios de ICMS encolhem um décimo por ano de 2029 a 2032.",
+      "fonte": "NSC Total",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.nsctotal.com.br/colunista/antonio-noboa/arrecadacao-de-2026-define-imposto-das-cidades-de-sc-ate-2077-mas-beneficio-para-empresas-acaba-em-2032"
+    },
+    {
+      "id": "uol-2026-12-30-carros-2027-seletivo-cbs",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "UOL Carros: estoque das concessionárias é ponto sensível na troca para CBS e Seletivo, e alta de preço dos carros não é automática",
+      "resumo": "O descasamento entre recolher os novos tributos e usar os créditos do estoque pode apertar o caixa das revendas. A partir de março, o Seletivo parte de 6,3% para automóveis e 3,9% para certos comerciais leves, com fator de conversão de 1,21.",
+      "fonte": "UOL",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/30/carro-vai-ficar-mais-caro-em-2027-o-que-muda-nos-impostos.htm"
+    },
+    {
+      "id": "exame-2026-12-30-contribuinte-justica-tributaria",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "Exame: em artigo, tributarista cobra Justiça especializada para IBS e CBS antes da vigência plena do sistema",
+      "resumo": "Rafael Pandolfo argumenta que o país montou a estrutura de cobrança dos dois tributos, mas não um caminho judicial claro para o contribuinte. Para ele, a divisão entre IBS e CBS mantém parte da complexidade, e a falta dessa via pode levar à inconstitucionalidade.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://exame.com/bussola/opiniao-a-reforma-tributaria-cria-ibs-e-cbs-mas-deixa-contribuinte-sem-salva-vidas/"
+    },
+    {
       "id": "conjur-2026-12-30-contencioso-judicial-reforma",
       "data": "2026-12-30",
       "adicionado_em": "2026-12-30T07:55:06-03:00",
@@ -438,6 +482,67 @@
         "Setores"
       ],
       "url": "https://atlaspublico.com.br/estados/sp/noticias/arsesp-mantem-tarifas-desoneradas-da-sabesp-e-fixa-cobranca-116119"
+    },
+    {
+      "id": "canalrural-2026-12-29-credito-presumido-frete-autonomo",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "Canal Rural: frete de R$ 10 mil com caminhoneiro autônomo rende cerca de R$ 434 de crédito de CBS e IBS a quem contrata",
+      "resumo": "Simulação da Confirp usa os percentuais de 2027: 4,48% de CBS e 0,054% de IBS. O crédito fica com o contratante do regime regular e exige CT-e do transportador e registro do evento de apropriação. O uso prático deve começar em março.",
+      "fonte": "Canal Rural",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://www.canalrural.com.br/economia/contratacao-de-caminhoneiro-autonomo-pode-gerar-credito-de-r-434-a-cada-r-10-mil-em-frete/"
+    },
+    {
+      "id": "setcemg-2026-12-29-orienta-transportadoras",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "SETCEMG orienta transportadoras sobre mudanças da Reforma Tributária e os impactos para o setor",
+      "resumo": "Circulares do sindicato mineiro tratam da cobrança a partir de 1º/03/2027, da manutenção de PIS e Cofins em janeiro e fevereiro, da adequação de ERP e TMS e do crédito de CBS e IBS nos seguros de carga, responsabilidade civil e frota.",
+      "fonte": "SETCEMG",
+      "orgao": "Sindicato das Empresas de Transportes de Carga e Logística de Minas Gerais",
+      "tipo": "entidade",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "Documentos fiscais"
+      ],
+      "url": "https://setcemg.org.br/setcemg-orienta-transportadoras-sobre-mudancas-da-reforma-tributaria-e-os-impactos-para-o-setor/"
+    },
+    {
+      "id": "uol-2026-12-29-gasolina-diesel-2027",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "UOL Carros: diesel terá ICMS 11,1% maior em fevereiro, um mês antes de a CBS substituir PIS e Cofins nos combustíveis",
+      "resumo": "O ICMS do diesel sobe de R$ 1,17 para R$ 1,30 por litro em 1º/02, e o da gasolina, de R$ 1,57 para R$ 1,64. A subvenção ao diesel vai até 25/01. A colunista lembra que o combustível pesa no custo do transporte de cargas.",
+      "fonte": "UOL",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://www.uol.com.br/carros/colunas/paula-gama/2026/12/29/gasolina-e-diesel-por-que-abastecer-pode-ficar-mais-caro-em-2027.htm"
+    },
+    {
+      "id": "revistaamazonia-2026-12-29-catadores-lc-242",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T08:56:47-03:00",
+      "titulo": "Revista Amazônia: catador e cooperativa que vendem recicláveis a empresa do regime regular não recolhem IBS e CBS, mas a venda exige nota",
+      "resumo": "Movimento nacional dos catadores orienta associações a organizar a emissão de notas para usar a regra da LC 242/2026, válida a partir de 1º/01/2027. O documento também permite ao comprador aproveitar o crédito sobre o material.",
+      "fonte": "Revista Amazônia",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Créditos",
+        "Documentos fiscais"
+      ],
+      "url": "https://revistaamazonia.com.br/reforma-tributaria-catadores-cooperativas-ibs-cbs-nota-fiscal/"
     },
     {
       "id": "atlaspublico-2026-12-29-cgsn-200-regime-regular",
@@ -7677,110 +7782,6 @@
         "Créditos"
       ],
       "url": "https://timesbrasil.com.br/brasil/reforma-tributaria-se-aproxima-com-empresas-temendo-falhas-em-vendas-e-creditos-em-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-12-menos-de-12-das-empresas-analisaram-impacto",
-      "data": "2026-12-12",
-      "adicionado_em": "2026-12-13T12:54:44-03:00",
-      "titulo": "Pesquisa Thomson Reuters: 86% das empresas esperam sistemas prontos para a CBS, mas menos de 12% mediram o impacto financeiro",
-      "resumo": "Levantamento com grandes empresas e 34 escritórios tributários indica que só uma minoria concluiu a análise de efeitos financeiros e contratuais da reforma; 76,5% das bancas esperam mais ações judiciais e 79,4% mais disputas administrativas na transição.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81636/reforma-tributaria-menos-de-12-das-empresas-concluiram-a-analise-de-impacto-financeiro/"
-    },
-    {
-      "id": "conjur-2026-12-12-competencia-judicial-cbs-ibs-indefinida",
-      "data": "2026-12-12",
-      "adicionado_em": "2026-12-12T11:55:00-03:00",
-      "titulo": "ConJur: a um mês da CBS, ainda não se sabe qual Justiça julgará as disputas de IBS e CBS",
-      "resumo": "Pela regra atual, a Justiça Federal julga a CBS e a estadual o IBS. Estão em debate o litigante único por valor do crédito, a competência compartilhada sugerida pelo grupo do CESTF e a jurisdição mista digital do CNJ; o ideal seria decidir até 2029.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-12/a-um-mes-da-cobranca-da-cbs-competencia-judicial-da-reforma-tributaria-segue-indefinida/"
-    },
-    {
-      "id": "acritica-2026-12-11-imposto-seletivo-carros-picape",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-15T05:54:42-03:00",
-      "titulo": "A Crítica: Imposto Seletivo sobre veículos vai à sanção com 6,3% para carros e 3,9% para picapes; caminhões de carga ficam de fora",
-      "resumo": "Regras do IS de 2027 para veículos, incorporadas ao projeto do ajuste fiscal, partem de 6,3% (passeio) e 3,9% (picapes e furgões), com acréscimos por combustível e potência e fator 1,17 nos importados; caminhões de carga a partir de 3,5 t, inclusive baú, não pagam.",
-      "fonte": "A Crítica",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Transporte",
-        "Alíquotas"
-      ],
-      "url": "https://acritica.net/economia/imposto-seletivo-carros-picape-sancao-2027/"
-    },
-    {
-      "id": "cni-2026-12-11-pesquisa-adiamento-reforma",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-14T15:55:00-03:00",
-      "titulo": "8 em 10 indústrias pedem adiamento da reforma tributária, indica pesquisa da CNI",
-      "resumo": "Levantamento com 203 indústrias, feito de 7 a 9 de dezembro, mostra 77% a favor de adiar a CBS (nove em cada dez pedem ao menos seis meses) e 71% vendo risco à produção e às vendas; 45% duvidam que fornecedores emitam documentos fiscais corretos.",
-      "fonte": "CNI",
-      "orgao": "Confederação Nacional da Indústria",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://noticias.portaldaindustria.com.br/noticias/economia/8-em-10-industrias-pedem-adiamento-da-reforma-tributaria-indica-pesquisa-da-cni/"
-    },
-    {
-      "id": "contabeis-2026-12-11-credito-cbs-estoques-simples",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-14T05:54:24-03:00",
-      "titulo": "Optante do Simples que migrar para o regime regular da CBS pode ficar sem o crédito de 9,25% sobre estoques de 2026",
-      "resumo": "Artigo no Contábeis aponta que o crédito presumido do art. 381 da LC 214/2025 sobre estoques em 1º/1/2027 (9,25%, em 12 parcelas até 30/6/2027) não alcança, em regra, empresas vindas do Simples; o PLP 219/2025, que corrigiria isso, ainda aguarda despacho no Senado.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81737/credito-de-cbs-em-estoques-pode-afetar-empresas-do-simples/"
-    },
-    {
-      "id": "conjur-2026-12-11-verbas-comerciais-tema-1412-cbs",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-13T21:56:00-03:00",
-      "titulo": "ConJur: rebates e descontos por volume reduzem o preço de compra e não deveriam gerar CBS e IBS para o varejista",
-      "resumo": "Artigo relaciona o Tema 1.412 do STJ à CBS de 2027: verbas comerciais ligadas à compra seriam redução do preço de aquisição, não contraprestação de fornecimento do varejista. Ressalva que verbas que remuneram serviço autônomo prestado pelo varejista, como publicidade, continuam tributáveis.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-11/verbas-comerciais-tema-1-412-do-stj-e-a-cbs-a-partir-de-2027"
-    },
-    {
-      "id": "acritica-2026-12-11-cbs-simulacoes-2027",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-13T20:54:20-03:00",
-      "titulo": "A Crítica (MS) simula a CBS de 2027 para comércio, serviços, profissionais liberais e produtor rural",
-      "resumo": "Com CBS efetiva de 10,4%, loja que compra por R$ 700 e vende por R$ 1.000 recolhe R$ 31,20; empresa de serviços com R$ 100 mil de receita pagaria R$ 8.840, ante R$ 3.650 de PIS/Cofins no presumido. Produtor com receita abaixo de R$ 3,6 milhões fica fora da CBS.",
-      "fonte": "A Crítica",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://acritica.net/economia/cbs-10-5-simulacoes-2027-comercio-servicos-agro-ms/"
     }
   ]
 }
