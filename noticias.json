@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T06:55:06-03:00",
+  "atualizado_em": "2026-12-30T07:55:06-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,50 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-30-contencioso-judicial-reforma",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T07:55:06-03:00",
+      "titulo": "ConJur: tributarista cobra regras para processos de IBS e CBS e detalha proposta de ação única no domicílio do contribuinte",
+      "resumo": "Artigo descreve a proposta do grupo de trabalho ligado ao STF: uma só ação para IBS e CBS quando houver conexão, e o Comitê Gestor representando estados e municípios em juízo. Entidades da advocacia pública e do Judiciário criticam o modelo, que ainda depende de normas.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-30/judiciario-precisa-correr-para-organizar-o-contencioso-da-reforma-tributaria/"
+    },
+    {
+      "id": "migalhas-2026-12-30-jcp-holding",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T07:55:06-03:00",
+      "titulo": "Migalhas: holding deixa de pagar 9,25% de PIS/Cofins sobre JCP a partir de março, e ganho em exemplo de R$ 100 mil mais que dobra",
+      "resumo": "Artigo aponta que a LC 214/2025 não tributa com CBS e IBS o recebimento de juros sobre capital próprio. No exemplo, com as duas empresas no Lucro Real, o benefício líquido do grupo passa de R$ 7.250 para R$ 16.500.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471300/jcp-ou-dividendos-a-conta-da-holding-em-razao-da-reforma-tributaria"
+    },
+    {
+      "id": "atlas-publico-2026-12-30-lei-15621-copa-feminina",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T07:55:06-03:00",
+      "titulo": "Atlas Público: Lei 15.621 suspende PIS/Cofins em compras para a Copa Feminina de 2027 e isenta importações ligadas ao evento",
+      "resumo": "Publicada no DOU de 30/12, a lei converte a suspensão em isenção quando comprovado o uso exclusivo nos eventos; o fornecedor precisa vender direto a empresa habilitada pela Receita. A notícia não menciona CBS nem IBS.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/presidencia-sanciona-lei-com-isencoes-tributarias-e-116039"
+    },
     {
       "id": "portal-da-reforma-tributaria-2026-12-30-demarest-webinar-contencioso",
       "data": "2026-12-30",
@@ -7737,51 +7781,6 @@
         "Setores"
       ],
       "url": "https://acritica.net/economia/cbs-10-5-simulacoes-2027-comercio-servicos-agro-ms/"
-    },
-    {
-      "id": "mundologistica-2026-12-11-cbs-10-5-tabela-de-frete",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-13T11:53:53-03:00",
-      "titulo": "Mundo Logística: com a CBS em 10,5%, transportadoras que precificaram 2027 a 11,3% precisam refazer tabelas de frete",
-      "resumo": "Artigo recomenda recalcular as tabelas de 2027 com a CBS-padrão efetiva de 10,4%, incluir cláusula de ajuste tributário em contratos que atravessam o ano e organizar créditos de diesel, pneus, manutenção e subcontratação; optantes do Simples no regime regular devem revisar a escolha até 20/12.",
-      "fonte": "Mundo Logística",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Alíquotas"
-      ],
-      "url": "https://mundologistica.com.br/artigos/cbs-problema-tabela-frete"
-    },
-    {
-      "id": "contabeis-2026-12-11-split-payment-caixa-2027",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-13T10:53:52-03:00",
-      "titulo": "Split payment opcional em 2027 já afeta o caixa das empresas, mesmo antes da obrigatoriedade",
-      "resumo": "Com a documentação técnica da plataforma pública aprovada por Receita e CGIBS em agosto, o split payment poderá ser usado de forma opcional, transação a transação, em 2027. No procedimento simplificado, erros de parametrização do percentual podem gerar diferenças a ajustar depois.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Split payment",
-        "CBS"
-      ],
-      "url": "https://contabeis.com.br/noticias/81699/split-payment-prepare-sistemas-e-capital-de-giro"
-    },
-    {
-      "id": "cgibs-2026-12-11-atc-15-nfse-nt-008-v103",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-13T05:54:52-03:00",
-      "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/Diretoria-Executiva nº 15, de 9 de dezembro de 2026 — aprova a documentação técnica da NFS-e",
-      "resumo": "Receita e Comitê Gestor oficializam a versão 1.03 da Nota Técnica SE/CGNFS-e 008, com especificações e regras de negócio de CBS e IBS na NFS-e. O ato foi publicado no DOU de 11/12 e vale desde a publicação; a documentação fica em gov.br/nfse e cgibs.gov.br.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf"
     }
   ]
 }
