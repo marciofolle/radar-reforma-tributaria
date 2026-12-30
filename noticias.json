@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T02:57:29-03:00",
+  "atualizado_em": "2026-12-30T03:56:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "atlaspublico-2026-12-29-cgsn-200-regime-regular",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T03:56:05-03:00",
+      "titulo": "Atlas Público: opção do Simples pelo regime regular de CBS e IBS continua válida, mas só produz efeitos a partir de março",
+      "resumo": "A Resolução CGSN 200 suspende até 28/02/2027 as regras de apuração, créditos e segregação de receitas ligadas aos novos tributos. A escolha feita entre 1º/09 e 30/10 fica preservada, assim como o fim do regime de caixa e o sublimite único de receita.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/cgsn-suspende-ate-28-de-fevereiro-de-2027-regras-do-simples-115928"
+    },
+    {
+      "id": "prefeitura-poa-2026-12-29-iss-antecipado-ibs",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T03:56:05-03:00",
+      "titulo": "Contribuintes têm até 29 de dezembro para declarar parte do ISS do mês",
+      "resumo": "Porto Alegre antecipou o ISS dos serviços de 1º a 20/12 (Decreto 24.030/2026) porque a arrecadação de 2026 entra no cálculo da fatia de cada município no IBS. A declaração complementar vence em 11/01, e o ISS de janeiro, em 26/02/2027.",
+      "fonte": "Prefeitura de Porto Alegre",
+      "orgao": "Prefeitura de Porto Alegre",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://prefeitura.poa.br/node/52557"
+    },
     {
       "id": "atlaspublico-2026-12-29-adpf-1383-consif-iss",
       "data": "2026-12-29",
@@ -7752,35 +7782,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje"
-    },
-    {
-      "id": "telesintese-2026-12-11-resolucao-senado-61-cbs",
-      "data": "2026-12-11",
-      "titulo": "Resolução 61/2026 do Senado sai no Diário Oficial e oficializa CBS de referência de 10,5% para 2027",
-      "resumo": "Promulgada por Davi Alcolumbre e publicada no DOU de 11/12, a resolução já está em vigor: CBS-padrão efetiva de 10,4% em 2027 (redução de 0,1 p.p. pelo IBS) e redutor de 39,7% nas compras da administração direta, autarquias e fundações. O PLOA 2027 projeta R$ 636,8 bilhões de CBS.",
-      "fonte": "TeleSíntese",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://telesintese.com.br/publicada-a-aliquota-de-referencia-da-cbs-em-105/",
-      "adicionado_em": "2026-12-11T12:55:00-03:00"
-    },
-    {
-      "id": "contabeis-2026-12-11-cns-stf-noventena-cbs",
-      "data": "2026-12-11",
-      "titulo": "Confederação Nacional de Serviços vai ao STF para que a CBS só seja cobrada 90 dias após a resolução da alíquota",
-      "resumo": "Ação com pedido de cautelar, ajuizada em 9/12, pede distribuição por prevenção a Dias Toffoli, relator da ADI 8.053. A CNS sustenta que a noventena do art. 195, § 6º, da Constituição alcança a CBS; publicada a resolução em 11/12, o prazo empurraria a cobrança para março de 2027.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81718/cbs-em-2027-cns-pede-ao-stf-respeito-a-noventena/",
-      "adicionado_em": "2026-12-11T12:55:00-03:00"
     }
   ]
 }
