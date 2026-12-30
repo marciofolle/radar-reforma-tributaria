@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T10:55:01-03:00",
+  "atualizado_em": "2026-12-30T11:55:54-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -78,8 +78,8 @@
     },
     {
       "data": "2027-01-01",
-      "titulo": "Venda para entrega futura com pagamento antecipado — NF-e de débito obrigatória (Ajuste SINIEF 49/2025)",
-      "detalhe": "Data fixada pelo Ajuste SINIEF 27/2026 (cláusula quinta-A). Artigo no Migalhas entende que o adiamento da CBS e do IBS homologado no STF não alterou esse prazo",
+      "titulo": "NF-e de débito e crédito: pagamento antecipado, perda de estoque, redução de valor e recusa de mercadoria (Ajuste SINIEF 49/2025)",
+      "detalhe": "Data fixada pelo Ajuste SINIEF 27/2026 (cláusula quinta-A) e não alterada pelo adiamento da CBS e do IBS, segundo artigos do Migalhas e do Portal da Reforma Tributária. Na recusa parcial, a nota é do cliente contribuinte do ICMS (Ajuste 34/2026)",
       "url": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/tributario-ij/ajuste-sinief-27-26-adia-para-2027-emissao-de-notas-de-debito-e-credito-do-icms"
     },
     {
@@ -306,6 +306,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "migalhas-2026-12-30-demarest-rad-adiamento",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T11:55:54-03:00",
+      "titulo": "Migalhas: Receita pode cobrar o recolhimento pelo comprador em notificações a partir de março, avalia advogada do Demarest",
+      "resumo": "O fisco recomenda o RAD a quem quiser créditos enquanto o split payment não estiver pleno, mas muitos contratos o vetam. No webinar, o escritório também citou estimativa federal de R$ 14,4 bilhões a R$ 16,9 bilhões que deixam de entrar no bimestre.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Split payment",
+        "Judiciário"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471329/demarest-advogados-debate-reforma-tributaria"
+    },
+    {
+      "id": "reformatributaria-2026-12-30-recusa-mercadoria-ajuste-sinief-49",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T11:55:54-03:00",
+      "titulo": "Portal da Reforma Tributária: na recusa parcial da carga, nota passa a ser do cliente contribuinte de ICMS a partir de 1º de janeiro",
+      "resumo": "O Ajuste SINIEF 49/2025 não foi adiado com a CBS. Se a entrega for recusada por inteiro, a transportadora registra o insucesso no CT-e; na perda em trânsito, quem contratou o frete registra o evento. Cliente que não se manifestar em 90 dias confirma a compra.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Transporte"
+      ],
+      "url": "https://www.reformatributaria.com/opiniao/recusa-mercadoria-nota-fiscal-ajuste-sinief-49/"
+    },
     {
       "id": "reformatributaria-2026-12-30-aliquotas-operacoes-especificas",
       "data": "2026-12-30",
@@ -554,6 +584,21 @@
         "Setores"
       ],
       "url": "https://atlaspublico.com.br/estados/sp/noticias/arsesp-mantem-tarifas-desoneradas-da-sabesp-e-fixa-cobranca-116119"
+    },
+    {
+      "id": "exame-2026-12-29-preparacao-cobranca-cbs",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T11:55:54-03:00",
+      "titulo": "Exame: advogado lista três prioridades até março: preços e contratos, créditos do sistema atual e risco de disputas judiciais",
+      "resumo": "João Paulo Cavinatto, do Lefosse, sugere checar se o preço contratado é líquido ou final. A reportagem lembra que o saldo antigo de PIS/Cofins só abate CBS, sem devolução em dinheiro, e que o Simples terá nova janela para o regime regular em março.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Simples Nacional"
+      ],
+      "url": "https://exame.com/economia/reforma-tributaria-como-as-empresas-devem-se-preparar-para-a-cobranca-da-cbs/"
     },
     {
       "id": "setcergs-2026-12-29-custos-contratos-2027",
@@ -1125,6 +1170,21 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/quentes/471291/quem-recebe-aluguel-precisa-de-cnpj-em-2027"
+    },
+    {
+      "id": "atlaspublico-2026-12-28-balanco-atos-conjuntos",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-30T11:55:54-03:00",
+      "titulo": "Atlas Público: Receita e Comitê Gestor editaram 43 atos conjuntos em 2026, 24 deles em dezembro",
+      "resumo": "O balanço do ano aponta que a data da nota eletrônica de aluguéis e condomínios mudou três vezes em cinco meses, até parar em 1º de março. Também em março, o corte de 20% em benefícios fiscais federais alcança CSLL, contribuição previdenciária e IPI.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://atlaspublico.com.br/analises/2026-em-regulacao-tributacao"
     },
     {
       "id": "alese-2026-12-28-emenda-61",
@@ -7718,69 +7778,6 @@
         "Documentos fiscais"
       ],
       "url": "https://portas.com.br/noticias/reforma-tributaria-empresas-veem-risco-na-emissao-de-notas-em-janeiro/"
-    },
-    {
-      "id": "receita-2026-12-14-puc-saldos-credores-pis-cofins-cbs",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T13:05:00-03:00",
-      "titulo": "Receita Federal regulamenta a utilização de saldos credores da não-cumulatividade de PIS/Pasep e de Cofins para compensação com a CBS",
-      "resumo": "A IN RFB 2.355/2026 cria o Pedido de Utilização de Créditos (PUC), feito no PER/DCOMP com base na EFD-Contribuições: saldos não usados até 31/12/2026, uma vez deferidos, vão para a Apuração Assistida e abatem automaticamente a CBS do período e dos seguintes.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
-    },
-    {
-      "id": "contabeis-2026-12-14-puc-creditos-pis-cofins-quitar-cbs",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T13:05:00-03:00",
-      "titulo": "PUC só pode ser enviado após a EFD-Contribuições de dezembro, um por trimestre e por tributo, e não suspende a CBS",
-      "resumo": "Contábeis detalha a IN 2.355/2026: o pedido sai pela matriz, exclui créditos em litígio ou de pagamento indevido, não quita a CBS até o deferimento e respeita o prazo de cinco anos do trimestre de origem (crédito do 3º tri de 2023 vence em 30/09/2028).",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81758/creditos-de-pis-cofins-poderao-quitar-cbs-em-2027/"
-    },
-    {
-      "id": "receita-federal-2026-12-14-comunicado-cashback-desconto-cbs",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T11:53:00-03:00",
-      "titulo": "Comunicado - Cashback Desconto da Contribuição sobre Bens e Serviços (CBS)",
-      "resumo": "Receita orienta distribuidoras de energia, água, esgoto, gás canalizado e operadoras de telecom (exceto pré-pago) a aplicar, nas faturas emitidas a partir de 1º/1/2027, o desconto da CBS a famílias elegíveis, conferindo CPFs na API da Receita; limite de R$ 37 por documento fiscal.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Documentos fiscais",
-        "Setores"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
-    },
-    {
-      "id": "receita-2026-12-14-ato-conjunto-12-documentos-fiscais",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T09:05:00-03:00",
-      "titulo": "Reforma Tributária: Receita Federal e Comitê Gestor do IBS consolidam regras sobre documentos fiscais eletrônicos",
-      "resumo": "O Ato Conjunto RFB/CGIBS nº 12, de 9/12, reúne num só normativo as regras dos 18 documentos fiscais eletrônicos do IBS e da CBS (NF-e, NFC-e, NFS-e, CT-e e outros): quando emitir, quem emite e eventos. Prazos nacionais de cancelamento de nove documentos só valem a partir de 1º/1/2028.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Transporte"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
     }
   ]
 }
