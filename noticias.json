@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T18:54:43-03:00",
+  "atualizado_em": "2026-12-30T19:55:35-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -215,6 +215,12 @@
       "url": "https://dfe-portal.svrs.rs.gov.br/CTE/DownloadArquivoEstatico/?sistema=CTE&tipoArquivo=3&nomeArquivo=CTe_Nota_Tecnica_2026_005_SN_v1.02.pdf"
     },
     {
+      "data": "2027-03-01",
+      "titulo": "ISS em Belo Horizonte — IBS e CBS passam a integrar a base de cálculo",
+      "detalhe": "Aviso da Secretaria Municipal de Fazenda de 30/12/2026; vale para o ISSQN próprio e o retido na fonte, inclusive em serviços prestados à administração pública",
+      "url": "https://prefeitura.pbh.gov.br/fazenda/bhiss#modal-avisos-11743"
+    },
+    {
       "data": "2027-03-15",
       "titulo": "NF-e/NFC-e: NT 2026.013 — regras de validação do Imposto Seletivo em produção",
       "detalhe": "Conferência de base, alíquota, valor por item e total do IS; testes a partir de 25/01/2027",
@@ -306,6 +312,51 @@
     }
   ],
   "itens": [
+    {
+      "id": "pbh-2026-12-30-issqn-base-ibs-cbs",
+      "data": "2026-12-30",
+      "titulo": "Esclarecimentos sobre a base de cálculo do ISSQN a partir de março de 2027",
+      "resumo": "Belo Horizonte vai cobrar ISS também sobre os valores de IBS e CBS a partir de 1º/03/2027. O aviso vale para imposto próprio e retido, inclusive em serviços ao poder público, e diz que nem o destaque na nota nem o split payment mudam a conta.",
+      "fonte": "Prefeitura de Belo Horizonte",
+      "orgao": "Secretaria Municipal de Fazenda de Belo Horizonte",
+      "tipo": "oficial",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://prefeitura.pbh.gov.br/fazenda/bhiss#modal-avisos-11743",
+      "adicionado_em": "2026-12-30T19:55:35-03:00"
+    },
+    {
+      "id": "pbh-2026-12-30-des-if-dere",
+      "data": "2026-12-30",
+      "titulo": "DES-IF: manutenção da obrigatoriedade durante a transição da Reforma Tributária",
+      "resumo": "Instituições financeiras de Belo Horizonte terão de entregar a DES-IF, do ISS, e também a DeRE, de IBS e CBS, mesmo com dados repetidos. A dispensa de nota de serviço continua restrita às operações informadas na declaração municipal.",
+      "fonte": "Prefeitura de Belo Horizonte",
+      "orgao": "Secretaria Municipal de Fazenda de Belo Horizonte",
+      "tipo": "oficial",
+      "temas": [
+        "Obrigações acessórias",
+        "Setores"
+      ],
+      "url": "https://prefeitura.pbh.gov.br/fazenda/bhiss#modal-avisos-11744",
+      "adicionado_em": "2026-12-30T19:55:35-03:00"
+    },
+    {
+      "id": "jornaldebrasilia-2026-12-30-receita-cfc-ia",
+      "data": "2026-12-30",
+      "titulo": "Jornal de Brasília: respostas da nova plataforma da Receita e do CFC são geradas por IA e revisadas por especialistas",
+      "resumo": "Gratuita e hospedada no portal Conexão RTC, a ferramenta permite buscar por tema, avaliar respostas e enviar novas perguntas sobre a reforma. A base reúne 152 normas e documentos, e o conteúdo não vale como interpretação oficial da Receita.",
+      "fonte": "Jornal de Brasília",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/receita-e-cfc-lancam-ia-para-tirar-duvidas-sobre-reforma-tributaria/",
+      "adicionado_em": "2026-12-30T19:55:35-03:00"
+    },
     {
       "id": "receita-2026-12-30-perguntas-respostas-cfc-ia",
       "data": "2026-12-30",
@@ -928,6 +979,21 @@
         "Setores"
       ],
       "url": "https://atlaspublico.com.br/estados/sp/noticias/arsesp-mantem-tarifas-desoneradas-da-sabesp-e-fixa-cobranca-116119"
+    },
+    {
+      "id": "pbh-2026-12-29-cnpj-pfae-marco",
+      "data": "2026-12-29",
+      "titulo": "Obrigatoriedade de nota fiscal para profissionais com CNPJ valerá a partir de março",
+      "resumo": "Autônomos e profissionais liberais de Belo Horizonte ganham até 1º/03/2027, e não mais 1º/01, para emitir nota com CNPJ de pessoa física. É preciso obter o número na Receita, inscrevê-lo no município e pedir baixa do cadastro antigo feito com CPF.",
+      "fonte": "Prefeitura de Belo Horizonte",
+      "orgao": "Prefeitura de Belo Horizonte",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias"
+      ],
+      "url": "https://prefeitura.pbh.gov.br/noticias/obrigatoriedade-de-nota-fiscal-para-profissionais-com-cnpj-valera-partir-de-marco",
+      "adicionado_em": "2026-12-30T19:55:35-03:00"
     },
     {
       "id": "exame-2026-12-29-preparacao-cobranca-cbs",
@@ -7714,67 +7780,6 @@
         "IBS"
       ],
       "url": "https://www.reformatributaria.com/iva/receita-e-comite-gestor-definem-atualizacao-pelo-ipca-de-valores-da-cbs-e-do-ibs/"
-    },
-    {
-      "id": "plox-2026-12-15-cbs-papel-higienico",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-16T00:55:14-03:00",
-      "titulo": "Plox: CBS leva tributo federal do papel higiênico de 0,925% para 4,16% em 2027",
-      "resumo": "Com a CBS-padrão de 10,4% em 2027 e a redução de 60% prevista na LC 214/2025, o papel higiênico passa a pagar 4,16% de tributo federal, ante 0,925% hoje — alta de cerca de 350%. O produto era isento de PIS/Cofins até março de 2026; o repasse ao preço ainda é incerto.",
-      "fonte": "Plox",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://plox.com.br/noticia/15/12/2026/reforma-tributaria-eleva-imposto-federal-papel-higienico-2027"
-    },
-    {
-      "id": "agencia-camara-2026-12-15-plp-321-incentivos-reciclaveis-aviacao-cultura",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T22:53:45-03:00",
-      "titulo": "Câmara aprova incentivos para compra de recicláveis e para setores como cultura, saúde e transporte aéreo",
-      "resumo": "O PLP 321/26, que segue ao Senado, altera a LC 214/2025: eleva em 30,76% o crédito presumido de IBS/CBS na compra de recicláveis de catadores, estende a redução de 40% da aviação regional a toda a malha doméstica e libera créditos de CBS a parceiros da Copa Feminina.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Créditos",
-        "Setores"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo"
-    },
-    {
-      "id": "gazetadopovo-2026-12-15-jpmorgan-varejo-caixa-cbs",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T21:53:53-03:00",
-      "titulo": "Gazeta do Povo: JPMorgan vê caixa do varejo pressionado pela CBS de 10,4% em 2027, com split payment B2B só no 2º semestre",
-      "resumo": "Análise do JPMorgan, feita a partir de webinar com Grupo Mateus e Lojas Renner, aponta aperto de capital de giro para varejistas na transição: CBS-padrão de 10,4% e IBS de 0,1% em 2027, split payment começando pelo B2B no segundo semestre e ainda sem cronograma para o consumidor final.",
-      "fonte": "Gazeta do Povo",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Split payment",
-        "Setores"
-      ],
-      "url": "https://gazetadopovo.com.br/republica/reforma-tributaria-pode-apertar-caixa-de-varejistas-aponta-jpmorgan"
-    },
-    {
-      "id": "blogdocaminhoneiro-2026-12-15-ntc-custos-frete-cbs-diesel",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T20:54:38-03:00",
-      "titulo": "Blog do Caminhoneiro: NTC prevê CBS somando 3,68 pontos ao custo das transportadoras e crédito fixo de diesel a partir de 8/1/2027",
-      "resumo": "Levantamento da NTC&Logística indica que 85,7% das transportadoras esperam alta de carga com a CBS (média de 3,68 pontos, até 9,33 no Simples). Grandes empresas do Lucro Real passam a ter crédito fixo de R$ 0,3515 por litro de diesel; a entidade sugere repassar os 10,5% de CBS por fora do frete.",
-      "fonte": "Blog do Caminhoneiro",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://blogdocaminhoneiro.com/2026/12/ntclogistica-alerta-para-alta-nos-custos-do-frete-com-fim-da-escala-6x1-reoneracao-e-cbs/"
     }
   ]
 }
