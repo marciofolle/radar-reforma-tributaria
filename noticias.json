@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T11:55:54-03:00",
+  "atualizado_em": "2026-12-30T12:56:32-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "mecanicaonline-2026-12-30-gasolina-2027-impostos",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T12:56:32-03:00",
+      "titulo": "Mecânica Online: CBS por litro em março deve acrescentar cerca de R$ 0,04 à gasolina e R$ 0,02 ao diesel",
+      "resumo": "A estimativa, atribuída ao UOL, compara os valores da Portaria MF 3.543/2026 (R$ 0,8404 na gasolina e R$ 0,3771 no diesel) com os tributos federais regulares. Antes, em 1º de fevereiro, o ICMS sobe R$ 0,07 na gasolina e R$ 0,13 no diesel.",
+      "fonte": "Mecânica Online",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://mecanicaonline.com.br/2026/12/gasolina-em-2027-como-impostos-e-etanol-mexem-com-o-preco/"
+    },
     {
       "id": "migalhas-2026-12-30-demarest-rad-adiamento",
       "data": "2026-12-30",
@@ -7764,20 +7779,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://administradores.com.br/noticias/reforma-tributaria-fecha-ambiente-beta-da-cbs-hoje-mas-testes-para-empresas-continuam"
-    },
-    {
-      "id": "portas-2026-12-14-empresas-risco-notas-janeiro",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T14:55:00-03:00",
-      "titulo": "Portas: com a CBS a duas semanas, empresas e fornecedores de software temem travar a emissão de notas em janeiro",
-      "resumo": "Com base no Estadão, o portal relata pedidos de adiamento de um ano ou de três meses; Afrac e TOTVS apontam ajustes e testes no pico de vendas, e a CNC cita a hotelaria. A Receita mantém o calendário e liberou em 11/12 APIs de apuração assistida, inclusive DARF do RAD.",
-      "fonte": "Portas",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Documentos fiscais"
-      ],
-      "url": "https://portas.com.br/noticias/reforma-tributaria-empresas-veem-risco-na-emissao-de-notas-em-janeiro/"
     }
   ]
 }
