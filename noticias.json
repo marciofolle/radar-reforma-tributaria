@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T22:55:20-03:00",
+  "atualizado_em": "2026-12-29T23:54:41-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "atlaspublico-2026-12-29-aliquotas-cbs-ibs-2027",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-29T23:54:41-03:00",
+      "titulo": "Atlas Público: redutor de 39,7% das compras públicas alcança autarquias, fundações e importações e se soma aos demais descontos",
+      "resumo": "Ao detalhar o ato que fixou as alíquotas de 2027, o portal informa que o corte se acumula com os dos regimes diferenciados e específicos, tem exceções previstas no regulamento da CBS e não altera o início da cobrança, em 1º/03.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-fixam-aliquotas-de-cbs-e-ibs-115912"
+    },
     {
       "id": "cgibs-2026-12-29-ato-conjunto-29",
       "data": "2026-12-29",
@@ -7763,21 +7778,6 @@
         "Legislação"
       ],
       "url": "https://www.camara.leg.br/noticias/1328526-camara-conclui-votacao-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-texto-segue-para-sancao"
-    },
-    {
-      "id": "sbtnews-2026-12-10-janeiro-2027-margens-servicos",
-      "data": "2026-12-10",
-      "adicionado_em": "2026-12-13T20:54:20-03:00",
-      "titulo": "SBT News: com CBS de 10,5%, empresa de serviços no lucro presumido pode perder cerca de 31% do resultado em 2027",
-      "resumo": "Coluna de João Kepler simula uma firma de serviços com R$ 100 mil de receita mensal: sem repasse, o resultado cai de R$ 15.350 para R$ 10.600, porque folha não gera crédito de CBS. Recomenda DRE de 2027, revisão de contratos e caixa para 90 dias.",
-      "fonte": "SBT News",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Créditos"
-      ],
-      "url": "https://sbtnews.sbt.com.br/colunas/nova-economia/janeiro-2027-custos-impostos-engolir-lucro-empresas"
     }
   ]
 }
