@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T15:55:26-03:00",
+  "atualizado_em": "2026-12-30T16:55:25-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,98 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-30-comunicado-split-payment",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T16:55:25-03:00",
+      "titulo": "Comunicado Conjunto RFB/CGIBS — implantação gradual do split payment",
+      "resumo": "Split payment começa de forma gradual em 2027, opcional e só entre empresas, com conclusão prevista para 2028. Os grandes bancos devem oferecê-lo no segundo semestre de 2027. A cobrança da CBS e do IBS segue em 1º/03, e o crédito não depende só desse mecanismo.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Split payment",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+    },
+    {
+      "id": "receita-2026-12-30-simples-nacional-marco",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T16:55:25-03:00",
+      "titulo": "Simples Nacional: mudanças na tributação decorrentes da Reforma Tributária ficam para março de 2027",
+      "resumo": "A Receita explica a Resolução CGSN 200: em janeiro e fevereiro valem as tabelas de 2026, e o novo conceito de receita bruta fica para março. O fim do regime de caixa e o sublimite de R$ 3,6 milhões continuam. Quem optou pelo regime regular não precisa refazer a opção.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027"
+    },
+    {
+      "id": "migalhas-2026-12-30-split-payment-gradual-2028",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T16:55:25-03:00",
+      "titulo": "Migalhas: split payment será opcional e só entre empresas no início, com implantação concluída em 2028",
+      "resumo": "Compras de consumidores ficam de fora. Os testes entre prestadores de pagamento e a plataforma pública correm desde 15/10/2026. Enquanto isso, a empresa pode quitar CBS e IBS com créditos, pagamento próprio ou recolhimento pelo comprador, e o governo não cobrará taxa de uso.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471387/receita-confirma-implantacao-gradual-do-split-payment-ate-2028"
+    },
+    {
+      "id": "migalhas-2026-12-30-adiamento-inseguranca-juridica",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T16:55:25-03:00",
+      "titulo": "Migalhas: prazo para desistir do regime regular no Simples acabou um dia antes de o STF homologar o adiamento, e não foi reaberto",
+      "resumo": "Artigo avalia que o adiamento deu alívio operacional, mas trouxe insegurança: foi feito sem o Congresso e ainda depende do plenário do STF. Cita que 83% das empresas do Simples e 43% das demais não destacavam a CBS em meados de dezembro.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "Simples Nacional",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471338/adiamento-da-proxima-fase-da-reforma-tributaria-alivio-operacional"
+    },
+    {
+      "id": "migalhas-2026-12-30-rad-contribuinte-servico-fisco",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T16:55:25-03:00",
+      "titulo": "Migalhas: recolhimento pelo comprador transfere às empresas o custo de conferir e pagar o tributo do fornecedor, dizem tributaristas",
+      "resumo": "Para os autores, o comprador paga o tributo do fornecedor para proteger o próprio crédito. Eles alertam que a dispensa do art. 48 da LC 214/2025 pode cair quando esse recolhimento estiver disponível e pedem análise de impacto regulatório.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/470334/recolhimento-pelo-adquirente-contribuinte-a-servico-do-fisco"
+    },
+    {
+      "id": "portalrt-2026-12-30-neutralidade-iva-europeu",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T16:55:25-03:00",
+      "titulo": "Portal da Reforma Tributária: Eurico Santi compara IBS e CBS ao IVA europeu e vê desenho mais neutro, com ressalvas",
+      "resumo": "O professor da FGV comenta 27 argumentos de um estudo de Casalta Nabais e Fábio Calcini: concorda com 18, em parte com 8 e discorda de 1. Entre os pontos de atenção estão o crédito condicionado ao pagamento do fornecedor e a transição longa.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.reformatributaria.com/neutralidade-iva-europeu-ibs-cbs/"
+    },
     {
       "id": "receita-2026-12-30-prorrogacao-pnct",
       "data": "2026-12-30",
@@ -7689,96 +7781,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
-    },
-    {
-      "id": "contabeis-2026-12-14-credito-cbs-estoque-veiculos-monofasico",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-16T02:54:04-03:00",
-      "titulo": "Contábeis: concessionárias com veículos novos em estoque em 1º/1 terão crédito presumido de CBS de 9,25%, usado em 12 parcelas",
-      "resumo": "Artigo explica que veículos adquiridos sob PIS/Cofins monofásico e em estoque na virada geram crédito presumido de CBS de 9,25% da base (art. 381 da LC 214/2025), aproveitado em 12 meses, enquanto o débito surge na venda: um carro de R$ 200 mil rende R$ 18,5 mil.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Setores",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81749/reforma-tributaria-credito-da-cbs-sobre-estoques/"
-    },
-    {
-      "id": "infomoney-2026-12-14-inflacao-2027-cbs",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-16T00:55:14-03:00",
-      "titulo": "InfoMoney: Warren estima que a estreia da CBS some 0,27 ponto ao IPCA de 2027, e XP vê serviços pressionados pelo IVA perto de 30%",
-      "resumo": "Projeções de inflação para 2027 incorporam a reforma: a Warren calcula impacto direto de 0,27 p.p. no IPCA, supondo repasse de 70% do custo ao consumidor; a XP avalia que um IVA final próximo de 30% pode acrescentar até 0,15 p.p. via serviços, e já põe 0,05 p.p. no cenário-base.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://www.infomoney.com.br/economia/inflacao-2027-escala-6x1-reforma-tributaria-projecoes/"
-    },
-    {
-      "id": "conjur-2026-12-14-mendonca-enxurrada-processos-reforma",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T23:56:20-03:00",
-      "titulo": "ConJur: André Mendonça prevê que milhões de empresas irão à Justiça com a estreia da CBS e lembra que a fiscalização do IBS segue sem resposta no STF",
-      "resumo": "No fórum da Abat, em 11/12, o ministro do STF estimou uma enxurrada de ações em cerca de 20 dias, com o início da cobrança. Citou a ADI 8.053, de relatoria de Toffoli, e a ADI 8.013, sobre a fiscalização do IBS, da qual Gilmar Mendes não conheceu.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-14/mendonca-fala-em-risco-de-enxurrada-de-processos-com-a-reforma-tributaria/"
-    },
-    {
-      "id": "sinduscon-pr-2026-12-14-ato-conjunto-11-redutor-ajuste",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T13:55:20-03:00",
-      "titulo": "Ato conjunto da Receita Federal e do Comitê Gestor do IBS define como os contribuintes poderão calcular o valor dos imóveis para fins de aplicação de redutor de ajuste",
-      "resumo": "O Sinduscon-PR detalha os três caminhos do Ato Conjunto 11 com data-base de 31/12/2026: laudo pela NBR 14653, valor venal de IPTU, ITBI, ITCMD ou ITR, ou transações comparáveis entre 1º/7 e 31/12/2026 comprovadas em escritura. Anúncios não valem; a opção é feita na primeira venda, na NF-e ABI.",
-      "fonte": "Sinduscon-PR",
-      "orgao": "Sindicato da Indústria da Construção Civil no Estado do Paraná",
-      "tipo": "entidade",
-      "temas": [
-        "Setores",
-        "Documentos fiscais"
-      ],
-      "url": "https://sindusconpr.com.br/ato-conjunto-da-receita-federal-e-do-comite-gestor-do-ibs-define-como-os-contribuintes-poderao-calcular-o-valor-dos-imoveis-para-fins-de-aplicacao-de-redutor-de-ajuste/"
-    },
-    {
-      "id": "correio-braziliense-2026-12-14-aluguel-ibs-cbs-2027",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T13:55:20-03:00",
-      "titulo": "Correio Braziliense: maioria dos locadores pessoa física seguirá só com o IR; IBS e CBS alcançam quem tem mais de três imóveis e R$ 240 mil de aluguel",
-      "resumo": "A coluna Capital S/A explica que, em 2027, o locador pessoa física só vira contribuinte se tiver mais de três imóveis alugados e receita acima de R$ 240 mil (cerca de R$ 260 mil corrigidos), com redução de 70% na alíquota e redutor social de R$ 600 por imóvel residencial.",
-      "fonte": "Correio Braziliense",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://blogs.correiobraziliense.com.br/capital-sa/2026/12/14/veja-o-que-muda-para-quem-tem-imovel-alugado-ja-em-2027-com-a-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-12-14-cbs-2027-aliquota-rad-split-payment",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T09:54:05-03:00",
-      "titulo": "Contábeis: com CBS-padrão de 10,4% em 2027, RAD e split payment mudam o capital de giro mais que a carga",
-      "resumo": "Artigo lembra que a Resolução 61/2026 fixou a referência em 10,5% (10,4% efetivos em 2027) e estima alíquota média de cerca de 7,1% na cesta de consumo familiar; aponta o recolhimento pelo adquirente (RAD) e o split payment gradual como principal risco ao caixa.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Split payment",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/artigos/81743/cbs-em-2027-aliquota-rad-e-split-payment/"
     }
   ]
 }
