@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T16:55:25-03:00",
+  "atualizado_em": "2026-12-30T17:55:58-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,93 @@
     }
   ],
   "itens": [
+    {
+      "id": "paraibabusiness-2026-12-30-paraiba-lei-14853-ibs-municipios",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T17:55:58-03:00",
+      "titulo": "Paraíba Business: na Paraíba, população vai definir 80% da parte do IBS estadual que cabe aos municípios",
+      "resumo": "A Lei estadual 14.853, publicada em 29/12, reparte os 25% do IBS do Estado destinados às prefeituras: 80% pela população, 10% por desempenho escolar, 5% por preservação ambiental e 5% em cotas iguais. A Sefaz-PB calcula os índices e o CGIBS faz os repasses.",
+      "fonte": "Paraíba Business",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://paraibabusiness.com.br/paraiba-muda-regra-de-distribuicao-do-ibs-entre-os-municipios/"
+    },
+    {
+      "id": "campograndenews-2026-12-30-agua-campo-grande-cbs-marco",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T17:55:58-03:00",
+      "titulo": "Campo Grande News: agência de Campo Grande adia para 1º de março a CBS e o IBS na conta de água; em janeiro, só o reajuste de 4,49%",
+      "resumo": "A Portaria Agereg 48, de 30/12, adapta a cobrança ao acordo homologado no STF. A tarifa sobe 4,49% em 3 de janeiro e continua com PIS e Cofins até 28 de fevereiro; os novos tributos entram em 1º de março de 2027.",
+      "fonte": "Campo Grande News",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.campograndenews.com.br/cidades/capital/capital-mantem-reajuste-da-agua-mas-adia-novos-tributos-apos-decisao-do-stf"
+    },
+    {
+      "id": "aratuon-2026-12-30-embasa-tarifa-sem-pis-cofins-marco",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T17:55:58-03:00",
+      "titulo": "Aratu On: na Bahia, conta de água sem PIS/Cofins embutidos fica para março, e a redução prevista na tarifa da Embasa é adiada",
+      "resumo": "A agência reguladora Agersa transferiu de 1º de janeiro para 1º de março de 2027 a nova tabela da Embasa, que retira PIS/Pasep e Cofins dos valores de água e esgoto. Até 28 de fevereiro valem as tarifas atuais; a tabela não foi cancelada.",
+      "fonte": "Aratu On",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://aratuon.com.br/economia/reducao-na-conta-de-agua-na-bahia-e-adiada-apos-decisao-do-stf-saiba-quando-novos-valores-entram-em-vigor-/"
+    },
+    {
+      "id": "migalhas-2026-12-30-cgsn-200-simples-suspensao-marco",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T17:55:58-03:00",
+      "titulo": "Migalhas: no Simples, novas tabelas e receita bruta ampliada esperam até março, mas regime de caixa e sublimites separados não voltam",
+      "resumo": "A Resolução CGSN 200 suspende em janeiro e fevereiro a apuração e os créditos de IBS e CBS, os novos anexos e a mudança no cálculo da receita de 12 meses. Seguem valendo o fim do regime de caixa e o sublimite único.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471363/reforma-tributaria-comite-suspende-mudancas-no-simples-ate-marco"
+    },
+    {
+      "id": "migalhas-2026-12-30-pnct-prazo-correcao-28-fevereiro",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T17:55:58-03:00",
+      "titulo": "Migalhas: empresas ganham dois meses, até 28 de fevereiro, para corrigir falhas de IBS e CBS apontadas pelo Fisco nas notas",
+      "resumo": "O prazo do programa de conformidade terminaria em 31 de dezembro e foi estendido pelo Ato Conjunto 28. A espontaneidade do contribuinte fica preservada se não houver procedimento fiscal aberto, e a extensão depende de o acordo homologado no STF continuar em vigor.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471357/receita-amplia-prazo-do-programa-nacional-de-conformidade-tributaria"
+    },
+    {
+      "id": "folhape-2026-12-30-pme-preparacao-cbs-ibs-2027",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T17:55:58-03:00",
+      "titulo": "Folha de Pernambuco: 60% das pequenas e médias empresas não tinham começado a se preparar para a reforma, aponta pesquisa da Qive",
+      "resumo": "O levantamento ouviu 406 profissionais; entre as grandes, 85% já acompanhavam as notas técnicas. A reportagem também cita simulações em que a opção do Simples por recolher CBS e IBS à parte eleva a carga de prestadores de serviços com poucos créditos.",
+      "fonte": "Folha de Pernambuco",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Simples Nacional"
+      ],
+      "url": "https://www.folhape.com.br/economia/o-que-muda-para-as-empresas-com-a-cobranca-da-cbs-e-do-ibs-a-partir-de/532220/"
+    },
     {
       "id": "receita-2026-12-30-comunicado-split-payment",
       "data": "2026-12-30",
@@ -7688,99 +7775,6 @@
         "Documentos fiscais"
       ],
       "url": "https://oantagonista.com.br/oraculo/os-riscos-de-uma-transicao-capenga-na-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-12-15-nfse-dps-ato-conjunto-12",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T15:54:23-03:00",
-      "titulo": "Contábeis: Ato Conjunto 12 exige DPS antes da NFS-e, define a competência por tipo de serviço e prazo de cancelamento até o dia 5",
-      "resumo": "Pelo ato da Receita e do CGIBS, a NFS-e passa a abranger locações, condomínios e bens imateriais; correções são feitas por nova DPS, o transporte intramunicipal tem competência no início da viagem e MEIs, optantes do Simples e ajustes de IBS/CBS usam o emissor nacional.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias",
-        "Transporte"
-      ],
-      "url": "https://contabeis.com.br/noticias/81803/receita-regulamenta-emissao-da-nfs-e-e-dps-por-prestadores-de-servico"
-    },
-    {
-      "id": "camara-2026-12-15-cancelada-audiencia-plp-16-icms",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T14:54:43-03:00",
-      "titulo": "Cancelado debate sobre transição da reforma tributária e impacto na base de cálculo do ICMS",
-      "resumo": "A Comissão de Finanças e Tributação cancelou a audiência pública desta terça (15) sobre o PLP 16/25, que exclui IBS e CBS da base do ICMS na transição de 2026 a 2032. Ainda não há nova data para o debate.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1328250-cancelado-debate-sobre-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms"
-    },
-    {
-      "id": "estradas-2026-12-15-ntc-fretes-2027-cbs-6x1",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T14:54:43-03:00",
-      "titulo": "Estradas: NTC&Logística soma 7,62 pontos de custo extra em 2027 com CBS, reoneração e fim da escala 6×1",
-      "resumo": "Segundo a NTC, a troca de PIS/Cofins pela CBS pesa em média 3,68 pontos sobre a receita das transportadoras (até 9,33 no Simples). A entidade sugere manter o frete atual e somar 10,5% de CBS por fora, como parâmetro de negociação.",
-      "fonte": "Estradas",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://estradas.com.br/fim-escala-6x1-reforma-tributaria-aumento-fretes-2027/"
-    },
-    {
-      "id": "cgibs-2026-12-15-ato-conjunto-13-ipca",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T13:55:20-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 13, de 14 de dezembro de 2026 — aplicação do IPCA na atualização monetária dos valores dos regulamentos da CBS e do IBS",
-      "resumo": "Receita e Comitê Gestor definem como o IPCA corrige limites e valores da CBS e do IBS (comercial exportadora, produtor rural, imóveis, UPF), com atualização mensal ou anual e divulgação até o último dia útil do mês. Se o IBGE atrasar, vale índice provisório, com DF-e de ajuste em até 30 dias.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
-    },
-    {
-      "id": "receita-2026-12-15-pagina-cnpj-tecnico-pessoa-fisica",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T12:53:56-03:00",
-      "titulo": "Receita Federal disponibiliza página para orientar pessoas físicas sobre o CNPJ técnico",
-      "resumo": "Nova página no portal da Receita reúne regras, perguntas e respostas, vídeos, legislação e o guia interativo “Preciso de CNPJ?” sobre o CNPJ da pessoa física. A inscrição, apenas cadastral, identifica estabelecimentos para IBS e CBS e passa a ser obrigatória em 1º/1/2027 nas hipóteses legais.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Obrigações acessórias",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-pagina-para-orientar-pessoas-fisicas-sobre-o-cnpj-tecnico"
-    },
-    {
-      "id": "receita-federal-2026-12-15-api-pgdas-d",
-      "data": "2026-12-15",
-      "adicionado_em": "2026-12-15T11:54:02-03:00",
-      "titulo": "Receita Federal divulga documentação da nova API do PGDAS-D",
-      "resumo": "A Receita publicou no portal Receita Integra a documentação técnica da nova API do PGDAS-D e, no Portal do Simples, material de apoio ao PGDAS-D 2027 com a nova classificação de atividades. A API passa a valer em 1º/02/2027, para as declarações de janeiro de 2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
     }
   ]
 }
