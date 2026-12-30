@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T03:56:05-03:00",
+  "atualizado_em": "2026-12-30T04:55:09-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -95,12 +95,6 @@
       "url": "https://dfe-portal.svrs.rs.gov.br/DFE/DownloadArquivoEstatico/?sistema=DFE&tipoArquivo=16&nomeArquivo=IT%202025.002%20v.1.80%20-%20Tabelas%20de%20Classifica%C3%A7%C3%A3o%20do%20IBS%20e%20da%20CBS.pdf"
     },
     {
-      "data": "2027-01-07",
-      "titulo": "CBS sobre combustíveis: alíquotas da Portaria MF 3.074 passam a produzir efeitos",
-      "detalhe": "91º dia contado da publicação (DOU extra de 9/10/2026); gasolina R$ 0,7925/l, diesel R$ 0,3515/l. Com o adiamento homologado no STF, a cobrança efetiva da CBS começa em 1º/03/2027",
-      "url": "https://www.in.gov.br/web/dou/-/portaria-mf-n-3.074-de-9-de-outubro-de-2026-737756370"
-    },
-    {
       "data": "2027-01-15",
       "titulo": "DeRE — eventos de dezembro/2026",
       "detalhe": "Prazo de entrega dos eventos de dezembro de 2026; retorno do Fechamento Mensal segue temporariamente sem totalizadores (aviso MS1271 não indica erro)",
@@ -165,6 +159,12 @@
       "titulo": "Simples Nacional — fim da suspensão das regras de IBS e CBS (Res. CGSN 200/2026)",
       "detalhe": "Até esta data, apuração, recolhimento e anexos seguem como em 31/12/2026; as regras das Resoluções CGSN 186, 190, 196 e 199 ligadas ao IBS e à CBS voltam a valer em 1º/03. O fim do regime de caixa e o sublimite único não foram suspensos",
       "url": "https://www.in.gov.br/web/dou/-/resolucao-cgsn-n-200-de-28-de-dezembro-de-2026-753087811"
+    },
+    {
+      "data": "2027-03-01",
+      "titulo": "CBS sobre combustíveis: alíquotas revisadas pela Portaria MF 3.543/2026",
+      "detalhe": "Substitui a tabela da Portaria MF 3.074, com efeitos a partir de 1º/03/2027. Gasolina passa de R$ 0,7925 para R$ 0,8404 por litro; diesel, de R$ 0,3515 para R$ 0,3771; biodiesel (B100), R$ 0,1480",
+      "url": "https://efficienza.com.br/portaria-mf-no-3-543-de-30-de-novembro-de-2026/"
     },
     {
       "data": "2027-03-01",
@@ -306,6 +306,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "atlas-publico-2026-12-30-arsesp-sabesp-pis-cofins-transitorio",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T04:55:09-03:00",
+      "titulo": "Atlas Público: conta da Sabesp terá PIS/Cofins de 6,1325% em janeiro e fevereiro; CBS e IBS só entram em março",
+      "resumo": "A Deliberação Arsesp 1.888 mantém as tarifas sem os tributos embutidos e manda discriminá-los na fatura até 28/02. Outra norma, a 1.887, adia para 1º/03/2027 a retirada de PIS/Cofins das tarifas de água e esgoto de outros prestadores paulistas.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/estados/sp/noticias/arsesp-mantem-tarifas-desoneradas-da-sabesp-e-fixa-cobranca-116119"
+    },
     {
       "id": "atlaspublico-2026-12-29-cgsn-200-regime-regular",
       "data": "2026-12-29",
@@ -7767,21 +7782,6 @@
         "Split payment"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs"
-    },
-    {
-      "id": "agencia-camara-2026-12-11-pec-ajuste-fiscal-segundo-turno",
-      "data": "2026-12-11",
-      "adicionado_em": "2026-12-11T13:53:37-03:00",
-      "titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno; proposta será promulgada hoje",
-      "resumo": "A PEC 26/26 passou em 2º turno por 362 a 121 e tinha promulgação marcada para as 17h de 11/12. Saíram os limites a repasses do FPE/FPM, a doações de empresas a campanhas e o trecho sobre precatórios; é a PEC que preserva o uso de créditos de PIS/Cofins contra a CBS.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "Créditos",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje"
     }
   ]
 }
