@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T14:55:21-03:00",
+  "atualizado_em": "2026-12-30T15:55:26-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -306,6 +306,52 @@
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-30-prorrogacao-pnct",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T15:55:26-03:00",
+      "titulo": "Receita Federal e Comitê Gestor do IBS prorrogam programa que protege e orienta contribuintes na adaptação à Reforma Tributária",
+      "resumo": "O Programa Nacional de Conformidade Tributária vai até 28/02/2027, pelo Ato Conjunto RFB/CGIBS 28/2026. A Receita diz que dificuldades de adaptação não devem gerar penalidade automática e que haverá acompanhamento e chance de corrigir inconsistências.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal do Brasil",
+      "tipo": "oficial",
+      "temas": [
+        "Obrigações acessórias",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria"
+    },
+    {
+      "id": "reformatributaria-2026-12-30-26-atos-dezembro",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T15:55:26-03:00",
+      "titulo": "Portal da Reforma Tributária: levantamento reúne por tema os 26 atos e portarias que o Fisco publicou em dezembro",
+      "resumo": "São 20 atos conjuntos, três atos técnicos conjuntos, duas portarias conjuntas e uma portaria do CGIBS. Comércio exterior concentra oito normas; documentos fiscais e split payment, cinco. Duas portarias fixam créditos presumidos de 2027 em compras de transportador autônomo e produtor rural.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Créditos",
+        "Transporte"
+      ],
+      "url": "https://www.reformatributaria.com/iva/atos-conjuntos-cbs-ibs-dezembro-2026/"
+    },
+    {
+      "id": "migalhas-2026-12-30-imoveis-cib-2027",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-30T15:55:26-03:00",
+      "titulo": "Migalhas: código nacional do imóvel chega em janeiro às cidades fora das capitais, sem tornar o proprietário contribuinte de CBS e IBS",
+      "resumo": "Artigo explica que o CIB identifica o imóvel, mas não cria imposto. Pessoa física só entra nos novos tributos pelo aluguel com mais de três imóveis e receita acima de cerca de R$ 260,5 mil em 2026; empresa no regular paga mesmo com um só.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.migalhas.com.br/depeso/471342/reforma-tributaria-em-2027-o-que-muda-para-quem-possui-imoveis"
+    },
     {
       "id": "migalhas-2026-12-30-adiantamento-clientes-parte-3",
       "data": "2026-12-30",
@@ -7733,51 +7779,6 @@
         "Alíquotas"
       ],
       "url": "https://www.contabeis.com.br/artigos/81743/cbs-em-2027-aliquota-rad-e-split-payment/"
-    },
-    {
-      "id": "ncnews-2026-12-14-receita-regras-chave-ate-janeiro",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T05:54:42-03:00",
-      "titulo": "NC News: a duas semanas da CBS, regras-chave da Receita ainda saem até janeiro e o percentual do crédito presumido do frete com autônomo segue indefinido",
-      "resumo": "Reportagem lista pendências para 2027: o percentual do crédito presumido na contratação de transportador autônomo ou MEI ainda não foi definido, a regulamentação dos créditos presumidos foi adiada para 15/12 e a Afrac pede ao menos três meses de testes.",
-      "fonte": "NC News",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://ncnews.com.br/2026/12/14/reforma-tributaria-2027-receita-libera-regras-chave-ate/"
-    },
-    {
-      "id": "fecomerciomg-2026-12-14-cbs-105-amicus-adi-8053",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-15T05:54:42-03:00",
-      "titulo": "Jurídico Informa – Reforma Tributária: Senado fixa alíquota de referência da CBS em 10,5% para 2027",
-      "resumo": "Fecomércio MG detalha a Resolução do Senado 61/2026 (CBS-padrão de 10,40% em 2027, redutor de 39,7% nas compras públicas) e informa que pediu ingresso como amicus curiae na ADI 8.053, que questiona o início da cobrança; orienta manter os preparativos para janeiro.",
-      "fonte": "Fecomércio MG",
-      "orgao": "Federação do Comércio de Bens, Serviços e Turismo de Minas Gerais",
-      "tipo": "entidade",
-      "temas": [
-        "Alíquotas",
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://fecomerciomg.org.br/noticias/juridico-informa-reforma-tributaria-senado-fixa-aliquota-de-referencia-da-cbs-em-105-para-2027/"
-    },
-    {
-      "id": "contabeis-2026-12-14-cancelamentos-dfe-2028",
-      "data": "2026-12-14",
-      "adicionado_em": "2026-12-14T21:54:00-03:00",
-      "titulo": "Contábeis: prazos nacionais de cancelamento de nove documentos fiscais só valem em 2028, e 2027 será de adaptação",
-      "resumo": "Pelo Ato Conjunto RFB/CGIBS nº 12/2026, que reúne as regras de 18 DF-e do IBS e da CBS, a padronização dos prazos de cancelamento de nove modelos produz efeitos só em 1º/01/2028. O ato não muda incidência, base ou alíquotas nem obriga a refazer sistemas já adaptados.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Documentos fiscais",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81768/ibs-e-cbs-cancelamentos-mudam-so-em-2028/"
     }
   ]
 }
