@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T05:56:09-03:00",
+  "atualizado_em": "2026-12-31T06:55:29-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -324,6 +324,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "dou-2026-12-31-decreto-13226-pis-cofins-gasolina",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T06:55:29-03:00",
+      "titulo": "Decreto nº 13.226, de 30 de dezembro de 2026 — dispõe sobre as alíquotas das contribuições incidentes sobre a gasolina e o etanol hidratado combustível",
+      "resumo": "Com a CBS adiada para março, a gasolina segue com PIS/Cofins em janeiro: R$ 17,81 e R$ 82,21 por m³ (cerca de R$ 0,10 por litro), com Cide zerada até 31/01/2027. O decreto não fixa valores reduzidos para fevereiro.",
+      "fonte": "DOU",
+      "orgao": "Presidência da República",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.226-de-30-de-dezembro-de-2026-753673452"
+    },
+    {
+      "id": "migalhas-2026-12-31-retrospectiva-tributaria-stf-stj",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T06:55:29-03:00",
+      "titulo": "Migalhas: STF tirou o ISS da base de PIS/Cofins por 6 a 5 em 2026, e adiamento da CBS chega a 2027 ainda sem palavra final do plenário",
+      "resumo": "Retrospectiva reúne julgados do ano, como o limite mensal para compensar créditos judiciais acima de R$ 10 milhões, validado pelo STF. O acordo que levou CBS e IBS a março irá ao plenário presencial após destaque de Flávio Dino.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471265/retrospectiva-tributaria-veja-o-que-stf-e-stj-decidiram-em-2026"
+    },
     {
       "id": "g1-2026-12-31-das-mei-2027-cbs-ibs",
       "data": "2026-12-31",
@@ -7760,38 +7791,6 @@
         "Setores"
       ],
       "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/"
-    },
-    {
-      "id": "agencia-senado-2026-12-17-produtor-rural-adia-ibs-cbs-in-natura",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T00:53:00-03:00",
-      "titulo": "Projeto permite que produtor rural adie IBS e CBS na venda de produtos in natura",
-      "resumo": "Senado aprovou por 48 a 8 o PLP 342/2026, de Jayme Campos, que deixa o produtor rural diferir IBS e CBS na venda de produtos agropecuários, pesqueiros e florestais in natura a empresas, com o comprador recolhendo depois; o produtor mantém créditos. Texto vai à Câmara.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
-    },
-    {
-      "id": "setcesp-2026-12-16-credito-cbs-subcontratacao-etc-tac",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-18T05:53:59-03:00",
-      "titulo": "Crédito da CBS e a subcontratação de ETC e TAC",
-      "resumo": "Assessoria jurídica do SETCESP explica que a CBS de 10,5% sobre o frete de janeiro vence em fevereiro, com créditos estimados pela apuração assistida; subcontratação exige CT-e referenciando a chave do contratante, e o percentual do crédito presumido do TAC, que dependerá do CNPJ técnico, só deve sair em janeiro ou fevereiro de 2027.",
-      "fonte": "SETCESP",
-      "orgao": "Sindicato das Empresas de Transportes de Carga de São Paulo e Região",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "http://setcesp.org.br/noticias/credito-da-cbs-e-a-subcontratacao-de-etc-e-tac/"
     }
   ]
 }
