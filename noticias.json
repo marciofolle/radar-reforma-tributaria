@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T03:55:22-03:00",
+  "atualizado_em": "2026-12-31T04:55:40-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -75,6 +75,12 @@
       "titulo": "NF-e de débito e crédito: pagamento antecipado, perda de estoque, redução de valor e recusa de mercadoria (Ajuste SINIEF 49/2025)",
       "detalhe": "Data fixada pelo Ajuste SINIEF 27/2026 (cláusula quinta-A) e não alterada pelo adiamento da CBS e do IBS, segundo artigos do Migalhas e do Portal da Reforma Tributária. Na recusa parcial, a nota é do cliente contribuinte do ICMS (Ajuste 34/2026)",
       "url": "https://www.machadomeyer.com.br/pt/inteligencia-juridica/publicacoes-ij/tributario-ij/ajuste-sinief-27-26-adia-para-2027-emissao-de-notas-de-debito-e-credito-do-icms"
+    },
+    {
+      "data": "2027-01-01",
+      "titulo": "Combustíveis: volume convertido a 20 °C na base de IBS e CBS (Ato Conjunto RFB/CGIBS 31)",
+      "detalhe": "Notas de combustíveis líquidos devem informar volume a 20 °C, volume observado, temperatura e massa específica",
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635"
     },
     {
       "data": "2027-01-04",
@@ -221,6 +227,12 @@
       "url": "https://prefeitura.pbh.gov.br/fazenda/bhiss#modal-avisos-11743"
     },
     {
+      "data": "2027-03-01",
+      "titulo": "Retenção na fonte de IRPJ e CSLL: IN RFB 2.356/2026 entra em vigor",
+      "detalhe": "Data adiada de 1º/01 para 1º/03/2027 pela IN RFB 2.359, em razão da decisão do STF nas ADIs 8.053 e 8.071",
+      "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409"
+    },
+    {
       "data": "2027-03-15",
       "titulo": "NF-e/NFC-e: NT 2026.013 — regras de validação do Imposto Seletivo em produção",
       "detalhe": "Conferência de base, alíquota, valor por item e total do IS; testes a partir de 25/01/2027",
@@ -313,6 +325,21 @@
   ],
   "itens": [
     {
+      "id": "atlaspublico-2026-12-31-mt-lc-863-ibs-municipios",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T04:55:40-03:00",
+      "titulo": "Atlas Público: em Mato Grosso, população definirá 80% da parte do IBS que cabe aos municípios; educação pesa 10%",
+      "resumo": "A LC estadual 863/2026, de 30/12, completa a divisão com 5% por critério ambiental e 5% em partes iguais, e aplica os mesmos índices ao Imposto Seletivo repassado às prefeituras. Os índices preliminares saem até 30 de junho de cada ano.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://atlaspublico.com.br/estados/mt/noticias/mato-grosso-define-criterios-para-dividir-entre-os-116267"
+    },
+    {
       "id": "folha-2026-12-31-ano-novo-tributos-novos",
       "data": "2026-12-31",
       "adicionado_em": "2026-12-31T02:54:54-03:00",
@@ -326,6 +353,69 @@
         "Split payment"
       ],
       "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml"
+    },
+    {
+      "id": "dou-2026-12-30-ato-conjunto-31",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T04:55:40-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 31, de 30 de dezembro de 2026 — dispõe sobre a conversão a 20 °C do volume de combustíveis líquidos na base de cálculo do IBS e da CBS",
+      "resumo": "Gasolina, diesel, etanol, biodiesel e querosene de aviação passam a ter o volume convertido a 20 °C para calcular os tributos, em fatos geradores a partir de 1º/01/2027. A nota deve trazer volume convertido, volume observado, temperatura e massa específica.",
+      "fonte": "DOU",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635"
+    },
+    {
+      "id": "dou-2026-12-30-ato-conjunto-32",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T04:55:40-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 32, de 30 de dezembro de 2026 — permite ao importador certificado no Programa OEA pagar CBS e IBS após a entrega dos bens",
+      "resumo": "O pagamento pode ficar para o 20º dia do mês seguinte à entrega ou liberação da carga. A opção exige despacho por DUIMP e certificação OEA válida, e alcança também bens em entreposto aduaneiro. Efeitos de 1º/01 a 31/12/2027.",
+      "fonte": "DOU",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-32-de-30-de-dezembro-de-2026-753415658"
+    },
+    {
+      "id": "dou-2026-12-30-ato-conjunto-33",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T04:55:40-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 33, de 30 de dezembro de 2026 — disciplina o pagamento da CBS e do IBS em remessas internacionais por Correios e courier",
+      "resumo": "O destinatário paga os tributos aos Correios ou à empresa de courier, que recolhe CBS e IBS separadamente, com o próprio CNPJ, e entrega demonstrativo que os discrimina. O recolhimento pode ser agrupado se cada remessa continuar identificável. Vale desde 30/12.",
+      "fonte": "DOU",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Transporte"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-33-de-30-de-dezembro-de-2026-753415268"
+    },
+    {
+      "id": "dou-2026-12-30-in-rfb-2359",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T04:55:40-03:00",
+      "titulo": "Instrução Normativa RFB nº 2.359, de 30 de dezembro de 2026 — altera a IN RFB nº 2.356, sobre retenção na fonte de IRPJ e CSLL",
+      "resumo": "A IN 2.356/2026, com as novas regras de retenção de IRPJ e CSLL, passa a vigorar em 1º de março de 2027, e não mais em 1º de janeiro. A mudança cita a decisão do STF nas ADIs 8.053 e 8.071, que adiou a cobrança da CBS e do IBS.",
+      "fonte": "DOU",
+      "orgao": "Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Obrigações acessórias",
+        "Legislação"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409"
     },
     {
       "id": "investnews-2026-12-30-calendario-simples-2027",
@@ -7704,84 +7794,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://portaldocomercio.org.br/acoes-institucionais/reforma-tributaria-cnc-destaca-novos-prazos-de-recolhimento-da-cbs-e-do-ibs"
-    },
-    {
-      "id": "brasil247-2026-12-16-sebrae-simples-declaracoes-2027",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T20:54:00-03:00",
-      "titulo": "Brasil 247: Sebrae orienta empresas do Simples a ajustar PGDAS-D e Defis às regras de IBS e CBS de 2027",
-      "resumo": "Com a Resolução CGSN 196/2026, quem usa regime de caixa deve levar à apuração de dezembro de 2026 as vendas ainda não recebidas; valores retidos por split payment ou RAD podem ser deduzidos no PGDAS-D, e o declarado prevalece sobre o destacado na nota.",
-      "fonte": "Brasil 247",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias",
-        "Split payment"
-      ],
-      "url": "https://www.brasil247.com/sebrae/empresas-do-simples-devem-ajustar-declaracoes-para-regras-de-2027-diz-sebrae"
-    },
-    {
-      "id": "stf-2026-12-16-relator-rejeita-adiar-cbs-ibs-2027",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T18:53:00-03:00",
-      "titulo": "Relator rejeita pedido para adiar cobrança de novos tributos sobre consumo a partir de janeiro de 2027",
-      "resumo": "Dias Toffoli negou as liminares nas ADIs 8.053 (CNA, CNC e CNT) e 8.071 (CNS): a anterioridade anual protege o contribuinte e o Senado já fixou a CBS de 2027 em 10,5%. O referendo ocorre em plenário virtual extraordinário de 17/12, às 11h, a 18/12, às 12h.",
-      "fonte": "STF",
-      "orgao": "Supremo Tribunal Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://noticias.stf.jus.br/postsnoticias/relator-rejeita-pedido-para-adiar-cobranca-de-novos-tributos-sobre-consumo-a-partir-de-janeiro-de-2027/"
-    },
-    {
-      "id": "receita-2026-12-16-simples-2027-receitas-anteriores",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T16:55:00-03:00",
-      "titulo": "Simples Nacional 2027: prazo para conferir e informar receitas anteriores termina em 20 de dezembro",
-      "resumo": "Empresas que entram no Simples em 1º/1/2027 e não eram optantes (ou foram só parte de 2026, ou saíram do Simei) devem revisar no PGDAS-D a receita bruta e a folha de dez/2025 a nov/2026 até 20/12; dezembro vai até 20/01/2027. Os dados definem a alíquota efetiva repassada aos emissores de documentos fiscais.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal do Brasil",
-      "tipo": "oficial",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
-    },
-    {
-      "id": "camara-2026-12-16-barreirinhas-cft-apoio-transicao",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T16:55:00-03:00",
-      "titulo": "Secretário da Receita Federal diz que o governo vai ajudar quem não estiver preparado para reforma tributária",
-      "resumo": "Na Comissão de Finanças e Tributação, Robinson Barreirinhas disse que a Receita considerará a boa-fé de quem não se adaptar a tempo à CBS de 10,5%, admitiu lentidão nos sistemas em janeiro e início de fevereiro e lembrou que o primeiro cashback, das compras do 1º trimestre, sai em abril.",
-      "fonte": "Agência Câmara",
-      "orgao": "Câmara dos Deputados",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Obrigações acessórias",
-        "Legislação"
-      ],
-      "url": "https://www.camara.leg.br/noticias/1330418-secretario-da-receita-federal-diz-que-o-governo-vai-ajudar-quem-nao-estiver-preparado-para-reforma-tributaria"
-    },
-    {
-      "id": "senado-2026-12-16-sancionada-lei-15588-big-techs-imposto-seletivo",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T15:54:20-03:00",
-      "titulo": "Sancionada taxação de big techs e de investimentos hoje isentos",
-      "resumo": "A Lei 15.588/2026 (PL 6.155), sancionada sem vetos e publicada no DOU de 16/12, cria a Cide-Digital de 5% e eleva a CSLL dos bancos, mas também mexe no Imposto Seletivo: PcD ficam isentas na compra de veículos de até R$ 200 mil e pequenos produtores de bebidas alcoólicas terão redução de 10% a 40% na alíquota.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Imposto Seletivo",
-        "Legislação"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
     }
   ]
 }
