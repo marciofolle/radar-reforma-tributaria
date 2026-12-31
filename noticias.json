@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T11:54:42-03:00",
+  "atualizado_em": "2026-12-31T12:55:10-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -336,6 +336,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "vgnoticias-2026-12-31-mt-indices-ibs-2027",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T12:55:10-03:00",
+      "titulo": "VG Notícias: prefeituras de Mato Grosso terão 15 dias para contestar os índices do IBS de 2027",
+      "resumo": "Pela LC estadual 863/2026, a Sefaz publica os índices preliminares em até 15 dias após 30/12 e os definitivos em até 30 dias. O cálculo de 2027 parte de dados de 2025 já usados no ICMS, e o estado regulamenta a lei até 31/07/2027.",
+      "fonte": "VG Notícias",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.vgnoticias.com.br/politica/reforma-tributaria-municipios-de-mt-terao-repasses-vinculados-a-populacao-educacao-e-meio-ambiente/157292"
+    },
     {
       "id": "receita-2026-12-31-perguntas-respostas-transicao-pis-cofins-cbs",
       "data": "2026-12-31",
@@ -7788,21 +7802,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
-    },
-    {
-      "id": "migalhas-2026-12-17-stf-cinco-votos-cbs-ibs-2027",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T18:54:08-03:00",
-      "titulo": "Migalhas: STF já tem cinco votos para referendar decisão de Toffoli e manter CBS e IBS em janeiro de 2027",
-      "resumo": "No plenário virtual, Toffoli, Flávio Dino, Cristiano Zanin, Alexandre de Moraes e Cármen Lúcia votaram para manter a decisão que negou o adiamento pedido nas ADIs 8.053 (CNA, CNC e CNT) e 8.071 (CNS). Falta um voto para a maioria; a sessão vai até sexta (18).",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470822/stf-tem-cinco-votos-para-manter-cobranca-de-ibs-e-cbs-em-2027"
     }
   ]
 }
