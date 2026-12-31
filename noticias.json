@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T13:55:24-03:00",
+  "atualizado_em": "2026-12-31T14:55:53-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -336,6 +336,66 @@
     }
   ],
   "itens": [
+    {
+      "id": "g1-2026-12-31-split-payment-outros-paises",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T14:55:53-03:00",
+      "titulo": "g1: Itália, Polônia, República Tcheca e Azerbaijão já usam modelos parecidos com o split payment, com desenhos diferentes do brasileiro",
+      "resumo": "Reportagem compara experiências externas com base em artigo de autores ligados ao Comsefaz. Estudos feitos para a União Europeia viram custos acima dos benefícios na adoção geral. No Brasil, a crítica é a perda de capital de giro; o governo aponta crédito quase imediato.",
+      "fonte": "g1",
+      "tipo": "imprensa",
+      "temas": [
+        "Split payment",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml"
+    },
+    {
+      "id": "conjur-2026-12-31-credito-presumido-produtor-rural-janeiro-fevereiro",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T14:55:53-03:00",
+      "titulo": "ConJur: na compra de produtor rural, artigo defende crédito presumido de PIS/Cofins até fevereiro e o de CBS só a partir de março",
+      "resumo": "A Portaria Conjunta MF/CGIBS 17 fixa percentuais desde 1º/01/2027 (milho: 4,08% de CBS), mas o autor entende que o acordo no STF adia o direito. Em R$ 100 mil de milho, o crédito antigo rende R$ 2.914 à indústria e o novo, R$ 3.920.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://conjur.com.br/2026-dez-31/credito-presumido-na-compra-de-produtor-rural-qual-regra-vale-em-janeiro-e-fevereiro-de-2027/"
+    },
+    {
+      "id": "atlaspublico-2026-12-31-concidades-saneamento",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T14:55:53-03:00",
+      "titulo": "Atlas Público: Conselho das Cidades recomenda estudo nacional sobre o efeito da reforma nas tarifas e nos investimentos em saneamento",
+      "resumo": "A Resolução 21 do ConCidades, publicada em edição extra do DOU de 30/12, sugere avaliar impactos tarifários e financeiros e levar os riscos do setor à Fazenda, à Receita e ao Comitê Gestor do IBS. São recomendações, sem força obrigatória.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/conselho-das-cidades-recomenda-estudo-nacional-sobre-116225"
+    },
+    {
+      "id": "agenciatocantins-2026-12-31-tce-to-orienta-municipios",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T14:55:53-03:00",
+      "titulo": "Agência Tocantins: TCE-TO pede que prefeituras façam plano de ação e atualizem cadastros para a reforma",
+      "resumo": "Alerta do tribunal recomenda plano com responsáveis, prazos e resultados. Lembra que a NFS-e é obrigatória desde janeiro de 2026, sob risco de suspensão de transferências voluntárias, e que o Cadastro Imobiliário Brasileiro chega em janeiro de 2027 aos municípios fora das capitais.",
+      "fonte": "Agência Tocantins",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "Obrigações acessórias",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.agenciatocantins.com.br/noticia/114809/tribunal-de-contas-do-estado-do-tocantins-orienta-municipios-sobre-adequacao-a-reforma-tributaria"
+    },
     {
       "id": "receita-2026-12-31-chat-instalado",
       "data": "2026-12-31",
@@ -7740,68 +7800,6 @@
         "IBS"
       ],
       "url": "https://cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf"
-    },
-    {
-      "id": "cgibs-2026-12-17-ato-conjunto-17-drawback-suspensao",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T14:55:26-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 17, de 15 de dezembro de 2026 — dispensa de habilitação para fruição da suspensão da CBS e do IBS no regime aduaneiro especial de drawback, na modalidade de suspensão",
-      "resumo": "Até 30/06/2027, empresas no drawback suspensão não precisam da habilitação prevista no regulamento da CBS e do IBS: basta ato concessório válido, emitido pela legislação aduaneira, para suspender os dois tributos na compra de insumos. Aprovado pelo Conselho Superior do CGIBS em 15/12.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Setores",
-        "CBS"
-      ],
-      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf"
-    },
-    {
-      "id": "cgibs-2026-12-17-ato-conjunto-18-reporto-transferencia",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T14:55:26-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 18, de 15 de dezembro de 2026 — autorização para transferência de propriedade de bens adquiridos ao amparo do Reporto antes de cinco anos dos fatos geradores",
-      "resumo": "Equipamentos portuários e ferroviários comprados no Reporto só podem ser transferidos antes de cinco anos com autorização da Receita e do CGIBS. Para outro beneficiário, a suspensão da CBS e do IBS se mantém se o comprador assumir os tributos; para terceiros, paga-se com multa e juros. Até 2027, o aval do IBS é tácito em 10 dias úteis.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Transporte",
-        "Legislação",
-        "Setores"
-      ],
-      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf"
-    },
-    {
-      "id": "infomoney-2026-12-17-stf-maioria-mantem-reforma-1-janeiro",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T07:54:05-03:00",
-      "titulo": "InfoMoney: com seis votos, STF tem maioria para manter a estreia da CBS e do IBS em 1º de janeiro",
-      "resumo": "Toffoli, Dino, Zanin, Cármen Lúcia, Moraes e Fachin votaram no plenário virtual para referendar a decisão que negou o adiamento pedido por CNA, CNC e CNT; o julgamento tinha encerramento previsto para as 12h de 18/12.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/"
-    },
-    {
-      "id": "conjur-2026-12-17-stf-maioria-cronograma-reforma",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T04:53:52-03:00",
-      "titulo": "ConJur: STF forma maioria de seis votos e mantém o cronograma da CBS e do IBS para janeiro de 2027",
-      "resumo": "Edson Fachin se juntou a Toffoli, Dino, Zanin, Cármen Lúcia e Moraes no referendo da decisão que negou as liminares das ADIs 8.053 e 8.071. A sessão virtual extraordinária termina ao meio-dia de sexta (18); o mérito das ações segue sem data.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
     }
   ]
 }
