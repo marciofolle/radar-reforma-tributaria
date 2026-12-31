@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T18:54:51-03:00",
+  "atualizado_em": "2026-12-31T19:54:46-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -397,6 +397,34 @@
         "Legislação"
       ],
       "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-19-de-31-de-dezembro-de-2026-753684055"
+    },
+    {
+      "id": "atlaspublico-2026-12-31-medicamentos-aliquota-zero",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T19:54:46-03:00",
+      "titulo": "Atlas Público: lista de remédios sem CBS e IBS vai de losartana e insulina a vacinas, e não trata do preço ao consumidor",
+      "resumo": "Cada medicamento é identificado por princípio ativo, finalidade, código NCM e número de registro, e pode estar em mais de uma finalidade. O Conselho Superior do Comitê Gestor aprovou a relação em 30/12, depois de consulta ao Ministério da Saúde.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-divulgam-lista-de-116553"
+    },
+    {
+      "id": "atlaspublico-2026-12-31-insumos-defensivos",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T19:54:46-03:00",
+      "titulo": "Atlas Público: glifosato, atrazina e mancozebe estão entre os insumos de defensivos com CBS e IBS 60% menores",
+      "resumo": "A lista revisada também inclui emulsificantes, dispersantes e solventes usados nas formulações. Cada um dos 116 itens traz código NCM, descrição e registro no Ministério da Agricultura, que foi consultado antes da aprovação pelo Comitê Gestor.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/portaria-conjunta-fazenda-cgibs-divulga-lista-revisada-de-116535"
     },
     {
       "id": "receita-2026-12-31-cartilha-tac",
@@ -7803,36 +7831,6 @@
         "IBS"
       ],
       "url": "https://exame.com/brasil/reforma-tributaria-tem-inicio-em-janeiro-mantido-pelo-stf-veja-os-proximos-passos/"
-    },
-    {
-      "id": "migalhas-2026-12-18-parecer-cosit-23-compensacao-cbs",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-18T17:53:00-03:00",
-      "titulo": "Migalhas: Parecer Cosit 23/26 veda usar créditos de outros tributos federais, até judiciais, para pagar a CBS",
-      "resumo": "Pela Receita, só créditos escriturais de PIS e Cofins podem quitar a CBS; indébitos de PIS/Cofins reconhecidos em ação judicial ficam de fora. Advogada do Demarest aponta que o art. 74 da Lei 9.430/1996, que rege a compensação, não foi alterado pela reforma.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Judiciário"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470934/advogada-aponta-riscos-em-vedacao-a-compensacao-de-creditos-da-cbs"
-    },
-    {
-      "id": "contabeis-2026-12-18-reporto-transferencia-bens-ato-18",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-18T16:54:00-03:00",
-      "titulo": "Contábeis: Ato Conjunto 18 permite transferir bens do Reporto com a suspensão de CBS e IBS mediante autorização prévia",
-      "resumo": "Venda a empresa fora do Reporto em até cinco anos exige recolher CBS e IBS suspensos com multa e juros; para outra habilitada, a suspensão segue com aval da Receita e do CGIBS, e até 31/12/2027 o IBS é autorizado tacitamente dez dias úteis após a decisão sobre a CBS.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Legislação",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/"
     }
   ]
 }
