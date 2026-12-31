@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T16:55:17-03:00",
+  "atualizado_em": "2026-12-31T17:55:09-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -357,9 +357,62 @@
       "titulo": "DF-e — prazos nacionais uniformizados de cancelamento (Ato Conjunto RFB/CGIBS 12/2026)",
       "detalhe": "Para nove tipos de documentos fiscais eletrônicos, os prazos nacionais de cancelamento só produzem efeitos a partir de 2028; 2027 fica para adequações",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos"
+    },
+    {
+      "data": "2028-12-31",
+      "titulo": "Caminhoneiro autônomo (TAC) — fim da dispensa de CNPJ",
+      "detalhe": "Vale para o TAC pessoa física que não optou pelo regime regular do IBS e da CBS (Ato Conjunto RFB/CGIBS 8/2026, art. 2º, II). RNTRC e emissão de CT-e continuam obrigatórios",
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_tac_.pdf/view"
     }
   ],
   "itens": [
+    {
+      "id": "receita-2026-12-31-cartilha-tac",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T17:55:09-03:00",
+      "titulo": "Transportador Autônomo de Carga: entenda o CT-e pela Nota Fiscal Fácil e o crédito presumido de IBS e CBS no frete",
+      "resumo": "Cartilha explica que o caminhoneiro autônomo deve emitir CT-e a cada frete, pelo app Nota Fiscal Fácil, e segue sem CNPJ até 31/12/2028 se não optar pelo regime regular. Frete de R$ 1.000 gera R$ 43,42 de crédito a quem contrata, a partir de março.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha_receita_federal_tac_.pdf/view"
+    },
+    {
+      "id": "receita-2026-12-31-cartilha-contribuintes",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T17:55:09-03:00",
+      "titulo": "Orientação para contribuintes: veja o que muda na nota fiscal até 1º de março de 2027",
+      "resumo": "Cartilha separa por perfil quem precisa de CNPJ, emite nota e paga CBS e IBS: nanoempreendedor, MEI, pessoa física com CNPJ técnico, Simples \"puro\" ou \"híbrido\" e Lucro Presumido ou Real. Inclui prazos, exemplos de destaque e requisitos do Programa de Conformidade.",
+      "fonte": "Receita Federal",
+      "orgao": "Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Simples Nacional"
+      ],
+      "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/cartilhas-e-folhetos/cartilhas-da-reforma-tributaria-do-consumo/cartilha-orientacao-para-contribuintes.pdf/view"
+    },
+    {
+      "id": "brasil247-2026-12-31-cartilha-nota-fiscal",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T17:55:09-03:00",
+      "titulo": "Brasil 247: cartilha da Receita condiciona proteção contra erros na nota a quatro exigências, entre elas ter contador responsável",
+      "resumo": "Até 28/02, erro no destaque de CBS e IBS não gera responsabilização para quem amplia a emissão correta, corrige inconsistências, responde ao Fisco no prazo e mantém contador indicado. Transporte aéreo, semiurbano e metropolitano de passageiros só emite com os tributos em março.",
+      "fonte": "Brasil 247",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Obrigações acessórias",
+        "Transporte"
+      ],
+      "url": "https://www.brasil247.com/economia/cobranca-de-cbs-e-ibs-comeca-em-1o-de-marco-de-2027-veja-o-que-muda/"
+    },
     {
       "id": "blogdoaftm-2026-12-31-perguntas-respostas-transicao-pis-cofins",
       "data": "2026-12-31",
@@ -7778,52 +7831,6 @@
         "CBS"
       ],
       "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-17-durigan-is-definitivo-2028",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-20T11:20:00-03:00",
-      "titulo": "Portal da Reforma Tributária: Imposto Seletivo definitivo será negociado com os setores no início de 2027, diz Durigan",
-      "resumo": "Em 2027 o IS repete as alíquotas do IPI (Lei 15.588/2026), com IPI em janeiro e IS a partir de fevereiro, mas passa a ter correção automática pela inflação. O governo tem até 31/05/2027 para enviar o projeto com as alíquotas que valem a partir de 2028.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/impostoseletivo/durigan-imposto-seletivo-2028-pergunta-portal/"
-    },
-    {
-      "id": "folhape-2026-12-17-simples-hibrido-cancelamento-20-12",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-19T10:20:00-03:00",
-      "titulo": "Folha de Pernambuco: optante do Simples que escolheu o modelo híbrido de CBS e IBS tem até domingo (20) para desistir",
-      "resumo": "Empresas que aderiram em outubro ao recolhimento de CBS e IBS pelo regime regular podem voltar ao DAS unificado até 20/12. A reportagem ressalta que os créditos do híbrido não chegam ao consumidor final e cita 18 milhões de optantes do Simples, segundo o IBPT.",
-      "fonte": "Folha de Pernambuco",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://folhape.com.br/economia/simples-nacional-prazo-para-cancelar-modelo-hibrido-de-cbs-e-ibs/530407"
-    },
-    {
-      "id": "fenacon-2026-12-17-ampliado-prazo-pagar-cbs-ibs-2027",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-19T06:54:02-03:00",
-      "titulo": "Ampliado o prazo para pagar CBS e IBS de janeiro a outubro de 2027",
-      "resumo": "A Fenacon detalha o Ato Conjunto RFB/CGIBS nº 15: o valor estimado vence no último dia útil do mês seguinte e o saldo definitivo no segundo mês seguinte (último dia útil até maio; dia 15 de junho a outubro). Importação de bens fica fora.",
-      "fonte": "Fenacon",
-      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://fenacon.org.br/reforma-tributaria/ampliado-o-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027/"
     }
   ]
 }
