@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T06:55:29-03:00",
+  "atualizado_em": "2026-12-31T07:56:04-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -129,6 +129,12 @@
       "titulo": "PGDAS-D — receitas anteriores de dezembro/2026 (novos optantes do Simples)",
       "detalhe": "Último prazo para conferir receita bruta e folha de dezembro de 2026 no módulo Receitas Anteriores à Opção; dados entram no cálculo da alíquota efetiva",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
+    },
+    {
+      "data": "2027-01-31",
+      "titulo": "Combustíveis — último dia dos valores de PIS/Cofins fixados para janeiro (Decreto 13.226/2026)",
+      "detalhe": "Gasolina paga R$ 17,81 de PIS/Pasep e R$ 82,21 de Cofins por m³, com Cide zerada; etanol hidratado segue zerado. O decreto não traz valores para fevereiro; a CBS só substitui PIS/Cofins em 1º/03",
+      "url": "https://www.in.gov.br/web/dou/-/decreto-n-13.226-de-30-de-dezembro-de-2026-753673452"
     },
     {
       "data": "2027-02-01",
@@ -324,6 +330,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "atlas-publico-2026-12-31-remessas-correios-couriers",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T07:56:04-03:00",
+      "titulo": "Atlas Público: em compras internacionais, Correios e courier terão de vincular cada encomenda à CBS e ao IBS pagos pelo destinatário",
+      "resumo": "A regra vale para encomendas liberadas com Declaração de Importação de Remessa. O comprador deve receber demonstrativo com base e valor de cada tributo, além do comprovante de pagamento, e a empresa registra CBS e IBS em separado nos seus sistemas.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Transporte"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-do-ibs-definem-como-correios-e-116255"
+    },
+    {
+      "id": "atlas-publico-2026-12-31-combustiveis-2027-cbs",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T07:56:04-03:00",
+      "titulo": "Atlas Público: gasolina volta a pagar cerca de R$ 0,07 por litro de tributo federal em janeiro; diesel só muda em março, com a CBS",
+      "resumo": "Balanço do setor calcula o efeito na bomba já com 32% de etanol na mistura. O diesel não tem mudança tributária em janeiro, mas o subsídio de R$ 2,12 por litro vai até o dia 25. Em março, a CBS do diesel será de R$ 0,3771 por litro.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Setores",
+        "Transporte"
+      ],
+      "url": "https://atlaspublico.com.br/analises/2026-em-regulacao-petroleo-e-gas"
+    },
     {
       "id": "dou-2026-12-31-decreto-13226-pis-cofins-gasolina",
       "data": "2026-12-31",
@@ -7760,37 +7796,6 @@
         "Transporte"
       ],
       "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
-    },
-    {
-      "id": "infomoney-2026-12-17-senado-aprova-adiamento-ibs-cbs-agro",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T08:55:00-03:00",
-      "titulo": "InfoMoney: Senado aprova por 48 a 8 o PLP 342 que deixa adiar IBS e CBS sobre produtos agropecuários in natura",
-      "resumo": "O projeto permite ao fornecedor do regime regular optar, operação a operação, por diferir IBS e CBS na venda de produtos agropecuários, pesqueiros e florestais in natura, sem perda de créditos. O relator incluiu regras para cooperativas; o governo foi contra e o texto segue para a Câmara.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www.infomoney.com.br/politica/senado-aprova-projeto-que-adia-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/"
-    },
-    {
-      "id": "fenacon-2026-12-17-senado-aprova-mudancas-regulamentacao",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T04:54:00-03:00",
-      "titulo": "Senado aprova mudanças na regulamentação da Reforma Tributária",
-      "resumo": "Fenacon resume os três PLPs aprovados pelo Senado em 16/12: o PLP 321/2026, que amplia crédito presumido e diferimento de IBS/CBS na reciclagem e segue à sanção; o PLP 342/2026, de diferimento para o produtor rural; e o PLP 45/2026, de créditos para filantrópicas, ambos à Câmara.",
-      "fonte": "Fenacon",
-      "orgao": "Federação Nacional das Empresas de Serviços Contábeis",
-      "tipo": "entidade",
-      "temas": [
-        "Legislação",
-        "Créditos",
-        "Setores"
-      ],
-      "url": "https://fenacon.org.br/noticias/senado-aprova-mudancas-na-regulamentacao-da-reforma-tributaria/"
     }
   ]
 }
