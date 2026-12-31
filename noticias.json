@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T10:55:56-03:00",
+  "atualizado_em": "2026-12-31T11:54:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -502,6 +502,21 @@
         "Split payment"
       ],
       "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml"
+    },
+    {
+      "id": "contabeis-2026-12-30-nota-fiscal-virada-do-ano",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T11:54:42-03:00",
+      "titulo": "Contábeis: na virada do ano, nota de serviço de condomínios e locações, gás, água e combustíveis têm datas próprias para IBS e CBS",
+      "resumo": "Roteiro do portal reúne as exigências já em vigor desde agosto e as que começam em janeiro e março de 2027. O texto se baseia no Ato Conjunto 7/2026; parte das datas de janeiro, como a de locações e condomínios, passou depois para 1º/03.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Documentos fiscais",
+        "Simples Nacional",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81562/nota-fiscal-veja-o-que-muda-para-empresas-em-2027/"
     },
     {
       "id": "economia-go-2026-12-30-produtor-rural-cnpj-mais-prazo",
@@ -2063,6 +2078,21 @@
         "Setores"
       ],
       "url": "https://www.migalhas.com.br/quentes/471291/quem-recebe-aluguel-precisa-de-cnpj-em-2027"
+    },
+    {
+      "id": "mixvale-2026-12-28-ibs-cbs-base-icms-estados",
+      "data": "2026-12-28",
+      "adicionado_em": "2026-12-31T11:54:42-03:00",
+      "titulo": "Mix Vale: SP, MG, AL, PE, PR e DF já firmaram que IBS e CBS entram na base do ICMS em 2027",
+      "resumo": "A reportagem lista os atos de cada Fisco, como a Consulta 48/2026 do Paraná e a 20/2026 de Minas. Só entrar com ação não suspende a cobrança: é preciso liminar ou depósito. O texto cita 1º/01 e não trata do adiamento para março.",
+      "fonte": "Mix Vale",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Judiciário"
+      ],
+      "url": "https://www.mixvale.com.br/2026/12/28/sefaz-sp-inclui-ibs-e-cbs-no-icms-a-partir-de-1o-de-janeiro-de-2027/"
     },
     {
       "id": "atlaspublico-2026-12-28-balanco-atos-conjuntos",
@@ -7773,36 +7803,6 @@
         "IBS"
       ],
       "url": "https://www.migalhas.com.br/quentes/470822/stf-tem-cinco-votos-para-manter-cobranca-de-ibs-e-cbs-em-2027"
-    },
-    {
-      "id": "migalhas-2026-12-17-goiania-juiz-nega-excluir-ibs-cbs-icms",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T18:54:08-03:00",
-      "titulo": "Migalhas: em Goiânia, juiz nega liminar à Acieg e mantém IBS e CBS na base do ICMS a partir de 2027",
-      "resumo": "A 2ª Vara da Fazenda Pública Estadual de Goiânia recusou o pedido da associação comercial em mandado de segurança coletivo. Para o juiz, os novos tributos compõem o valor da operação pela Lei Kandir e a exclusão exige previsão específica; ele citou o Tema 1.223 do STJ. Decisão diverge da liminar paulista.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/470791/juiz-nega-excluir-ibs-e-cbs-da-base-de-calculo-do-icms"
-    },
-    {
-      "id": "contabeis-2026-12-17-stj-observatorio-competencia-ibs-cbs",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T18:05:00-03:00",
-      "titulo": "Contábeis: Observatório do STJ reúne-se para discutir competência e valor da causa em ações de IBS e CBS",
-      "resumo": "O Observatório da Reforma Tributária sobre o Consumo do STJ, presidido pela ministra Regina Helena Costa, debateu nesta quinta (17) valor da causa, competência territorial e prevenção de litígios; a proposta de litigante único segue em estudo e não altera regras de ajuizamento.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "IBS",
-        "CBS"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81881/stj-discute-hoje-17-competencia-judicial-para-acoes-de-ibs-e-cbs/"
     }
   ]
 }
