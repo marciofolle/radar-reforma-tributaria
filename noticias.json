@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T07:56:04-03:00",
+  "atualizado_em": "2026-12-31T08:56:15-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -330,6 +330,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "jota-2026-12-31-apocalipse-tributario",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T08:56:15-03:00",
+      "titulo": "JOTA: tributaristas veem regulamentação, julgamento e contencioso de CBS e IBS correndo ao mesmo tempo após o dezembro de 2026",
+      "resumo": "Coluna assinada por advogados do contencioso avalia que o novo sistema pode superar o antigo, mas que defeitos deste tendem a persistir. Para eles, repartir normas e julgamentos de CBS e IBS, que têm a mesma base, entre instituições distintas cria situação inédita.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Judiciário"
+      ],
+      "url": "https://www.jota.info/opiniao-e-analise/colunas/radar-reforma-tributaria/o-apocalipse-tributario"
+    },
     {
       "id": "atlas-publico-2026-12-31-remessas-correios-couriers",
       "data": "2026-12-31",
@@ -7781,21 +7796,6 @@
         "CBS"
       ],
       "url": "https://www.migalhas.com.br/quentes/470802/por-ausencia-de-previsao-legal-justica-exclui-ibs-e-cbs-da-base-de-calculo-do-icms"
-    },
-    {
-      "id": "conjur-2026-12-17-stf-julga-referendo-toffoli-cbs-ibs",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-17T12:54:32-03:00",
-      "titulo": "ConJur: plenário virtual do STF começa a julgar referendo da decisão de Toffoli que manteve CBS e IBS em 2027",
-      "resumo": "A sessão extraordinária sobre as ADIs 8.053 e 8.071, de CNA, CNC, CNT e CNS, vai até 12h de 18/12. As confederações pedem prorrogar as regras de transição de 2026 e tratar 2027 como período de conformidade, sem multas; até agora só há o voto do relator.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "Transporte"
-      ],
-      "url": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
     }
   ]
 }
