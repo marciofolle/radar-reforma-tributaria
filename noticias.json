@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T19:54:46-03:00",
+  "atualizado_em": "2026-12-31T20:55:42-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -366,6 +366,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "reformatributaria-2026-12-31-chat-quorum",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T20:55:42-03:00",
+      "titulo": "Portal da Reforma Tributária: contribuinte individual não poderá acionar diretamente o comitê que harmoniza CBS e IBS",
+      "resumo": "O regimento do CHAT exige ao menos 6 dos 8 membros para abrir a reunião e dá prazo mínimo de 7 dias úteis a pedidos de vista. A reportagem lista os oito titulares indicados pela Receita e pelo Comitê Gestor.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Legislação"
+      ],
+      "url": "https://www.reformatributaria.com/iva/comite-de-harmonizacao-cbs-ibs-instalado/"
+    },
+    {
+      "id": "reformatributaria-2026-12-31-ato-30-datas",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T20:55:42-03:00",
+      "titulo": "Portal da Reforma Tributária: datas de quatro atos de dezembro passam para março, mas valor venal do IPTU segue com referência em 1º de janeiro",
+      "resumo": "A troca feita pelo Ato Conjunto 30 atinge os atos 11, 21, 22 e 23, sobre imóveis, incorporações, automóveis para PcD e seguros. Sem o valor venal de 2027, usa-se o de janeiro de 2026 corrigido pelo IPCA.",
+      "fonte": "Portal da Reforma Tributária",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.reformatributaria.com/decisao-do-stf-receita-comite-gestor-cbs-ibs-marco-2027/"
+    },
     {
       "id": "dou-2026-12-31-portaria-conjunta-20",
       "data": "2026-12-31",
@@ -7800,37 +7830,6 @@
         "IBS"
       ],
       "url": "https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/"
-    },
-    {
-      "id": "fazenda-2026-12-18-cartilha-receita-cbs-boatos",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-18T19:54:00-03:00",
-      "titulo": "Cartilha da Receita Federal tira dúvidas sobre a CBS e desmonta boatos sobre a Reforma Tributária",
-      "resumo": "Cartilha confirma CBS padrão de 10,4% em 2027 (referência de 10,5% menos 0,1 ponto do IBS), cashback automático para famílias do CadÚnico com primeira devolução nas contas em abril de 2027, e desmente cobrança sobre Pix e salários e cadastros pagos para cashback.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "Alíquotas",
-        "Legislação"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cartilha-da-receita-federal-tira-duvidas-sobre-a-cbs-e-desmonta-boatos-sobre-a-reforma-tributaria"
-    },
-    {
-      "id": "exame-2026-12-18-stf-7-votos-mantem-cbs-ibs-janeiro",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-18T17:53:00-03:00",
-      "titulo": "Exame: STF fecha placar de 7 a 3 no plenário virtual e confirma CBS e IBS a partir de 1º de janeiro",
-      "resumo": "Gilmar Mendes completou sete votos com Toffoli pelo referendo nas ADIs 8.053 e 8.071; Fux abriu divergência, seguido por André Mendonça e Nunes Marques. Com isso, a CBS de referência de 10,5% e o IBS de 0,1% começam em 2027 sem o prazo extra de 90 dias pedido pelas confederações.",
-      "fonte": "Exame",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://exame.com/brasil/reforma-tributaria-tem-inicio-em-janeiro-mantido-pelo-stf-veja-os-proximos-passos/"
     }
   ]
 }
