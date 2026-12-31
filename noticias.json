@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T14:55:53-03:00",
+  "atualizado_em": "2026-12-31T15:54:58-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -83,6 +83,12 @@
       "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635"
     },
     {
+      "data": "2027-01-01",
+      "titulo": "DeRE — Produção (Beta) passa a receber os eventos transacionais",
+      "detalhe": "Cada contribuinte transmite só os eventos das operações que realiza; documentação técnica na versão 1.4.1",
+      "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1"
+    },
+    {
       "data": "2027-01-04",
       "titulo": "Ambiente BETA da CBS reabre para visualização e testes",
       "detalhe": "Fechado desde 14/12/2026; volta a fechar em meados de fevereiro para virar sistema definitivo em 1º/03. O PILOTO segue aberto, com pausa na virada do ano",
@@ -99,6 +105,18 @@
       "titulo": "CBS sobre combustíveis: alíquotas da Portaria MF 3.074 passam a produzir efeitos",
       "detalhe": "91º dia contado da publicação (DOU extra de 9/10/2026); gasolina R$ 0,7925/l, diesel R$ 0,3515/l. Com o adiamento homologado no STF, a cobrança efetiva da CBS começa em 1º/03/2027",
       "url": "https://www.in.gov.br/web/dou/-/portaria-mf-n-3.074-de-9-de-outubro-de-2026-737756370"
+    },
+    {
+      "data": "2027-01-10",
+      "titulo": "DeRE — arranjos de pagamento: operações de 1º a 5/01 (D-2241 e D-2242)",
+      "detalhe": "Prazo em dias corridos, sem prorrogação em dia não útil (10/01 é domingo)",
+      "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1"
+    },
+    {
+      "data": "2027-01-14",
+      "titulo": "DeRE — demais eventos transacionais: operações de 1º a 7/01",
+      "detalhe": "Vale para todos os eventos transacionais, exceto D-2241, D-2242 e D-2252. Prazo em dias corridos",
+      "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1"
     },
     {
       "data": "2027-01-15",
@@ -147,6 +165,12 @@
       "titulo": "NF-e/NFC-e: NT 2026.013 — campos do Imposto Seletivo em produção",
       "detalhe": "Testes a partir de 25/01/2027. As tabelas do IS (Informe Técnico 2026.004) entram em homologação em 21/01 e em produção também em 02/02, segundo a Fenacon. O destaque do IS só é obrigatório a partir de 1º/03/2027 (comunicado conjunto de 23/12); as datas técnicas podem ser ajustadas",
       "url": "https://notagateway.com.br/blog/nt-2026-013-imposto-seletivo-ganha-nota-tecnica-propria-na-nf-e-e-na-nfc-e/"
+    },
+    {
+      "data": "2027-02-06",
+      "titulo": "DeRE — evento D-2252 (seguros de ramos elementares e de pessoas sem cobertura por sobrevivência) de janeiro",
+      "detalhe": "Prazo em dias corridos, sem prorrogação em dia não útil (06/02 é sábado)",
+      "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1"
     },
     {
       "data": "2027-02-15",
@@ -336,6 +360,22 @@
     }
   ],
   "itens": [
+    {
+      "id": "cgibs-2026-12-31-dere-eventos-transacionais",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T15:54:58-03:00",
+      "titulo": "Produção (beta) recebe os eventos transacionais em 01/01, e documentação técnica chega à versão 1.4.1",
+      "resumo": "A DeRE passa a aceitar em 1º/01 os eventos por operação de bancos, arranjos de pagamento, seguros, planos de saúde e apostas. Os primeiros prazos são 10/01 (arranjos de pagamento), 14/01 (demais) e 06/02 (seguros do D-2252), sem prorrogação em dia não útil.",
+      "fonte": "CGIBS",
+      "orgao": "Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Obrigações acessórias",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.cgibs.gov.br/dere-producao-beta-recebe-os-eventos-transacionais-em-1-de-janeiro-e-documentacao-tecnica-chega-a-versao-1-4-1"
+    },
     {
       "id": "g1-2026-12-31-split-payment-outros-paises",
       "data": "2026-12-31",
@@ -1676,6 +1716,21 @@
       "url": "https://revistaamazonia.com.br/reforma-tributaria-catadores-cooperativas-ibs-cbs-nota-fiscal/"
     },
     {
+      "id": "migalhas-2026-12-29-aluguel-cnpj-2027",
+      "data": "2026-12-29",
+      "adicionado_em": "2026-12-30T05:54:35-03:00",
+      "titulo": "Migalhas: pessoa física com até três imóveis alugados fica fora de CBS e IBS, mesmo com receita acima do limite",
+      "resumo": "Locador pessoa física só vira contribuinte com quatro ou mais imóveis e receita anual acima de R$ 240 mil (cerca de R$ 260,5 mil corrigidos até outubro). Quem se enquadra precisa de CNPJ técnico, exigência que Receita e CGIBS passaram para 1º de março.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471291/quem-recebe-aluguel-precisa-de-cnpj-em-2027"
+    },
+    {
       "id": "atlaspublico-2026-12-29-cgsn-200-regime-regular",
       "data": "2026-12-29",
       "adicionado_em": "2026-12-30T03:56:05-03:00",
@@ -2125,21 +2180,6 @@
       "url": "https://blogdoaftm.com.br/faltam-3-dias-servicos-e-profissionais-liberais-na-reforma/"
     },
     {
-      "id": "diario-do-comercio-2026-12-29-reforma-governanca-2027",
-      "data": "2026-12-29",
-      "adicionado_em": "2026-12-29T06:54:48-03:00",
-      "titulo": "Diário do Comércio: com crédito dependente do pagamento pelo fornecedor, reforma vira teste de governança em 2027",
-      "resumo": "Advogada lembra que, em regra, o comprador só aproveita o crédito de CBS e IBS se o tributo da etapa anterior for quitado. O Programa de Conformidade afasta multas por divergência de interpretação em 2027, desde que ela seja razoável, fundamentada e de boa-fé.",
-      "fonte": "Diário do Comércio",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://diariodocomercio.com.br/opiniao/coluna/compliance-e-governanca/reforma-tributaria-governanca-2027/"
-    },
-    {
       "id": "jota-2026-12-29-adiamento-seguranca-juridica",
       "data": "2026-12-29",
       "adicionado_em": "2026-12-29T07:55:19-03:00",
@@ -2155,19 +2195,19 @@
       "url": "https://www.jota.info/coberturas-especiais/jurisprudente/adiamento-da-reforma-tributaria-e-seguranca-juridica"
     },
     {
-      "id": "migalhas-2026-12-29-aluguel-cnpj-2027",
+      "id": "diario-do-comercio-2026-12-29-reforma-governanca-2027",
       "data": "2026-12-29",
-      "adicionado_em": "2026-12-30T05:54:35-03:00",
-      "titulo": "Migalhas: pessoa física com até três imóveis alugados fica fora de CBS e IBS, mesmo com receita acima do limite",
-      "resumo": "Locador pessoa física só vira contribuinte com quatro ou mais imóveis e receita anual acima de R$ 240 mil (cerca de R$ 260,5 mil corrigidos até outubro). Quem se enquadra precisa de CNPJ técnico, exigência que Receita e CGIBS passaram para 1º de março.",
-      "fonte": "Migalhas",
+      "adicionado_em": "2026-12-29T06:54:48-03:00",
+      "titulo": "Diário do Comércio: com crédito dependente do pagamento pelo fornecedor, reforma vira teste de governança em 2027",
+      "resumo": "Advogada lembra que, em regra, o comprador só aproveita o crédito de CBS e IBS se o tributo da etapa anterior for quitado. O Programa de Conformidade afasta multas por divergência de interpretação em 2027, desde que ela seja razoável, fundamentada e de boa-fé.",
+      "fonte": "Diário do Comércio",
       "tipo": "imprensa",
       "temas": [
+        "Créditos",
         "CBS",
-        "IBS",
-        "Setores"
+        "IBS"
       ],
-      "url": "https://www.migalhas.com.br/quentes/471291/quem-recebe-aluguel-precisa-de-cnpj-em-2027"
+      "url": "https://diariodocomercio.com.br/opiniao/coluna/compliance-e-governanca/reforma-tributaria-governanca-2027/"
     },
     {
       "id": "mixvale-2026-12-28-ibs-cbs-base-icms-estados",
@@ -2787,6 +2827,21 @@
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco"
     },
     {
+      "id": "conjur-2026-12-27-janelas-quebradas-direito-tributario",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-27T20:54:16-03:00",
+      "titulo": "ConJur: conselheira do Carf vê na disputa de última hora sobre adiar a CBS um sinal de que a noventena perdeu força",
+      "resumo": "Para a autora, a reforma falhará se repetir a base instável do sistema atual, com contencioso de R$ 5,69 trilhões (74,8% do PIB), segundo o Insper. Ela também critica a alta da presunção de lucro prevista na LC 239/2026.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Legislação",
+        "Judiciário"
+      ],
+      "url": "https://conjur.com.br/2026-dez-27/as-janelas-quebradas-do-direito-tributario-brasileiro/"
+    },
+    {
       "id": "conjur-2026-12-27-oportunidade-historica-juizes",
       "data": "2026-12-27",
       "adicionado_em": "2026-12-27T17:53:49-03:00",
@@ -2800,6 +2855,21 @@
         "CBS"
       ],
       "url": "https://conjur.com.br/2026-dez-27/reforma-tributaria-e-uma-oportunidade-historica-aos-juizes-brasileiros"
+    },
+    {
+      "id": "conjur-2026-12-27-acordo-fato-superveniente",
+      "data": "2026-12-27",
+      "adicionado_em": "2026-12-27T16:53:57-03:00",
+      "titulo": "ConJur: advogada defende esticar o adiamento de CBS e IBS até 31 de março, para completar 90 dias de transição",
+      "resumo": "Para Tarsila Fernandes, o acordo homologado por Toffoli veio tarde, mas é bem-vindo: dá cerca de 80 dias entre a publicação da alíquota, em 11/12, e a cobrança, em 1º/03. Ela sugere ainda uma comissão especial para acompanhar a implantação.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/"
     },
     {
       "id": "blog-aftm-2026-12-27-fundos-reforma",
@@ -2829,36 +2899,6 @@
         "Simples Nacional"
       ],
       "url": "https://mais.opovo.com.br/jornal/farol/2026/12/27/reforma-tributaria-o-preco-do-adiamento.html"
-    },
-    {
-      "id": "conjur-2026-12-27-acordo-fato-superveniente",
-      "data": "2026-12-27",
-      "adicionado_em": "2026-12-27T16:53:57-03:00",
-      "titulo": "ConJur: advogada defende esticar o adiamento de CBS e IBS até 31 de março, para completar 90 dias de transição",
-      "resumo": "Para Tarsila Fernandes, o acordo homologado por Toffoli veio tarde, mas é bem-vindo: dá cerca de 80 dias entre a publicação da alíquota, em 11/12, e a cobrança, em 1º/03. Ela sugere ainda uma comissão especial para acompanhar a implantação.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-27/tardio-mas-bem-vindo-o-acordo-da-reforma-tributaria-como-fato-superveniente-no-supremo/"
-    },
-    {
-      "id": "conjur-2026-12-27-janelas-quebradas-direito-tributario",
-      "data": "2026-12-27",
-      "adicionado_em": "2026-12-27T20:54:16-03:00",
-      "titulo": "ConJur: conselheira do Carf vê na disputa de última hora sobre adiar a CBS um sinal de que a noventena perdeu força",
-      "resumo": "Para a autora, a reforma falhará se repetir a base instável do sistema atual, com contencioso de R$ 5,69 trilhões (74,8% do PIB), segundo o Insper. Ela também critica a alta da presunção de lucro prevista na LC 239/2026.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Legislação",
-        "Judiciário"
-      ],
-      "url": "https://conjur.com.br/2026-dez-27/as-janelas-quebradas-do-direito-tributario-brasileiro/"
     },
     {
       "id": "uol-2026-12-26-industria-servicos-carga",
@@ -3109,6 +3149,35 @@
         "Obrigações acessórias"
       ],
       "url": "https://tribunapopular.com.br/reforma-adiada-para-marco-o-que-muda-para-o-produtor-e-por-que-o-livro-caixa-precisa-estar-em-dia"
+    },
+    {
+      "id": "migalhas-2026-12-25-oab-adi-8078",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-27T10:54:12-03:00",
+      "titulo": "Migalhas: se o STF negar 2028, OAB quer cobrança da CBS só a partir de 12 de março, pela noventena",
+      "resumo": "Na ADI 8.078, a Ordem pede início em 1º/01/2028 e, como alternativa, 90 dias contados da fixação da alíquota de 10,5% pelo Senado. Alega que mudar em março imporia dois regimes no mesmo ano a contratos continuados.",
+      "fonte": "Migalhas",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.migalhas.com.br/quentes/471203/oab-pede-em-acao-no-stf-adiamento-da-reforma-tributaria-para-2028"
+    },
+    {
+      "id": "infomoney-2026-12-25-lula-cesta-basica",
+      "data": "2026-12-25",
+      "adicionado_em": "2026-12-27T01:55:33-03:00",
+      "titulo": "InfoMoney: Lula promete alimentos mais baratos em 2027 com cesta básica sem CBS e IBS, mas queda de preço não é automática",
+      "resumo": "No pronunciamento de Natal, o presidente citou o fim do imposto sobre a cesta básica. A reportagem pondera que a cobrança dos novos tributos só começa em 1º de março e que os preços também dependem de custos, câmbio e clima.",
+      "fonte": "InfoMoney",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://infomoney.com.br/politica/lula-promessas-2027-cesta-basica-tarifa-zero"
     },
     {
       "id": "imirante-2026-12-25-mp-569-ibs-municipios-maranhao",
@@ -3405,35 +3474,6 @@
         "Setores"
       ],
       "url": "https://conjur.com.br/2026-dez-25/2026-o-ano-que-so-termina-depois-do-carnaval/"
-    },
-    {
-      "id": "infomoney-2026-12-25-lula-cesta-basica",
-      "data": "2026-12-25",
-      "adicionado_em": "2026-12-27T01:55:33-03:00",
-      "titulo": "InfoMoney: Lula promete alimentos mais baratos em 2027 com cesta básica sem CBS e IBS, mas queda de preço não é automática",
-      "resumo": "No pronunciamento de Natal, o presidente citou o fim do imposto sobre a cesta básica. A reportagem pondera que a cobrança dos novos tributos só começa em 1º de março e que os preços também dependem de custos, câmbio e clima.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores",
-        "Alíquotas"
-      ],
-      "url": "https://infomoney.com.br/politica/lula-promessas-2027-cesta-basica-tarifa-zero"
-    },
-    {
-      "id": "migalhas-2026-12-25-oab-adi-8078",
-      "data": "2026-12-25",
-      "adicionado_em": "2026-12-27T10:54:12-03:00",
-      "titulo": "Migalhas: se o STF negar 2028, OAB quer cobrança da CBS só a partir de 12 de março, pela noventena",
-      "resumo": "Na ADI 8.078, a Ordem pede início em 1º/01/2028 e, como alternativa, 90 dias contados da fixação da alíquota de 10,5% pelo Senado. Alega que mudar em março imporia dois regimes no mesmo ano a contratos continuados.",
-      "fonte": "Migalhas",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.migalhas.com.br/quentes/471203/oab-pede-em-acao-no-stf-adiamento-da-reforma-tributaria-para-2028"
     },
     {
       "id": "esimples-auditoria-2026-12-24-prazo-regime-regular-nao-reaberto",
@@ -4260,6 +4300,21 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/cte-preco-final-frete-ibs-cbs/"
+    },
+    {
+      "id": "legisweb-2026-12-23-florianopolis-iss-sem-ibs-cbs",
+      "data": "2026-12-23",
+      "adicionado_em": "2026-12-27T22:54:29-03:00",
+      "titulo": "LegisWeb: decreto de Florianópolis deixa IBS e CBS fora da base de cálculo do ISS",
+      "resumo": "O Decreto 30.014, publicado no Diário Oficial do Município em 23/12 e já em vigor, exclui do ISS os valores de IBS e CBS cobrados por fora e destacados na NFS-e, inclusive no split payment. Não altera o ISS do Simples nem o de valor fixo ou estimativa.",
+      "fonte": "LegisWeb",
+      "tipo": "imprensa",
+      "temas": [
+        "IBS",
+        "CBS",
+        "Legislação"
+      ],
+      "url": "https://www.legisweb.com.br/legislacao/?id=506970"
     },
     {
       "id": "oab-2026-12-23-orienta-advocacia",
@@ -5329,21 +5384,6 @@
         "Legislação"
       ],
       "url": "https://fenacon.org.br/noticias/teto-do-mei-sobe-para-r-110-mil-em-2027-mas-regras-de-2026-exigem-atencao/"
-    },
-    {
-      "id": "legisweb-2026-12-23-florianopolis-iss-sem-ibs-cbs",
-      "data": "2026-12-23",
-      "adicionado_em": "2026-12-27T22:54:29-03:00",
-      "titulo": "LegisWeb: decreto de Florianópolis deixa IBS e CBS fora da base de cálculo do ISS",
-      "resumo": "O Decreto 30.014, publicado no Diário Oficial do Município em 23/12 e já em vigor, exclui do ISS os valores de IBS e CBS cobrados por fora e destacados na NFS-e, inclusive no split payment. Não altera o ISS do Simples nem o de valor fixo ou estimativa.",
-      "fonte": "LegisWeb",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Legislação"
-      ],
-      "url": "https://www.legisweb.com.br/legislacao/?id=506970"
     },
     {
       "id": "correio-braziliense-2026-12-22-seletivo-refrigerante-zero",
@@ -7784,22 +7824,6 @@
         "Legislação"
       ],
       "url": "https://exame.com/economia/reforma-tributaria-beneficios-aprovados-pelo-senado-podem-elevar-a-cbs-diz-durigan/"
-    },
-    {
-      "id": "cgibs-2026-12-17-ato-conjunto-16-retorno-consignacao",
-      "data": "2026-12-17",
-      "adicionado_em": "2026-12-18T14:55:26-03:00",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 16, de 15 de dezembro de 2026 — disciplina a justificação do retorno de bens materiais ao País e o prazo máximo de retorno dos bens enviados ao exterior em consignação, para fins de não incidência da CBS e do IBS",
-      "resumo": "Bens exportados em consignação e não vendidos podem voltar ao País sem CBS e IBS se retornarem em até 360 dias do desembaraço da exportação; para pedras preciosas e joias o prazo é de 720 dias, prorrogável. A declaração de importação do retorno deve trazer documentos que justifiquem o enquadramento.",
-      "fonte": "CGIBS",
-      "orgao": "Comitê Gestor do IBS e Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf"
     }
   ]
 }
