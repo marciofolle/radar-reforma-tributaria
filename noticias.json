@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T04:55:40-03:00",
+  "atualizado_em": "2026-12-31T05:56:09-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -205,7 +205,7 @@
     {
       "data": "2027-03-01",
       "titulo": "CNPJ técnico — obrigatoriedade para pessoas físicas contribuintes de IBS/CBS",
-      "detalhe": "Data fixada pelo Ato Conjunto RFB/CGIBS 30 (30/12). Receita manterá os sistemas abertos para regularização até 28/02/2027 e orienta a não deixar para a última hora. Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
+      "detalhe": "Data fixada pelo Ato Conjunto RFB/CGIBS 30 (30/12). Receita manterá os sistemas abertos para regularização até 28/02/2027 e orienta a não deixar para a última hora. Produtor rural com receita anual de R$ 3,6 milhões ou mais, ou optante do regime regular, segue a mesma data; abaixo disso, o prazo é 1º/01/2029",
       "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
     },
     {
@@ -325,6 +325,51 @@
   ],
   "itens": [
     {
+      "id": "g1-2026-12-31-das-mei-2027-cbs-ibs",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "g1: guia mensal do MEI passa a incluir R$ 0,99 de CBS e R$ 0,01 de IBS em 2027; caminhoneiro pagará de R$ 211,16 a R$ 216,16",
+      "resumo": "Com o salário mínimo de R$ 1.743, o DAS do MEI em geral ficará entre R$ 89,15 e R$ 94,15, conforme a atividade. Para o caminhoneiro, o valor depende do tipo de transporte. A primeira guia reajustada vence em 22 de fevereiro.",
+      "fonte": "g1",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "Transporte"
+      ],
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml"
+    },
+    {
+      "id": "correiobraziliense-2026-12-31-oscs-imunidade-compras",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "Correio Braziliense: imunidade de entidades sem fins lucrativos não alcança as compras, e CBS e IBS sem crédito encarecem projetos",
+      "resumo": "Em artigo, o advogado Tomáz de Aquino Resende diz que a LC 214/2025 preservou a imunidade no que educação e assistência social fornecem, não no que adquirem. Recomenda recalcular orçamentos, separar doações de receitas com contraprestação e rever planos de trabalho.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "CBS",
+        "Créditos"
+      ],
+      "url": "https://www.correiobraziliense.com.br/direito-e-justica/2026/12/7561667-reforma-tributaria-mantem-imunidade-de-oscs-mas-muda-o-custo-de-operar.html"
+    },
+    {
+      "id": "movimentoeconomico-2026-12-31-autonomos-quanto-a-mais",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "Movimento Econômico: com R$ 10 mil por mês, personal trainer pagaria 23,9% a mais em tributos, e médico, 13,7%",
+      "resumo": "A simulação soma CBS e IBS ao IR e ao INSS e não desconta créditos: são R$ 735 mensais a mais para o personal trainer (alíquota de 7,35%) e R$ 420 para o médico (4,2%), a partir de março.",
+      "fonte": "Movimento Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "CBS",
+        "Setores"
+      ],
+      "url": "https://movimentoeconomico.com.br/coluna-movimento-economico/2026/12/31/reforma-tributaria-quanto-os-autonomos-poderao-pagar-a-mais/"
+    },
+    {
       "id": "atlaspublico-2026-12-31-mt-lc-863-ibs-municipios",
       "data": "2026-12-31",
       "adicionado_em": "2026-12-31T04:55:40-03:00",
@@ -353,6 +398,67 @@
         "Split payment"
       ],
       "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml"
+    },
+    {
+      "id": "economia-go-2026-12-30-produtor-rural-cnpj-mais-prazo",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "Produtor rural pessoa física tem mais prazo para obter CNPJ",
+      "resumo": "A exigência passa de 1º de janeiro para 1º de março de 2027 para quem fatura R$ 3,6 milhões ou mais por ano ou optou pelo regime regular de IBS e CBS. Abaixo desse valor, a obrigação começa em 1º de janeiro de 2029.",
+      "fonte": "Economia Goiás",
+      "orgao": "Secretaria da Economia de Goiás",
+      "tipo": "oficial",
+      "temas": [
+        "Obrigações acessórias",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://goias.gov.br/economia/produtor-rural-pessoa-fisica-tem-mais-prazo-para-obter-cnpj/"
+    },
+    {
+      "id": "cnm-2026-12-30-nt-ctat-11-local-operacao",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "CNM publica Nota Técnica sobre o local da operação do IBS e da CBS",
+      "resumo": "A NT CTAT 11/2026 explica qual município fica com o IBS em cada caso, inclusive no transporte de cargas. No pedágio, a divisão segue a extensão da via em cada cidade, e não o local da praça; no comércio eletrônico, vale o destino da entrega.",
+      "fonte": "CNM",
+      "orgao": "Confederação Nacional de Municípios",
+      "tipo": "entidade",
+      "temas": [
+        "IBS",
+        "Legislação",
+        "Transporte"
+      ],
+      "url": "https://cnm.org.br/biblioteca/exibe/16853"
+    },
+    {
+      "id": "jovempan-2026-12-30-canteiro-de-obras-creditos",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "Jovem Pan: na obra, proposta mais cara pode sair mais barata depois de descontados os créditos de IBS e CBS",
+      "resumo": "Em exemplo hipotético da coluna, orçamento de R$ 100 mil com R$ 12 mil em créditos custa R$ 88 mil líquidos, e o de R$ 95 mil com R$ 4 mil, R$ 91 mil. Quem opta pelo regime especial de tributação não aproveita esses créditos.",
+      "fonte": "Jovem Pan",
+      "tipo": "imprensa",
+      "temas": [
+        "Créditos",
+        "Setores"
+      ],
+      "url": "https://jovempan.com.br/economia/negocios/a-reforma-tributaria-chegou-ao-canteiro-de-obras/"
+    },
+    {
+      "id": "tribunaonline-2026-12-30-nota-autonomos-multas",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T05:56:09-03:00",
+      "titulo": "Tribuna Online: autônomo que não recolher IBS e CBS devidos poderá pagar multa de 75% do tributo, ou mais em caso de fraude",
+      "resumo": "A reportagem cita as multas da LC 236/2026 e calcula R$ 105 de novos tributos em um serviço de R$ 1.000, sem créditos. Pintores e eletricistas fora do MEI que faturam R$ 55 mil ou mais por ano estão entre os mais afetados.",
+      "fonte": "Tribuna Online",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://tribunaonline.com.br/economia/reforma-tributaria-emissao-nota-autonomos/"
     },
     {
       "id": "dou-2026-12-30-ato-conjunto-31",
@@ -7686,114 +7792,6 @@
         "CBS"
       ],
       "url": "http://setcesp.org.br/noticias/credito-da-cbs-e-a-subcontratacao-de-etc-e-tac/"
-    },
-    {
-      "id": "cnn-2026-12-16-senado-aprova-catadores-jabutis",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-17T08:55:00-03:00",
-      "titulo": "CNN Brasil: projeto da reciclagem vai à sanção com crédito presumido de IBS/CBS e R$ 1,54 bi em benefícios a outros setores",
-      "resumo": "O Senado aprovou por 61 a 8, sem mudanças, o PLP da Câmara que dá crédito presumido de IBS e CBS na compra de resíduos de catadores e cooperativas e cria regime da CBS para a Copa Feminina de 2027. Renúncias a Rouanet, esporte, SUS e audiovisual somam cerca de R$ 1,54 bilhão.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Setores",
-        "Legislação"
-      ],
-      "url": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-sobre-catadores-com-r-154-bi-em-jabutis-fiscais/"
-    },
-    {
-      "id": "conjur-2026-12-16-adi-rfb-10-credito-presumido-cbs-estoques-simples",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-17T06:55:00-03:00",
-      "titulo": "ConJur: ADI RFB 10/2026 garante ao Simples no regime regular crédito presumido de CBS sobre estoques",
-      "resumo": "Ato Declaratório Interpretativo publicado no DOU de 16/12 confirma que optantes do Simples que recolherem CBS pelo regime regular têm crédito presumido de 9,25% sobre o estoque de 1º/1/2027, a apurar até 30/6/2027 e usar em 12 parcelas, só contra a CBS.",
-      "fonte": "ConJur",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Simples Nacional",
-        "CBS"
-      ],
-      "url": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
-    },
-    {
-      "id": "portal-da-reforma-tributaria-2026-12-16-portal-rtc-fora-do-ar-31-dezembro",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-17T06:55:00-03:00",
-      "titulo": "Portal da Reforma Tributária: Portal RTC fica fora do ar até 31/12, mas opção pelo regime regular segue aberta",
-      "resumo": "Receita tirou o Portal Tributação sobre o Consumo do ar até 31 de dezembro para preparar os sistemas de 2027; opção e cancelamento do regime regular do IBS/CBS seguem pelo Portal do Simples e pelo Portal de Serviços, com janela de cancelamento até 20/12.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.reformatributaria.com/governo/portal-tributacao-consumo-fora-do-ar-31-dezembro"
-    },
-    {
-      "id": "senado-2026-12-16-plp-321-reciclagem-copa-aviacao-regional",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T22:54:00-03:00",
-      "titulo": "Senado estende incentivo tributário a reciclagem, Copa 2027 e outros setores",
-      "resumo": "Aprovado e enviado à sanção, o PLP 321/2026 eleva créditos presumidos de IBS/CBS na compra de resíduos de catadores e cooperativas, prevê ressarcimento da CBS em eventos da Copa Feminina de 2027 e fixa a alíquota da passagem aérea na data de emissão do bilhete, com redução de 40% para a aviação regional ampliada.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores"
-    },
-    {
-      "id": "senado-2026-12-16-plp-45-filantropicas-creditos",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T22:54:00-03:00",
-      "titulo": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
-      "resumo": "O Plenário aprovou o PLP 45/2026, que altera a LC 214/2025 para que entidades filantrópicas de saúde, educação e assistência social, inclusive as ligadas a templos, possam compensar créditos de IBS e CBS em vez de anulá-los. O texto segue para a Câmara.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Créditos"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
-    },
-    {
-      "id": "agencia-senado-2026-12-16-plp-321-reciclagem-sancao",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T21:54:00-03:00",
-      "titulo": "Incentivo à reciclagem",
-      "resumo": "Senado aprovou o PLP 321/2026, já votado pela Câmara, que dá tratamento diferenciado de IBS e CBS na compra de resíduos sólidos de coletores e prevê benefícios para cultura, saúde e aviação. O texto segue para sanção presidencial.",
-      "fonte": "Agência Senado",
-      "orgao": "Senado Federal",
-      "tipo": "oficial",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Setores"
-      ],
-      "url": "https://www12.senado.leg.br/noticias/senado-agora/2026/12/16/diferenciacao-de-ibs-e-cbs-em-residuos-solidos"
-    },
-    {
-      "id": "cnc-2026-12-16-novos-prazos-recolhimento-cbs-ibs",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T20:54:00-03:00",
-      "titulo": "Reforma tributária: CNC destaca novos prazos de recolhimento da CBS e do IBS",
-      "resumo": "A CNC detalha o Ato Conjunto RFB/CGIBS 15: IBS de janeiro a março pago até o último dia útil de abril e CBS de janeiro a maio no 2º mês seguinte. Para a confederação, a medida atende só em parte o setor, que pedia adiar a CBS em ao menos 90 dias.",
-      "fonte": "CNC",
-      "orgao": "Confederação Nacional do Comércio de Bens, Serviços e Turismo",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://portaldocomercio.org.br/acoes-institucionais/reforma-tributaria-cnc-destaca-novos-prazos-de-recolhimento-da-cbs-e-do-ibs"
     }
   ]
 }
