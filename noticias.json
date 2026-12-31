@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T17:55:09-03:00",
+  "atualizado_em": "2026-12-31T18:54:51-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -366,6 +366,38 @@
     }
   ],
   "itens": [
+    {
+      "id": "dou-2026-12-31-portaria-conjunta-20",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T18:54:51-03:00",
+      "titulo": "Portaria Conjunta MF/CGIBS nº 20, de 31 de dezembro de 2026 — divulga a lista dos medicamentos sujeitos à redução a zero das alíquotas da CBS e do IBS",
+      "resumo": "O anexo traz 875 itens com a finalidade de cada um: câncer, diabetes, doenças raras, negligenciadas e cardiovasculares, HIV/aids, Farmácia Popular, soros e vacinas. Saiu em edição extra do DOU e vale desde a publicação; a cobrança dos novos tributos começa em 1º/03/2027.",
+      "fonte": "DOU",
+      "orgao": "Ministério da Fazenda e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Alíquotas",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-20-de-31-de-dezembro-de-2026-753683411"
+    },
+    {
+      "id": "dou-2026-12-31-portaria-conjunta-19",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T18:54:51-03:00",
+      "titulo": "Portaria Conjunta MF/CGIBS nº 19, de 31 de dezembro de 2026 — divulga a revisão da lista de insumos para fabricação de defensivos agropecuários, incluindo novos produtos",
+      "resumo": "A lista revisada tem 116 insumos com redução de 60% nas alíquotas da CBS e do IBS, dentro do Anexo IX da LC 214/2025. Publicada em edição extra do DOU, vale desde a publicação.",
+      "fonte": "DOU",
+      "orgao": "Ministério da Fazenda e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Alíquotas",
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-19-de-31-de-dezembro-de-2026-753684055"
+    },
     {
       "id": "receita-2026-12-31-cartilha-tac",
       "data": "2026-12-31",
@@ -7801,36 +7833,6 @@
         "CBS"
       ],
       "url": "https://www.contabeis.com.br/noticias/81933/reporto-receita-e-cgibs-regulamentam-transferencia-de-bens/"
-    },
-    {
-      "id": "diariodotransporte-2026-12-18-atos-conjuntos-16-17-18-drawback-reporto",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-18T14:55:26-03:00",
-      "titulo": "Diário do Transporte: atos da Receita e do Comitê Gestor facilitam o drawback de fabricantes de ônibus e regulam a venda de bens do Reporto",
-      "resumo": "Publicados em edição extra do DOU de 17/12, os Atos Conjuntos 16, 17 e 18 dispensam até junho de 2027 a habilitação extra no drawback, alcançando fabricantes de chassis e carrocerias, e fixam regras para transferir locomotivas, vagões, trilhos e máquinas portuárias do Reporto.",
-      "fonte": "Diário do Transporte",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Setores",
-        "Legislação"
-      ],
-      "url": "https://diariodotransporte.com.br/2026/12/18/reforma-tributaria-receita-federal-simplifica-acesso-a-beneficios-fiscais-para-exportadores-incluindo-fabricantes-de-onibus-e-regulamenta-transferencia-de-equipamentos-ferroviarios-e-portuarios/"
-    },
-    {
-      "id": "blogdocaminhoneiro-2026-12-18-cbs-frete-margens-contratacao",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-18T14:55:26-03:00",
-      "titulo": "Blog do Caminhoneiro: com a CBS, o mesmo frete pode deixar margens diferentes conforme quem a transportadora contrata",
-      "resumo": "Em evento com cerca de 200 transportadores, especialista em governança tributária alertou que autônomo, MEI, Simples ou regime regular geram créditos distintos e que nota fiscal sozinha não garante o crédito do diesel (arts. 47 e 180 da LC 214). Lista cinco decisões a tomar antes de 2027.",
-      "fonte": "Blog do Caminhoneiro",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://blogdocaminhoneiro.com/2026/12/cbs-em-2027-o-mesmo-frete-pode-render-margens-diferentes-para-a-transportadora-alerta-especialista/"
     }
   ]
 }
