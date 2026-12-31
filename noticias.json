@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T23:55:26-03:00",
+  "atualizado_em": "2026-12-31T00:55:45-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -39,12 +39,6 @@
       "titulo": "Congresso — votação da MP 1.399/2026 (Imposto Seletivo de 2027)",
       "detalhe": "O conteúdo da MP foi incorporado ao PL 6.155/2026, sancionado sem vetos como Lei 15.588/2026 (DOU de 16/12), que também isenta do IS os veículos de PcD até R$ 200 mil; a MP tende a perder objeto",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"
-    },
-    {
-      "data": "2026-12-31",
-      "titulo": "Imóveis — data-base do redutor de ajuste do IBS e da CBS (Ato Conjunto RFB/CGIBS 11/2026)",
-      "detalhe": "O valor de mercado que pode reduzir a base de cálculo em vendas futuras é o do imóvel em 31/12/2026, estimado por laudo, valores venais ou transações comparáveis",
-      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf"
     },
     {
       "data": "2027-01-01",
@@ -156,8 +150,14 @@
     },
     {
       "data": "2027-02-28",
+      "titulo": "Imóveis — nova data-base do redutor de ajuste do IBS e da CBS (Atos Conjuntos RFB/CGIBS 11 e 30/2026)",
+      "detalhe": "O Ato 30 (DOU extra de 30/12) trocou 31/12/2026 por 28/02/2027. O valor de mercado pode ser estimado por laudo, valores venais ou vendas equivalentes feitas entre 1º/09/2026 e 28/02/2027. O valor venal do IPTU continua sendo o de 1º/01/2027",
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+    },
+    {
+      "data": "2027-02-28",
       "titulo": "Fim do período de teste, do Programa de Conformidade e de PIS/Cofins",
-      "detalhe": "Último dia de PIS/Cofins (inclusive importação), IPI no regime atual e IOF-Seguros. É também o prazo para habilitar comerciais exportadoras que queiram a suspensão de CBS/IBS; as certificadas no OEA já estão habilitadas até 31/03 pelo Ato Conjunto 24. O Ato Conjunto 28 (29/12) fixa a mesma data para retificar inconsistências comunicadas pelo fisco",
+      "detalhe": "Último dia de PIS/Cofins (inclusive importação), IPI no regime atual e IOF-Seguros. É também o prazo para habilitar comerciais exportadoras que queiram a suspensão de CBS/IBS; as certificadas no OEA já estão habilitadas até 31/03 pelo Ato Conjunto 24. O Ato Conjunto 28 (29/12) fixa a mesma data para retificar inconsistências comunicadas pelo fisco. Pelo Ato Conjunto 30, o saldo a recuperar nessa data não passa para a apuração de março nem é ressarcido",
       "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
     },
     {
@@ -199,8 +199,8 @@
     {
       "data": "2027-03-01",
       "titulo": "CNPJ técnico — obrigatoriedade para pessoas físicas contribuintes de IBS/CBS",
-      "detalhe": "Receita manterá os sistemas abertos para regularização até 28/02/2027 e orienta a não deixar para a última hora (comunicado conjunto de 23/12). Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
-      "url": "https://www.cgibs.gov.br/comite-gestor-do-ibs-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria"
+      "detalhe": "Data fixada pelo Ato Conjunto RFB/CGIBS 30 (30/12). Receita manterá os sistemas abertos para regularização até 28/02/2027 e orienta a não deixar para a última hora. Produtor rural tem cadastro próprio, com prazo em 1º/01/2029",
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
     },
     {
       "data": "2027-03-01",
@@ -312,6 +312,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "dou-2026-12-30-ato-conjunto-30",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T00:55:45-03:00",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 30, de 30 de dezembro de 2026 — ajusta datas e prazos de IBS e CBS à decisão do STF nas ADIs 8.053 e 8.071",
+      "resumo": "Leva para 28/02 e 1º/03/2027 as datas dos atos sobre redutor de imóveis, incorporações, automóveis para PcD e seguros. O CNPJ de pessoa física contribuinte passa a ser obrigatório em 1º/03, e o saldo a recuperar em 28/02 será desconsiderado, sem ressarcimento.",
+      "fonte": "DOU",
+      "orgao": "Receita Federal e Comitê Gestor do IBS",
+      "tipo": "oficial",
+      "temas": [
+        "Legislação",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+    },
+    {
+      "id": "atlas-publico-2026-12-30-ato-30-datas",
+      "data": "2026-12-30",
+      "adicionado_em": "2026-12-31T00:55:45-03:00",
+      "titulo": "Atlas Público: quem comprovar o valor do imóvel por vendas equivalentes usará negócios de setembro de 2026 a fevereiro de 2027",
+      "resumo": "Ao explicar o Ato Conjunto 30, o portal mostra que o período de comparação de imóveis passou a ser de 1º/09/2026 a 28/02/2027. As demais obrigações acessórias mantêm suas datas, e as regras valem enquanto durar a decisão que homologou o acordo no STF.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Legislação"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/receita-e-comite-gestor-ajustam-datas-do-ibs-e-da-cbs-ao-116256"
+    },
     {
       "id": "dou-2026-12-30-resolucao-chat-1",
       "data": "2026-12-30",
@@ -7754,35 +7784,6 @@
         "Transporte"
       ],
       "url": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/"
-    },
-    {
-      "id": "cnn-brasil-2026-12-16-toffoli-nega-adiamento-nova-fase",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T12:54:33-03:00",
-      "titulo": "CNN Brasil: Toffoli recusa adiar a nova fase da reforma e leva o pedido das confederações ao Plenário Virtual",
-      "resumo": "Segundo o blog de Gustavo Uribe, o ministro reconheceu que a novidade gera incertezas, mas entendeu que os argumentos não justificavam cautelar e lembrou que as alíquotas de IBS e CBS poderão ser reavaliadas; a transição de 2026 termina em 31/12.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/toffoli-nega-adiamento-de-nova-fase-da-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-12-16-calendario-pagamento-ibs-cbs-2027",
-      "data": "2026-12-16",
-      "adicionado_em": "2026-12-16T11:54:30-03:00",
-      "titulo": "Contábeis: Ato Conjunto 15 tem calendário próprio de IBS e CBS em 2027, com saldo no dia 15 a partir de junho",
-      "resumo": "Pelo calendário, o IBS de janeiro a março vence no último dia útil de abril; de janeiro a maio, o saldo vence no último dia útil do 2º mês e, de junho a outubro, no dia 15 do 2º mês. Quem quitar tudo até o fim do mês seguinte dispensa a estimativa.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81846/ibs-e-cbs-veja-calendario-de-pagamento-de-2027"
     }
   ]
 }
