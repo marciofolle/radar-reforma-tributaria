@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T21:55:36-03:00",
+  "atualizado_em": "2026-12-31T22:55:03-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -366,6 +366,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "campograndenews-2026-12-31-cartilhas-2027",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T22:55:03-03:00",
+      "titulo": "Campo Grande News: cartilhas indicam CNPJ técnico para locador com renda acima de R$ 261,2 mil e produtor rural acima de R$ 3,9 milhões por ano",
+      "resumo": "O cadastro é gratuito, pela internet, e vai até 28/02/2027; no aluguel, o limite vale para quem tem quatro ou mais imóveis locados. Já o acréscimo de R$ 1 na guia do MEI, soma de CBS e IBS, começa em março.",
+      "fonte": "Campo Grande News",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.campograndenews.com.br/economia/governo-federal-lanca-cartilhas-e-detalha-regras-da-reforma-tributaria-para-2027"
+    },
+    {
+      "id": "contabeis-2026-12-31-mei-documentos-2027",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T22:55:03-03:00",
+      "titulo": "Contábeis: Nota Fiscal Fácil passa a ser o meio preferencial do MEI na venda de mercadorias e em certos transportes",
+      "resumo": "Nos serviços, segue a NFS-e de padrão nacional. Para vendas a consumidor final sem CNPJ, a matéria aponta a DASN-SIMEI como alternativa, com base na Resolução CGSN 195/2026. As exigências de CBS e IBS têm calendário próprio por documento.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Documentos fiscais",
+        "Transporte"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81551/mei-em-2027-confira-as-mudancas-antes-de-comecar-o-ano/"
+    },
     {
       "id": "dou-2026-12-31-in-rfb-2360",
       "data": "2026-12-31",
@@ -7799,36 +7829,6 @@
         "Setores"
       ],
       "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp242.htm"
-    },
-    {
-      "id": "diariodotransporte-2026-12-18-lc-242-transporte-internacional-passageiros",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-19T17:55:00-03:00",
-      "titulo": "Diário do Transporte: nova lei complementar trata transporte internacional de passageiros como exportação, com reciprocidade, e abre debate sobre os ônibus",
-      "resumo": "Segundo o Diário do Transporte, a LC 242/2026 muda o art. 80 da LC 214/2025 para equiparar o transporte internacional de passageiros a exportação, imune a IBS e CBS, se houver reciprocidade do país de destino. A extensão automática às linhas de ônibus (58 linhas regulares) ainda depende de confirmação do Fisco.",
-      "fonte": "Diário do Transporte",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Legislação",
-        "Setores"
-      ],
-      "url": "https://diariodotransporte.com.br/2026/12/18/lula-sanciona-lei-que-permite-desoneracao-do-transporte-internacional-de-passageiros-e-abre-discussao-sobre-aplicacao-do-beneficio-aos-onibus/"
-    },
-    {
-      "id": "transportemoderno-2026-12-18-west-cargo-2-mil-horas-preparacao",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-19T05:54:06-03:00",
-      "titulo": "Transporte Moderno: transportadora de comércio exterior gastou mais de 2 mil horas em 2026 para se preparar para CBS e IBS",
-      "resumo": "A West Cargo, que atua em cargas de importação e exportação e participou do piloto da Receita, envolveu sete departamentos em treinamentos e testes e já emite documentos fiscais com as alíquotas-teste de CBS e IBS desde janeiro, às vésperas da cobrança em 2027.",
-      "fonte": "Transporte Moderno",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "Documentos fiscais",
-        "CBS"
-      ],
-      "url": "https://transportemoderno.com.br/2026/12/18/reforma-tributaria-exige-mais-de-2-mil-horas-de-preparacao-de-transportadora/"
     }
   ]
 }
