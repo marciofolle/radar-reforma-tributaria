@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T08:54:56-03:00",
+  "atualizado_em": "2027-01-01T09:55:22-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -379,6 +379,21 @@
   ],
   "itens": [
     {
+      "id": "exame-2027-01-01-holdings-patrimoniais",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T09:55:22-03:00",
+      "titulo": "Exame: CBS e IBS sobre imóveis, inclusive de pessoas físicas, levam famílias a rever se a holding patrimonial compensa",
+      "resumo": "Tributarista ouvido pela Bússola avalia que a holding ajuda na sucessão e na gestão, mas pode trazer custo e burocracia. Pesam também a tributação de dividendos, o ITCMD mais alto em alguns estados e a decisão pendente no STF sobre ITBI na integralização de imóveis.",
+      "fonte": "Exame",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://exame.com/bussola/reforma-tributaria-faz-empresarios-reavaliarem-holdings-patrimoniais/"
+    },
+    {
       "id": "exame-2027-01-01-o-que-muda-em-2027",
       "data": "2027-01-01",
       "adicionado_em": "2027-01-01T08:54:56-03:00",
@@ -590,6 +605,34 @@
       "url": "https://www.reformatributaria.com/decisao-do-stf-receita-comite-gestor-cbs-ibs-marco-2027/"
     },
     {
+      "id": "atlaspublico-2026-12-31-medicamentos-aliquota-zero",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T19:54:46-03:00",
+      "titulo": "Atlas Público: lista de remédios sem CBS e IBS vai de losartana e insulina a vacinas, e não trata do preço ao consumidor",
+      "resumo": "Cada medicamento é identificado por princípio ativo, finalidade, código NCM e número de registro, e pode estar em mais de uma finalidade. O Conselho Superior do Comitê Gestor aprovou a relação em 30/12, depois de consulta ao Ministério da Saúde.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-divulgam-lista-de-116553"
+    },
+    {
+      "id": "atlaspublico-2026-12-31-insumos-defensivos",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T19:54:46-03:00",
+      "titulo": "Atlas Público: glifosato, atrazina e mancozebe estão entre os insumos de defensivos com CBS e IBS 60% menores",
+      "resumo": "A lista revisada também inclui emulsificantes, dispersantes e solventes usados nas formulações. Cada um dos 116 itens traz código NCM, descrição e registro no Ministério da Agricultura, que foi consultado antes da aprovação pelo Comitê Gestor.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/portaria-conjunta-fazenda-cgibs-divulga-lista-revisada-de-116535"
+    },
+    {
       "id": "dou-2026-12-31-portaria-conjunta-20",
       "data": "2026-12-31",
       "adicionado_em": "2026-12-31T18:54:51-03:00",
@@ -620,34 +663,6 @@
         "Legislação"
       ],
       "url": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-19-de-31-de-dezembro-de-2026-753684055"
-    },
-    {
-      "id": "atlaspublico-2026-12-31-medicamentos-aliquota-zero",
-      "data": "2026-12-31",
-      "adicionado_em": "2026-12-31T19:54:46-03:00",
-      "titulo": "Atlas Público: lista de remédios sem CBS e IBS vai de losartana e insulina a vacinas, e não trata do preço ao consumidor",
-      "resumo": "Cada medicamento é identificado por princípio ativo, finalidade, código NCM e número de registro, e pode estar em mais de uma finalidade. O Conselho Superior do Comitê Gestor aprovou a relação em 30/12, depois de consulta ao Ministério da Saúde.",
-      "fonte": "Atlas Público",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://atlaspublico.com.br/noticias/fazenda-e-comite-gestor-do-ibs-divulgam-lista-de-116553"
-    },
-    {
-      "id": "atlaspublico-2026-12-31-insumos-defensivos",
-      "data": "2026-12-31",
-      "adicionado_em": "2026-12-31T19:54:46-03:00",
-      "titulo": "Atlas Público: glifosato, atrazina e mancozebe estão entre os insumos de defensivos com CBS e IBS 60% menores",
-      "resumo": "A lista revisada também inclui emulsificantes, dispersantes e solventes usados nas formulações. Cada um dos 116 itens traz código NCM, descrição e registro no Ministério da Agricultura, que foi consultado antes da aprovação pelo Comitê Gestor.",
-      "fonte": "Atlas Público",
-      "tipo": "imprensa",
-      "temas": [
-        "Alíquotas",
-        "Setores"
-      ],
-      "url": "https://atlaspublico.com.br/noticias/portaria-conjunta-fazenda-cgibs-divulga-lista-revisada-de-116535"
     },
     {
       "id": "receita-2026-12-31-cartilha-tac",
@@ -7827,21 +7842,6 @@
         "Legislação"
       ],
       "url": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/"
-    },
-    {
-      "id": "nfse-2026-12-18-nt-011-nfse-digi",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-21T16:54:00-03:00",
-      "titulo": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
-      "resumo": "A NT 011 v1.00 traz o layout preliminar da NFS-e Digi, que reúne várias operações em um só documento e começa pelo streaming (subitens 1.03, 1.05 e 1.09 da LC 116). Não substitui a NFS-e convencional; adesão, testes e cronograma ainda serão divulgados.",
-      "fonte": "Portal NFS-e",
-      "orgao": "Comitê Gestor da NFS-e",
-      "tipo": "oficial",
-      "temas": [
-        "Documentos fiscais",
-        "Setores"
-      ],
-      "url": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais"
     }
   ]
 }
