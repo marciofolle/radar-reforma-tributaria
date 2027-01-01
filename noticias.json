@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T23:55:00-03:00",
+  "atualizado_em": "2027-01-01T00:56:33-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -366,6 +366,36 @@
     }
   ],
   "itens": [
+    {
+      "id": "cfc-2026-12-31-perguntas-respostas-ia",
+      "data": "2026-12-31",
+      "adicionado_em": "2027-01-01T00:56:33-03:00",
+      "titulo": "Receita Federal e CFC disponibilizam Perguntas e Respostas sobre a Reforma Tributária com apoio de inteligência artificial",
+      "resumo": "O CFC detalha a ferramenta, ligada ao portal Conexão RTC: a base da IA está na quinta versão e reúne 152 normas e documentos. É possível avaliar respostas, comentar e enviar novas dúvidas, mas o conteúdo não substitui a legislação.",
+      "fonte": "CFC",
+      "orgao": "Conselho Federal de Contabilidade",
+      "tipo": "entidade",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://cfc.org.br/noticias/receita-federal-e-cfc-disponibilizam-perguntas-e-respostas-sobre-a-reforma-tributaria-com-apoio-de-inteligencia-artificial/"
+    },
+    {
+      "id": "atlaspublico-2026-12-31-reducao-linear-beneficios-38-excecoes",
+      "data": "2026-12-31",
+      "adicionado_em": "2027-01-01T00:56:33-03:00",
+      "titulo": "Atlas Público: lista de benefícios federais fora do corte linear passa a 38 itens, entre eles Zona Franca de Manaus, Prouni e Minha Casa, Minha Vida",
+      "resumo": "A reportagem explica a IN RFB 2.360: em reduções de base e créditos, o contribuinte mantém 80% do benefício. Os efeitos começam em 1º de janeiro para a maioria dos tributos e em 1º de março para os demais casos.",
+      "fonte": "Atlas Público",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Alíquotas"
+      ],
+      "url": "https://atlaspublico.com.br/noticias/receita-federal-muda-regras-da-reducao-linear-de-beneficios-116560"
+    },
     {
       "id": "conjur-2026-12-31-pgfn-competencia-litigios",
       "data": "2026-12-31",
@@ -7799,35 +7829,6 @@
         "CBS"
       ],
       "url": "https://setcesp.org.br/noticias/ntclogistica-informa-percentuais-de-credito-presumido-da-cbs-e-do-ibs-para-contratacao-de-transportadores-autonomos-em-2027"
-    },
-    {
-      "id": "legisweb-2026-12-18-credito-presumido-produtor-rural-2027",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-20T07:54:45-03:00",
-      "titulo": "LegisWeb: portaria do MF e do Comitê Gestor fixa crédito presumido de 2027 na compra de produtor rural não contribuinte",
-      "resumo": "A Portaria Conjunta MF/CGIBS nº 17 (DOU extra de 17/12) define os percentuais de 2027: 3,12% de CBS e 0,029% de IBS como regra geral, de 2,32% a 4,36% de CBS conforme o grupo do Anexo II, e 1,58% para produtor rural integrado.",
-      "fonte": "LegisWeb",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "Setores",
-        "CBS"
-      ],
-      "url": "https://www.legisweb.com.br/noticia/?id=35297"
-    },
-    {
-      "id": "mundo-logistica-2026-12-18-abol-testes-cbs-2027",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-20T06:53:00-03:00",
-      "titulo": "Mundo Logística: ABOL pede que 2027 inteiro seja ano de testes da CBS e que crédito presumido de ICMS do transporte em SP dure até o fim do imposto",
-      "resumo": "A associação dos operadores logísticos propõe cobrança plena da CBS só a partir de 1º/01/2028 e a manutenção do crédito presumido de 20% do ICMS sobre transporte em São Paulo; o setor movimenta R$ 247 bilhões e paga R$ 57 bilhões em tributos por ano.",
-      "fonte": "Mundo Logística",
-      "tipo": "imprensa",
-      "temas": [
-        "Transporte",
-        "CBS"
-      ],
-      "url": "https://mundologistica.com.br/noticias/abol-ampliacao-periodo-testes-cbs"
     }
   ]
 }
