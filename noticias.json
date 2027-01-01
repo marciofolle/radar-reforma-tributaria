@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-31T22:55:03-03:00",
+  "atualizado_em": "2026-12-31T23:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -366,6 +366,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2026-12-31-pgfn-competencia-litigios",
+      "data": "2026-12-31",
+      "adicionado_em": "2026-12-31T23:55:00-03:00",
+      "titulo": "ConJur: procuradores da PGFN apontam a falta de definição sobre qual Justiça julgará IBS e CBS como principal risco inicial",
+      "resumo": "Em livro de 21 capítulos baseado em estudos e pareceres da PGFN, procuradores da Fazenda também preveem disputas sobre crédito presumido e restrição de créditos nos regimes especiais, como o da Zona Franca de Manaus, enquanto os tributos antigos e novos coexistirem.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Judiciário",
+        "IBS",
+        "CBS"
+      ],
+      "url": "https://conjur.com.br/2026-dez-31/duvidas-sobre-contencioso-preocupam-idealizadores-da-reforma-tributaria/"
+    },
     {
       "id": "campograndenews-2026-12-31-cartilhas-2027",
       "data": "2026-12-31",
@@ -7813,22 +7828,6 @@
         "CBS"
       ],
       "url": "https://mundologistica.com.br/noticias/abol-ampliacao-periodo-testes-cbs"
-    },
-    {
-      "id": "planalto-2026-12-18-lc-242-2026-altera-lc-214",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-19T17:55:00-03:00",
-      "titulo": "Lei Complementar nº 242, de 18 de dezembro de 2026",
-      "resumo": "Sancionada a LC 242/2026, que altera a LC 214/2025: crédito presumido de CBS de 9,5% a partir de 2027 na compra de resíduos de coletores incentivados, diferimento de IBS/CBS na cadeia da reciclagem, alíquota do bilhete aéreo fixada na emissão e regras da CBS para a Copa do Mundo Feminina 2027. Efeitos a partir de 1º/01/2027.",
-      "fonte": "Planalto",
-      "orgao": "Presidência da República",
-      "tipo": "oficial",
-      "temas": [
-        "Legislação",
-        "Créditos",
-        "Setores"
-      ],
-      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp242.htm"
     }
   ]
 }
