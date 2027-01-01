@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T00:56:33-03:00",
+  "atualizado_em": "2027-01-01T01:56:51-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -305,6 +305,12 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
     },
     {
+      "data": "2027-03-31",
+      "titulo": "Simples Nacional — opção pelo regime regular de CBS e IBS para o 2º semestre de 2027",
+      "detalhe": "Janela de 1º a 31/03/2027, com efeitos de julho a dezembro; quem não optar segue com os dois tributos no DAS. O MEI não participa",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml"
+    },
+    {
       "data": "2027-04-05",
       "titulo": "NF-e/NFC-e: NT 2026.011 — 2ª etapa de eventos de IBS/CBS em produção",
       "detalhe": "Dez eventos novos; ambiente de testes a partir de 08/03/2027",
@@ -341,6 +347,12 @@
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
     },
     {
+      "data": "2027-05-31",
+      "titulo": "Simples Nacional — fim do prazo para cancelar a opção pelo regime regular feita em março",
+      "detalhe": "Vale para a escolha de CBS e IBS do 2º semestre de 2027",
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml"
+    },
+    {
       "data": "2027-06-30",
       "titulo": "Drawback suspensão — fim da dispensa de habilitação para suspender CBS e IBS",
       "detalhe": "Ato Conjunto RFB/CGIBS 17/2026: até 30/06/2027 basta o ato concessório de drawback válido para fruir a suspensão da CBS e do IBS nos insumos",
@@ -366,6 +378,37 @@
     }
   ],
   "itens": [
+    {
+      "id": "g1-2027-01-01-simples-nacional-regras-2027",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T01:56:51-03:00",
+      "titulo": "g1: no Simples, escolha de março pelo regime regular de CBS e IBS vale de julho a dezembro e pode ser desfeita até 31 de maio",
+      "resumo": "A janela vai de 1º a 31 de março. Guia também lembra que a receita passa a ser reconhecida na emissão da nota, que valores de CBS e IBS pagos por fora não entram na receita bruta e que o MEI não participa da escolha.",
+      "fonte": "g1",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml"
+    },
+    {
+      "id": "dou-2026-12-31-lei-15623-ldo-2027",
+      "data": "2026-12-31",
+      "adicionado_em": "2027-01-01T01:56:51-03:00",
+      "titulo": "Lei nº 15.623, de 31 de dezembro de 2026 — dispõe sobre as diretrizes para a elaboração e a execução da Lei Orçamentária de 2027",
+      "resumo": "A LDO autoriza o governo a estimar no Orçamento de 2027 a receita da CBS e do Imposto Seletivo mesmo sem todos os parâmetros definidos, e a atualizar os números após a fixação da alíquota pelo Senado. A meta é de superávit primário de R$ 73,2 bilhões.",
+      "fonte": "DOU",
+      "orgao": "Presidência da República",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "Imposto Seletivo",
+        "Legislação"
+      ],
+      "url": "https://www.in.gov.br/web/dou/-/lei-n-15.623-de-31-de-dezembro-de-2026-753688461"
+    },
     {
       "id": "cfc-2026-12-31-perguntas-respostas-ia",
       "data": "2026-12-31",
@@ -7799,36 +7842,6 @@
         "CBS"
       ],
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1"
-    },
-    {
-      "id": "portal-reforma-tributaria-2026-12-18-liminar-jfsp-noventena-cbs-confeccao",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-20T12:05:00-03:00",
-      "titulo": "Portal da Reforma Tributária: Justiça Federal em SP aplica noventena e adia CBS de confecção para março, contra tese de Toffoli",
-      "resumo": "A 26ª Vara Cível Federal de São Paulo concedeu liminar a uma confecção paulistana suspendendo a CBS por 90 dias contados da Resolução do Senado 61/2026 (DOU de 11/12), o que levaria a cobrança a março de 2027; a decisão vale só para a autora e contraria o entendimento do STF nas ADIs 8.053 e 8.071.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/justica/cbs-liminar-justica-federal-sp-noventena/"
-    },
-    {
-      "id": "setcesp-2026-12-18-credito-presumido-tac-2027",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-20T07:54:45-03:00",
-      "titulo": "NTC&Logística informa percentuais de crédito presumido da CBS e do IBS para contratação de transportadores autônomos em 2027",
-      "resumo": "A Portaria Conjunta MF/CGIBS nº 16, publicada no DOU de 17/12, fixa para 2027 crédito presumido de 4,48% de CBS e 0,054% de IBS na contratação de TAC pessoa física não contribuinte ou MEI. Vale o percentual da data da contratação do frete.",
-      "fonte": "SETCESP",
-      "orgao": "SETCESP / NTC&Logística",
-      "tipo": "entidade",
-      "temas": [
-        "Transporte",
-        "Créditos",
-        "CBS"
-      ],
-      "url": "https://setcesp.org.br/noticias/ntclogistica-informa-percentuais-de-credito-presumido-da-cbs-e-do-ibs-para-contratacao-de-transportadores-autonomos-em-2027"
     }
   ]
 }
