@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T13:55:00-03:00",
+  "atualizado_em": "2027-01-01T14:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -2077,6 +2077,19 @@
         "Setores"
       ],
       "url": "https://atlaspublico.com.br/estados/sp/noticias/arsesp-mantem-tarifas-desoneradas-da-sabesp-e-fixa-cobranca-116119"
+    },
+    {
+      "id": "conjur-2026-12-30-itcmd-quotas-lc-227",
+      "data": "2026-12-30",
+      "adicionado_em": "2027-01-01T14:55:00-03:00",
+      "titulo": "ConJur: LC 227 manda avaliar quotas a mercado no ITCMD, mas artigo sustenta que a cobrança depende de lei de cada estado",
+      "resumo": "A base não pode ficar abaixo do patrimônio líquido a valor de mercado, mais fundo de comércio. Para o advogado Lucas Mantovani, isso exige lei estadual e anterioridade; ele não localizou lei paulista de adequação. O risco imediato é o arbitramento pelo Fisco.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação"
+      ],
+      "url": "https://conjur.com.br/2026-dez-30/itcmd-sobre-quotas-depois-da-lc-227-2026-a-base-a-valor-de-mercado-ja-vale-nos-estados/"
     },
     {
       "id": "pbh-2026-12-29-cnpj-pfae-marco",
@@ -7827,21 +7840,6 @@
         "Judiciário"
       ],
       "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
-    },
-    {
-      "id": "cnnbrasil-2026-12-19-governo-propoe-acordo-adiar-marco",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-19T16:55:00-03:00",
-      "titulo": "CNN Brasil: um dia após vitória no STF, governo propõe acordo que empurra CBS, IBS e Imposto Seletivo para 1º de março",
-      "resumo": "O pedido das confederações foi acolhido e, se homologado pelo Supremo, janeiro e fevereiro de 2027 seguem como teste, com PIS, Cofins, IPI e IOF-Seguros exigíveis. Sem homologação, empresas devem manter a preparação para 1º de janeiro; a Receita promete priorizar orientação em 2027.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
     }
   ]
 }
