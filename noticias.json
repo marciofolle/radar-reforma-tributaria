@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T04:55:13-03:00",
+  "atualizado_em": "2027-01-01T05:55:14-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "jota-2027-01-01-creditos-de-carbono-cbs-ibs",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T05:55:14-03:00",
+      "titulo": "JOTA: crédito de carbono vendido fora da bolsa, hoje livre de PIS/Cofins, passa a pagar CBS e IBS em março",
+      "resumo": "Artigo aponta que a LC 214/2025 exclui da cobrança os títulos e valores mobiliários, mas não trata da venda no mercado voluntário. O texto vê saída na Justiça, com base na proteção ambiental, e considera que a solução definitiva depende de emenda constitucional.",
+      "fonte": "JOTA",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Setores"
+      ],
+      "url": "https://www.jota.info/opiniao-e-analise/artigos/o-mercado-de-carbono-entre-a-politica-climatica-e-a-reforma-tributaria"
+    },
     {
       "id": "g1-2027-01-01-simples-nacional-regras-2027",
       "data": "2027-01-01",
@@ -7827,21 +7842,6 @@
         "CBS"
       ],
       "url": "https://mundologistica.com.br/noticias/nstech-lanca-hub-de-reforma-tributaria-para-guiar-setor-de-logistica"
-    },
-    {
-      "id": "receita-federal-2026-12-18-dirbi-cbs-211-beneficios",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-20T12:53:59-03:00",
-      "titulo": "Receita Federal amplia lista de benefícios tributários da Declaração de Incentivos, Renúncias, Benefícios e Imunidades de Natureza Tributária (Dirbi)",
-      "resumo": "A IN RFB 2.353/2026 eleva de 173 para 211 os benefícios informados na Dirbi e inclui a CBS entre os tributos abrangidos. Os 38 novos itens valem a partir do período de janeiro de 2027, cuja declaração vence em 20 de março de 2027.",
-      "fonte": "Receita Federal",
-      "orgao": "Receita Federal",
-      "tipo": "oficial",
-      "temas": [
-        "Obrigações acessórias",
-        "CBS"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-declaracao-de-incentivos-renuncias-beneficios-e-imunidades-de-natureza-tributaria-dirbi-1"
     }
   ]
 }
