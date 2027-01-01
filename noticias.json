@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T09:55:22-03:00",
+  "atualizado_em": "2027-01-01T10:55:13-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "agenciabrasil-2027-01-01-pacote-fiscal-corte-beneficios",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T10:55:13-03:00",
+      "titulo": "Agência Brasil: corte de benefícios fiscais federais chega a 20% e, para PIS, Cofins e IPI, só vale a partir de 1º de março",
+      "resumo": "A LC 239/2026 somou 10 pontos à redução linear já existente. No Imposto de Renda, o efeito começa em 1º de janeiro; PIS, Cofins, CSLL e IPI esperam a noventena. Simples Nacional e Zona Franca de Manaus ficam de fora.",
+      "fonte": "Agência Brasil",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Alíquotas"
+      ],
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-veja-mudancas-que-comecam-valer-nesta-sexta-feira"
+    },
     {
       "id": "exame-2027-01-01-holdings-patrimoniais",
       "data": "2027-01-01",
@@ -7828,20 +7842,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/reforma-tributaria-brasil/conversao-credito-pis-cofins-cbs-puc-5-meses/"
-    },
-    {
-      "id": "contabeis-2026-12-18-teto-simples-impacto-100-bi",
-      "data": "2026-12-18",
-      "adicionado_em": "2026-12-21T19:54:32-03:00",
-      "titulo": "Contábeis: elevar o teto do Simples a R$ 7 milhões pode custar até R$ 100 bilhões por ano, calcula Durigan",
-      "resumo": "O parecer preliminar do PLP 108/2021 prevê limite de R$ 5,4 milhões em julho de 2027, R$ 6 milhões em 2028 e R$ 7 milhões em 2029. O relator fala em impacto pouco acima de R$ 20 bilhões. Hoje vale o teto de R$ 4,8 milhões.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "Simples Nacional",
-        "Legislação"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81927/teto-do-simples-ministro-estima-impacto-de-ate-r-100-bi-ao-ano/"
     }
   ]
 }
