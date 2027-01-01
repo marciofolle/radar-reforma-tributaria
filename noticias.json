@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T12:54:00-03:00",
+  "atualizado_em": "2027-01-01T13:55:00-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "diariodotransporte-2027-01-01-simulacao-tarifa-sp",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T13:55:00-03:00",
+      "titulo": "Diário do Transporte: simulação aponta que alta líquida de 2% nos custos com a reforma somaria R$ 0,27 à tarifa de ônibus de São Paulo",
+      "resumo": "O percentual é hipótese do portal, não alíquota oficial, e equivale a cerca de R$ 262 milhões por ano. Só com a reforma, a passagem iria de R$ 5,30 para R$ 5,57. O serviço é isento de CBS e IBS, mas os insumos seguem tributados.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://diariodotransporte.com.br/2027/01/01/especial-tarifa-zero-fim-da-escala-6x1-e-reforma-tributaria-passagens-de-onibus-sobem-em-2027-e-pesam-mais-sobre-os-pobres/"
+    },
     {
       "id": "blogdoaftm-2027-01-01-pnct-prazo-60-dias",
       "data": "2027-01-01",
@@ -7827,21 +7842,6 @@
         "Imposto Seletivo"
       ],
       "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/"
-    },
-    {
-      "id": "infomoney-2026-12-19-acordo-adiar-novos-impostos-marco",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-19T16:55:00-03:00",
-      "titulo": "InfoMoney: acordo no STF adiaria em dois meses a cobrança dos novos tributos; Receita calculou perdas bilionárias em cenários de adiamento",
-      "resumo": "Proposta atende CNA, CNC, CNT e CNS, autoras das ADIs. A Receita estimou que adiar a CBS até 90 dias após a resolução do Senado reduziria a arrecadação em R$ 4,4 bilhões no 1º bimestre, e que adiar um ano custaria R$ 65,5 bilhões.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário",
-        "Alíquotas"
-      ],
-      "url": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/"
     }
   ]
 }
