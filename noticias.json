@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T14:55:00-03:00",
+  "atualizado_em": "2027-01-01T15:54:38-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,35 @@
     }
   ],
   "itens": [
+    {
+      "id": "diario-do-transporte-2027-01-01-ldo-veto-cide",
+      "data": "2027-01-01",
+      "titulo": "Diário do Transporte: veto na LDO retira previsão de usar a Cide para subsidiar passagens, possibilidade aberta pela emenda da reforma",
+      "resumo": "A EC 132 passou a permitir que a Cide-Combustíveis ajude a custear tarifas, mas o artigo da LDO 2027 que tratava disso foi vetado. A arrecadação prevista para o ano é de R$ 3,24 bilhões. Chassis, pneus e energia seguem fora da isenção de CBS e IBS.",
+      "fonte": "Diário do Transporte",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Legislação"
+      ],
+      "url": "https://diariodotransporte.com.br/2027/01/01/urgente-ldo-2027-apos-prometer-tarifa-zero-lula-veta-previsao-de-cide-para-subsidiar-passagens-e-apoio-a-onibus-a-gas-e-biometano-veja-impactos-nas-tarifas-e-metas-de-transportes/",
+      "adicionado_em": "2027-01-01T15:54:38-03:00"
+    },
+    {
+      "id": "contabeis-2027-01-01-cuidados-fiscais-janeiro",
+      "data": "2027-01-01",
+      "titulo": "Contábeis: agenda fiscal de janeiro tem DeRE no dia 15, DAS no dia 20 e PIS/Cofins no dia 25",
+      "resumo": "Os vencimentos se referem a dezembro de 2026; a DeRE vale para quem está nos regimes específicos de CBS e IBS. O portal lembra que as datas de nota fiscal variam por documento e operação, entre 1º de janeiro e 1º de março.",
+      "fonte": "Contábeis",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Simples Nacional",
+        "Documentos fiscais"
+      ],
+      "url": "https://www.contabeis.com.br/noticias/81555/cuidados-fiscais-para-empresas-em-janeiro-de-2027/",
+      "adicionado_em": "2027-01-01T15:54:38-03:00"
+    },
     {
       "id": "diariodotransporte-2027-01-01-simulacao-tarifa-sp",
       "data": "2027-01-01",
@@ -7809,37 +7838,6 @@
         "Judiciário"
       ],
       "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/"
-    },
-    {
-      "id": "agenciabrasil-2026-12-19-setor-produtivo-elogia-adiamento",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-19T18:55:00-03:00",
-      "titulo": "Agência Brasil: CNI, CNC, CNA e CNT elogiam proposta de adiar CBS e IBS para março, mas queriam seis meses",
-      "resumo": "Em nota conjunta, as quatro confederações, entre elas a CNT, chamaram de gesto responsável a proposta do governo de empurrar a cobrança de CBS e IBS para 1º/03/2027. Para elas, o prazo ideal seria de seis meses. A mudança depende de homologação do STF.",
-      "fonte": "Agência Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário",
-        "Transporte"
-      ],
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo"
-    },
-    {
-      "id": "fazenda-2026-12-19-nota-conjunta-acordo-stf-prorrogacao-marco",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-19T16:55:00-03:00",
-      "titulo": "Nota conjunta da Fazenda, AGU e Comitê Gestor do IBS sobre o acolhimento de pedidos de setores econômicos para propor ao STF a prorrogação do início da Reforma Tributária",
-      "resumo": "Fazenda, AGU e CGIBS vão propor ao STF acordo judicial que estende o período de testes até 1º/03/2027, quando começaria a cobrança plena de CBS, IBS e Imposto Seletivo; PIS, Cofins, IPI e IOF-Seguros seguiriam até 28/02. Até a homologação, vale o calendário de 1º de janeiro.",
-      "fonte": "Ministério da Fazenda",
-      "orgao": "Ministério da Fazenda",
-      "tipo": "oficial",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Judiciário"
-      ],
-      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"
     }
   ]
 }
