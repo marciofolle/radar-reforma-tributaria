@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-02T12:54:46-03:00",
+  "atualizado_em": "2027-01-02T13:53:59-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,20 @@
     }
   ],
   "itens": [
+    {
+      "id": "conjur-2027-01-02-fundo-compensacao-beneficios-icms",
+      "data": "2027-01-02",
+      "adicionado_em": "2027-01-02T13:53:59-03:00",
+      "titulo": "ConJur: critério da Receita para reconhecer incentivos de ICMS pode levar disputas do fundo de compensação à Justiça",
+      "resumo": "Artigo aponta que caberá à Receita, órgão federal, decidir se incentivos concedidos pelos estados têm contrapartida onerosa, condição da LC 214/2025 para receber do fundo criado pela EC 132. Os autores veem risco de ações de contribuintes e de conflito federativo no STF.",
+      "fonte": "ConJur",
+      "tipo": "imprensa",
+      "temas": [
+        "Legislação",
+        "Judiciário"
+      ],
+      "url": "https://conjur.com.br/2027-jan-02/beneficios-fiscais-condicionados-e-o-fundo-de-compensacao-do-icms-o-risco-de-novos-litigios/"
+    },
     {
       "id": "blogdoaftm-2027-01-02-propostas-licitacao-redutor-cbs",
       "data": "2027-01-02",
@@ -7827,19 +7841,6 @@
         "IBS"
       ],
       "url": "https://conjur.com.br/2026-dez-20/ibs-e-cbs-em-2027-o-contribuinte-ja-sabe-onde-ajuizar-sua-acao-e-quantas-vezes/"
-    },
-    {
-      "id": "cnn-2026-12-20-frigorifico-3-irmaos",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-22T14:54:33-03:00",
-      "titulo": "CNN Brasil: frigorífico catarinense 3 Irmãos fecha as portas e cita a reforma tributária entre os motivos",
-      "resumo": "Com quase três décadas de atividade, a empresa atribui o encerramento ao cenário econômico, à reforma tributária, à redução da jornada e à escala 5x2. A reportagem não traz estimativa do peso dos novos tributos na decisão.",
-      "fonte": "CNN Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "Setores"
-      ],
-      "url": "https://www.cnnbrasil.com.br/agro/frigorifico-3-imraos-de-sc-encerra-atividades-e-atribui-dificuldades-a-reforma-tributaria-e-escala-5x2/"
     }
   ]
 }
