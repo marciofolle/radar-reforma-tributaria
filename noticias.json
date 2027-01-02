@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-02T05:54:39-03:00",
+  "atualizado_em": "2027-01-02T06:55:58-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -379,6 +379,21 @@
   ],
   "itens": [
     {
+      "id": "movimentoeconomico-2027-01-02-autonomos-pj-simples",
+      "data": "2027-01-02",
+      "adicionado_em": "2027-01-02T06:55:58-03:00",
+      "titulo": "Movimento Econômico: autônomo que abrir empresa pode pagar de 6% a 15,5% no Simples, e CNPJ técnico não dá acesso ao regime",
+      "resumo": "Com R$ 10 mil por mês, a guia seria de R$ 600 se remunerações e encargos chegarem a 28% do faturamento, ou de R$ 1.550 abaixo disso. O Simples híbrido, com IBS e CBS por fora, permite aproveitar créditos das compras profissionais.",
+      "fonte": "Movimento Econômico",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://movimentoeconomico.com.br/coluna-movimento-economico/2027/01/02/reforma-tributaria-como-autonomos-podem-reduzir-a-carga-de-impostos/"
+    },
+    {
       "id": "correiobraziliense-2027-01-02-simples-simulacoes-e-auditoria",
       "data": "2027-01-02",
       "adicionado_em": "2027-01-02T05:54:39-03:00",
@@ -392,6 +407,51 @@
         "CBS"
       ],
       "url": "https://www.correiobraziliense.com.br/economia/2027/01/7562110-reforma-tributaria-exige-planejamento-de-pequenos-negocios.html"
+    },
+    {
+      "id": "timesbrasil-2027-01-01-carf-servicos-caixa",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-02T06:55:58-03:00",
+      "titulo": "Times Brasil | CNBC: conselheiro do Carf prevê pressão em serviços, agro e transporte e vê no ritmo dos créditos a chave para o caixa",
+      "resumo": "Laércio Uliana compara a CBS de 10,4% com os 3,65% de PIS/Cofins do regime cumulativo, mas ressalva que a diferença não equivale ao aumento real de carga. Ele também espera perda de capital de giro com o split payment.",
+      "fonte": "Times Brasil | CNBC",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Créditos",
+        "Split payment"
+      ],
+      "url": "https://timesbrasil.com.br/brasil/economia-brasileira/reforma-tributaria-pode-encarecer-servicos-e-pressionar-caixa/"
+    },
+    {
+      "id": "folha-2027-01-01-vander-costa-cnt",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-02T06:55:58-03:00",
+      "titulo": "Folha: em artigo, presidente da CNT pede não cumulatividade plena e alíquotas de referência claras na transição da reforma",
+      "resumo": "Vander Costa vê avanço na harmonização das regras, mas alerta para o risco de a carga reduzir a capacidade de investimento do transporte. O texto cita 2.837 projetos do Plano CNT, que exigem cerca de R$ 2 trilhões.",
+      "fonte": "Folha de S.Paulo",
+      "tipo": "imprensa",
+      "temas": [
+        "Transporte",
+        "Créditos",
+        "Alíquotas"
+      ],
+      "url": "https://www1.folha.uol.com.br/opiniao/2027/01/o-custo-das-decisoes-de-2026-para-a-competitividade-nacional.shtml"
+    },
+    {
+      "id": "opovo-2027-01-01-ceara-sinter",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-02T06:55:58-03:00",
+      "titulo": "O POVO: todos os municípios do Ceará aderem ao Sinter, cadastro de imóveis exigido pela lei da reforma",
+      "resumo": "A adesão e a integração ao Cadastro Imobiliário Brasileiro foram concluídas em 31/12, data-limite da LC 214/2025, após mais de 200 horas de capacitação. Segundo o governo estadual, isso preserva o acesso das prefeituras a recursos do Orçamento da União.",
+      "fonte": "O POVO",
+      "tipo": "imprensa",
+      "temas": [
+        "Obrigações acessórias",
+        "Legislação",
+        "Setores"
+      ],
+      "url": "https://www.opovo.com.br/noticias/politica/2027/01/01/ceara-alcanca-100-de-adesao-ao-sinter-para-a-reforma-tributaria.html"
     },
     {
       "id": "oglobo-2027-01-01-barreirinhas-principais-duvidas",
@@ -7779,64 +7839,6 @@
         "CBS"
       ],
       "url": "https://www.reformatributaria.com/acordo-adiamento-cbs-constituicao-stf/"
-    },
-    {
-      "id": "contabeis-2026-12-20-imposto-por-fora-preco-margem",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-21T19:54:32-03:00",
-      "titulo": "Contábeis: com IBS e CBS por fora, manter o preço final fixo reduz a margem; veja como refazer a conta",
-      "resumo": "Exemplo com alíquota hipotética de 10% e custo de R$ 70: se o cliente só aceita pagar R$ 100, a base cai para R$ 90,91 e a margem, de 30% para cerca de 23%. O cálculo correto divide o preço por 1 mais a alíquota.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Créditos"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81807/ibs-e-cbs-por-fora-como-recalcular-preco-e-margem/"
-    },
-    {
-      "id": "metropoles-2026-12-20-impacto-adiamento-11-bilhoes",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-21T00:53:00-03:00",
-      "titulo": "Metrópoles: adiar CBS, IBS e Seletivo para março pode custar até R$ 11,3 bilhões, estimam Receita e Tesouro",
-      "resumo": "Manifestação da AGU enviada ao STF em 19/12 calcula arrecadação extra de R$ 14,4 bi a R$ 16,9 bi em janeiro e fevereiro de 2027; descontado o repasse de R$ 5,6 bi ao fundo da transição do IPI, o impacto do acordo chega a R$ 11,3 bi.",
-      "fonte": "Metrópoles",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário",
-        "Imposto Seletivo"
-      ],
-      "url": "https://www.metropoles.com/brasil/governo-estima-impacto-de-ate-r-113-bilhoes-ao-adiar-reforma-tributaria"
-    },
-    {
-      "id": "infomoney-2026-12-20-adiamento-o-que-muda-empresas",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-20T21:55:00-03:00",
-      "titulo": "InfoMoney: com o acordo, empresas teriam PIS/Cofins até fevereiro e CBS só a partir de março; decisão no recesso cabe a Fachin",
-      "resumo": "Se homologado, o acordo mantém janeiro e fevereiro como testes (CBS 0,9% e IBS 0,1%) e PIS, Cofins, IPI e IOF-Seguros até 28/02. Sem data para a decisão, o pedido deve ser analisado no recesso pelo presidente do STF, Edson Fachin; especialistas recomendam planejar com os dois cronogramas.",
-      "fonte": "InfoMoney",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Judiciário"
-      ],
-      "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/"
-    },
-    {
-      "id": "reformatributaria-2026-12-20-tabela-ncm-imposto-seletivo",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-20T21:55:00-03:00",
-      "titulo": "Portal da Reforma Tributária: Informe Técnico 2026.004 traz a tabela do Imposto Seletivo para a NF-e, com 117 NCMs",
-      "resumo": "Publicado em 18/12 no Portal Nacional da NF-e, o informe tem 149 linhas (117 NCMs e 32 exceções da TIPI) e 39 códigos cClassTribIS em 5 CSTs, seguindo a Lei 15.588/2026. A maior alíquota é a do cigarro: 66,7% mais R$ 3,50 por 20 unidades; minerais ficam a 0% até 2027.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Imposto Seletivo",
-        "Documentos fiscais"
-      ],
-      "url": "https://www.reformatributaria.com/documentos-fiscais/tabela-ncm-imposto-seletivo-nota-fiscal/"
     }
   ]
 }
