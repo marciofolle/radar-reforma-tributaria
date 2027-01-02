@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-02T04:54:36-03:00",
+  "atualizado_em": "2027-01-02T05:54:39-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,21 @@
     }
   ],
   "itens": [
+    {
+      "id": "correiobraziliense-2027-01-02-simples-simulacoes-e-auditoria",
+      "data": "2027-01-02",
+      "adicionado_em": "2027-01-02T05:54:39-03:00",
+      "titulo": "Correio Braziliense: em 43,7% de 18.355 simulações, o Simples tradicional não era a opção mais barata para a empresa",
+      "resumo": "Estudo da e-Auditoria aponta o Simples tradicional como melhor em 45,5% dos cenários e o híbrido, com CBS e IBS recolhidos por fora, em 17,3%. Vendas a outras empresas, que aproveitam o crédito, aparecem em 80,6% das simulações. Nova opção abre em março.",
+      "fonte": "Correio Braziliense",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "Créditos",
+        "CBS"
+      ],
+      "url": "https://www.correiobraziliense.com.br/economia/2027/01/7562110-reforma-tributaria-exige-planejamento-de-pequenos-negocios.html"
+    },
     {
       "id": "oglobo-2027-01-01-barreirinhas-principais-duvidas",
       "data": "2027-01-01",
@@ -7822,20 +7837,6 @@
         "Documentos fiscais"
       ],
       "url": "https://www.reformatributaria.com/documentos-fiscais/tabela-ncm-imposto-seletivo-nota-fiscal/"
-    },
-    {
-      "id": "reformatributaria-2026-12-20-piaui-fundo-fndr-subvencao-ibs",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-20T21:55:00-03:00",
-      "titulo": "Portal da Reforma Tributária: Piauí cria fundo para receber o FNDR e limita a subvenção a 65% do IBS estadual",
-      "resumo": "A Lei estadual 9.166, publicada em 18/12, cria o Fundo de Desenvolvimento Sustentável do Piauí para receber a cota do FNDR a partir de 2028. A subvenção às empresas fica limitada a 65% do IBS estadual pago, por até 15 anos, com taxa de administração de 5%.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "IBS",
-        "Legislação"
-      ],
-      "url": "https://www.reformatributaria.com/iva/piaui-fundo-fndr-subvencao-ibs/"
     }
   ]
 }
