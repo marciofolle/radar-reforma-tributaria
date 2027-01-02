@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-02T07:54:33-03:00",
+  "atualizado_em": "2027-01-02T08:54:55-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -1280,6 +1280,21 @@
         "Split payment"
       ],
       "url": "https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml"
+    },
+    {
+      "id": "mixvale-2026-12-31-imposto-seletivo-carros-importados",
+      "data": "2026-12-31",
+      "adicionado_em": "2027-01-02T08:54:55-03:00",
+      "titulo": "Mix Vale: carro importado terá fator de ajuste de 1,17 no Imposto Seletivo, e táxi fica sem a cobrança se cumprir os requisitos",
+      "resumo": "O fator vale quando a base é o valor aduaneiro somado ao Imposto de Importação. A cobrança começa em 1º de março, com regras de transição até o fim de 2027. O projeto com as alíquotas definitivas deve ir ao Congresso até 31 de maio.",
+      "fonte": "Mix Vale",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://www.mixvale.com.br/2026/12/31/imposto-seletivo-para-carros-comeca-a-ser-cobrado-em-marco-de-2027/"
     },
     {
       "id": "blog-do-aftm-2026-12-30-redutor-compras-publicas-excecoes",
@@ -7824,21 +7839,6 @@
         "IBS"
       ],
       "url": "https://www.reformatributaria.com/opiniao/ibs-cbs-base-icms-tese-vencedora/"
-    },
-    {
-      "id": "reformatributaria-2026-12-20-santi-acordo-constituicao",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-22T00:54:31-03:00",
-      "titulo": "Portal da Reforma Tributária: para Eurico de Santi, adiar a CBS por acordo no STF não tem fundamento e exigiria emenda constitucional",
-      "resumo": "O professor da FGV sustenta que o acordo pede a suspensão de trechos da EC 132 sem apontar inconstitucionalidade, que a lei não admite desistência em ADI e que os cortes em fundos atingem estados que não o assinaram.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Legislação",
-        "CBS"
-      ],
-      "url": "https://www.reformatributaria.com/acordo-adiamento-cbs-constituicao-stf/"
     }
   ]
 }
