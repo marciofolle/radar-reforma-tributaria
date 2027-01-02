@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-01T20:54:29-03:00",
+  "atualizado_em": "2027-01-01T21:56:05-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -378,6 +378,81 @@
     }
   ],
   "itens": [
+    {
+      "id": "oglobo-2027-01-01-barreirinhas-principais-duvidas",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T21:56:05-03:00",
+      "titulo": "O Globo: Barreirinhas prevê split payment em alguns bancos já em março e diz que o efeito na arrecadação só ficará claro em julho",
+      "resumo": "Em entrevista, o secretário da Receita diz que 94,2% dos documentos recentes de empresas fora do Simples já destacam a CBS e que comprador poderá registrar o crédito manualmente se o fornecedor não estiver pronto. Nega punição ao consumidor que contratar sem nota.",
+      "fonte": "O Globo",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Split payment",
+        "Créditos"
+      ],
+      "url": "https://oglobo.globo.com/economia/noticia/2027/01/01/reforma-tributaria-secretario-da-receita-esclarece-as-principais-duvidas.ghtml"
+    },
+    {
+      "id": "oglobo-2027-01-01-sebrae-77-simples",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T21:56:05-03:00",
+      "titulo": "O Globo: só 6% dos pequenos negócios escolheram pagar CBS e IBS por fora do Simples, aponta pesquisa do Sebrae",
+      "resumo": "O levantamento ouviu 1.947 negócios entre 16/11 e 2/12: 77% ficam no Simples tradicional e 10% não sabiam qual regime adotariam. A orientação do contador ou do Sebrae foi o principal motivo. Nova janela de escolha abre em março.",
+      "fonte": "O Globo",
+      "tipo": "imprensa",
+      "temas": [
+        "Simples Nacional",
+        "CBS",
+        "IBS"
+      ],
+      "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2027/01/reforma-tributaria-77percent-das-micro-e-pequenas-empresas-mantem-opcao-pelo-simples-diz-pesquisa-do-sebrae.ghtml"
+    },
+    {
+      "id": "globorural-2027-01-01-insumos-defensivos",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T21:56:05-03:00",
+      "titulo": "Globo Rural: lista de insumos de defensivos com CBS e IBS 60% menores tem 116 itens, incluindo fipronil e 2,4-D",
+      "resumo": "A reportagem reproduz a relação completa da portaria publicada em edição extra do DOU de 31/12, já em vigor. Na prática, de cada R$ 100 que seriam devidos de CBS e IBS, o recolhimento fica em R$ 40.",
+      "fonte": "Globo Rural",
+      "tipo": "imprensa",
+      "temas": [
+        "Alíquotas",
+        "Setores",
+        "CBS"
+      ],
+      "url": "https://globorural.globo.com/insumos/noticia/2027/01/fazenda-divulga-lista-de-insumos-de-defensivos-com-reducao-de-cbs-e-ibs.ghtml"
+    },
+    {
+      "id": "portalacre-2027-01-01-castanha-borracha",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T21:56:05-03:00",
+      "titulo": "Portal Acre: entidades dizem que nota individual por produtor pode travar a venda de castanha e borracha por cooperativas",
+      "resumo": "Nota técnica do ÓSocioBio sobre o regulamento da CBS e do IBS traz sete propostas, como cadastro simplificado e reconhecimento da venda coletiva. Também alerta que crédito presumido pouco vantajoso pode afastar compradores da agricultura familiar.",
+      "fonte": "Portal Acre",
+      "tipo": "imprensa",
+      "temas": [
+        "Setores",
+        "Documentos fiscais",
+        "Créditos"
+      ],
+      "url": "https://portalacre.com.br/2027/01/novas-regras-da-reforma-tributaria-podem-dificultar-venda-de-castanha-e-borracha-por-produtores-do-acre/"
+    },
+    {
+      "id": "diariodocomercio-2027-01-01-seletivo-bebidas-mg",
+      "data": "2027-01-01",
+      "adicionado_em": "2027-01-01T21:56:05-03:00",
+      "titulo": "Diário do Comércio: indústria mineira de bebidas teme repasse do Imposto Seletivo, de 20% na cachaça e 4,2% na cerveja de malte",
+      "resumo": "O SindBebidas MG prevê preços maiores e margens menores e pede que o tributo seja avaliado junto com CBS e IBS. Pequenos produtores têm desconto de 10% a 40%. O texto cita início em 2/02, mas a cobrança foi adiada para 1º/03.",
+      "fonte": "Diário do Comércio",
+      "tipo": "imprensa",
+      "temas": [
+        "Imposto Seletivo",
+        "Setores",
+        "Alíquotas"
+      ],
+      "url": "https://diariodocomercio.com.br/economia/imposto-seletivo-bebidas-minas-gerais-precos-2027/"
+    },
     {
       "id": "diario-do-transporte-2027-01-01-ldo-veto-cide",
       "data": "2027-01-01",
@@ -7761,83 +7836,6 @@
         "CBS"
       ],
       "url": "https://www.infomoney.com.br/politica/adiar-reforma-tributaria-por-dois-meses-so-traz-prejuizos-diz-hauly-do-podemos/"
-    },
-    {
-      "id": "cfc-2026-12-19-orientacoes-tecnicas-03-04",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-22T01:54:08-03:00",
-      "titulo": "CFC publica novas Orientações Técnicas relacionadas com a Reforma Tributária",
-      "resumo": "A OT 03/2026 trata da contabilização de IBS e CBS em seguros, resseguros, previdência aberta e capitalização; a OT 04/2026 é voltada às microentidades, sobretudo do Simples Nacional, e traz anexo com exemplos de lançamentos, como vendas e devoluções.",
-      "fonte": "CFC",
-      "orgao": "Conselho Federal de Contabilidade",
-      "tipo": "entidade",
-      "temas": [
-        "IBS",
-        "CBS",
-        "Simples Nacional"
-      ],
-      "url": "https://cfc.org.br/noticias/cfc-publica-novas-orientacoes-tecnicas-relacionadas-com-a-reforma-tributaria/"
-    },
-    {
-      "id": "timesbrasil-2026-12-19-argumentos-empresas-adiamento",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-21T22:54:33-03:00",
-      "titulo": "Times Brasil: testes de sistemas, risco de caixa e dúvida sobre CBS na base do ICMS pesaram no pedido de adiamento",
-      "resumo": "Empresas alegaram falta de tempo para testar o cálculo dos créditos, já que a API do recolhimento pelo adquirente só saiu em 11/12, e mudanças seguidas no leiaute das notas. Segundo especialistas ouvidos, só nove estados haviam se posicionado sobre a CBS na base do ICMS.",
-      "fonte": "Times Brasil",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Documentos fiscais"
-      ],
-      "url": "https://timesbrasil.com.br/brasil/quais-argumentos-as-empresas-usaram-para-convencer-o-governo-a-adiar-a-reforma-tributaria/"
-    },
-    {
-      "id": "contabeis-2026-12-19-mesmo-setor-cbs-diferente",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-21T19:54:32-03:00",
-      "titulo": "Contábeis: concorrentes com o mesmo faturamento podem recolher valores bem diferentes de CBS em 2027",
-      "resumo": "Na simulação com receita mensal de R$ 100 mil e CBS de 10,4%, quem tem R$ 40 mil em compras com crédito paga R$ 6.240; quem tem R$ 10 mil paga R$ 9.360. Folha de pagamento não gera crédito.",
-      "fonte": "Contábeis",
-      "tipo": "imprensa",
-      "temas": [
-        "CBS",
-        "Créditos",
-        "Alíquotas"
-      ],
-      "url": "https://www.contabeis.com.br/noticias/81815/cbs-2027-empresas-do-mesmo-setor-podem-pagar-impostos-diferentes/"
-    },
-    {
-      "id": "jota-2026-12-19-acordo-stf-presidencia-homologacao",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-21T06:58:00-03:00",
-      "titulo": "JOTA: no recesso, acordo para adiar a reforma a março pode ser homologado pela Presidência do STF",
-      "resumo": "Com Toffoli restrito a matérias criminais no recesso, o acordo de Fazenda, AGU e CGIBS deve ser analisado pelo presidente Fachin, sem necessidade de referendo do Plenário; fontes veem chance de aceitação, e um integrante do Comitê Gestor alerta para insegurança jurídica.",
-      "fonte": "JOTA",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "CBS",
-        "IBS"
-      ],
-      "url": "https://www.jota.info/coberturas-especiais/pulso-da-reforma/tributaria-acordo-do-governo-muda-cenario-no-stf-e-aumenta-chance-de-adiamento"
-    },
-    {
-      "id": "cfc-2026-12-19-cfc-fenacon-apoiam-extensao-prazo",
-      "data": "2026-12-19",
-      "adicionado_em": "2026-12-20T08:54:12-03:00",
-      "titulo": "CFC e Fenacon reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
-      "resumo": "CFC e Fenacon apoiam o acordo entre União, Comitê Gestor do IBS e as confederações CNI, CNA, CNC e CNT que leva para 1º de março de 2027 o início da CBS, das novas alíquotas do IBS e do Imposto Seletivo; a posição se apoia em mais de 750 dúvidas de contadores analisadas pelo CFC.",
-      "fonte": "CFC",
-      "orgao": "Conselho Federal de Contabilidade",
-      "tipo": "entidade",
-      "temas": [
-        "CBS",
-        "IBS",
-        "Judiciário"
-      ],
-      "url": "https://cfc.org.br/noticias/cfc-e-fenacon-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/"
     }
   ]
 }
