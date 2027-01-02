@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-02T10:54:34-03:00",
+  "atualizado_em": "2027-01-02T11:54:47-03:00",
   "indicadores": [
     {
       "rotulo": "CBS 2027 — alíquota de referência (Resolução do Senado 61/2026)",
@@ -379,6 +379,21 @@
   ],
   "itens": [
     {
+      "id": "blogdoaftm-2027-01-02-propostas-licitacao-redutor-cbs",
+      "data": "2027-01-02",
+      "adicionado_em": "2027-01-02T11:54:47-03:00",
+      "titulo": "Blog do AFTM: proposta de licitação entregue desde 11/12 já deve cotar a CBS com o redutor e perde argumento para pedir revisão",
+      "resumo": "Para o autor, a Resolução do Senado 61 tornou conhecidos a alíquota de 10,5% e o corte de 39,7% nas compras públicas. Já propostas de 1º/11 a 10/12 têm mais chance de revisão pelo art. 134 da Lei 14.133, se comprovado o efeito no preço.",
+      "fonte": "Blog do AFTM",
+      "tipo": "imprensa",
+      "temas": [
+        "CBS",
+        "Alíquotas",
+        "Setores"
+      ],
+      "url": "https://blogdoaftm.com.br/propostas-licitacao-depois-11-12-2026-cbs-redutor/"
+    },
+    {
       "id": "movimentoeconomico-2027-01-02-autonomos-pj-simples",
       "data": "2027-01-02",
       "adicionado_em": "2027-01-02T06:55:58-03:00",
@@ -705,6 +720,22 @@
         "IBS"
       ],
       "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml"
+    },
+    {
+      "id": "siscomex-2026-12-31-importacao-121-adiamento-cbs-ibs",
+      "data": "2026-12-31",
+      "adicionado_em": "2027-01-02T11:54:47-03:00",
+      "titulo": "Importação nº 121/2026 — Adiamento do recolhimento da CBS e do IBS para 1º de março de 2027",
+      "resumo": "Nas importações de 1º/01 a 28/02/2027, CBS e IBS não precisam ser recolhidos, mas a CBS já aparece calculada na declaração com as alíquotas de 2027. PIS/Pasep-Importação, Cofins-Importação e IPI seguem cobrados normalmente até 28/02.",
+      "fonte": "Siscomex",
+      "orgao": "Receita Federal",
+      "tipo": "oficial",
+      "temas": [
+        "CBS",
+        "IBS",
+        "Obrigações acessórias"
+      ],
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-121"
     },
     {
       "id": "blogdoaftm-2026-12-31-checklist-municipios-ibs",
@@ -7809,36 +7840,6 @@
         "Obrigações acessórias"
       ],
       "url": "https://www.gazetadopovo.com.br/economia/reforma-tributaria-permite-punicao-de-clientes-por-impostos-de-autonomos/"
-    },
-    {
-      "id": "reformatributaria-2026-12-20-puc-risco-estimativa",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-22T00:54:31-03:00",
-      "titulo": "Portal da Reforma Tributária: abater da CBS estimada um crédito de PIS/Cofins ainda em análise pode gerar multa e juros, alerta tributarista",
-      "resumo": "Em artigo, Márcio Robson Costa observa que o pedido de uso dos créditos (PUC) depende de aprovação, sem prazo fixado, e não suspende a cobrança. Créditos do 4º trimestre de 2021 expiram em 31/12/2026. O texto foi concluído antes do anúncio do adiamento.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Créditos",
-        "CBS",
-        "Obrigações acessórias"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/puc-credito-pis-cofins-cbs/"
-    },
-    {
-      "id": "reformatributaria-2026-12-20-ibs-cbs-base-icms-tese",
-      "data": "2026-12-20",
-      "adicionado_em": "2026-12-22T00:54:31-03:00",
-      "titulo": "Portal da Reforma Tributária: vencer a tese do IBS e da CBS fora da base do ICMS pode render menos do que parece",
-      "resumo": "Em artigo, Bruno Carvalho e Daniel Cunha Salomão calculam cerca de R$ 24 a mais de ICMS por operação de R$ 1.000 em 2027 e 2028. Revisão de créditos, contratos e parcelamento em até 240 meses podem reduzir ou anular o ganho.",
-      "fonte": "Portal da Reforma Tributária",
-      "tipo": "imprensa",
-      "temas": [
-        "Judiciário",
-        "Créditos",
-        "IBS"
-      ],
-      "url": "https://www.reformatributaria.com/opiniao/ibs-cbs-base-icms-tese-vencedora/"
     }
   ]
 }
